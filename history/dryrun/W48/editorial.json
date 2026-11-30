@@ -27,7 +27,7 @@
     ]
    },
    {
-    "date": "2026-11-24",
+    "date": "2026-11-25",
     "text": "Newcomer calls Decart the latest reverse acquihire target.",
     "sources": [
      {
@@ -74,6 +74,15 @@
     {
      "file": "2026-11-23_tldr_1a24f33f.json",
      "quote": "Corpay will invest $1.1 billion for roughly one-third of BILL and retain an option to buy the rest in 2030"
+    }
+   ]
+  },
+  "Decart": {
+   "text": "price not announced; a source puts it at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
+   "sources": [
+    {
+     "file": "2026-11-24_techmeme_10b0b848.json",
+     "quote": "AMAZON AGREES TO ACQUIRE MUCH OF STARTUP DECART, INCLUDING THE DECART OPTIMIZATION STACK AND ITS FOUNDING TEAM AND AI RESEARCHERS, A SOURCE SAYS FOR ~$7.5B"
     }
    ]
   }
