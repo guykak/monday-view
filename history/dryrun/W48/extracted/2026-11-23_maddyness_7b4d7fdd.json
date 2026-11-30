@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261123063050.6a8204566e.03633df3@mail236.atl271.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T06:31:13.000Z",
+  "subject": "23.11 - Le fondateur de Skype et d’Atomico se confie à Maddyness",
+  "notes": "Teaser-only issue. The issue does not say what Genesis AI builds, so tech_area is set to 'other' and description is null. The other eight startups in the weekly total are not named.",
+  "stories": [
+    {
+      "headline": "Genesis AI raises a €455M Series A",
+      "quote": "Genesis AI concentre à elle seule près de 87 % des montants recensés avec sa série A de 455 millions d’euros.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Genesis AI",
+      "aliases": [],
+      "description": null,
+      "hq": [{"city": null, "country": "FR"}],
+      "stage": "series_a",
+      "stage_as_written": "série A",
+      "is_combined_round": false,
+      "equity_amount": 455000000,
+      "currency": "EUR",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nine French startups raised €525.8M in the week, per MaddyMoney",
+      "quote": "Cette semaine dans le MaddyMoney, 9 startups françaises ont levé 525,8 millions d’euros, pour un ticket moyen de 58,4 millions d’euros.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "French Tech",
+      "aliases": [],
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Genesis AI accounts for nearly 87% of the week's total.",
+          "quote": "Genesis AI concentre à elle seule près de 87 % des montants recensés avec sa série A de 455 millions d’euros."
+        },
+        {
+          "date": null,
+          "text": "Average ticket of €58.4M across the 9 startups.",
+          "quote": "9 startups françaises ont levé 525,8 millions d’euros, pour un ticket moyen de 58,4 millions d’euros"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

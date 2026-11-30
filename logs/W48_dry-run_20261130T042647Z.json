@@ -1,0 +1,134 @@
+{
+ "stamp_utc": "20261130T042647Z",
+ "plan": {
+  "mode": "dry-run",
+  "iso_year": 2026,
+  "week": "W48",
+  "monday": "2026-11-23",
+  "sunday": "2026-11-29",
+  "run_started_utc": "2026-11-30T04:11:38+00:00",
+  "history_dir": "history/dryrun/W48",
+  "sends": false,
+  "labels_issues": false,
+  "advances_cutoff": false,
+  "window_utc": [
+   "2026-11-23T00:00:00+00:00",
+   "2026-11-30T00:00:00+00:00"
+  ]
+ },
+ "issues": 53,
+ "skipped": [
+  {
+   "sender": "Maddyness",
+   "sender_email": "maddyness@news.maddyness.com",
+   "subject": "Vos Newsletters font peau neuve : donnez-nous votre avis",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "Sifted Pro",
+   "sender_email": "marketing@sifted.eu",
+   "subject": "£250 off Sifted Pro, this week only",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AI Dev",
+   "sender_email": "aidev@deeplearning.ai",
+   "subject": "Every AI Dev NYC ticket now includes $850+ in value in AI tools",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "Up Round by Sifted",
+   "sender_email": "sifted@sifted.eu",
+   "subject": "Welcome to VC feudalism",
+   "reason": "ignored subject"
+  },
+  {
+   "sender": "Rhianon Nasta",
+   "sender_email": "marketing@sifted.eu",
+   "subject": "Who will run Europe’s AI-native back office?",
+   "reason": "ignored sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W48",
+  "mode": "dry-run",
+  "words": 567,
+  "compact_level": 0,
+  "html_bytes": 17903,
+  "checks": {
+   "words_in_range": true,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": [
+    "Momentum"
+   ]
+  },
+  "extraction_failed": [],
+  "repairs": {
+   "2026-11-29_sunday-cet_27b95187.json": [
+    "6:amount_was_non_raise",
+    "7:amount_was_non_raise"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "start_plan": {
+    "start_utc": "2026-11-30T04:11:34Z",
+    "end_utc": "2026-11-30T04:11:38Z"
+   },
+   "collect": {
+    "start_utc": "2026-11-30T04:11:38Z",
+    "end_utc": "2026-11-30T04:13:00Z"
+   },
+   "extract": {
+    "start_utc": "2026-11-30T04:13:00Z",
+    "end_utc": "2026-11-30T04:22:49Z"
+   },
+   "build_editorial": {
+    "start_utc": "2026-11-30T04:22:49Z",
+    "end_utc": "2026-11-30T04:23:34Z"
+   },
+   "factcheck": {
+    "start_utc": "2026-11-30T04:23:34Z",
+    "end_utc": "2026-11-30T04:26:09Z"
+   },
+   "hold": {
+    "start_utc": "2026-11-30T04:26:09Z",
+    "end_utc": "2026-11-30T04:26:30Z"
+   }
+  },
+  "stage_times_note": "start and end of the run are clock readings; the collect/extract boundary is approximate",
+  "sub_agents": {
+   "extractor": 53,
+   "extractor_retries": 0,
+   "factcheck": 1,
+   "total": 54
+  },
+  "get_message_calls": {
+   "extractors": 53,
+   "factcheck_messages_opened": 16,
+   "main_session": 0
+  },
+  "list_threads_pages": 1,
+  "threads_seen": 58,
+  "tokens": {
+   "factcheck_subagents": [
+    122062
+   ],
+   "extractors": "per-agent figures between about 15k and 35k were shown; not summed"
+  },
+  "notes": [
+   "HOLD: guards.factcheck_action returned hold, 'the fact-check failed block 1' (c004: the Newcomer line on Decart was dated 2026-11-24, the issue is dated 2026-11-25). Dry-run, so no hold notice was sent.",
+   "other fact-check failures: c018 Stripe is an employee share tender offer, not a round; c025 block 4 shows Decart as a plain $7.5B although the figure is single-source and the acquisition is partial",
+   "the files in the history dir are the version the fact-check examined (no --drop, no re-check), kept so that view and report match",
+   "2026-11-25 Term Sheet (sender newsletters@nl.fortune.com): body.py produced only the plain-text fallback, so only the headline round was extracted, at low confidence; its deal list is missing from the counts",
+   "trend_claims flag 'Momentum' is the investor name First Momentum Ventures, not a trend claim",
+   "collect skipped the Up Round by Sifted issue 'Welcome to VC feudalism' as 'ignored subject'",
+   "python module jsonschema was missing in the container and was installed with pip before the build",
+   "dry-run plan gives no new cut-off, so --cutoff was not passed; --prior was history/W47/summary.json"
+  ]
+ },
+ "note": "Dry-run W48 on hold: 53 of 53 issues extracted, fact-check 27 of 30 passed, one failure in block 1 (Newcomer Decart line dated a day early), so the guard held the run; nothing sent."
+}

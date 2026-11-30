@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T05:19:30.000Z",
+  "subject": "ElevenLabs seeks $33bn price tag",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "ElevenLabs in early talks for a funding round that could value it at $33bn, per reports",
+      "quote": "AI voice startup ElevenLabs is in early talks for a new funding round that could value the company at $33bn, according to reports.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "ElevenLabs", "aliases": [], "description": "AI voice startup", "hq": [],
+      "stage": "unstated", "stage_as_written": "new funding round", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 33000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "early talks", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Korben raises €10.2m seed led by Tiresias Angels",
+      "quote": "Paris-based Korben, which develops AI software for service industry robots, raised €10.2m in seed funding. Tiresias Angels led the round and was joined by investors including Bpifrance.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Korben", "aliases": [], "description": "Develops AI software for service industry robots",
+      "hq": [{"city": "Paris", "country": "FR"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 10200000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Tiresias Angels"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Starforge raises €6.6m pre-seed led by AENU and First Momentum Ventures",
+      "quote": "Munich, Germany-based Starforge, which aims to build small nuclear fusion reactors, raised €6.6m in pre-seed funding. AENU and First Momentum Ventures led the round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Starforge", "aliases": [], "description": "Aims to build small nuclear fusion reactors",
+      "hq": [{"city": "Munich", "country": "DE"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed funding", "is_combined_round": false,
+      "equity_amount": 6600000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["AENU", "First Momentum Ventures"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "WaterSense raises €5.75m pre-seed led by Movens Capital and b2venture",
+      "quote": "Warsaw-based WaterSense, which develops water intelligence infrastructure to monitor and manage water usage for businesses, raised €5.75m in pre-seed funding. Movens Capital and b2venture led the round, joined by investors including Vastpoint.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "WaterSense", "aliases": [], "description": "Water intelligence infrastructure to monitor and manage business water usage",
+      "hq": [{"city": "Warsaw", "country": "PL"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed funding", "is_combined_round": false,
+      "equity_amount": 5750000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Movens Capital", "b2venture"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Synature raises €5.5m seed led by Anaïs Ventures",
+      "quote": "Lausanne, Switzerland-based Synature, which uses AI to analyse animal sounds and generate biodiversity data, raised €5.5m in seed funding. Anaïs Ventures led the round and was joined by investors including the Bloom Foundation and Tim Gardner.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Synature", "aliases": [], "description": "Uses AI to analyse animal sounds and generate biodiversity data",
+      "hq": [{"city": "Lausanne", "country": "CH"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 5500000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Anaïs Ventures"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "ARK Capture Solutions raises €5.4m seed led by Aperam Ventures",
+      "quote": "Louvain-la-Neuve, Belgium-based ARK Capture Solutions, which develops all-electric systems to capture CO2 emissions, raised €5.4m in seed funding. Aperam Ventures led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "ARK Capture Solutions", "aliases": [], "description": "Develops all-electric systems to capture CO2 emissions",
+      "hq": [{"city": "Louvain-la-Neuve", "country": "BE"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 5400000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Aperam Ventures"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

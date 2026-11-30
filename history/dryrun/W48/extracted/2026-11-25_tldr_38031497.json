@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2130c3d1b-a3803069-e58f-4f50-a377-f8ce7f8c85d9-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T14:11:38.000Z",
+  "subject": "The return of Jensen 🔄, Tesla-SpaceX merger advances 🤝, LLMs with Verilog 💻",
+  "notes": "Tesla-SpaceX merger: the issue does not say which company is the acquirer or target; entered under SpaceX with Tesla as alias, acquirer null. The $3.5 trillion figure is the combined company size, not a price. PsiQuantum AU$900 million government deal is cited as background; the issue does not say whether it is equity, so it is held in other_finance.",
+  "stories": [
+    {
+      "headline": "Tesla and SpaceX reportedly aim to sign an all-stock merger by year-end; FT says agreement is not close",
+      "quote": "TESLA AND SPACEX REPORTEDLY AIM TO SIGN AN ALL-STOCK MERGER BY\nYEAR-END, CREATING A ROUGHLY $3.5 TRILLION COMPANY",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "in_talks",
+      "status_note": "agreement not close",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": ["Tesla"],
+      "description": null,
+      "hq": [],
+      "stake": null,
+      "acquirer": null,
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "stock",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The merger would create a roughly $3.5 trillion company.",
+          "quote": "TESLA AND SPACEX REPORTEDLY AIM TO SIGN AN ALL-STOCK MERGER BY\nYEAR-END, CREATING A ROUGHLY $3.5 TRILLION COMPANY"
+        },
+        {
+          "date": null,
+          "text": "FT: talks target December 31, before a new Congress; people familiar say an agreement is not close.",
+          "quote": "The FT says talks are moving toward a December 31 target, just before\na new Congress where Democrats have vowed to probe Musk's companies,\neven though people familiar say an agreement isn't close."
+        },
+        {
+          "date": null,
+          "text": "Needs more than 50% of all outstanding Tesla votes; Musk holds about 20% of Tesla voting power and controls about 84% of SpaceX.",
+          "quote": "It would\nneed more than 50% of all outstanding Tesla votes, where Musk holds\nabout 20% of voting power, while he controls about 84% of SpaceX."
+        },
+        {
+          "date": null,
+          "text": "Regulators in the US, China, Europe and the UK could scrutinize it.",
+          "quote": "Regulators in the US, China, Europe, and the UK could scrutinize it."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia's board unanimously reinstates Jensen Huang as CEO",
+      "quote": "Nvidia's board says Jensen Huang's candor and the input of US\nofficials left them confident his return poses no national security\nrisk, despite the pending independent director investigation into the\nforeign intelligence effort targeting him.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Nvidia is searching for a new Chief Compliance Officer, alongside the National Security and Export Control Committee formed last week.",
+          "quote": "The company is searching\nfor a new Chief Compliance Officer, who will report to the Nominating\nand Corporate Governance Committee, alongside the independent National\nSecurity and Export Control Committee formed last week."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Schumer accuses Nvidia CEO Jensen Huang of shipping advanced chips to China in violation of export law",
+      "quote": "SCHUMER ACCUSES NVIDIA CEO JENSEN HUANG OF SHIPPING ADVANCED CHIPS TO\nCHINA IN VIOLATION OF EXPORT LAW, DAYS BEFORE A SENATE BANKING HEARING",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC files Texas tax-break application for a $22.6B 2nm-and-beyond fab campus in Brazos County",
+      "quote": "TSMC FILES A TEXAS TAX-BREAK APPLICATION FOR A $22.6B, 3,232-ACRE\n2NM-AND-BEYOND FAB CAMPUS IN BRAZOS COUNTY, WITH CONSTRUCTION TARGETED\nFOR 2027 TO 2031",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TSMC",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Filing proposes at least one logic fab for AI, HPC and mobile chips and up to 2,099 direct jobs.",
+          "quote": "The filing proposes at least one logic fab for AI, HPC, and mobile\nchips and up to 2,099 direct jobs."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "White House asks Congress for $2 billion more for Artemis in the next stopgap funding bill",
+      "quote": "THE WHITE HOUSE ASKS CONGRESS FOR $2 BILLION MORE FOR ARTEMIS IN THE\nNEXT STOPGAP FUNDING BILL, OR ITS ACTIVITIES \"WOULD BE DELAYED\"",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Artemis",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Uber and Nuro begin driverless testing of Lucid Gravity robotaxis in the Bay Area ahead of Q1 2027 commercial launch",
+      "quote": "UBER AND NURO BEGIN DRIVERLESS TESTING OF LUCID GRAVITY ROBOTAXIS IN\nTHE BAY AREA AHEAD OF A Q1 2027 COMMERCIAL LAUNCH",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Uber",
+      "aliases": ["Nuro", "Lucid"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Uber will own and operate the fleet and has committed to at least 20,000 Gravity SUVs over six years.",
+          "quote": "Uber will own and operate the fleet\nand has committed to at least 20,000 Gravity SUVs over six years."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ariane 64 launches 36 Amazon Leo satellites on its second flight; Ariane 6's 10th straight success",
+      "quote": "ARIANE 64 LAUNCHES 36 AMAZON LEO SATELLITES TO ABOUT 460 KM ON ITS\nSECOND FLIGHT WITH LONGER P160C BOOSTERS, ARIANE 6'S 10TH STRAIGHT\nSUCCESS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Arianespace",
+      "aliases": ["Amazon Leo"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Arianespace has launched 136 Amazon Leo satellites this year; Amazon ordered six more Ariane 64 launches, 24 contracted overall.",
+          "quote": "bringing Arianespace's total to 136 Amazon Leo satellites\nthis year. Amazon has ordered six more Ariane 64 launches, for 24\ncontracted overall."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Bambu Lab's P3C printer with seven-tool changer goes on sale at $1,149",
+      "quote": "BAMBU LAB'S P3C BRINGS A SEVEN-TOOL CHANGER TO A $1,149 PRINTER,\nABOUT HALF THE PRICE OF THE H3C",
+      "story_date": "2026-11-24",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Bambu Lab",
+      "aliases": [],
+      "facts": [
+        {
+          "date": "2026-11-24",
+          "text": "Went on sale on November 24; the seven-tool kit costs $1,299.",
+          "quote": "It went on sale on November 24, with the seven-tool\nkit at $1,299."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Australian federal and Queensland governments signed an AU$900 million deal with PsiQuantum (background)",
+      "quote": "Peng became CEO in February, more than a year after the Australian\nfederal and Queensland governments signed an AU$900 million deal with\nPsiQuantum to build a first-of-its-kind quantum computer near\nBrisbane.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "status_note": "government deal",
+      "mention_type": "passing",
+      "company": "PsiQuantum",
+      "aliases": [],
+      "description": "Quantum computing company building a quantum computer near Brisbane",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": "AUD",
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [
+        {
+          "type": "other",
+          "amount": 900000000,
+          "currency": "AUD",
+          "note": "deal with Australian federal and Queensland governments to build a quantum computer; composition not stated"
+        }
+      ],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "tech_area": "quantum",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "low"
+    }
+  ]
+}

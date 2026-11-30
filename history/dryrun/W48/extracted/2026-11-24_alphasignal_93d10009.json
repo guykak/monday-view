@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a20deab957-691db649-b51b-4872-a28a-df68189e5b96-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T14:16:56.000Z",
+  "subject": "🔧 Claude Ship auto-reviews PRs, Shirudo patches Linux live",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or price changes in this issue; product news only. Sponsor blocks (Mercor, Wispr Flow, Granola) and event promos ignored.",
+  "stories": [
+    {
+      "headline": "Anthropic ships Claude Ship, three Claude Code agents that review, fix and approve GitHub pull requests",
+      "quote": "Anthropic ships Claude Code feature that reviews and fixes your pull requests",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "PR Steward (beta) pushes fixes for failing CI checks, merge conflicts and reviewer comments.",
+          "quote": "watches the PR and pushes fixes for failing CI checks, merge conflicts, and reviewer comments automatically."
+        },
+        {
+          "date": null,
+          "text": "Claude Approvals (beta) approves routine PRs that pass a policy file in the repo.",
+          "quote": "reads a policy file you write in your repo and approves routine PRs that pass it, no human needed."
+        },
+        {
+          "date": null,
+          "text": "Invoked with /ship in Claude Code; watches the PR for up to 7 days.",
+          "quote": "To try it: update Claude Code and type /ship. It commits, opens the PR, reviews it, and watches it for up to 7 days. Your branch rules still control what actually merges."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI and Cisco release Shirudo, an open-source eBPF runtime that lets agents shield live Linux systems",
+      "quote": "Built by Cisco and OpenAI, Shirudo is a free, open-source runtime that lets AI agents drop temporary security shields onto a",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["Cisco", "Shirudo"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Shirudo is on GitHub under a BSD 2-Clause license and does not replace patches.",
+          "quote": "It doesn't replace patches. It just keeps the lights on until they ship."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Z.ai ships GLM-5.4, a 750B-parameter model that runs the same 28 layers twice, with a 1 million token context window",
+      "quote": "Z.ai's GLM-5.4 loops transformer layers to code games, 3D shaders, and CAD models",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Z.ai",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Z.ai claims the model performs like models 3x its size.",
+          "quote": "that Z.ai claims performs like models 3x its size."
+        },
+        {
+          "date": null,
+          "text": "Live on the GLM Coding Plan with 50% more weekly quota; API access and open weights to follow after safety review.",
+          "quote": "It is live now on the GLM Coding Plan with 50% more weekly quota than the previous version. API access and open weights are coming after safety review."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic launches Claude plugins with 10,000+ tools across all plans",
+      "quote": "Anthropic launches Claude plugins with 10,000+ tools across all plans",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "DeepMind's Gemini agents discover formally verified quantum algorithms up to 290x cheaper",
+      "quote": "DeepMind's Gemini agents discover quantum algorithms up to 290x cheaper, formally verified",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "DeepMind",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

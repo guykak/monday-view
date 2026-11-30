@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a21d226152-ce39dc7c-c43f-4b8a-ba3e-5e3f64e87efc-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T13:12:02.000Z",
+  "subject": "Nvidia Pauses Chip Shipments 🚧, AI Revives Self-Hosting 🤖, Deploy From Your Phone 📱",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model pricing in this issue; only general news items.",
+  "stories": [
+    {
+      "headline": "Nvidia tells partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia to check US export compliance",
+      "quote": "Nvidia has instructed manufacturing partners including Dell and Super Micro to temporarily pause server shipments to Malaysia, Singapore, Thailand, and Indonesia.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The pause is to assess whether regional partners comply with US export requirements.",
+          "quote": "The pause will allow Nvidia to assess whether regional partners are complying with US export requirements."
+        },
+        {
+          "date": null,
+          "text": "It follows a US Commerce Department rule change on remote access to Nvidia chips by Chinese companies via data centers in those countries.",
+          "quote": "The measure follows a US Commerce Department rule change targeting remote access to Nvidia chips by Chinese companies through data centers in those countries."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SAP weighs cutting at least 10,000 positions in an AI restructuring",
+      "quote": "SAP WEIGHS CUTTING AT LEAST 10,000 POSITIONS IN AI RESTRUCTURING",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "layoffs",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SAP",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "weighing",
+      "facts": [
+        {
+          "date": null,
+          "text": "The cuts would affect about 9% of SAP's global workforce; the final total depends on labor negotiations.",
+          "quote": "The cuts would affect approximately 9% of the company's global workforce, though the final total remains subject to ongoing labor negotiations."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SAP and planqc work to bring quantum computing into business processes; planqc hardware tests planned for 2027",
+      "quote": "SAP expects quantum computing could become practical for its business software before the decade ends. planqc hardware tests are planned for 2027.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SAP",
+      "aliases": ["planqc"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "ServiceNow launches Flow, a conversational AI service desk inside Slack and Microsoft Teams",
+      "quote": "ServiceNow launched Flow, a conversational AI service desk designed to handle employee IT requests directly within communication platforms like Slack and Microsoft Teams.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "ServiceNow",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Small and mid-sized IT teams face steep pricing and unpredictable conversational billing; no prices are given.",
+          "quote": "small and mid-sized IT teams face steep pricing models, unpredictable conversational billing, and risks of workflow sprawl or service disruptions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "easyDNS urges users to rotate AWS keys stored in its control panel after reports of key compromises",
+      "quote": "easyDNS is urging all users who store their AWS keys in the easyDNS control panel for Route53 integration to rotate those keys immediately following reports of key compromises.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "easyDNS",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a217fcc35e-4b686d7c-1ad5-4d74-8fa5-a3cbb8aa3048-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T13:12:50.000Z",
+  "subject": "Rackspace Pulls the Plug ☁️, Claude Gets Smarter 🤖, AI Takes on IT Patching 🛠️",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or pricing changes in this issue; only general IT news.",
+  "stories": [
+    {
+      "headline": "Rackspace to discontinue its Spot Kubernetes service on December 8 after a security breach",
+      "quote": "Rackspace will permanently discontinue its Spot Kubernetes service on December 8 at 5 PM Central following a security breach.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Rackspace",
+      "aliases": [],
+      "description": "Cloud provider; operates the Spot Kubernetes service",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-08",
+          "text": "Spot Kubernetes service shuts down on December 8 at 5 PM Central; customers must migrate workloads and download data before then.",
+          "quote": "Customers must migrate workloads and download their data before that deadline, when remaining workloads will be terminated and stored data will become inaccessible."
+        },
+        {
+          "date": null,
+          "text": "All Spot customers told to treat API tokens, kubeconfigs and Kubernetes Secrets as potentially compromised.",
+          "quote": "All Spot customers are being told to treat API tokens, kubeconfigs, and Kubernetes Secrets as potentially compromised, even if they did not receive an earlier breach notification."
+        },
+        {
+          "date": null,
+          "text": "Rackspace says it found no evidence the incident reached core infrastructure or other customer environments.",
+          "quote": "Rackspace says it has found no evidence that the incident extended to its core infrastructure or other customer environments."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "HPE shares fall about 16% as lower margin expectations overshadow a raised fiscal 2027 revenue-growth forecast",
+      "quote": "HPE shares fell about 16% after lower margin expectations overshadowed an improved fiscal 2027 revenue-growth forecast of 27–35%.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "HPE",
+      "aliases": [],
+      "description": "Maker of servers, including AI servers",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Fourth-quarter revenue rose 50% to $14.55 billion on strong AI server demand.",
+          "quote": "Fourth-quarter revenue increased 50% to $14.55 billion, helped by strong AI server demand."
+        },
+        {
+          "date": null,
+          "text": "CFO Marie Myers said component costs are rising faster than selling prices, with more margin pressure expected in the second half of the fiscal year.",
+          "quote": "CFO Marie Myers said component costs are rising faster than selling prices, with further margin pressure expected as AI server shipments increase in the second half of the fiscal year."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Gartner forecasts European IT spending of $1.57 trillion in 2027, up 9.9% from 2026",
+      "quote": "Gartner expects European IT spending to reach $1.57 trillion in 2027, up 9.9% from 2026.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Gartner",
+      "aliases": [],
+      "description": "Research firm publishing IT spending forecasts",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Data-center spending forecast at $167.6 billion; software spending up 13.3% to $385.2 billion.",
+          "quote": "Data-center spending is forecast to reach $167.6 billion, while software spending climbs 13.3% to $385.2 billion."
+        },
+        {
+          "date": null,
+          "text": "AI infrastructure demand and higher server prices drive much of the increase.",
+          "quote": "AI infrastructure demand and higher server prices are driving much of the increase."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic launches Skills over MCP in public beta for Claude; Tasks and Elicitation now generally available",
+      "quote": "Anthropic has launched Skills over MCP in public beta for Claude, allowing Model Context Protocol servers to publish specific workflows and guidance alongside their tools.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": "Maker of Claude",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Tasks and Elicitation features are generally available; File Uploads rolling out soon.",
+          "quote": "Additionally, the company announced that Tasks and Elicitation features are now generally available to support long-running, interactive work and user sign-offs, with File Uploads rolling out soon."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Datadog introduces Bits Maintenance, an AI teammate for infrastructure patching and upgrades, in preview",
+      "quote": "Datadog is introducing Bits Maintenance, an AI teammate designed to automate infrastructure patching and upgrades for open source software.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Datadog",
+      "aliases": [],
+      "description": "Maker of Bits Maintenance, an AI tool for infrastructure patching",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Available in preview; tracks releases and vulnerabilities, generates upgrade plans and executes pull requests within user-defined guardrails.",
+          "quote": "Currently available in preview, the tool tracks releases and vulnerabilities, analyzes changes against environment configurations, generates tailored upgrade plans, and executes pull requests based on user-defined guardrails."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

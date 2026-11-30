@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261127010513.de893c39ce.035453d7@mail109.atl31.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T01:05:39.000Z",
+  "subject": "New AI models could break cryptography, Nvidia asks partners to halt SEA shipments",
+  "notes": "Headline-only digest dated Thu, Nov 26. Quotes are the headlines as written (upper case in the extracted text).",
+  "stories": [
+    {
+      "headline": "Avicena raised a Series C of more than $100M led by Intervest",
+      "quote": "AVICENA, WHICH LINKS AI CHIPS WITH MICROLEDS INSTEAD OF LASERS, RAISED A $100M+ SERIES C LED BY INTERVEST, WITH PARTICIPATION FROM SK HYNIX, SAMSUNG, AND AMD",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Avicena", "aliases": [], "description": "Links AI chips with microLEDs instead of lasers", "hq": [],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "more_than",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Intervest"], "founder_leads": [], "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Altair Semiconductor raised a $100M Series A",
+      "quote": "ALTAIR SEMICONDUCTOR, AN ISRAELI CHIPMAKER SPUN OFF FROM SONY EARLIER IN 2026, RAISED A $100M SERIES A, AS IT PREPARES TO LAUNCH LOW-POWER CELLULAR MODEMS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Altair Semiconductor", "aliases": [], "description": "Israeli chipmaker spun off from Sony, preparing low-power cellular modems", "hq": [{"city": null, "country": "IL"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "TrustedRouter, which earlier raised $6M, says it processes 6B+ tokens per day",
+      "quote": "TRUSTEDROUTER, WHICH RAISED $6M TO OFFER E2EE AND CONFIDENTIAL COMPUTING FOR ENTERPRISE AI QUERIES, SAYS IT PROCESSES 6B+ TOKENS PER DAY, UP FROM 1B IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "TrustedRouter", "aliases": [], "description": "E2EE and confidential computing for enterprise AI queries", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 6000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null,
+      "non_raise_figures": [{"kind": "other", "text": "processes 6B+ tokens per day, up from 1B in August"}],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "OpenAI corrected a GPT-6.2 Astra and Sol billing mistake that had discounted usage; Astra users hit limits 40% faster",
+      "quote": "OPENAI SAYS IT CORRECTED A GPT-6.2 ASTRA AND SOL LAUNCH BILLING MISTAKE THAT HAD INCORRECTLY DISCOUNTED USAGE; ASTRA USERS WILL NOW HIT THEIR LIMITS 40% FASTER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "pricing", "subtype": null, "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "status_note": null,
+      "facts": [
+        {"date": null, "text": "After the correction, GPT-6.2 Astra users reach their usage limits 40% faster.", "quote": "ASTRA USERS WILL NOW HIT THEIR LIMITS 40% FASTER"},
+        {"date": null, "text": "OpenAI is rolling out merged ChatGPT Chat and Work tabs with a shared usage meter to a small group of Pro users; heavy users may hit limits sooner.", "quote": "OPENAI ROLLS OUT ITS MERGED CHATGPT CHAT AND WORK TABS, WITH A SHARED USAGE METER, TO A SMALL GROUP OF PRO USERS, SAYING HEAVY USERS MAY HIT THEIR LIMITS SOONER"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sources: leading AI labs hold unreleased algorithmic breakthroughs that could break deployed cryptosystems",
+      "quote": "SOURCES: LEADING AI LABS ARE SITTING ON MAJOR, UNRELEASED ALGORITHMIC BREAKTHROUGHS THAT COULD BREAK DEPLOYED CRYPTOSYSTEMS, BUT THEIR EXACT NATURE IS UNKNOWN",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Sources: Nvidia told partners to halt server shipments to four South-East Asian countries amid new US export controls",
+      "quote": "SOURCES: NVIDIA HAS TOLD PARTNERS LIKE DELL AND SUPERMICRO TO HALT SERVER SHIPMENTS TO MALAYSIA, SINGAPORE, THAILAND, AND INDONESIA AMID NEW US EXPORT CONTROLS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "status_note": null,
+      "facts": [
+        {"date": null, "text": "CBS News investigation: Nvidia sells its most advanced chips to at least two Chinese-owned California companies, which leased or sold some to firms in Asia.", "quote": "INVESTIGATION: NVIDIA SELLS ITS MOST ADVANCED CHIPS TO AT LEAST TWO CHINESE-OWNED CALIFORNIA COMPANIES, WHICH HAVE LEASED OR SOLD SOME OF THEM TO FIRMS IN ASIA"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: Z.ai's GLM-5.5 missed its November release and could slip to Q1 2027 or later",
+      "quote": "SOURCES: Z.AI'S 3T-PARAMETER FLAGSHIP GLM-5.5 MISSED ITS NOVEMBER RELEASE AND COULD BE DELAYED TO Q1 2027 OR LATER DUE TO US RULES AND LABS' DISTILLATION CURBS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Z.ai", "aliases": ["Zhipu"], "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sources: SAP is preparing a plan to cut at least 10,000 positions, 9% of staff",
+      "quote": "SOURCES: SAP IS PREPARING A PLAN TO ELIMINATE AT LEAST 10,000 POSITIONS, OR 9% OF ITS STAFF GLOBALLY, TO TRANSFORM ITS SOFTWARE BUSINESS FOR THE AI ERA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "layoffs", "status": "reported", "mention_type": "story",
+      "company": "SAP", "aliases": [], "status_note": "preparing a plan", "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Elon Musk says he and SpaceX plan to give every US child two SpaceX shares via Trump accounts, worth about $18.4B",
+      "quote": "ELON MUSK SAYS HE AND SPACEX PLAN TO GIVE EVERY CHILD IN THE US TWO SPACEX SHARES VIA TRUMP ACCOUNTS, DOUBLING HIS PLEDGE; THE DONATION IS WORTH ~$18.4B",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "SpaceX", "aliases": [], "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sources: Rubio was not involved in efforts to reinstate Jensen Huang and was angered by his return",
+      "quote": "SOURCES: TRUMP'S NATIONAL SECURITY ADVISER, SECRETARY MARCO RUBIO, WAS NOT INVOLVED IN EFFORTS TO REINSTATE JENSEN HUANG AND EXPRESSED ANGER AT HIS RETURN",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "ASML CEO argues against cutting China off; Dutch government says it will resist the planned US MATCH Act",
+      "quote": "ASML CEO CHRISTOPHE FOUQUET ARGUES AGAINST CUTTING CHINA OFF, WARNING THAT AGGRESSIVE EXPORT CONTROLS WILL DRIVE BEIJING TO ACCELERATE DOMESTIC DEVELOPMENT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "ASML", "aliases": [], "status_note": null,
+      "facts": [
+        {"date": null, "text": "The Dutch government says it will resist the planned US MATCH Act restricting ASML's sales to China.", "quote": "THE DUTCH GOVERNMENT SAYS IT WILL RESIST THE US' PLANNED MATCH ACT, WHICH AIMS TO RESTRICT ASML'S SALES TO CHINA, CALLING THE PROPOSAL A THREAT TO THE COMPANY"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "X rolls out its first parental controls for users aged 13 to 17",
+      "quote": "X ROLLS OUT ITS FIRST PARENTAL CONTROLS FOR USERS AGED 13 TO 17, DEFAULTING TEENS TO PROTECTED MODE, RESTRICTING SENSITIVE MEDIA, AND DISABLING TARGETED ADS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "X", "aliases": [], "status_note": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

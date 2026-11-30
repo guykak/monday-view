@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261127133726.3.67a20e243dbd0e5c@mg-d1.substack.com>",
+  "family": "Not Boring",
+  "letter": "Not Boring",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T13:37:26.000Z",
+  "subject": "Weekly Dose of Optimism #221",
+  "notes": "Weekly optimism digest; one funding round cited as background (Hadrian). The quantum gravity paper item was left out to stay within the 8-story cap for 'other'. The 'EXTRA DOSES' section is cut off in the visible text.",
+  "stories": [
+    {
+      "headline": "Hadrian recently raised $1.37B at a $7.87B valuation (cited as context)",
+      "quote": "They’ve come a long way since that piece, having recently raised $1.37B at $7.87B (78.7% away from my prediction that it could become a $10B company, back when that was a huge number), and the software they get to work with has, too.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Hadrian",
+      "aliases": [],
+      "description": "Pairs humans and software to make parts American companies need",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 1370000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 7870000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Hadrian plans a 1 million square foot factory and engineering campus in San Francisco, opening January",
+      "quote": "That’s what not boring capital portfolio company Hadrian is doing. They plan to open the SF development factory and engineering campus in January of next year.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Hadrian",
+      "aliases": [],
+      "description": "Pairs humans and software to make parts American companies need",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The planned San Francisco factory is 1 million square feet.",
+          "quote": "Startups are trying to pull off a lot of impossible things these days, but opening a 1 million square foot factory right in San Francisco might be one of the craziest."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic mathematician Levent Alpöge, working with an unreleased Claude, posts a formal Lean proof of the Riemann Hypothesis",
+      "quote": "Anthropic mathematician Levent Alpöge dropped a 17-million-line formal proof in Lean of not just the Riemann Hypothesis, posed by Bernhard Riemann in 1859 and the crown jewel of the seven $1 million Millennium Prize Problems, but the Generalized Riemann Hypothesis for Dirichlet L-functions.",
+      "story_date": "2026-11-20",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The proof was developed over six weeks with an unreleased frontier version of Claude.",
+          "quote": "Alpöge developed his proof over six weeks alongside an unreleased frontier version of Claude."
+        },
+        {
+          "date": "2026-11-21",
+          "text": "The Lean FRO and Mathlib Initiative jointly certified the theorem statement and proof as valid.",
+          "quote": "Within 24 hours, on Saturday afternoon, the Lean FRO and Mathlib Initiative jointly certified that both the theorem statement and the proof are valid"
+        },
+        {
+          "date": null,
+          "text": "Anthropic and OpenAI also posted AI-generated proofs of VP ≠ VNP.",
+          "quote": "Oh, and both Anthropic and OpenAI also posted AI-generated proofs of VP ≠ VNP, which is the algebraic cousin of the longstanding P vs. NP problem"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SpaceX and Elon Musk to give every American child two SpaceX shares, with one more each year from Musk",
+      "quote": "“Every child in America will receive two SpaceX shares, one from the company” and one from Elon Musk personally.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Musk said he plans to give an additional share to every American child every year.",
+          "quote": "Elon followed up to his original tweet saying that he’s planning to give an additional share to every child in America every year."
+        },
+        {
+          "date": null,
+          "text": "Musk controls about 6.4 billion shares; there are roughly 72 million children in America.",
+          "quote": "He currently controls about 6.4 billion shares, and there are something like 72 million kids in America"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FCC authorises SpaceX to deploy a constellation of 1 million orbital compute satellites",
+      "quote": "The FCC has given SpaceX the first authorization in U.S. history for a constellation of data centers in space.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The authorisation covers 1 million orbital compute satellites.",
+          "quote": "FCC Authorizes SpaceX to Deploy 1 Million Orbital Compute Satellites"
+        },
+        {
+          "date": null,
+          "text": "Starship became fully reusable last week, according to the issue.",
+          "quote": "Now they just have to make a million DC satellites and send them up on Starships, which became fully reusable last week."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FDA approves Neuralink to launch LINK, a pivotal trial for an implantable brain-computer interface",
+      "quote": "On Wednesday, the FDA gave Neuralink approval to launch LINK, “the first pivotal trial for an implantable brain-computer interface in the US.” Patients with ALS may be eligible.",
+      "story_date": "2026-11-25",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Neuralink",
+      "aliases": [],
+      "description": "Implantable brain-computer interface",
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "US Senate passes bipartisan permitting reform bill BAAJA 62-33, sending it to the House",
+      "quote": "By a 62–33 vote, the Senate approved the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA, H.R. 2347), sending the sweeping permitting reform package to the House this week",
+      "story_date": "2026-11-20",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "U.S. Senate",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The bill streamlines NEPA, Clean Water Act and Endangered Species Act reviews.",
+          "quote": "BAAJA would blast through the bottlenecks that make it so hard to build physical infrastructure in America by streamlining NEPA, Clean Water Act, and Endangered Species Act reviews."
+        },
+        {
+          "date": null,
+          "text": "It includes provisions for transmission lines, nuclear licensing, energy permitting and data centers.",
+          "quote": "It includes dedicated provisions to accelerate electric transmission lines, nuclear energy licensing, energy permitting more broadly, and data center projects"
+        },
+        {
+          "date": null,
+          "text": "The House has yet to vote and the President has yet to sign.",
+          "quote": "The House needs to vote and the President needs to sign"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Capable comes out of stealth with an autonomous preclinical lab, starting with peptides",
+      "quote": "Capable Comes Out of Stealth with Autonomous Preclinical Lab",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Capable",
+      "aliases": [],
+      "description": "Vertically integrated, AI-enabled deeptech platform to unlock new human capabilities",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Capable describes itself as a vertically integrated, AI-enabled deeptech platform.",
+          "quote": "they’re building a “vertically integrated, AI-enabled, deeptech platform to rapidly explore and unlock new human capabilities.”"
+        },
+        {
+          "date": null,
+          "text": "The company is starting with peptides.",
+          "quote": "They’re starting with peptides, but the site hints at where they want to go."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "First patient lives a full year off dialysis with an eGenesis gene-edited pig kidney",
+      "quote": "On Sunday, November 22, the field crossed its biggest threshold yet: Molly Falco, a 58-year-old mother of two and former chef from New Hampshire, became the first person in history to live a full year off dialysis with a genetically engineered pig kidney",
+      "story_date": "2026-11-22",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "eGenesis",
+      "aliases": [],
+      "description": "George Church spinout developing gene-edited pig kidneys for transplant",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The organ carries 69 genetic edits.",
+          "quote": "Developed by George Church spinout eGenesis, the organ carries 69 (we made this joke in #146 already, but… nice!) genetic edits to make a Yucatan pig kidney play nice with the human body"
+        },
+        {
+          "date": null,
+          "text": "Three of six recipients since 2024 have functioning kidneys; eGenesis launches formal trials in Q1 next year in 33 patients.",
+          "quote": "Of the six patients who’ve received them since 2024, three currently have them functioning (including Falco and two who received them this year), and eGenesis is launching formal trials in Q1 next year in 33 patients."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "United Therapeutics performed its first pig thymo-kidney transplant and has FDA clearance for a pig heart trial.",
+          "quote": "Last Friday, United Therapeutics performed its first pig thymo-kidney transplant , and the company already has FDA clearance for a pig heart trial, too."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

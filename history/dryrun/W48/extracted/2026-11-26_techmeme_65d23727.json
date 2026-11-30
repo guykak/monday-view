@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T01:03:44.000Z",
+  "subject": "FCC authorizes 1M SpaceX data center satellite cluster, 1Password hacked",
+  "notes": "Issue is headed 'Wed, Nov 25'. Headlines only; no article bodies in the visible text.",
+  "stories": [
+    {
+      "headline": "ElevenLabs in early talks for a 2027 funding round at a $33B target valuation",
+      "quote": "SOURCES: ELEVENLABS IS IN EARLY TALKS FOR A 2027 FUNDING ROUND AT A $33B TARGET VALUATION, UP FROM $22B IN SEPTEMBER; ITS ANNUAL RECURRING REVENUE IS NOW $700M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "ElevenLabs", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": "2027 funding round", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 33000000000, "currency": "USD", "qualifier": "about"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [{"kind": "arr", "text": "annual recurring revenue is now $700M"}],
+      "leads": [], "founder_leads": [], "status_note": "early talks", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "The $33B figure is a target valuation; the valuation was $22B in September.", "quote": "AT A $33B TARGET VALUATION, UP FROM $22B IN SEPTEMBER"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "AidenAI raised a $32M Series A led by A91 Partners",
+      "quote": "NJ-BASED AIDENAI, WHICH HELPS ENTERPRISES INTEGRATE AI INTO APPS, DATA INFRASTRUCTURE, AND BUSINESS WORKFLOWS, RAISED A $32M SERIES A LED BY A91 PARTNERS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "AidenAI", "aliases": [], "description": "Helps enterprises integrate AI into apps, data infrastructure and business workflows", "hq": [{"city": null, "country": "US"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 32000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["A91 Partners"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Every raised a $17.5M Series A at a $110M post-money valuation",
+      "quote": "EVERY, A MEDIA COMPANY THAT PROVIDES CONSULTING SERVICES TO HELP COMPANIES BECOME AI-NATIVE, RAISED A $17.5M SERIES A AT A $110M POST-MONEY VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Every", "aliases": [], "description": "Media company providing consulting to help companies become AI-native", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 17500000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 110000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "post_money",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "a16z in talks to raise about $20B across its next set of funds",
+      "quote": "SOURCES: A16Z IS IN TALKS TO RAISE ~$20B ACROSS ITS NEXT SET OF FUNDS; ITS LAST SET, ANNOUNCED IN JANUARY AT $15B+, LATER GREW TO $20B+ WITH THREE ADD-ONS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "a16z", "aliases": [],
+      "fund_name": null,
+      "fund_size": {"amount": 20000000000, "currency": "USD", "qualifier": "about"},
+      "fund_strategy": "multi_stage", "fund_geography": null, "fund_focus": null,
+      "status_note": "in talks", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "a16z's last set of funds was announced in January at $15B+ and later grew to $20B+ with three add-ons",
+      "quote": "SOURCES: A16Z IS IN TALKS TO RAISE ~$20B ACROSS ITS NEXT SET OF FUNDS; ITS LAST SET, ANNOUNCED IN JANUARY AT $15B+, LATER GREW TO $20B+ WITH THREE ADD-ONS",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "a16z", "aliases": [],
+      "fund_name": null,
+      "fund_size": {"amount": 20000000000, "currency": "USD", "qualifier": "more_than"},
+      "fund_strategy": "multi_stage", "fund_geography": null, "fund_focus": null,
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "The last set of funds was announced in January at $15B+ and later grew to $20B+ with three add-ons.", "quote": "ITS LAST SET, ANNOUNCED IN JANUARY AT $15B+, LATER GREW TO $20B+ WITH THREE ADD-ONS"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "EU plans to mobilize €50B for its sovereign tech equity fund for European AI and quantum companies",
+      "quote": "THE EU PLANS TO MOBILIZE €50B FOR ITS SOVEREIGN TECH EQUITY FUND TO MAKE LONG-TERM, HIGH-RISK BETS ON EUROPEAN AI AND QUANTUM COMPUTING COMPANIES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "EU", "aliases": [],
+      "fund_name": "sovereign tech equity fund",
+      "fund_size": {"amount": 50000000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": "other", "fund_geography": "Europe", "fund_focus": "AI and quantum computing",
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "PhonePe resumes IPO preparations, targeting a Q1 2027 debut at a $12B to $15B valuation",
+      "quote": "SOURCES: WALMART-BACKED INDIAN FINTECH PHONEPE RESUMES ITS IPO PREPARATIONS, TARGETING A Q1 2027 DEBUT AT A $12B TO $15B VALUATION AND RAISING $1.2B TO $1.5B",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "PhonePe", "aliases": [], "description": "Walmart-backed Indian fintech", "hq": [{"city": null, "country": "IN"}],
+      "status_note": "resumes preparations", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Targets a Q1 2027 debut at a $12B to $15B valuation.", "quote": "TARGETING A Q1 2027 DEBUT AT A $12B TO $15B VALUATION"},
+        {"date": null, "text": "Plans to raise $1.2B to $1.5B in the IPO.", "quote": "AND RAISING $1.2B TO $1.5B"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "US FCC authorizes SpaceX to deploy its Starmind constellation of 1M satellites for data centers in space",
+      "quote": "THE US FCC AUTHORIZES SPACEX TO DEPLOY ITS “STARMIND” CONSTELLATION OF 1M SATELLITES FOR DATA CENTERS IN SPACE",
+      "story_date": "2026-11-25", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "SpaceX", "aliases": [],
+      "facts": [
+        {"date": "2026-11-25", "text": "FCC chair says the FCC approved SpaceX's request for 1 million satellites (orbital compute modules).", "quote": "Today, in a historic first, the FCC approved SpaceX's request for 1 million satellites (orbital compute modules) to create data centers in space"},
+        {"date": null, "text": "Deployment milestones as posted: 1 satellite by 2033, 100,000 by 2035, 500,000 by 2038, 1,000,000 by 2040.", "quote": "• 2033: 1 satellite • 2035: 100,000 satellites • 2038: 500,000 satellites • 2040: 1,000,000 satellites"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "1Password says an attacker used an employee's GitHub account to push malicious code to its backend; vaults not accessed",
+      "quote": "1PASSWORD SAYS AN ATTACKER USED AN EMPLOYEE'S GITHUB ACCOUNT TO PUSH MALICIOUS CODE TO ITS BACKEND, TAKING SOME USERS' NAMES AND EMAILS; VAULTS WEREN'T ACCESSED",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "1Password", "aliases": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sources: US officials told congressional staffers there is no evidence MSS directed Alice Huang to spy on Jensen Huang; related reports on his reinstatement as Nvidia CEO",
+      "quote": "SOURCES: US OFFICIALS TOLD CONGRESSIONAL STAFFERS THAT THERE IS NO EVIDENCE MSS DIRECTED ALICE HUANG TO SPY ON JENSEN HUANG AND THE AFFAIR MAY HAVE BEEN AMOROUS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Sources say the DOJ did not formally investigate Jensen Huang before his reinstatement.", "quote": "SOURCES: THE DOJ DIDN'T FORMALLY INVESTIGATE JENSEN HUANG BEFORE HIS REINSTATEMENT; AG TODD BLANCHE CLEARED HIM BASED ON PROBES INTO SUPER MICRO AND MEGASPEED"},
+        {"date": null, "text": "Sources say Pentagon officials discussed using the Defense Production Act as leverage on Nvidia's board.", "quote": "SOURCES: PETE HEGSETH AND OTHER PENTAGON OFFICIALS DISCUSSED USING THE DEFENSE PRODUCTION ACT AS LEVERAGE TO PRESSURE NVIDIA'S BOARD TO REINSTATE JENSEN HUANG"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "US stocks recover steep losses; Nasdaq 100 closes down 0.6% after falling as much as 4.7%, Nvidia down 3.9%",
+      "quote": "US STOCKS CLAWED BACK STEEP LOSSES ON WEDNESDAY; THE NASDAQ 100 CLOSED DOWN 0.6%, RECOVERING FROM AN EARLY DROP OF AS MUCH AS 4.7%, AND NVIDIA DROPPED 3.9%",
+      "story_date": "2026-11-25", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Chinese vendors in Shenzhen still sell US-restricted Nvidia hardware, quoting $3M+ for Blackwell B300 servers",
+      "quote": "CHINESE VENDORS IN SHENZHEN'S HUAQIANGBEI MARKET STILL SELL US-RESTRICTED NVIDIA HARDWARE, QUOTING $3M+ FOR BLACKWELL B300 SERVERS, UP FROM $2M TWO MONTHS AGO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Sources say US chip curbs stall data center loans tied to ByteDance, Alibaba and Tencent, including a delayed $6.6B Bridge Data Centres loan.", "quote": "SOURCES: US CHIP CURBS STALL BILLIONS IN DATA CENTER LOANS TIED TO BYTEDANCE, ALIBABA, AND TENCENT, WITH SOME LENDERS DELAYING A $6.6B BRIDGE DATA CENTRES LOAN"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sources: Meta and Amazon are discussing a potential deal to connect Muse to Amazon, ending Amazon's block",
+      "quote": "SOURCES: META AND AMAZON ARE DISCUSSING A POTENTIAL DEAL TO CONNECT MUSE TO AMAZON, ENDING AMAZON'S BLOCK; ANY DEAL WOULD REQUIRE A SIGN-OFF FROM BOTH CEOS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Meta", "aliases": [],
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia agrees to pay $290M to settle a 2018 class action over crypto mining disclosures",
+      "quote": "NVIDIA AGREES TO PAY $290M TO SETTLE A 2018 CLASS ACTION LAWSUIT ALLEGING IT MISLED SHAREHOLDERS ABOUT HOW MUCH CRYPTO MINING FUELED ITS GPU SALES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "HP reports Q4 revenue up 9.3% YoY to $16B, above the $15.3B estimate",
+      "quote": "HP REPORTS Q4 REVENUE UP 9.3% YOY TO $16B, ABOVE $15.3B EST., GIVES “PRUDENT” FISCAL 2027 GUIDANCE ABOVE ESTIMATES, AND SAYS AI PCS REACHED ~60% OF SHIPMENTS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "HP", "aliases": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Walmart says Flipkart CEO Kalyan Krishnamurthy plans to leave on December 4; CTO named interim CEO",
+      "quote": "WALMART SAYS KALYAN KRISHNAMURTHY, CEO OF WALMART-OWNED FLIPKART, INDIA'S LARGEST ONLINE RETAILER, PLANS TO LEAVE ON DECEMBER 4 AND NAMES ITS CTO AS INTERIM CEO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Flipkart", "aliases": [],
+      "facts": [
+        {"date": "2026-12-04", "text": "Krishnamurthy plans to leave on December 4.", "quote": "PLANS TO LEAVE ON DECEMBER 4 AND NAMES ITS CTO AS INTERIM CEO"}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

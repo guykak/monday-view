@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T13:12:32.000Z",
+  "subject": "Microsoft’s Outage Explained 📧, CrowdStrike’s $44B Buyout 🤝, Jensen Huang Returns 🚀",
+  "notes": "Subject line rounds the CrowdStrike/Zscaler price to $44B; the item headline gives $43.9 billion. Amazon/Decart is described as an acquisition of technology and engineering talent, not of the whole company.",
+  "stories": [
+    {
+      "headline": "CrowdStrike announces all-stock acquisition of Zscaler for $43.9 billion",
+      "quote": "CROWDSTRIKE TO PURCHASE ZSCALER FOR $43.9 BILLION",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "announced",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Zscaler",
+      "aliases": [],
+      "description": "Zero-trust networking and cloud security",
+      "hq": [],
+      "stake": "full",
+      "acquirer": "CrowdStrike",
+      "acquirer_type": "company",
+      "price": {"amount": 43900000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "stock",
+      "confirmed_by_company": true,
+      "is_pe_buy_and_build": false,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "CrowdStrike announced the deal as all-stock, combining endpoint protection, zero-trust networking, cloud security and threat intelligence.",
+          "quote": "CrowdStrike has announced an all-stock acquisition of Zscaler, bringing endpoint protection, zero-trust networking, cloud security, and threat intelligence under one platform."
+        },
+        {
+          "date": null,
+          "text": "Zscaler CEO Jay Chaudhry stays on to lead the business and joins CrowdStrike's board.",
+          "quote": "Zscaler CEO Jay Chaudhry will continue leading the business and join CrowdStrike's board."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Workday completes acquisition of C1.ai (formerly ConductorOne)",
+      "quote": "Workday has completed its acquisition of C1.ai, formerly ConductorOne, expanding into identity governance.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "C1.ai",
+      "aliases": ["ConductorOne"],
+      "description": "Identity governance and access management",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Workday",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon is acquiring Decart's AI optimization technology and engineering talent",
+      "quote": "Amazon is acquiring Decart's AI optimization technology and engineering talent to improve hardware utilization across Nvidia GPUs, Google TPUs, and AWS Trainium chips, targeting faster inference, higher throughput, and lower AI computing costs.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "announced",
+      "status_note": "technology and talent",
+      "mention_type": "story",
+      "company": "Decart",
+      "aliases": [],
+      "description": "AI optimization technology for hardware utilization and inference",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Amazon",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia board reinstates Jensen Huang as CEO less than two weeks after his resignation",
+      "quote": "Nvidia's board has reinstated Jensen Huang as CEO less than two weeks after his resignation following consultations with senior US government officials.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "The board determined the reinstatement poses no national security risk.",
+          "quote": "The board determined that his reinstatement does not pose a national security risk."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft's final incident report on Microsoft 365 outage cites a Windows defect and testing gaps",
+      "quote": "Microsoft's final incident report reveals how a Windows defect went undetected for months before overwhelming Microsoft 365 gateway servers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "At peak, more than 80% of North American gateway servers were unresponsive.",
+          "quote": "At its peak, more than 80% of North American gateway servers were unresponsive."
+        },
+        {
+          "date": null,
+          "text": "Microsoft identified gaps in load testing, failover procedures and infrastructure capacity.",
+          "quote": "Microsoft identified gaps in load testing, failover procedures, and infrastructure capacity, and plans to improve service isolation and recovery mechanisms."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "European governments and regulated industries add digital sovereignty requirements to cloud procurement",
+      "quote": "European governments and regulated industries are increasingly incorporating digital sovereignty requirements into cloud procurement contracts to reduce dependence on US technology providers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Migration remains slow despite contracts awarded to European and hybrid providers.",
+          "quote": "overall migration remains slow due to strong incumbent lock-in and high migration friction."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Slack introduces Slackbot powered by Claude with flat-rate per-person pricing on Enterprise+ plans",
+      "quote": "Slack has introduced Slackbot powered by Claude, offering flat-rate pricing per person on Enterprise+ plans to eliminate per-token usage costs for everyday AI tasks.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Slack",
+      "aliases": [],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Pricing is flat-rate per person on Enterprise+ plans, not per token; no price figure is given.",
+          "quote": "offering flat-rate pricing per person on Enterprise+ plans to eliminate per-token usage costs for everyday AI tasks."
+        },
+        {
+          "date": null,
+          "text": "Early users report lower overage charges.",
+          "quote": "Early users report significant reductions in overage charges and improved workflow efficiency by routing routine queries through Slackbot."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}
