@@ -6,10 +6,10 @@
   "issue_date": "2026-11-27",
   "sent_at": "2026-11-27T10:01:16.000Z",
   "subject": "SCOOP: Benchmark to Back Overland & Bindwell in New Defense & Bio Deals",
-  "notes": "Only a one-sentence preview of the post is in the email body (ends with '...'); company names appear only in the subject line, so quotes are taken from the subject. No amounts, stages or valuations are visible.",
+  "notes": "Body in the email is a short teaser only. The company names come from the subject line; the body does not name Overland or Bindwell. No amounts stated.",
   "stories": [
     {
-      "headline": "Benchmark in talks to invest in defense-tech company Overland",
+      "headline": "Benchmark in talks to back Overland in its second defense-tech investment in two months",
       "quote": "SCOOP: Benchmark to Back Overland & Bindwell in New Defense & Bio Deals",
       "story_date": null,
       "date_basis": "undated",
@@ -17,10 +17,11 @@
       "event_type": "round",
       "subtype": null,
       "status": "in_talks",
+      "status_note": null,
       "mention_type": "story",
       "company": "Overland",
       "aliases": [],
-      "description": "Defense-tech company",
+      "description": null,
       "hq": [],
       "stage": "unstated",
       "stage_as_written": null,
@@ -34,21 +35,20 @@
       "non_raise_figures": [],
       "leads": [],
       "founder_leads": [],
-      "status_note": null,
       "tech_area": "defence_aerospace",
       "is_press_release_reprint": false,
       "founder_background": null,
       "facts": [
         {
           "date": null,
-          "text": "Benchmark is in talks to make its second defense-tech investment in two months, per four sources.",
-          "quote": "Benchmark is in talks to make its second defense-tech investment in two months, as well as a rare bio investment, said four sources familiar with the matter, as the firm goes on a deal-making run..."
+          "text": "Benchmark is in talks to make its second defense-tech investment in two months, per four sources familiar with the matter.",
+          "quote": "Benchmark is in talks to make its second defense-tech investment in two months, as well as a rare bio investment, said four sources familiar with the matter"
         }
       ],
       "confidence": "medium"
     },
     {
-      "headline": "Benchmark in talks to invest in bio company Bindwell",
+      "headline": "Benchmark in talks on a rare bio investment in Bindwell",
       "quote": "SCOOP: Benchmark to Back Overland & Bindwell in New Defense & Bio Deals",
       "story_date": null,
       "date_basis": "undated",
@@ -56,10 +56,11 @@
       "event_type": "round",
       "subtype": null,
       "status": "in_talks",
+      "status_note": null,
       "mention_type": "story",
       "company": "Bindwell",
       "aliases": [],
-      "description": "Bio company",
+      "description": null,
       "hq": [],
       "stage": "unstated",
       "stage_as_written": null,
@@ -73,15 +74,14 @@
       "non_raise_figures": [],
       "leads": [],
       "founder_leads": [],
-      "status_note": null,
       "tech_area": "health",
       "is_press_release_reprint": false,
       "founder_background": null,
       "facts": [
         {
           "date": null,
-          "text": "Benchmark is in talks to make a rare bio investment, per four sources.",
-          "quote": "Benchmark is in talks to make its second defense-tech investment in two months, as well as a rare bio investment, said four sources familiar with the matter, as the firm goes on a deal-making run..."
+          "text": "Benchmark is in talks on a rare bio investment, per four sources familiar with the matter.",
+          "quote": "Benchmark is in talks to make its second defense-tech investment in two months, as well as a rare bio investment, said four sources familiar with the matter"
         }
       ],
       "confidence": "medium"

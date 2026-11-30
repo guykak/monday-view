@@ -6,42 +6,37 @@
   "issue_date": "2026-11-25",
   "sent_at": "2026-11-25T07:32:00.000Z",
   "subject": "25.11 - Découvrez les 100 personnalités françaises de l'IA !",
-  "notes": "Teaser-only issue. Circul'egg: EUR 2M already raised from industrial backers; a further EUR 500,000 tranche is being opened to the public on Sowefund (not yet raised, instrument not stated).",
+  "notes": null,
   "stories": [
     {
-      "headline": "Circul'egg raised EUR 2M from industrial backers and opens a EUR 500,000 public tranche on Sowefund",
+      "headline": "Circul'egg opens a EUR 500k tranche to the public on Sowefund, after EUR 2M from industrial investors",
       "quote": "Après avoir réuni 2 millions d'euros auprès d'industriels, elle ouvre une poche de 500 000 euros au grand public sur Sowefund.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
       "event_type": "round",
       "subtype": null,
-      "status": "closed",
+      "status": "announced",
+      "status_note": "opens a tranche to the public",
       "mention_type": "story",
-      "company": "Circul’egg",
+      "company": "Circul'egg",
       "aliases": [],
-      "description": "Turns discarded eggshells into ingredients for nutrition, cosmetics and materials",
+      "description": "Turns discarded eggshells into ingredients for nutrition, cosmetics, materials",
       "hq": [{"city": null, "country": "FR"}],
       "stage": "unstated",
       "stage_as_written": null,
       "is_combined_round": false,
-      "equity_amount": 2000000,
+      "equity_amount": null,
       "currency": "EUR",
       "amount_qualifier": "exact",
       "mixed_total": null,
       "other_finance": [
-        {
-          "type": "other",
-          "amount": 500000,
-          "currency": "EUR",
-          "note": "Crowdfunding tranche being opened to the public on Sowefund; not yet raised, instrument not stated"
-        }
+        {"type": "other", "amount": 500000, "currency": "EUR", "note": "public tranche on Sowefund; instrument not stated"}
       ],
       "valuation": null,
       "non_raise_figures": [],
       "leads": [],
       "founder_leads": [],
-      "status_note": "public tranche open",
       "tech_area": "other",
       "is_press_release_reprint": false,
       "founder_background": null,
@@ -49,26 +44,42 @@
       "confidence": "medium"
     },
     {
-      "headline": "Paris 10th arrondissement tech district brands itself \"NoBo\", with Hexa and Qonto",
-      "quote": "A tel point que les forces vives de ce quartier en plein essor ont décidé d'unir leurs forces sous la bannière «NoBo», qui signifie «North of Bonne-Nouvelle».",
+      "headline": "Circul'egg raised EUR 2M from industrial investors before the public tranche",
+      "quote": "Après avoir réuni 2 millions d'euros auprès d'industriels, elle ouvre une poche de 500 000 euros au grand public sur Sowefund.",
       "story_date": null,
       "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "other",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "NoBo",
-      "aliases": ["North of Bonne-Nouvelle"],
-      "description": "Paris 10th arrondissement startup district of about 23 hectares",
-      "hq": [],
-      "status_note": null,
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Circul'egg",
+      "aliases": [],
+      "description": "Turns discarded eggshells into ingredients for nutrition, cosmetics, materials",
+      "hq": [{"city": null, "country": "FR"}],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": "EUR",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [
+        {"type": "other", "amount": 2000000, "currency": "EUR", "note": "raised from industrial investors; instrument not stated"}
+      ],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "founder_background": null,
       "facts": [],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "headline": "Thibaud Elzière (Hexa) launches a programme for 200 European entrepreneurs in Brussels, starting January 2027",
-      "quote": "Au sein de WAT, futur incubateur XXL à Bruxelles, Thibaud Elzière s'apprête à prendre possession de l’ancien garage Renault Plaine, un bâtiment de 6 000 m² au sud de la capitale belge. Le nouveau programme doit débuter en janvier 2027.",
+      "quote": "Thibaud Elzière (Hexa) lance un programme pour accompagner 200 entrepreneurs européens à Bruxelles",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -80,9 +91,29 @@
       "aliases": [],
       "description": null,
       "hq": [],
-      "status_note": null,
-      "facts": [],
-      "confidence": "high"
+      "confidence": "high",
+      "facts": [
+        {"date": "2027-01-01", "text": "Programme due to start in January 2027 at WAT incubator in Brussels", "quote": "Le nouveau programme doit débuter en janvier 2027."}
+      ]
+    },
+    {
+      "headline": "NoBo: startups and coworking spaces in Paris's Xe arrondissement band together as a district brand with Hexa and Qonto",
+      "quote": "«NoBo», le nouveau cœur battant de la French Tech à Paris avec Hexa et Qonto",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "confidence": "medium",
+      "facts": [
+        {"date": null, "text": "Local stakeholders in an area of about 23 hectares in Paris's Xe arrondissement have united under the NoBo banner", "quote": "Dans un périmètre d'environ 23 hectares dans le Xe arrondissement de Paris, startups, espaces de coworking, studios, cafés et restaurants pullulent."}
+      ]
     }
   ]
 }

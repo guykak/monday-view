@@ -6,44 +6,30 @@
   "issue_date": "2026-11-26",
   "sent_at": "2026-11-26T13:12:50.000Z",
   "subject": "Rackspace Pulls the Plug ☁️, Claude Gets Smarter 🤖, AI Takes on IT Patching 🛠️",
-  "notes": "No funding rounds, acquisitions, IPOs, funds or pricing changes in this issue; only general IT news.",
+  "notes": null,
   "stories": [
     {
-      "headline": "Rackspace to discontinue its Spot Kubernetes service on December 8 after a security breach",
+      "headline": "Rackspace to permanently discontinue Spot Kubernetes service on Dec 8 after security breach",
       "quote": "Rackspace will permanently discontinue its Spot Kubernetes service on December 8 at 5 PM Central following a security breach.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
       "event_type": "other",
-      "subtype": "product",
+      "subtype": "other",
       "status": "reported",
       "mention_type": "story",
       "company": "Rackspace",
       "aliases": [],
-      "description": "Cloud provider; operates the Spot Kubernetes service",
+      "description": "Spot Kubernetes service",
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": "2026-12-08",
-          "text": "Spot Kubernetes service shuts down on December 8 at 5 PM Central; customers must migrate workloads and download data before then.",
-          "quote": "Customers must migrate workloads and download their data before that deadline, when remaining workloads will be terminated and stored data will become inaccessible."
-        },
-        {
-          "date": null,
-          "text": "All Spot customers told to treat API tokens, kubeconfigs and Kubernetes Secrets as potentially compromised.",
-          "quote": "All Spot customers are being told to treat API tokens, kubeconfigs, and Kubernetes Secrets as potentially compromised, even if they did not receive an earlier breach notification."
-        },
-        {
-          "date": null,
-          "text": "Rackspace says it found no evidence the incident reached core infrastructure or other customer environments.",
-          "quote": "Rackspace says it has found no evidence that the incident extended to its core infrastructure or other customer environments."
-        }
+        {"date": null, "text": "Spot Kubernetes service discontinued Dec 8, 5 PM Central; customers told to treat API tokens, kubeconfigs and Kubernetes Secrets as potentially compromised", "quote": "All Spot customers are being told to treat API tokens, kubeconfigs, and Kubernetes Secrets as potentially compromised, even if they did not receive an earlier breach notification."}
       ],
+      "is_press_release_reprint": false,
       "confidence": "high"
     },
     {
-      "headline": "HPE shares fall about 16% as lower margin expectations overshadow a raised fiscal 2027 revenue-growth forecast",
+      "headline": "HPE shares fall about 16% on lower margin expectations despite upbeat FY2027 growth forecast",
       "quote": "HPE shares fell about 16% after lower margin expectations overshadowed an improved fiscal 2027 revenue-growth forecast of 27–35%.",
       "story_date": null,
       "date_basis": "undated",
@@ -53,26 +39,17 @@
       "status": "reported",
       "mention_type": "story",
       "company": "HPE",
-      "aliases": [],
-      "description": "Maker of servers, including AI servers",
+      "aliases": ["Hewlett Packard Enterprise"],
+      "description": null,
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": null,
-          "text": "Fourth-quarter revenue rose 50% to $14.55 billion on strong AI server demand.",
-          "quote": "Fourth-quarter revenue increased 50% to $14.55 billion, helped by strong AI server demand."
-        },
-        {
-          "date": null,
-          "text": "CFO Marie Myers said component costs are rising faster than selling prices, with more margin pressure expected in the second half of the fiscal year.",
-          "quote": "CFO Marie Myers said component costs are rising faster than selling prices, with further margin pressure expected as AI server shipments increase in the second half of the fiscal year."
-        }
+        {"date": null, "text": "Fourth-quarter revenue up 50% to $14.55 billion, helped by strong AI server demand", "quote": "Fourth-quarter revenue increased 50% to $14.55 billion, helped by strong AI server demand."}
       ],
+      "is_press_release_reprint": false,
       "confidence": "high"
     },
     {
-      "headline": "Gartner forecasts European IT spending of $1.57 trillion in 2027, up 9.9% from 2026",
+      "headline": "Gartner expects European IT spending to rise 9.9% to $1.57 trillion in 2027",
       "quote": "Gartner expects European IT spending to reach $1.57 trillion in 2027, up 9.9% from 2026.",
       "story_date": null,
       "date_basis": "undated",
@@ -81,27 +58,16 @@
       "subtype": "market_move",
       "status": "reported",
       "mention_type": "story",
-      "company": "Gartner",
-      "aliases": [],
-      "description": "Research firm publishing IT spending forecasts",
+      "company": null,
+      "aliases": ["Gartner"],
+      "description": null,
       "hq": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "Data-center spending forecast at $167.6 billion; software spending up 13.3% to $385.2 billion.",
-          "quote": "Data-center spending is forecast to reach $167.6 billion, while software spending climbs 13.3% to $385.2 billion."
-        },
-        {
-          "date": null,
-          "text": "AI infrastructure demand and higher server prices drive much of the increase.",
-          "quote": "AI infrastructure demand and higher server prices are driving much of the increase."
-        }
-      ],
-      "confidence": "high"
+      "facts": [],
+      "is_press_release_reprint": false,
+      "confidence": "medium"
     },
     {
-      "headline": "Anthropic launches Skills over MCP in public beta for Claude; Tasks and Elicitation now generally available",
+      "headline": "Anthropic launches Skills over MCP in public beta for Claude; Tasks and Elicitation generally available",
       "quote": "Anthropic has launched Skills over MCP in public beta for Claude, allowing Model Context Protocol servers to publish specific workflows and guidance alongside their tools.",
       "story_date": null,
       "date_basis": "undated",
@@ -112,20 +78,16 @@
       "mention_type": "story",
       "company": "Anthropic",
       "aliases": [],
-      "description": "Maker of Claude",
+      "description": null,
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": null,
-          "text": "Tasks and Elicitation features are generally available; File Uploads rolling out soon.",
-          "quote": "Additionally, the company announced that Tasks and Elicitation features are now generally available to support long-running, interactive work and user sign-offs, with File Uploads rolling out soon."
-        }
+        {"date": null, "text": "Tasks and Elicitation features now generally available; File Uploads rolling out soon", "quote": "the company announced that Tasks and Elicitation features are now generally available to support long-running, interactive work and user sign-offs, with File Uploads rolling out soon."}
       ],
+      "is_press_release_reprint": false,
       "confidence": "high"
     },
     {
-      "headline": "Datadog introduces Bits Maintenance, an AI teammate for infrastructure patching and upgrades, in preview",
+      "headline": "Datadog introduces Bits Maintenance, an AI tool for infrastructure patching and upgrades, in preview",
       "quote": "Datadog is introducing Bits Maintenance, an AI teammate designed to automate infrastructure patching and upgrades for open source software.",
       "story_date": null,
       "date_basis": "undated",
@@ -136,16 +98,12 @@
       "mention_type": "story",
       "company": "Datadog",
       "aliases": [],
-      "description": "Maker of Bits Maintenance, an AI tool for infrastructure patching",
+      "description": "AI teammate for infrastructure patching and upgrades",
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": null,
-          "text": "Available in preview; tracks releases and vulnerabilities, generates upgrade plans and executes pull requests within user-defined guardrails.",
-          "quote": "Currently available in preview, the tool tracks releases and vulnerabilities, analyzes changes against environment configurations, generates tailored upgrade plans, and executes pull requests based on user-defined guardrails."
-        }
+        {"date": null, "text": "Currently available in preview; tracks releases and vulnerabilities and executes pull requests under user-defined guardrails", "quote": "Currently available in preview, the tool tracks releases and vulnerabilities, analyzes changes against environment configurations, generates tailored upgrade plans, and executes pull requests based on user-defined guardrails."}
       ],
+      "is_press_release_reprint": false,
       "confidence": "high"
     }
   ]

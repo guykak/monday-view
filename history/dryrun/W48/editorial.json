@@ -1,6 +1,6 @@
 {
  "_note": "The editor's words for W48. Every figure is tied to a quote held in the extraction; guards.check_editorial verifies it.",
- "headline": "Amazon agreed to buy most of Decart, and Europe's early-stage money went mainly to AI applications, health and robotics.",
+ "headline": "Amazon agreed to buy most of Decart, and the largest group of Europe's early-stage rounds went to AI applications and agents.",
  "block1": {
   "company": "Decart",
   "event_type": "acquisition",
@@ -22,7 +22,7 @@
     "sources": [
      {
       "file": "2026-11-24_tldr_61cc7f67.json",
-      "quote": "Amazon is acquiring Decart's AI optimization technology and engineering talent to improve hardware utilization across Nvidia GPUs, Google TPUs, and AWS Trainium chips, targeting faster inference, higher throughput, and lower AI computing costs."
+      "quote": "Amazon is acquiring Decart's AI optimization technology and engineering talent to improve hardware utilization across Nvidia GPUs,"
      }
     ]
    },
@@ -42,7 +42,7 @@
     "sources": [
      {
       "file": "2026-11-25_tldr_aad15a76.json",
-      "quote": "Amazon is acquiring Decart's team and optimization technology. The deal could improve Trainium performance and give AWS customers more alternatives to Nvidia's GPUs."
+      "quote": "Amazon is acquiring Decart's team and optimization technology."
      }
     ]
    }
@@ -56,24 +56,11 @@
    "sources": [
     {
      "file": "2026-11-24_techmeme_10b0b848.json",
-     "quote": "AT A ~34% PREMIUM TO FRIDAY'S CLOSE; CRWD CLOSES DOWN 9%, ZS UP 18%"
+     "quote": "ALL-STOCK DEAL, AT A ~34% PREMIUM TO FRIDAY'S CLOSE"
     },
     {
      "file": "2026-11-26_tldr_37a30c7c.json",
-     "quote": "The combined company would start with more than $10 billion of ARR, target roughly $1 billion of annual revenue synergies"
-    }
-   ]
-  },
-  "BILL Holdings": {
-   "text": "$63.25 a share; Corpay invests $1.1B for roughly one-third, with an option to buy the rest in 2030",
-   "sources": [
-    {
-     "file": "2026-11-23_tldr_1a24f33f.json",
-     "quote": "offering $63.25 per share, a 31% premium to BILL's 60-day volume-weighted average price before takeover reports emerged"
-    },
-    {
-     "file": "2026-11-23_tldr_1a24f33f.json",
-     "quote": "Corpay will invest $1.1 billion for roughly one-third of BILL and retain an option to buy the rest in 2030"
+     "quote": "The combined company would start with more than $10 billion of ARR, target roughly $1 billion of annual revenue synergies, and expand CrowdStrike into a network security market"
     }
    ]
   },
@@ -83,6 +70,23 @@
     {
      "file": "2026-11-24_techmeme_10b0b848.json",
      "quote": "AMAZON AGREES TO ACQUIRE MUCH OF STARTUP DECART, INCLUDING THE DECART OPTIMIZATION STACK AND ITS FOUNDING TEAM AND AI RESEARCHERS, A SOURCE SAYS FOR ~$7.5B"
+    }
+   ]
+  },
+  "BILL Holdings": {
+   "text": "$63.25 a share; Corpay invests $1.1B for roughly one-third, with an option to buy the rest in 2030",
+   "sources": [
+    {
+     "file": "2026-11-23_tldr_1a24f33f.json",
+     "quote": "TPG and Corpay agreed to acquire BILL Holdings for about $6 billion in cash, offering $63.25 per share"
+    },
+    {
+     "file": "2026-11-23_tldr_1a24f33f.json",
+     "quote": "a 31% premium to BILL's 60-day volume-weighted average price before takeover reports emerged"
+    },
+    {
+     "file": "2026-11-23_tldr_1a24f33f.json",
+     "quote": "Corpay will invest $1.1 billion for roughly one-third of BILL and retain an option to buy the rest in 2030"
     }
    ]
   }

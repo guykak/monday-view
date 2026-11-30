@@ -6,70 +6,76 @@
   "issue_date": "2026-11-27",
   "sent_at": "2026-11-27T03:09:45.000Z",
   "subject": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. One pricing entry covers two Gemini 4 models released on different dates (Hydrogen 12 Nov, Neon 18 Nov); story_date is the later one, both dates are in facts. The Neon price is written in the issue as 'per million input/tokens'.",
+  "notes": "Issue states the ggml team joined Hugging Face in February 2026 (\"which the ggml team joined in February 2026\"). Not extracted as an acquisition: the issue says 'joined' and gives no deal terms.",
   "stories": [
     {
-      "headline": "Google prices Gemini 4 Hydrogen at $1.50/$7.50 and Gemini 4 Neon at $3.00/$15.00 per million input/output tokens",
-      "quote": "Price: Hydrogen $1.50/$7.50 per million input/output tokens via API; Neon $3.00/$15.00 per million input/tokens",
-      "story_date": "2026-11-18",
+      "headline": "Google releases Gemini 4 Hydrogen, API price $1.50/$7.50 per million input/output tokens",
+      "quote": "Hydrogen $1.50/$7.50 per million input/output tokens via API",
+      "story_date": "2026-11-12",
       "date_basis": "stated",
-      "timing": "new",
+      "timing": "recap",
       "event_type": "pricing",
       "subtype": null,
       "status": "reported",
       "mention_type": "story",
       "company": "Google",
       "aliases": [],
-      "description": "Maker of the Gemini 4 models and the Antigravity coding agent",
+      "description": null,
       "hq": [],
-      "status_note": null,
       "is_press_release_reprint": false,
       "facts": [
         {
           "date": "2026-11-12",
-          "text": "Gemini 4 Hydrogen released on 12 November as a faster, cheaper model than Gemini 4 Carbon.",
+          "text": "Gemini 4 Hydrogen released; API price $1.50 input / $7.50 output per million tokens; 173 tokens per second at highest setting (Artificial Analysis)",
           "quote": "On November 12, Google released Gemini 4 Hydrogen , a model built to carry out coding and other agentic tasks quickly and at lower cost than Gemini 4 Carbon."
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Gemini 4 Neon added on 18 November, rivalling Carbon at intermediate speed and cost.",
-          "quote": "On November 18, the company added Gemini 4 Neon , a model that rivals Carbon’s performance at an intermediate speed and cost."
-        },
-        {
-          "date": null,
-          "text": "API list prices per million input/output tokens: Hydrogen $1.50/$7.50; Neon $3.00/$15.00.",
-          "quote": "Price: Hydrogen $1.50/$7.50 per million input/output tokens via API; Neon $3.00/$15.00 per million input/tokens"
-        },
-        {
-          "date": null,
-          "text": "Cost per task on the Artificial Analysis Intelligence Index: Hydrogen at xhigh $3.16 (score 54); Neon at xhigh $6.44 (score 61).",
-          "quote": "Set to xhigh, Hydrogen scored 54, took 14.9 minutes, and cost $3.16 per task. Neon at xhigh scored 61, costing $6.44 per task and taking 25.8 minutes per task."
-        },
-        {
-          "date": null,
-          "text": "Carbon at high cost $5.48 per task at its introductory price, measured on the same index.",
-          "quote": "Carbon set to high scored 60, took 32 minutes, and cost $5.48 per task at its introductory price."
-        },
-        {
-          "date": null,
-          "text": "Antigravity gained Orchestrator, where a larger model plans and Hydrogen executes.",
-          "quote": "Antigravity, Google’s counterpart to OpenAI's Codex and Anthropic’s Claude Code, gained Orchestrator, an option that allows larger models like Carbon or Neon to plan a task and have smaller models like Hydrogen carry it out."
-        },
-        {
-          "date": null,
-          "text": "Google's Terminal-Bench claim for Carbon plus Hydrogen in Orchestrator: 19 percent faster, 24 percent less token quota.",
-          "quote": "using Carbon and Hydrogen together in Orchestrator came close to Carbon’s success rate while finishing 19 percent faster and consuming 24 percent less of its token quota on average."
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Gemini 4 Carbon became widely available on 10 November, after Argon in September.",
-          "quote": "Google made Gemini 4 Carbon widely available on November 10, following Argon in September."
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "llama.cpp reaches version 1.0 after more than three years in development",
+      "headline": "Google adds Gemini 4 Neon, API price $3.00/$15.00 per million tokens",
+      "quote": "Neon $3.00/$15.00 per million input/tokens",
+      "story_date": "2026-11-18",
+      "date_basis": "stated",
+      "timing": "recap",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-11-18",
+          "text": "Gemini 4 Neon added; API price $3.00 input / $15.00 output per million tokens; 99 tokens per second (Artificial Analysis)",
+          "quote": "On November 18, the company added Gemini 4 Neon , a model that rivals Carbon’s performance at an intermediate speed and cost."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google's Antigravity coding agent gains Orchestrator, pairing a planner model with an executor model",
+      "quote": "Antigravity, Google’s counterpart to OpenAI's Codex and Anthropic’s Claude Code, gained Orchestrator, an option that allows larger models like Carbon or Neon to plan a task and have smaller models like Hydrogen carry it out.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Antigravity"],
+      "description": null,
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "llama.cpp reaches version 1.0.0 after more than three years in development",
       "quote": "llama.cpp, an open source software package that helps users run AI language models locally, finally reached version 1.0 after more than three years in development.",
       "story_date": null,
       "date_basis": "undated",
@@ -79,32 +85,15 @@
       "status": "reported",
       "mention_type": "story",
       "company": "llama.cpp",
-      "aliases": ["ggml", "Hugging Face"],
-      "description": "Open source software for running AI language models locally",
+      "aliases": [],
+      "description": "Open source software for running language models locally",
       "hq": [],
-      "status_note": null,
       "is_press_release_reprint": false,
-      "facts": [
-        {
-          "date": null,
-          "text": "The llama.cpp team at Hugging Face released version 1.0.0 of llama.cpp and ggml.",
-          "quote": "The llama.cpp team at Hugging Face released version 1.0.0 of llama.cpp and of ggml, the library that performs its underlying math."
-        },
-        {
-          "date": null,
-          "text": "The ggml team joined Hugging Face in February 2026.",
-          "quote": "Hugging Face, which the ggml team joined in February 2026, provides the project with “long-term sustainable resources,” the team said at the time"
-        },
-        {
-          "date": null,
-          "text": "GitHub Octoverse ranked llama.cpp fifth for contributor growth among independent open-source projects.",
-          "quote": "GitHub’s annual Octoverse report ranked llama.cpp fifth among independent open-source projects for growth in contributors this year, and third in overall engagement."
-        }
-      ],
+      "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "CLEAR study: token counts for identical content up to 17 times higher in worst-served languages",
+      "headline": "CLEAR study finds token counts for identical content up to 17 times higher for worst-served languages",
       "quote": "According to a study published by the Coalition for Language Equity in AI Research (CLEAR), token counts (and therefore cost) for identical content can be up to 17 times higher for the worst-served languages than for the most efficiently tokenized ones.",
       "story_date": null,
       "date_basis": "undated",
@@ -113,65 +102,31 @@
       "subtype": "other",
       "status": "reported",
       "mention_type": "story",
-      "company": "Coalition for Language Equity in AI Research",
+      "company": "Coalition for Language Equity in AI Research (CLEAR)",
       "aliases": ["CLEAR"],
-      "description": "Coalition that studied tokenizer cost differences across 200+ languages",
+      "description": null,
       "hq": [],
-      "status_note": null,
       "is_press_release_reprint": false,
-      "facts": [
-        {
-          "date": null,
-          "text": "In GPT-5 the same sentence costs 13 tokens in English, 26 in Malayalam and 78 in Amharic.",
-          "quote": "costs 13 tokens, 26 tokens, and 78 tokens, respectively, even though the difference in character counts is negligible."
-        },
-        {
-          "date": null,
-          "text": "GPT-5 and Llama 3.3 tokenizers were graded F; Google's Gemini/Gemma family got the best grade, a B.",
-          "quote": "GPT-5 and Llama 3.3 among them — got an F, while Google’s Gemini/Gemma family earned the study’s best grade, a B."
-        },
-        {
-          "date": null,
-          "text": "Qwen 3.6 had a max/min token count ratio of 13.1 times against 10.5 times for Qwen 3.",
-          "quote": "In the CLEAR study, Alibaba’s Qwen 3.6 had a max/min token count ratio of 13.1 times, while the older Qwen 3 had one of 10.5 times."
-        }
-      ],
+      "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "University of Sheffield researchers release StateBridge, letting same-LLM agents exchange hidden states without training",
+      "headline": "StateBridge lets agents on the same LLM pass hidden states instead of text, without further training",
       "quote": "Yanwen Peng and colleagues at the University of Sheffield developed StateBridge , a method that enables agents that are based on the same LLM to communicate with one another through hidden states without further training.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
       "event_type": "other",
-      "subtype": "other",
+      "subtype": "product",
       "status": "reported",
       "mention_type": "story",
       "company": "University of Sheffield",
-      "aliases": ["StateBridge"],
-      "description": "Research method for agents to communicate through hidden states",
+      "aliases": [],
+      "description": null,
       "hq": [],
-      "status_note": null,
       "is_press_release_reprint": false,
-      "facts": [
-        {
-          "date": null,
-          "text": "StateBridge beat the best of three alternatives by 2.4 to 2.9 percentage points on average.",
-          "quote": "It outperformed the best of them by 2.4 to 2.9 percentage points."
-        },
-        {
-          "date": null,
-          "text": "On GPQA-Diamond with Qwen3-8B: 52.5 percent with StateBridge, 45.5 percent with LatentMAS, 39.9 percent single agent.",
-          "quote": "With Qwen3-8B, agents using StateBridge solved 52.5 percent of the questions, compared with 45.5 percent using LatentMAS and 39.9 percent using a single agent."
-        },
-        {
-          "date": null,
-          "text": "Code is available under the Apache 2.0 license.",
-          "quote": "The code is freely available for both commercial and noncommercial uses under the Apache 2.0 license."
-        }
-      ],
-      "confidence": "high"
+      "facts": [],
+      "confidence": "medium"
     }
   ]
 }

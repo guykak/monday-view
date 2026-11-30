@@ -6,11 +6,11 @@
   "issue_date": "2026-11-26",
   "sent_at": "2026-11-26T14:18:28.000Z",
   "subject": "🔍 NVIDIA Nemotron Parse 2.0: OCR jumps 44%→91%, 2GB RAM",
-  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue; only model and tooling releases. Sponsor blocks (Verda, Runpod, Lium.io) and event promos ignored.",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or API price changes in this issue. Sponsor blocks (Verda, Runpod, Lium.io) and event promos ignored. Only the three top-model stories are extracted as other/product.",
   "stories": [
     {
-      "headline": "NVIDIA releases Nemotron Parse 2.0, a document parsing model with chart support and improved multilingual OCR",
-      "quote": "NVIDIA's Nemotron Parse 2.0 Turns Any Scanned Page Into Structured Data",
+      "headline": "NVIDIA releases Nemotron Parse 2.0, a small document parser that runs on one A100 with under 2GB memory",
+      "quote": "NVIDIA just dropped Nemotron Parse 2.0, a small but capable model that turns scanned pages and PDFs into clean, structured data you can actually use.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -20,42 +20,26 @@
       "mention_type": "story",
       "company": "NVIDIA",
       "aliases": [],
-      "description": "Released Nemotron Parse 2.0, a model turning scanned pages into structured data",
+      "description": null,
       "hq": [],
       "status_note": null,
-      "is_press_release_reprint": false,
       "facts": [
         {
           "date": null,
-          "text": "Multilingual OCR score rose from 44% to 91%",
+          "text": "Model runs on a single A100 GPU and uses under 2GB of memory; weights commercially licensed under OpenMDW 1.1.",
+          "quote": "The model runs on a single A100 GPU and uses under 2GB of memory."
+        },
+        {
+          "date": null,
+          "text": "Multilingual OCR score went from 44% to 91% in v2.0.",
           "quote": "Multilingual OCR score went from 44% to 91%"
-        },
-        {
-          "date": null,
-          "text": "Indic script accuracy rose from 6% to 72%",
-          "quote": "Indic script accuracy jumped from 6% to 72%"
-        },
-        {
-          "date": null,
-          "text": "Handwriting error rate fell from 0.97 to 0.34",
-          "quote": "Handwriting recognition improved dramatically (error rate dropped from 0.97 to 0.34)"
-        },
-        {
-          "date": null,
-          "text": "Uses under 2GB of memory; outputs Markdown, JSON, CSV or HTML",
-          "quote": "and uses under 2GB of memory. You load it via Hugging Face Transformers, point it at a PNG of your page, and get back Markdown, JSON, CSV, or HTML."
-        },
-        {
-          "date": null,
-          "text": "Weights licensed under OpenMDW 1.1",
-          "quote": "under OpenMDW 1.1."
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "Community contributor Maximilian228 runs a 125B-parameter Qwen3 model on a 12 GB consumer GPU",
-      "quote": "Maximilian228's Qwen3 125B Squeeze Runs on a 12 GB Consumer GPU",
+      "headline": "A 125B-parameter MoE model reported running on a 12 GB consumer GPU with system RAM offload",
+      "quote": "A 125-billion parameter AI model just got squeezed onto a regular gaming GPU.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -63,33 +47,22 @@
       "subtype": "product",
       "status": "reported",
       "mention_type": "story",
-      "company": "Maximilian228",
+      "company": null,
       "aliases": [],
-      "description": "Community contributor who built a Qwen3 125B build for consumer GPUs",
+      "description": null,
       "hq": [],
       "status_note": null,
-      "is_press_release_reprint": false,
       "facts": [
         {
           "date": null,
-          "text": "Minimum setup is 12 GB VRAM plus 64 GB RAM, Windows only",
-          "quote": "Minimum setup: 12 GB VRAM + 64 GB RAM, Windows only, NVIDIA driver 580+"
-        },
-        {
-          "date": null,
-          "text": "93.6% accuracy versus the reference model",
-          "quote": "with 93.6% accuracy vs. the reference model"
-        },
-        {
-          "date": null,
-          "text": "Runs only on the Strata runtime",
-          "quote": "Only runs on Strata, not llama.cpp, vLLM, or Transformers"
+          "text": "Minimum setup 12 GB VRAM and 64 GB RAM, Windows only, NVIDIA driver 580+; decodes at 177 tokens per second with 93.6% accuracy vs. the reference model.",
+          "quote": "Minimum setup: 12 GB VRAM + 64 GB RAM, Windows only, NVIDIA driver 580+ Decodes at 177 tokens per second with 93.6% accuracy vs. the reference model"
         }
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "headline": "Compendium Labs' GGUF build of the BGE Base En v1.5 embedding model reaches 800,000 downloads",
+      "headline": "Compendium Labs releases BGE Base En v1.5 in GGUF format; issue reports 800,000 downloads",
       "quote": "Compendium Labs' BGE Base En v1.5 GGUF Build Hits 800,000 Downloads",
       "story_date": null,
       "date_basis": "undated",
@@ -100,36 +73,16 @@
       "mention_type": "story",
       "company": "Compendium Labs",
       "aliases": [],
-      "description": "Packaged the BGE Base English embedding model into GGUF format",
+      "description": null,
       "hq": [],
       "status_note": null,
-      "is_press_release_reprint": false,
       "facts": [
         {
           "date": null,
-          "text": "The GGUF build reached 800,000 downloads",
-          "quote": ", the same format you use for local LLMs, so one runtime handles both your generator and your embedder. It hit 800,000 downloads."
+          "text": "GGUF build offered in Q4_K_M (66 MB), Q8_0 (113 MB) and F16 (209 MB) sizes.",
+          "quote": "Q4_K_M at 66 MB: small enough to bundle inside a desktop app Q8_0 at 113 MB: better accuracy, still CPU-friendly F16 at 209 MB: near-perfect precision for servers"
         }
       ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Google publishes a Gemma 4 fine-tuning hub with 17 guides and adds regional voices for Gemini",
-      "quote": "Google shipped a 17-guide Gemma 4 fine-tuning hub and regional voices for Gemini, while NVIDIA quietly dropped a sub-1B document parser.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "product",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "Google",
-      "aliases": [],
-      "description": "Shipped a Gemma 4 fine-tuning hub and Gemini regional voices",
-      "hq": [],
-      "status_note": null,
-      "is_press_release_reprint": false,
-      "facts": [],
       "confidence": "high"
     }
   ]

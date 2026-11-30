@@ -6,11 +6,11 @@
   "issue_date": "2026-11-27",
   "sent_at": "2026-11-27T14:17:34.000Z",
   "subject": "🧠 Qwen3.5-9B beats GPT-120B on GPQA, fits in 6 GB",
-  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue. Entries are the issue's top model, paper and open-source items. Sponsor blocks (Adobe, Buoyant.io, Brevis Network) and event promos ignored.",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or API price changes in this issue. Stories below are the top model and top paper items, typed as other/product and other. Sponsor blocks and the Signals list were not extracted.",
   "stories": [
     {
-      "headline": "LM Studio packages Alibaba's Qwen3.5-9B for Apple Silicon at about 6 GB; scores 81.7 on GPQA Diamond",
-      "quote": "Alibaba's Qwen3.5-9B just landed on Apple Silicon, packaged by LM Studio to run in",
+      "headline": "LM Studio packages Alibaba's Qwen3.5-9B for Apple Silicon in under 6 GB",
+      "quote": "Alibaba's Qwen3.5-9B just landed on Apple Silicon, packaged by LM Studio to run in under 6 GB of storage.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -19,33 +19,37 @@
       "status": "reported",
       "mention_type": "story",
       "company": "Alibaba",
-      "aliases": ["LM Studio", "Qwen3.5-9B"],
-      "description": "Maker of the Qwen open-weight models",
+      "aliases": ["Qwen", "Qwen3.5-9B", "LM Studio"],
+      "description": "Alibaba's 9-billion-parameter Qwen3.5 model, packaged for Apple Silicon",
       "hq": [],
       "status_note": null,
-      "is_press_release_reprint": false,
       "facts": [
         {
           "date": null,
-          "text": "Qwen3.5-9B scores 81.7 on GPQA Diamond versus 71.5 for OpenAI's gpt-oss-120b",
-          "quote": ", a tough graduate-level science test, beating OpenAI's gpt-oss-120b at 71.5. Smaller model, better score on that benchmark."
+          "text": "Scores 81.7 on GPQA Diamond, against 71.5 for OpenAI's gpt-oss-120b",
+          "quote": "it scores 81.7 on GPQA Diamond, a tough graduate-level science test, beating OpenAI's gpt-oss-120b at 71.5."
         },
         {
           "date": null,
-          "text": "4-bit compressed weights, roughly 6 GB on disk",
-          "quote": "4-bit compressed weights, roughly 6 GB on disk, but you need"
+          "text": "About 6 GB on disk in 4-bit weights; 16 GB RAM minimum to use it comfortably",
+          "quote": "4-bit compressed weights, roughly 6 GB on disk, but you need 16 GB RAM minimum to actually use it comfortably"
         },
         {
           "date": null,
-          "text": "Released under Apache 2.0",
-          "quote": "Apache 2.0 license, so commercial use is fine"
+          "text": "Apache 2.0 license; 262,144 token context window",
+          "quote": "262,144 token context window, though real usable length depends on your available memory"
+        },
+        {
+          "date": null,
+          "text": "Apple Silicon only; Windows or Linux use the GGUF build",
+          "quote": "Apple Silicon only. For Windows or Linux, grab the GGUF build instead."
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "Samsung publishes CCNN module to sharpen fine detail in 3D Gaussian Splatting renders",
-      "quote": "You know how 3D scenes rendered from photos can look blurry around fences, leaves, or thin wires? That's the problem Samsung's new",
+      "headline": "Samsung CCNN module sharpens fine detail in 3D Gaussian Splatting renders",
+      "quote": "Samsung's new CCNN module is solving for Gaussian Splatting. The gains are modest, around +0.32 dB PSNR, but consistent across six benchmarks.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -55,70 +59,19 @@
       "mention_type": "story",
       "company": "Samsung",
       "aliases": ["Samsung Labs"],
-      "description": null,
+      "description": "Research module that refines blurry detail in Gaussian Splatting scenes",
       "hq": [],
       "status_note": null,
-      "is_press_release_reprint": false,
       "facts": [
         {
           "date": null,
           "text": "Gains of around +0.32 dB PSNR, consistent across six benchmarks",
-          "quote": ", but consistent across six benchmarks. Biggest wins show up in foliage, text, and wires. Flat surfaces? Not much difference. Code is live under the Samsung Labs GitHub."
-        }
-      ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Paper releases 120,000-decision benchmark showing voice AI models struggle with turn-taking in group meetings",
-      "quote": "Results from testing eight top AI models were rough:",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "other",
-      "status": "reported",
-      "mention_type": "story",
-      "company": null,
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "is_press_release_reprint": false,
-      "facts": [
-        {
-          "date": null,
-          "text": "Best zero-shot result was Gemini 3.1 Pro at 64.45%",
-          "quote": "(Gemini 3.1 Pro): only 64.45%"
+          "quote": "The gains are modest, around +0.32 dB PSNR, but consistent across six benchmarks."
         },
         {
           "date": null,
-          "text": "Fine-tuned models reached 71.73%, above human annotators at 60-66%",
-          "quote": "Fine-tuned models hit 71.73%, beating human annotators at 60-66%"
-        }
-      ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Tencent open-sources DFly2, reporting 4.2x speed on long-context AI",
-      "quote": "Tencent Open-Sources DFly2, Hitting 4.2x Speed on Long-Context AI",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "product",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "Tencent",
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "is_press_release_reprint": false,
-      "facts": [
-        {
-          "date": null,
-          "text": "DFly2 reuses the large model's own memory rather than allocating new storage",
-          "quote": ". Tencent's DFly2 borrows the big model's own memory instead of allocating new storage, squeezing out 4.2x speed gains. Qwen3.5-9B fits in 6GB and outscores a 120B model on graduate reasoning."
+          "text": "Code is live under the Samsung Labs GitHub",
+          "quote": "Code is live under the Samsung Labs GitHub."
         }
       ],
       "confidence": "medium"

@@ -6,10 +6,10 @@
   "issue_date": "2026-11-23",
   "sent_at": "2026-11-23T06:31:13.000Z",
   "subject": "23.11 - Le fondateur de Skype et d’Atomico se confie à Maddyness",
-  "notes": "Teaser-only issue. The issue does not say what Genesis AI builds, so tech_area is set to 'other' and description is null. The other eight startups in the weekly total are not named.",
+  "notes": "Weekly MaddyMoney recap: 9 French startups raised 525,8 millions d'euros in the week, average ticket 58,4 millions d'euros. Only Genesis AI is named, so it is the only entry. The issue does not say what Genesis AI does.",
   "stories": [
     {
-      "headline": "Genesis AI raises a €455M Series A",
+      "headline": "Genesis AI raises €455M Series A (French startups' weekly total €525.8M)",
       "quote": "Genesis AI concentre à elle seule près de 87 % des montants recensés avec sa série A de 455 millions d’euros.",
       "story_date": null,
       "date_basis": "undated",
@@ -40,34 +40,6 @@
       "founder_background": null,
       "facts": [],
       "confidence": "medium"
-    },
-    {
-      "headline": "Nine French startups raised €525.8M in the week, per MaddyMoney",
-      "quote": "Cette semaine dans le MaddyMoney, 9 startups françaises ont levé 525,8 millions d’euros, pour un ticket moyen de 58,4 millions d’euros.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "market_move",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "French Tech",
-      "aliases": [],
-      "hq": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "Genesis AI accounts for nearly 87% of the week's total.",
-          "quote": "Genesis AI concentre à elle seule près de 87 % des montants recensés avec sa série A de 455 millions d’euros."
-        },
-        {
-          "date": null,
-          "text": "Average ticket of €58.4M across the 9 startups.",
-          "quote": "9 startups françaises ont levé 525,8 millions d’euros, pour un ticket moyen de 58,4 millions d’euros"
-        }
-      ],
-      "confidence": "high"
     }
   ]
 }

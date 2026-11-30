@@ -6,11 +6,11 @@
   "issue_date": "2026-11-24",
   "sent_at": "2026-11-24T06:31:29.000Z",
   "subject": "24.11 - Jensen is back !",
-  "notes": "Daily digest of headlines with short teasers only; no funding rounds, acquisitions, funds or pricing items in the visible text.",
+  "notes": null,
   "stories": [
     {
-      "headline": "Nvidia board reinstates Jensen Huang as CEO after two weeks of turmoil",
-      "quote": "Après deux semaines de tempête, Jensen Huang vient d'être rétabli à la tête de Nvidia par le conseil d'administration du groupe américain. L'administration Trump s'était montrée favorable à son retour.",
+      "headline": "Jensen Huang reinstated as Nvidia CEO by the board",
+      "quote": "Après deux semaines de tempête, Jensen Huang vient d'être rétabli à la tête de Nvidia par le conseil d'administration du groupe américain.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -21,32 +21,13 @@
       "company": "Nvidia",
       "aliases": [],
       "description": null,
-      "hq": [{"city": null, "country": "US"}],
-      "status_note": null,
+      "hq": [],
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "Anthropic's Wall Street IPO took place during Slush week, per a piece on VC morale in Helsinki",
-      "quote": "Le moral des troupes était assez inégal durant cette semaine finlandaise qui coïncidait avec l'entrée en Bourse d'Anthropic à Wall Street.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "recap",
-      "event_type": "ipo",
-      "subtype": null,
-      "status": "listed",
-      "mention_type": "passing",
-      "company": "Anthropic",
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "facts": [],
-      "confidence": "medium"
-    },
-    {
-      "headline": "Thibaud Elzière (Hexa) launches a programme for 200 European entrepreneurs at WAT in Brussels, starting January 2027",
-      "quote": "Au sein de WAT, futur incubateur XXL à Bruxelles, Thibaud Elzière s'apprête à prendre possession de l’ancien garage Renault Plaine, un bâtiment de 6 000 m² au sud de la capitale belge. Le nouveau programme doit débuter en janvier 2027.",
+      "headline": "Hexa's Thibaud Elzière to launch programme for 200 European founders in Brussels",
+      "quote": "Au sein de WAT, futur incubateur XXL à Bruxelles, Thibaud Elzière s'apprête à prendre possession de l'ancien garage Renault Plaine",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -55,16 +36,21 @@
       "status": "reported",
       "mention_type": "story",
       "company": "Hexa",
-      "aliases": [],
+      "aliases": ["Thibaud Elzière"],
       "description": null,
       "hq": [],
-      "status_note": null,
-      "facts": [],
-      "confidence": "high"
+      "facts": [
+        {
+          "date": null,
+          "text": "New programme to start in January 2027 (per issue; day not given)",
+          "quote": "Le nouveau programme doit débuter en janvier 2027."
+        }
+      ],
+      "confidence": "medium"
     },
     {
-      "headline": "Slush in Helsinki drew 6,358 startups and 3,248 registered investors this year",
-      "quote": "Cette année, ce sont 6 358 startups qui ont fait le déplacement à Slush. Elles espéraient trouver leur bonheur en abordant la plupart des 3 248 investisseurs inscrits à la conférence finlandaise.",
+      "headline": "Slush 2026: 6,358 startups and 3,248 registered investors at the Helsinki conference",
+      "quote": "DEPUIS HELSINKI – Cette année, ce sont 6 358 startups qui ont fait le déplacement à Slush.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -74,11 +60,27 @@
       "mention_type": "story",
       "company": "Slush",
       "aliases": [],
-      "description": "Finnish startup conference held in Helsinki",
+      "description": null,
       "hq": [],
-      "status_note": null,
       "facts": [],
-      "confidence": "high"
+      "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic listed on Wall Street, referred to in a Slush essay",
+      "quote": "Le moral des troupes était assez inégal durant cette semaine finlandaise qui coïncidait avec l'entrée en Bourse d'Anthropic à Wall Street.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "listed",
+      "mention_type": "passing",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "medium"
     }
   ]
 }
