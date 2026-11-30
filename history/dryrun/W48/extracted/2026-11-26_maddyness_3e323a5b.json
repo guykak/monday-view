@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261126063048.5d180b0db2.95b66eb0@mail172.wdc02.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T06:31:23.000Z",
+  "subject": "26.11 - Présidentielle 2027 : France Digitale dévoile 24 propositions pour le prochain quinquennat",
+  "notes": "Daily teaser issue: headlines and short summaries only. The EU sovereign fund is a public fund the EU says it wants to create, entered as a planned fund.",
+  "stories": [
+    {
+      "headline": "EU announces it wants to create a €50bn sovereign fund for strategic technologies, including AI and quantum computing",
+      "quote": "L'Union européenne veut créer un fonds souverain de 50 milliards d'euros pour ses technologies de pointe",
+      "story_date": "2026-11-25",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "planned",
+      "status_note": "wants to create",
+      "mention_type": "story",
+      "company": "Union européenne",
+      "aliases": ["Union européenne", "UE"],
+      "description": "Sovereign fund to finance strategic technologies, notably AI and quantum computing",
+      "hq": [],
+      "fund_name": null,
+      "fund_size": {"amount": 50000000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": "other",
+      "fund_geography": "Europe",
+      "fund_focus": "strategic technologies, notably AI and quantum computing",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-11-25",
+          "text": "The EU announced on Wednesday that it wants to create a sovereign fund to finance strategic technologies, notably AI and quantum computing, so as not to fall behind the US and China.",
+          "quote": "l’Union européenne a annoncé ce mercredi vouloir créer un fonds souverain destiné à financer les technologies stratégiques, notamment l’intelligence artificielle et l’informatique quantique"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "France Digitale publishes a manifesto of 24 tech proposals ahead of the 2027 French presidential election",
+      "quote": "A moins de six mois de l'élection présidentielle, France Digitale publie un manifeste pour défendre plusieurs mesures en faveur de la tech.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "France Digitale",
+      "aliases": [],
+      "description": "Association publishing a manifesto of measures in favour of tech",
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "France Digitale unveils 24 proposals for the next five-year presidential term.",
+          "quote": "Présidentielle 2027 : France Digitale dévoile 24 propositions pour le prochain quinquennat"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Olivier Pailhès, who ran Aircall from 2014 to 2023, returned as its head this summer",
+      "quote": "Après avoir dirigé Aircall de sa création en 2014 à 2023, Olivier Pailhès est revenu à la tête de l'entreprise cet été.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Aircall",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

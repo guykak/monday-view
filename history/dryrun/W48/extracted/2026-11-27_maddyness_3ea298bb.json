@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261127070927.e760658d9f.0b7c3b2a@mail155.atl101.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T07:10:14.000Z",
+  "subject": "27.11 - Le gouvernement monte au créneau pour défendre le CIR",
+  "notes": "Daily teaser issue: only headlines and short summaries are visible. The Korben valuation is stated next to the round without saying pre- or post-money.",
+  "stories": [
+    {
+      "headline": "Korben raises €10M; valuation reaches €36.2M two years after founding",
+      "quote": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Korben",
+      "aliases": [],
+      "description": "Interoperability software for service robotics",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 10000000,
+      "currency": "EUR",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 36200000, "currency": "EUR", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Korben's valuation reaches €36.2M two years after its creation.",
+          "quote": "Deux ans après sa création, la valorisation de Korben atteint 36,2 millions d’euros."
+        },
+        {
+          "date": null,
+          "text": "Korben specialises in interoperability software for service robotics.",
+          "quote": "La startup est spécialisée dans les logiciels d'interopérabilité pour la robotique de service."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "French research minister Philippe Baptiste reaffirms support for the CIR research tax credit, does not rule out adjustments",
+      "quote": "le ministre de l’Enseignement supérieur et de la Recherche, Philippe Baptiste, a réaffirmé son soutien à ce dispositif fiscal, jugé indispensable à l’industrie française. Il n’exclut toutefois pas certains aménagements.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Gouvernement français (CIR)",
+      "aliases": ["crédit d’impôt recherche", "CIR"],
+      "description": "French research tax credit scheme",
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

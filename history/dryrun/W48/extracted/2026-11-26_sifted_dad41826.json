@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "message_id": "<1795670335866.4e7b89e5-f085-4436-9597-851998d6b3ac@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T05:19:00.000Z",
+  "subject": "How to build an AI-native VC fund",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Starforge raises €6.6m pre-seed for small nuclear fusion reactors",
+      "quote": "Munich-based Starforge has raised a €6.6m pre-seed round to build small nuclear fusion reactors it says are more affordable and easier to scale than conventional approaches.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Starforge", "aliases": [], "description": "Builds small nuclear fusion reactors",
+      "hq": [{"city": "Munich", "country": "DE"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 6600000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Lute Robotics raises $20m in combined pre-seed and seed funding",
+      "quote": "Physical AI startup Lute Robotics, cofounded by PolyAI’s former machine learning chief, has raised $20m in combined pre-seed and seed funding from investors including OTB Ventures, Naval Ravikant, Forward.one, Seedcamp, and Credo Ventures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Lute Robotics", "aliases": [], "description": "Physical AI startup",
+      "hq": [],
+      "stage": "seed", "stage_as_written": "combined pre-seed and seed", "is_combined_round": true,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": "PolyAI’s former machine learning chief", "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Salvia BioElectronics raises €25m in debt funding from the European Investment Bank",
+      "quote": "Eindhoven, Netherlands-based Salvia BioElectronics, which develops ultra-thin neurostimulation implants designed to treat drug-resistant migraine in patients, raised €25m in debt funding from the European Investment Bank.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Salvia BioElectronics", "aliases": [], "description": "Develops ultra-thin neurostimulation implants to treat drug-resistant migraine",
+      "hq": [{"city": "Eindhoven", "country": "NL"}],
+      "stage": "unstated", "stage_as_written": "debt funding", "is_combined_round": false,
+      "equity_amount": null, "currency": "EUR", "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [{"type": "debt", "amount": 25000000, "currency": "EUR", "note": "debt funding from the European Investment Bank"}],
+      "valuation": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Undara Bio raises €4.15m seed led by Invivo Partners",
+      "quote": "Barcelona, Spain-based Undara Bio, which is developing a cell immunotherapy platform for solid tumours, raised €4.15m in seed funding. Invivo Partners led the round and was joined by Institut Català de Finances and BStartup.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Undara Bio", "aliases": [], "description": "Developing a cell immunotherapy platform for solid tumours",
+      "hq": [{"city": "Barcelona", "country": "ES"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 4150000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Invivo Partners"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Elbic raises €2.7m pre-seed led by Repeat Ventures",
+      "quote": "Berlin-based Elbic, which offers AI-powered voice communication solutions, raised €2.7m in pre-seed funding. Repeat Ventures led the round and was joined by investors including Rebel Fund and Y Combinator.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Elbic", "aliases": [], "description": "Offers AI-powered voice communication solutions",
+      "hq": [{"city": "Berlin", "country": "DE"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 2700000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Repeat Ventures"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Aqura Systems raises £2.1m led by Archangels",
+      "quote": "Aberdeen, UK-based Aqura Systems, which develops an AI-powered monitoring platform for fish farms, raised £2.1m in funding. Archangels led the round and was joined by Scottish Enterprise.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Aqura Systems", "aliases": [], "description": "Develops an AI-powered monitoring platform for fish farms",
+      "hq": [{"city": "Aberdeen", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 2100000, "currency": "GBP", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Archangels"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "EU Commission unveils first proposal for a Quantum Act, with no allocated budget",
+      "quote": "After much anticipation and a few leaks, the EU Commission unveiled its first proposal for a Quantum Act yesterday.",
+      "story_date": "2026-11-25", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "European Commission", "aliases": ["EU Commission"], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": "2026-11-25", "text": "The proposal names quantum a critical technology alongside AI, chips and cloud.", "quote": "The text establishes quantum as a “critical technology” for Europe alongside AI, chips, and cloud. It also lays out measures to support the sector with more funding, public procurement, and infrastructure."},
+        {"date": null, "text": "The Act has no allocated budget for the sector.", "quote": "The Act comes with no allocated budget for the sector, instead proposing to establish a new investment vehicle dubbed the Sovereign Tech Equity Fund (STEF), which will make large-scale equity investments in sovereign technologies including quantum."},
+        {"date": null, "text": "QuIC's executive director says the proposal is right on method but not yet on means.", "quote": "Cécile Perrault, executive director of the European Quantum Industry Consortium (QuIC), tells me the proposal gets it right on the method, “but not yet on the means”."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "EU Commission proposes Sovereign Tech Equity Fund (STEF) for sovereign technologies including quantum; size not specified",
+      "quote": "The Act comes with no allocated budget for the sector, instead proposing to establish a new investment vehicle dubbed the Sovereign Tech Equity Fund (STEF), which will make large-scale equity investments in sovereign technologies including quantum.",
+      "story_date": "2026-11-25", "date_basis": "stated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "European Commission", "aliases": ["EU Commission"], "description": null, "hq": [],
+      "fund_name": "Sovereign Tech Equity Fund (STEF)", "fund_size": null,
+      "fund_strategy": "other", "fund_geography": "Europe", "fund_focus": "sovereign technologies including quantum",
+      "status_note": "proposed",
+      "facts": [
+        {"date": null, "text": "The FT reported a planned investment of up to €50bn in STEF; the proposal text does not state the fund's size.", "quote": "The Financial Times reported the Commission plans to invest up to €50bn in STEF — but the text itself does not specify the fund’s size."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Monzo cofounder Tom Blomfield leaves Anthropic less than six months after joining, per reports",
+      "quote": "Monzo cofounder Tom Blomfield has left Anthropic less than six months after joining the AI giant, according to reports.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": "AI giant", "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    }
+  ]
+}

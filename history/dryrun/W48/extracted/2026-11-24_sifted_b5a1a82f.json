@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "message_id": "<1795497742035.f72731f1-511d-4772-99ad-3993e3cb2d0f@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T05:22:47.000Z",
+  "subject": "Lakestar backs Agon’s $70m raise",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Defence startup Agon raises $70m, backed by Northzone and Lakestar",
+      "quote": "Defence startup Agon raised $70m in fresh funding backed by Northzone and Lakestar",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Agon", "aliases": [], "description": "Defence startup", "hq": [],
+      "stage": "unstated", "stage_as_written": "fresh funding", "is_combined_round": false,
+      "equity_amount": 70000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Plural raises a €1bn fund, double the size of its 2024 vehicle",
+      "quote": "Plural has just raised €1bn, one of the largest funds in Europe and double the size of its 2024 vehicle.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Plural", "aliases": [], "description": "Operator-led VC firm backing European frontier tech", "hq": [],
+      "fund_name": null,
+      "fund_size": {"amount": 1000000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": null, "fund_geography": "Europe", "fund_focus": null,
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Plural's earlier 2024 fund, cited as half the size of the new one",
+      "quote": "Plural has just raised €1bn, one of the largest funds in Europe and double the size of its 2024 vehicle.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Plural", "aliases": [], "description": "Operator-led VC firm backing European frontier tech", "hq": [],
+      "fund_name": null, "fund_size": null,
+      "fund_strategy": null, "fund_geography": null, "fund_focus": null,
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Alecto raises $20m seed led by Insight Partners",
+      "quote": "London-based Alecto, which operates an AI-native law firm offering consumer legal services, starting with conveyancing, raised $20m in seed funding. Insight Partners led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Alecto", "aliases": [], "description": "AI-native law firm offering consumer legal services, starting with conveyancing",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Insight Partners"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Coprod raises $6m pre-seed led by Founderful and Prototype",
+      "quote": "Lausanne, Switzerland-based Coprod, which develops modular robotics hardware components powered by a unified real-time software stack, raised $6m in pre-seed funding. Founderful and Prototype led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Coprod", "aliases": [], "description": "Modular robotics hardware components with a unified real-time software stack",
+      "hq": [{"city": "Lausanne", "country": "CH"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed funding", "is_combined_round": false,
+      "equity_amount": 6000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Founderful", "Prototype"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "EtiCloud secures £3.75m in debt financing from NatWest",
+      "quote": "Sheffield, UK-based EtiCloud, which provides cloud, cybersecurity and technology services to law firms and professional services businesses, secured £3.75m in debt financing from NatWest.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "EtiCloud", "aliases": [], "description": "Cloud, cybersecurity and technology services for law and professional services firms",
+      "hq": [{"city": "Sheffield", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": "debt financing", "is_combined_round": false,
+      "equity_amount": null, "currency": "GBP", "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [{"type": "debt", "amount": 3750000, "currency": "GBP", "note": "debt financing from NatWest"}],
+      "valuation": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "debt only", "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Stimuli Technology raises €4m led by Seventure Partners",
+      "quote": "Boulogne-Billancourt, France-based Stimuli Technology, which develops Tensi+, a non-invasive neurostimulation device to treat overactive bladder, raised €4m in funding led by Seventure Partners.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Stimuli Technology", "aliases": [], "description": "Non-invasive neurostimulation device (Tensi+) to treat overactive bladder",
+      "hq": [{"city": "Boulogne-Billancourt", "country": "FR"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 4000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "non_raise_figures": [],
+      "leads": ["Seventure Partners"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Teleport, cofounded by Plural's Sten Tamkivi, was acquired in 2017",
+      "quote": "Before that, he cofounded relocation software company Teleport, which was acquired in 2017, and was an early executive at Skype.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "Teleport", "aliases": [], "description": "Relocation software company", "hq": [],
+      "stake": null, "acquirer": null, "acquirer_type": null, "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Jensen Huang returns as Nvidia CEO little over a week after resigning",
+      "quote": "Little over a week since resigning as CEO of chip giant Nvidia, Jensen Huang is back in charge.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": "Chip giant", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Issue compares Huang's reinstatement to Sam Altman's brief ousting from OpenAI in 2023.", "quote": "Huang's reinstatement echoes the brief ousting of OpenAI boss Sam Altman in 2023, when a boardroom revolt threatened to upend the company before employees and investors helped secure his return just days later."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sequoia Capital shuts its London office this month",
+      "quote": "But some of Plural’s peers in the US are pulling back from London, with Sequoia Capital shutting its office this month.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "passing",
+      "company": "Sequoia Capital", "aliases": ["Sequoia"], "description": "US venture capital firm", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    }
+  ]
+}

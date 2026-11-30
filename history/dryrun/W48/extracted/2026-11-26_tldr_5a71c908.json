@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2178eaf67-02f6947d-0177-44e5-9de7-4eb4893161f1-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T11:12:36.000Z",
+  "subject": "dbt Evals 🧪, LinkedIn’s Browser Agent 🌐, How Salesforce Does Context Engineering 🍱",
+  "notes": "Data-engineering issue of technical articles and tool releases. No funding rounds, acquisitions, IPOs, funds or AI model pricing reported. The three entries are product releases only.",
+  "stories": [
+    {
+      "headline": "dbt Evals framework tests analytics agents across repeated runs",
+      "quote": "dbt Evals is a framework that asks analytics agents the same questions across multiple runs and checks their answers with SQL tests, classifiers, or LLM judges.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "dbt",
+      "aliases": ["dbt Evals"],
+      "description": "Framework for evaluating analytics agents",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The initial design tests a configurable stand-in for the production agent.",
+          "quote": "The goal is to catch accuracy regressions when data models or metrics change, though the initial design tests a configurable stand-in for the production agent."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Polars 2.2 adds out-of-core joins and SQL-native Iceberg operations",
+      "quote": "Polars 2.2 extends its streaming engine with disk-spilling equi-joins, allowing datasets larger than available RAM to be processed without exhausting memory.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Polars",
+      "aliases": [],
+      "description": "Single-node analytical engine for production data pipelines",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "SQL gains INSERT, UPDATE, DELETE and COPY, with native Iceberg table writes and maintenance operations.",
+          "quote": "SQL gains INSERT, UPDATE, DELETE, and COPY, alongside native Iceberg table writes and maintenance operations."
+        },
+        {
+          "date": null,
+          "text": "New scan_database API and over 100 performance improvements.",
+          "quote": "A new scan_database API and over 100 performance improvements further strengthen Polars as a single-node analytical engine for production data pipelines."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Hardwood 1.1 release candidate adds parallel Parquet writes, S3 uploads and ALP encoding",
+      "quote": "Hardwood, the lightweight, dependency-free Parquet library for the JVM, introduces parallel file writing and direct S3 uploads with multipart support.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Hardwood",
+      "aliases": [],
+      "description": "Lightweight, dependency-free Parquet library for the JVM",
+      "hq": [],
+      "status_note": "release candidate",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Release candidate adds ALP encoding, field IDs and a read scheduler with up to 1.8x faster full scans than Hardwood 1.0.",
+          "quote": "The release candidate adds ALP encoding for more compact floating-point storage, field IDs for lakehouse interoperability, and a redesigned read scheduler delivering up to 1.8× faster full scans than Hardwood 1.0."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

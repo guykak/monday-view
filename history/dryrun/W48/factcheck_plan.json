@@ -1,0 +1,644 @@
+{
+ "week": 48,
+ "inbox": "chief.geek@agentmail.to",
+ "checks": [
+  {
+   "id": "c001",
+   "block": 1,
+   "kind": "dots",
+   "item": "Decart",
+   "claim": "Decart is carried by exactly these families: Newcomer, TLDR, Techmeme (3). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261123010809.0f6b7b625e.8ac2e2c2@mail189.atl101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-23_techmeme_3a258e96.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    },
+    {
+     "message_id": "<010001a212d6c681-507fdf9c-931e-4c6e-b7a4-bdd201d94d4a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-25_tldr_aad15a76.json"
+    },
+    {
+     "message_id": "<20261125164812.3.dabef3e97fc0e733@mg2.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-11-25_newcomer_b205a662.json"
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "block": 1,
+   "kind": "number",
+   "item": "Decart",
+   "claim": "2026-11-23: Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B; the companies have not given one.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    }
+   ]
+  },
+  {
+   "id": "c003",
+   "block": 1,
+   "kind": "number",
+   "item": "Decart",
+   "claim": "2026-11-24: the stated aim is better hardware utilization across Nvidia GPUs, Google TPUs and AWS Trainium chips: faster inference and lower computing costs.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "block": 1,
+   "kind": "number",
+   "item": "Decart",
+   "claim": "2026-11-24: Newcomer calls Decart the latest reverse acquihire target.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<20261125164812.3.dabef3e97fc0e733@mg2.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-11-25_newcomer_b205a662.json"
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "block": 1,
+   "kind": "number",
+   "item": "Decart",
+   "claim": "2026-11-25: TLDR says the deal could improve Trainium performance and give AWS customers more alternatives to Nvidia's GPUs.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<010001a212d6c681-507fdf9c-931e-4c6e-b7a4-bdd201d94d4a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-25_tldr_aad15a76.json"
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "block": 2,
+   "kind": "dots",
+   "item": "Korben",
+   "claim": "Korben is carried by exactly these families: Maddyness, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:korben:2026-11-27",
+   "event_ref": "round:korben",
+   "sources": [
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    },
+    {
+     "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261127070927.e760658d9f.0b7c3b2a@mail155.atl101.mcdlv.net>",
+     "family": "Maddyness",
+     "file": "2026-11-27_maddyness_3ea298bb.json"
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "block": 2,
+   "kind": "number",
+   "item": "Korben",
+   "claim": "Korben (Paris): €10.2m seed; leads: Tiresias Angels",
+   "event_id": "round:korben:2026-11-27",
+   "event_ref": "round:korben",
+   "sources": [
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    },
+    {
+     "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261127070927.e760658d9f.0b7c3b2a@mail155.atl101.mcdlv.net>",
+     "family": "Maddyness",
+     "file": "2026-11-27_maddyness_3ea298bb.json"
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "block": 2,
+   "kind": "dots",
+   "item": "Coprod",
+   "claim": "Coprod is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:coprod:2026-11-24",
+   "event_ref": "round:coprod",
+   "sources": [
+    {
+     "message_id": "<1795497742035.f72731f1-511d-4772-99ad-3993e3cb2d0f@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-24_sifted_b5a1a82f.json"
+    }
+   ]
+  },
+  {
+   "id": "c009",
+   "block": 2,
+   "kind": "number",
+   "item": "Coprod",
+   "claim": "Coprod (Lausanne): $6M pre-seed; leads: Founderful, Prototype",
+   "event_id": "round:coprod:2026-11-24",
+   "event_ref": "round:coprod",
+   "sources": [
+    {
+     "message_id": "<1795497742035.f72731f1-511d-4772-99ad-3993e3cb2d0f@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-24_sifted_b5a1a82f.json"
+    }
+   ]
+  },
+  {
+   "id": "c010",
+   "block": 2,
+   "kind": "dots",
+   "item": "ARK Capture Solutions",
+   "claim": "ARK Capture Solutions is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:ark-capture-solutions:2026-11-27",
+   "event_ref": "round:ark capture solutions",
+   "sources": [
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c011",
+   "block": 2,
+   "kind": "number",
+   "item": "ARK Capture Solutions",
+   "claim": "ARK Capture Solutions (Louvain-la-Neuve): €5.4m seed; leads: Aperam Ventures",
+   "event_id": "round:ark-capture-solutions:2026-11-27",
+   "event_ref": "round:ark capture solutions",
+   "sources": [
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c012",
+   "block": 2,
+   "kind": "dots",
+   "item": "Starforge",
+   "claim": "Starforge is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:starforge:2026-11-26",
+   "event_ref": "round:starforge",
+   "sources": [
+    {
+     "message_id": "<1795670335866.4e7b89e5-f085-4436-9597-851998d6b3ac@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-26_sifted_dad41826.json"
+    },
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c013",
+   "block": 2,
+   "kind": "number",
+   "item": "Starforge",
+   "claim": "Starforge (Munich): €6.6m pre-seed; leads: AENU, First Momentum Ventures",
+   "event_id": "round:starforge:2026-11-26",
+   "event_ref": "round:starforge",
+   "sources": [
+    {
+     "message_id": "<1795670335866.4e7b89e5-f085-4436-9597-851998d6b3ac@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-26_sifted_dad41826.json"
+    },
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c014",
+   "block": 3,
+   "kind": "dots",
+   "item": "Acutronic Group",
+   "claim": "Acutronic Group is carried by exactly these families: Term Sheet (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:acutronic-group:2026-11-23",
+   "event_ref": "round:acutronic group",
+   "sources": [
+    {
+     "message_id": "<1ada26b2-be4e-4b6a-9c85-0d453ca687e9@iad4s13mta0239.xt.local>",
+     "family": "Term Sheet",
+     "file": "2026-11-23_term-sheet_5f2bc7b9.json"
+    }
+   ]
+  },
+  {
+   "id": "c015",
+   "block": 3,
+   "kind": "number",
+   "item": "Acutronic Group",
+   "claim": "Acutronic Group: closed equity round of $100M, stage not stated, valuation not stated; HQ Zurich / Austin (every stated HQ, at least one in Europe)",
+   "event_id": "round:acutronic-group:2026-11-23",
+   "event_ref": "round:acutronic group",
+   "sources": [
+    {
+     "message_id": "<1ada26b2-be4e-4b6a-9c85-0d453ca687e9@iad4s13mta0239.xt.local>",
+     "family": "Term Sheet",
+     "file": "2026-11-23_term-sheet_5f2bc7b9.json"
+    }
+   ]
+  },
+  {
+   "id": "c016",
+   "block": 3,
+   "kind": "dots",
+   "item": "Agon",
+   "claim": "Agon is carried by exactly these families: Sifted, Sunday CET, Techmeme (3). Each listed issue reports or refers to this same event.",
+   "event_id": "round:agon:2026-11-23",
+   "event_ref": "round:agon",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<1795497742035.f72731f1-511d-4772-99ad-3993e3cb2d0f@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-24_sifted_b5a1a82f.json"
+    },
+    {
+     "message_id": "<20261129035534.3.10fe47514058d7cd@mg-d1.substack.com>",
+     "family": "Sunday CET",
+     "file": "2026-11-29_sunday-cet_27b95187.json"
+    }
+   ]
+  },
+  {
+   "id": "c017",
+   "block": 3,
+   "kind": "number",
+   "item": "Agon",
+   "claim": "Agon: closed equity round of $70M, stage Series A, valuation $450M; HQ London (every stated HQ, at least one in Europe)",
+   "event_id": "round:agon:2026-11-23",
+   "event_ref": "round:agon",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<1795497742035.f72731f1-511d-4772-99ad-3993e3cb2d0f@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-24_sifted_b5a1a82f.json"
+    },
+    {
+     "message_id": "<20261129035534.3.10fe47514058d7cd@mg-d1.substack.com>",
+     "family": "Sunday CET",
+     "file": "2026-11-29_sunday-cet_27b95187.json"
+    }
+   ]
+  },
+  {
+   "id": "c018",
+   "block": 3,
+   "kind": "number",
+   "item": "Stripe",
+   "claim": "Stripe: in talks, not closed; amount not stated at $200B+",
+   "event_id": "round:stripe:2026-11-24:talks",
+   "event_ref": "round:stripe",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261125010815.6e2a8a4068.12abb77e@mail189.atl101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-25_techmeme_f578be24.json"
+    },
+    {
+     "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-26_tldr_37a30c7c.json"
+    }
+   ]
+  },
+  {
+   "id": "c019",
+   "block": 3,
+   "kind": "number",
+   "item": "Cognition",
+   "claim": "Cognition: in talks, not closed; amount not stated at $75B",
+   "event_id": "round:cognition:2026-11-24:talks",
+   "event_ref": "round:cognition",
+   "sources": [
+    {
+     "message_id": "<20261125164812.3.dabef3e97fc0e733@mg2.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-11-25_newcomer_b205a662.json"
+    }
+   ]
+  },
+  {
+   "id": "c020",
+   "block": 3,
+   "kind": "number",
+   "item": "Fireworks",
+   "claim": "Fireworks: in talks, not closed; amount not stated at $40B",
+   "event_id": "round:fireworks:2026-11-24:talks",
+   "event_ref": "round:fireworks",
+   "sources": [
+    {
+     "message_id": "<20261125164812.3.dabef3e97fc0e733@mg2.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-11-25_newcomer_b205a662.json"
+    }
+   ]
+  },
+  {
+   "id": "c021",
+   "block": 3,
+   "kind": "number",
+   "item": "ElevenLabs",
+   "claim": "ElevenLabs: early talks, not closed; amount not stated at ~$33B",
+   "event_id": "round:elevenlabs:2026-11-25:talks",
+   "event_ref": "round:elevenlabs",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-26_techmeme_65d23727.json"
+    },
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c022",
+   "block": 4,
+   "kind": "dots",
+   "item": "Zscaler",
+   "claim": "Zscaler is carried by exactly these families: TLDR, Techmeme (2). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:zscaler:2026-11-23",
+   "event_ref": "acquisition:zscaler",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    },
+    {
+     "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-26_tldr_37a30c7c.json"
+    }
+   ]
+  },
+  {
+   "id": "c023",
+   "block": 4,
+   "kind": "number",
+   "item": "Zscaler",
+   "claim": "CrowdStrike acquires Zscaler: ~$43.9B in stock; status signed. Note: about a 34% premium to Friday's close; the combined company would start with more than $10B of ARR",
+   "event_id": "acquisition:zscaler:2026-11-23",
+   "event_ref": "acquisition:zscaler",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    },
+    {
+     "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-26_tldr_37a30c7c.json"
+    }
+   ]
+  },
+  {
+   "id": "c024",
+   "block": 4,
+   "kind": "dots",
+   "item": "Decart",
+   "claim": "Decart is carried by exactly these families: Newcomer, TLDR, Techmeme (3). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261123010809.0f6b7b625e.8ac2e2c2@mail189.atl101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-23_techmeme_3a258e96.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    },
+    {
+     "message_id": "<010001a212d6c681-507fdf9c-931e-4c6e-b7a4-bdd201d94d4a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-25_tldr_aad15a76.json"
+    },
+    {
+     "message_id": "<20261125164812.3.dabef3e97fc0e733@mg2.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-11-25_newcomer_b205a662.json"
+    }
+   ]
+  },
+  {
+   "id": "c025",
+   "block": 4,
+   "kind": "number",
+   "item": "Decart",
+   "claim": "Amazon acquires Decart: $7.5B; status announced.",
+   "event_id": "acquisition:decart:2026-11-22",
+   "event_ref": "acquisition:decart",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261123010809.0f6b7b625e.8ac2e2c2@mail189.atl101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-23_techmeme_3a258e96.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    },
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    }
+   ]
+  },
+  {
+   "id": "c026",
+   "block": 4,
+   "kind": "dots",
+   "item": "BILL Holdings",
+   "claim": "BILL Holdings is carried by exactly these families: TLDR, Techmeme (2). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:bill-holdings:2026-11-23",
+   "event_ref": "acquisition:bill holdings",
+   "sources": [
+    {
+     "message_id": "<010001a208c0f94b-2b34cbf5-9a28-400f-b670-1cbe69f0f17e-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-23_tldr_1a24f33f.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    }
+   ]
+  },
+  {
+   "id": "c027",
+   "block": 4,
+   "kind": "number",
+   "item": "BILL Holdings",
+   "claim": "TPG and Corpay acquires BILL Holdings: ~$6B in cash; status signed. Note: $63.25 a share; Corpay invests $1.1B for roughly one-third, with an option to buy the rest in 2030",
+   "event_id": "acquisition:bill-holdings:2026-11-23",
+   "event_ref": "acquisition:bill holdings",
+   "sources": [
+    {
+     "message_id": "<010001a208c0f94b-2b34cbf5-9a28-400f-b670-1cbe69f0f17e-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-23_tldr_1a24f33f.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261124012428.26ef68023d.a5071ccc@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-24_techmeme_10b0b848.json"
+    }
+   ]
+  },
+  {
+   "id": "c028",
+   "block": 4,
+   "kind": "number",
+   "item": "Global Payments",
+   "claim": "GTCR / Global Payments: ~$50B; full stake; status exploring; reported only by TLDR",
+   "event_id": "acquisition:global-payments:2026-11-23",
+   "event_ref": "acquisition:global payments",
+   "sources": [
+    {
+     "message_id": "<010001a208c0f94b-2b34cbf5-9a28-400f-b670-1cbe69f0f17e-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-23_tldr_1a24f33f.json"
+    },
+    {
+     "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-26_tldr_37a30c7c.json"
+    }
+   ]
+  },
+  {
+   "id": "c029",
+   "block": 4,
+   "kind": "number",
+   "item": "C1.ai",
+   "claim": "Workday / C1.ai: no price; status completed; reported only by TLDR",
+   "event_id": "acquisition:c1-ai:2026-11-24",
+   "event_ref": "acquisition:c1.ai",
+   "sources": [
+    {
+     "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-24_tldr_61cc7f67.json"
+    }
+   ]
+  },
+  {
+   "id": "c030",
+   "block": 4,
+   "kind": "number",
+   "item": "Kioxia",
+   "claim": "SK Hynix / Kioxia: no price; minority stake; status completed; reported only by TLDR",
+   "event_id": "acquisition:kioxia:2026-11-23",
+   "event_ref": "acquisition:kioxia",
+   "sources": [
+    {
+     "message_id": "<010001a208be6e06-82fdc7d9-03d2-4e6b-a7d0-2d5f98f44487-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-23_tldr_fd59659d.json"
+    }
+   ]
+  }
+ ],
+ "reopens": 16,
+ "sample_tags": [
+  {
+   "company": "Korben",
+   "tech_area": "robotics_manufacturing",
+   "description": "Interoperability software for service robotics"
+  },
+  {
+   "company": "Coprod",
+   "tech_area": "robotics_manufacturing",
+   "description": "Modular robotics hardware components with a unified real-time software stack"
+  },
+  {
+   "company": "ARK Capture Solutions",
+   "tech_area": "energy_climate_hardware",
+   "description": "Develops all-electric systems to capture CO2 emissions"
+  },
+  {
+   "company": "Starforge",
+   "tech_area": "energy_climate_hardware",
+   "description": "Builds small nuclear fusion reactors"
+  }
+ ]
+}

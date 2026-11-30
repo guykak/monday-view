@@ -1,0 +1,13 @@
+{
+ "mode": "dry-run",
+ "week": "W48",
+ "recipient": "guy@bigpi.vc",
+ "subject": "[TEST] Monday view W48",
+ "send": false,
+ "labels": [],
+ "html_bytes": 17903,
+ "html_sha256": "3f2d0f25ea71d7f66eeee8b0e620cdd9bc7edceb990899501ef5724098727603",
+ "text_bytes": 3310,
+ "cc": [],
+ "bcc": []
+}

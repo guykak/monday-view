@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a21d58493d-29140ec0-1b4c-455a-8021-e9a02fdcd640-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T14:10:54.000Z",
+  "subject": "FCC approves SpaceX's Starmind 🛰️, TSMC's A14 node 🔬, 3D DRAM 🧱",
+  "notes": "The Xpeng robotics round is mentioned only in passing as funding context inside the IRON humanoid story; the issue gives no date for it, so it is marked background with medium confidence.",
+  "stories": [
+    {
+      "headline": "Xpeng's robotics business funded by a $900M round at a $6.3B valuation",
+      "quote": "Xpeng wants to sell tens of thousands next year, funded by a $900 million robotics round at a $6.3 billion valuation, while its stock is down 55% this year.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Xpeng",
+      "aliases": [],
+      "description": "EV maker building the IRON humanoid robot",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": "robotics round",
+      "is_combined_round": false,
+      "equity_amount": 900000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 6300000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "FCC authorizes SpaceX to launch up to 1 million AI data center satellites",
+      "quote": "SpaceX has been authorized to launch a constellation of up to 1 million AI satellites that would link to each other optically and reach Earth through Starlink, with the 1 million count acting as a regulatory ceiling rather than a promised fleet.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": "Launch and satellite company planning orbital AI data center satellites",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "SpaceX plans to equip the satellites with Nvidia Rubin GPUs and Vera CPUs.",
+          "quote": "SpaceX plans to equip them with Nvidia Rubin GPUs and Vera CPUs, relying on Starship's falling launch costs to compete with terrestrial datacenter prices"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC's A14 node is ready for design-in with PDK 0.9",
+      "quote": "TSMC claims 50% better energy efficiency and 23% higher logic density than N2P, and a later move to A13 shrinks die area about 6% without changing the design flow.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TSMC",
+      "aliases": [],
+      "description": "Chip foundry",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "A14 uses second-generation nanosheet transistors with flexible cell types.",
+          "quote": "A14 uses second-generation nanosheet transistors with flexible cell types, so designers put fast Boost Cells on critical paths and power-saving Low-Power Cells everywhere else."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NERC's first data center standards require sites of 50 MW or more to share power models and trip settings",
+      "quote": "On July 22, Northern Virginia facilities drawing 3,800 MW switched to backup after a routine line fault, spiking frequency and voltage, and at least eight such events have shed 200 to 1,800 MW since 2022.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "NERC",
+      "aliases": [],
+      "description": "Grid reliability standards body",
+      "hq": [],
+      "facts": [
+        {
+          "date": "2026-07-22",
+          "text": "Northern Virginia facilities drawing 3,800 MW switched to backup after a routine line fault.",
+          "quote": "On July 22, Northern Virginia facilities drawing 3,800 MW switched to backup after a routine line fault, spiking frequency and voltage"
+        },
+        {
+          "date": null,
+          "text": "NERC plans ride-through and oscillation criteria next year.",
+          "quote": "Simulations show those pulses can resonate with grid natural frequencies, so NERC also plans ride-through and oscillation criteria next year."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SK hynix plans to start 3D DRAM mass production by 2031",
+      "quote": "SK hynix plans to start mass production of 3D DRAM by 2031, potentially utilizing 100-layer designs based on its current roadmap.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SK hynix",
+      "aliases": [],
+      "description": "Memory chip maker",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Production draws on technology licensed from YMTC.",
+          "quote": "The production requires advanced techniques like multi-deck stacking and hybrid bonding, drawing from technology licensed from YMTC."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Xpeng says its IRON humanoid will sell at roughly the median price of its EVs",
+      "quote": "Xpeng's EVs run from 119,800 to 309,800 yuan (about $18,000 to $44,000), and an executive gave that as the benchmark for the future cost of their humanoid, IRON.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Xpeng",
+      "aliases": [],
+      "description": "EV maker building the IRON humanoid robot",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Mass production starts in January; store trials in Q1 2027; public sales targeted for Q2.",
+          "quote": "Mass production starts in January. Store trials follow in Q1 2027, and public sales are targeted for Q2."
+        },
+        {
+          "date": null,
+          "text": "IRON has over 1,500 tactile sensing points, 76 degrees of freedom and three in-house Turing AI chips.",
+          "quote": "IRON carries over 1,500 tactile sensing points, with 76 degrees of freedom and three in-house Turing AI chips."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "CBS News investigation: Nvidia's advanced chips sold to US-based companies that are Chinese-owned",
+      "quote": "Nvidia's advanced chips are being sold to US-based companies that are actually Chinese-owned, raising concerns about evading export controls.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "description": "Maker of advanced AI chips",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "California companies RiCloud AI and Aivres are linked to Chinese firms.",
+          "quote": "California companies RiCloud AI and Aivres, linked to Chinese firms, have been involved in questionable dealings, including sales to Southeast Asian firms tied to Chinese tech companies."
+        },
+        {
+          "date": null,
+          "text": "Potential Senate investigations into export violations and espionage.",
+          "quote": "Nvidia's accounting changes may obscure customer locations, prompting potential Senate investigations into export violations and espionage."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "EU delays vote on bloc-wide approval of Tesla Assisted Driving",
+      "quote": "The Technical Committee for Motor Vehicles had been expected to vote after skipping two earlier meetings, following the Netherlands' approval in April.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Tesla",
+      "aliases": [],
+      "description": "EV maker with supervised driver assistance system",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "About 12 countries have approved it; EU-wide approval takes 15 of 27 states representing 65% of the population.",
+          "quote": "About 12 countries have approved it, with Italy the largest, but EU-wide approval takes 15 of 27 states representing 65% of the population, and a rejection would invalidate the national approvals already granted."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "quote": "This reduction may lead to shortages extending through January and potential price increases.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "description": "Maker of gaming and AI GPUs",
+      "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}
