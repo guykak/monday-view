@@ -104,7 +104,8 @@ INCLUDE_WORDS = [("equity", "equity"), ("grant", "grant"), ("public funding", "g
 def repair(issue):
     """Mechanical repairs of small format slips, each one flagged. Nothing here changes a figure.
     - a quote over 300 characters is cut to its first 300 (still verbatim);
-    - mixed_total.includes given as words ("grants and equity") becomes a list."""
+    - mixed_total.includes given as words ("grants and equity") becomes a list;
+    - `valuation_basis` (or `basis`) written inside `valuation` moves to the story's own `valuation_basis`."""
     flags = []
     for n, st in enumerate(issue.get("stories") or []):
         if not isinstance(st, dict):
@@ -119,6 +120,14 @@ def repair(issue):
             if isinstance(f, dict) and isinstance(f.get("text"), str) and len(f["text"]) > 240:
                 f["text"] = f["text"][:240]
                 flags.append(f"{n}:fact_text_cut")
+        val = st.get("valuation")
+        if isinstance(val, dict):
+            for key in ("valuation_basis", "basis"):
+                if key in val:
+                    moved = val.pop(key)
+                    if st.get("valuation_basis") is None:
+                        st["valuation_basis"] = moved
+                    flags.append(f"{n}:valuation_basis_moved")
         mt = st.get("mixed_total")
         if isinstance(mt, dict) and isinstance(mt.get("includes"), str):
             words = mt["includes"].lower()
