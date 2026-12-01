@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261124063047.2512e7ca6e.86137c9f@mail5.sea172.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T06:31:29.000Z",
+  "subject": "24.11 - Jensen is back !",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Jensen Huang reinstated as Nvidia CEO by the board after two weeks of turmoil",
+      "quote": "Après deux semaines de tempête, Jensen Huang vient d'être rétabli à la tête de Nvidia par le conseil d'administration du groupe américain.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [{"city": null, "country": "US"}],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic listed on Wall Street during Slush week",
+      "quote": "cette semaine finlandaise qui coïncidait avec l'entrée en Bourse d'Anthropic à Wall Street.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "passing",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Slush Helsinki drew 6,358 startups and 3,248 registered investors",
+      "quote": "Cette année, ce sont 6 358 startups qui ont fait le déplacement à Slush. Elles espéraient trouver leur bonheur en abordant la plupart des 3 248 investisseurs inscrits à la conférence finlandaise.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Slush", "aliases": [], "description": "Finnish startup conference in Helsinki", "hq": [{"city": "Helsinki", "country": "FI"}],
+      "facts": [], "confidence": "medium"
+    }
+  ]
+}

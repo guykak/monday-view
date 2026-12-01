@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261127070927.e760658d9f.0b7c3b2a@mail155.atl101.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T07:10:14.000Z",
+  "subject": "27.11 - Le gouvernement monte au créneau pour défendre le CIR",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Korben raises EUR 10M, valuation EUR 36.2M",
+      "quote": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Korben",
+      "aliases": [],
+      "description": "interoperability software for service robotics",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 10000000,
+      "currency": "EUR",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 36200000, "currency": "EUR", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Valuation reaches EUR 36.2M two years after creation",
+          "quote": "Deux ans après sa création, la valorisation de Korben atteint 36,2 millions d’euros."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Minister Philippe Baptiste defends the research tax credit (CIR), open to adjustments",
+      "quote": "le ministre de l’Enseignement supérieur et de la Recherche, Philippe Baptiste, a réaffirmé son soutien à ce dispositif fiscal, jugé indispensable à l’industrie française.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Crédit d'impôt recherche (CIR)",
+      "aliases": ["CIR"],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a208c81f2f-f93823f4-1878-4104-8bf6-9d5272d35293-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T14:21:02.000Z",
+  "subject": "🧪 OpenAI MedChemBench: GPT-6 Astra fails drug selection at 50%",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "OpenAI releases MedChemBench, a drug-candidate benchmark for AI models",
+      "quote": "GPT-6 Astra scored 95.4% on structure tasks, but only about half on compound selection and numerical prediction.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "MedChemBench covers 117 papers and patents, 761 molecular structures, 99 problems", "quote": "It pulls from 117 papers and patents, with 761 molecular structures across 99 problems."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI publishes research on adversarial distillation and defences",
+      "quote": "Attack success rate dropped from 54% on GPT-6 Astra to just 0.2% on GPT-6.2 Astra.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Antigravity upgrades /btw to fork parallel agent threads",
+      "quote": "Now, /btw spins up a full forked conversation, meaning a separate copy of your chat that runs in parallel, with all your existing context included.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": ["Google Antigravity"], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a2138d0108-4411eb60-483d-4149-a323-2709de464bbb-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T16:32:17.000Z",
+  "subject": "The AI firehose problem is now solved.",
+  "notes": "Issue is a promotion of AlphaSignal's own new website and Newsletter Pro; no deals or news stories.",
+  "stories": []
+}

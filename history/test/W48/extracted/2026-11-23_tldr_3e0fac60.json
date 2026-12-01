@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a20889154a-eb5eec64-2a16-466f-9d69-2df3c5e510e5-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T13:12:11.000Z",
+  "subject": "AI’s circuit board crunch 🖥️, Google simplifies GKE networking ☁️, missing AI failures 🤖",
+  "notes": "No funding, M&A, IPO, fund or AI model pricing items. Other entries are the top news stories only.",
+  "stories": [
+    {
+      "headline": "Global Electronics Association warns AI server demand strains circuit board supply",
+      "quote": "The Global Electronics Association warns that AI server demand is straining circuit board supplies and crowding out automotive, medical, and industrial orders.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Global Electronics Association", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Meaningful supply relief unlikely before mid-2028", "quote": "with meaningful supply relief unlikely before mid-2028."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Canonical targets Ubuntu 28.04 LTS for immutable Core Desktop",
+      "quote": "Canonical is targeting Ubuntu 28.04 LTS for Core Desktop, with a tentative goal of making it the default download in 30.04.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Canonical", "aliases": [], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google announces general availability of ambient networking for GKE",
+      "quote": "Google has announced the general availability of ambient networking for Google Kubernetes Engine (GKE), introducing a sidecar-less service mesh architecture into production.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": [], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft acknowledges application failures after November Windows 11 hotpatch",
+      "quote": "Microsoft has acknowledged application failures following November's Windows 11 hotpatch and provided a Registry workaround requiring a restart.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Microsoft", "aliases": [], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

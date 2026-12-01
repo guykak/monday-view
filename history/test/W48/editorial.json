@@ -1,0 +1,88 @@
+{
+ "_note": "The editor's words for W48 (test rehearsal). Every figure is tied to a quote held in the extraction; guards.check_editorial verifies it.",
+ "headline": "Amazon agreed to buy most of Decart, and the largest group of Europe's early-stage rounds went to AI applications and agents.",
+ "block1": {
+  "company": "Decart",
+  "event_type": "acquisition",
+  "title": "Amazon buys most of Decart",
+  "facts": [
+   {
+    "date": "2026-11-23",
+    "text": "Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B.",
+    "sources": [
+     {
+      "file": "2026-11-24_techmeme_10b0b848.json",
+      "quote": "AMAZON AGREES TO ACQUIRE MUCH OF STARTUP DECART, INCLUDING THE DECART OPTIMIZATION STACK AND ITS FOUNDING TEAM AND AI RESEARCHERS, A SOURCE SAYS FOR ~$7.5B"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-24",
+    "text": "the stated aim is better hardware utilization across Nvidia GPUs, Google TPUs and AWS Trainium chips: faster inference and lower computing costs.",
+    "sources": [
+     {
+      "file": "2026-11-24_tldr_61cc7f67.json",
+      "quote": "Amazon is acquiring Decart's AI optimization technology and engineering talent to improve hardware utilization across Nvidia GPUs, Google TPUs, and AWS Trainium chips"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "text": "Newcomer calls Decart the latest reverse acquihire target.",
+    "sources": [
+     {
+      "file": "2026-11-25_newcomer_b205a662.json",
+      "quote": "Decart becomes the latest reverse acquihire target, this time to Amazon."
+     }
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "text": "TLDR says the deal could improve Trainium performance and give AWS customers more alternatives to Nvidia's GPUs.",
+    "sources": [
+     {
+      "file": "2026-11-25_tldr_aad15a76.json",
+      "quote": "Amazon is acquiring Decart's team and optimization technology."
+     }
+    ]
+   }
+  ],
+  "for_us": "a cloud bought the team and the technology rather than the whole company. Founders and investors in AI infrastructure startups should expect offers of this shape."
+ },
+ "block5": null,
+ "block4_notes": {
+  "Zscaler": {
+   "text": "the combined company would start with more than $10B of ARR",
+   "sources": [
+    {
+     "file": "2026-11-26_tldr_37a30c7c.json",
+     "quote": "The combined company would start with more than $10 billion of ARR, target roughly $1 billion of annual revenue synergies"
+    }
+   ]
+  },
+  "Decart": {
+   "text": "a source puts the price at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
+   "sources": [
+    {
+     "file": "2026-11-24_techmeme_10b0b848.json",
+     "quote": "AMAZON AGREES TO ACQUIRE MUCH OF STARTUP DECART, INCLUDING THE DECART OPTIMIZATION STACK AND ITS FOUNDING TEAM AND AI RESEARCHERS, A SOURCE SAYS FOR ~$7.5B"
+    }
+   ]
+  },
+  "BILL Holdings": {
+   "text": "$63.25 a share; Corpay invests $1.1B for roughly one-third, with an option to buy the rest in 2030",
+   "sources": [
+    {
+     "file": "2026-11-23_tldr_1a24f33f.json",
+     "quote": "TPG and Corpay agreed to acquire BILL Holdings for about $6 billion in cash, offering $63.25 per share, a 31% premium to BILL's 60-day volume-weighted average price before takeover reports emerged."
+    },
+    {
+     "file": "2026-11-23_tldr_1a24f33f.json",
+     "quote": "Corpay will invest $1.1 billion for roughly one-third of BILL and retain an option to buy the rest in 2030"
+    }
+   ]
+  }
+ },
+ "fund_notes": {},
+ "descriptions": {}
+}

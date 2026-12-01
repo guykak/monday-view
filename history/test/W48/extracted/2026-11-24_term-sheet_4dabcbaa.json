@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "message_id": "<52e42892-c3ce-4399-b8f5-f54dd0a8dc8d@iad4s13mta0233.xt.local>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T13:04:22.000Z",
+  "subject": "“The mistake has been corrected”",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Jensen Huang returns to Nvidia 11 days after ouster; Nvidia stock closed up about 31%",
+      "quote": "Jensen Huang’s affair with an alleged Chinese spy led to his ouster from Nvidia. 11 days later, he’s back—the outcome Silicon Valley founders, watchers, and luminaries wanted all along.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Nvidia shares closed up about 31% after last week's tech rout", "quote": "(The markets agreed vigorously, Nvidia closed yesterday up about 31%, after last week’s massive tech rout.)"},
+        {"date": null, "text": "Board had said six days earlier it did not intend to reinstate Huang; independent investigation not yet reported", "quote": "“Six days after Nvidia’s board said it had no intention of reinstating Jensen Huang as CEO, he’s back—before the board’s own independent investigation has reported anything"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Marlowe raises $277M seed led by Accel",
+      "quote": "Marlowe, a Bellevue, Washington- and Redwood City, California-based startup that builds data centers optimized to run AI models on chips from multiple suppliers, raised $277 million in seed financing.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Marlowe", "aliases": [], "description": "builds data centers optimized to run AI models on chips from multiple suppliers",
+      "hq": [{"city": "Bellevue", "country": "US"}, {"city": "Redwood City", "country": "US"}],
+      "stage": "seed", "stage_as_written": "seed financing", "is_combined_round": false,
+      "equity_amount": 277000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Accel"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Embo raises $110M seed led by Andreessen Horowitz",
+      "quote": "Embo, a San Francisco-based startup building AI models that help humanoid robots adapt to unfamiliar situations, raised $110 million in seed funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Embo", "aliases": [], "description": "builds AI models that help humanoid robots adapt to unfamiliar situations",
+      "hq": [{"city": "San Francisco", "country": "US"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 110000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Andreessen Horowitz"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Zipher raises $53M across seed and Series A",
+      "quote": "Zipher, a New York-based startup that uses AI agents to automate how enterprises run data workloads within cost and performance targets, raised $53 million across seed and Series A rounds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Zipher", "aliases": [], "description": "uses AI agents to automate how enterprises run data workloads",
+      "hq": [{"city": "New York", "country": "US"}],
+      "stage": "seed", "stage_as_written": "seed and Series A rounds", "is_combined_round": true,
+      "equity_amount": 53000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["TLV Partners", "Maor Investments", "Glilot Capital"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Verra raises $5M seed led by Kearny Jackson",
+      "quote": "Verra, a New York City-based AI startup that helps consulting firms reuse past work to create new analyses and client deliverables, raised $5 million in seed funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Verra", "aliases": [], "description": "helps consulting firms reuse past work to create new analyses and deliverables",
+      "hq": [{"city": "New York City", "country": "US"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 5000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Kearny Jackson"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Backgrounder raises $2M pre-seed led by Paladin Capital Group",
+      "quote": "Backgrounder, a Washington, D.C.-based startup that combines AI and human expertise to help consumers and businesses spot scams before sending money, raised $2 million in pre-seed funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Backgrounder", "aliases": [], "description": "combines AI and human expertise to help spot scams before sending money",
+      "hq": [{"city": "Washington, D.C.", "country": "US"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed funding", "is_combined_round": false,
+      "equity_amount": 2000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Paladin Capital Group"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Madison Dearborn funds agree to acquire Peli BioThermal from Pelican Products",
+      "quote": "Funds managed by MadisonDearbornPartners agreed to acquire",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Peli BioThermal", "aliases": [], "description": "provider of temperature-controlled packaging for the life sciences industry",
+      "hq": [{"city": "Maple Grove", "country": "US"}],
+      "stake": null, "acquirer": "Madison Dearborn Partners", "acquirer_type": "financial",
+      "price": null, "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false, "founder_background": null,
+      "facts": [{"date": null, "text": "Seller is Platinum Equity-backed Pelican Products; terms not disclosed", "quote": "Peli BioThermal, a Maple Grove, Minnesota-based provider of temperature-controlled packaging for the life sciences industry, from Platinum Equity-backed PelicanProducts. Financial terms were not disclosed."}],
+      "confidence": "high"
+    },
+    {
+      "headline": "Tikehau Capital acquires majority stake in Sigma Components from Silverfleet Capital",
+      "quote": "TikehauCapital acquired a majority stake in",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "deal_list",
+      "company": "Sigma Components", "aliases": [], "description": "manufacturer of precision components for civil and defense aerospace",
+      "hq": [{"city": "Hinckley", "country": "GB"}],
+      "stake": "majority", "acquirer": "Tikehau Capital", "acquirer_type": "financial",
+      "price": null, "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false, "founder_background": null,
+      "facts": [{"date": null, "text": "Seller is Silverfleet Capital; terms not disclosed", "quote": "Sigma Components, a Hinckley, U.K.-based manufacturer of precision components for civil and defense aerospace, from Silverfleet Capital. Financial terms were not disclosed."}],
+      "confidence": "high"
+    }
+  ]
+}

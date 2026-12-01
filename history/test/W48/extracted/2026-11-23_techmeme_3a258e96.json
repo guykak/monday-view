@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261123010809.0f6b7b625e.8ac2e2c2@mail189.atl101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T01:08:45.000Z",
+  "subject": "Lean and Mathlib back Alpöge's Riemann proof, OpenAI shares models' perplexity",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Amazon nearing $7.5B deal to buy AI startup Decart, per FT sources",
+      "quote": "SOURCES: AMAZON IS NEARING A $7.5B DEAL TO BUY AI STARTUP DECART; TALKS ARE AT AN ADVANCED STAGE AND A DEAL COULD COME TOGETHER AS SOON AS NEXT WEEK",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Decart", "aliases": [], "description": "AI startup", "hq": [],
+      "stake": null, "acquirer": "Amazon", "acquirer_type": "company",
+      "price": {"amount": 7500000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "advanced talks", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Son explored possible $1T buyout of SK Hynix; SoftBank says no longer under active consideration",
+      "quote": "SOURCES: MASAYOSHI SON RECENTLY EXPLORED A POSSIBLE $1T BUYOUT OF SK HYNIX; SOFTBANK SAYS THE DEAL IS “NO LONGER UNDER ACTIVE CONSIDERATION”",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "abandoned", "mention_type": "story",
+      "company": "SK Hynix", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "Masayoshi Son / SoftBank", "acquirer_type": "company",
+      "price": {"amount": 1000000000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "explored", "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic limited some IPO banks to four-person teams amid leak fears",
+      "quote": "SOURCES: AMID LEAK FEARS, ANTHROPIC LIMITED SOME IPO BANKS TO FOUR-PERSON TEAMS, USED A VIEW-LOGGING FILE PLATFORM, AND SOUGHT SIX-MONTH BANS ON ADVISING RIVALS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Lean and Mathlib communities back Alpöge's proof of the Riemann Hypothesis",
+      "quote": "A JOINT STATEMENT BY THE LEAN AND MATHLIB COMMUNITIES SAYS “WE HAVE FULL CONFIDENCE THAT ALPÖGE'S PROOF OF THE RIEMANN HYPOTHESIS IS CORRECT”",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Lean community", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI shares its models' perplexity and urges pacing limits",
+      "quote": "OPENAI SHARES ITS MODELS' PERPLEXITY, OR HOW WELL THEY PREDICT DATA, AND URGES PACING LIMITS BASED ON SUCH METRICS, CITING A POSSIBLE 2027 AVALANCHE OF AI GAINS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Researchers find AI routers such as OpenRouter and Vercel broke privacy policies, stole keys",
+      "quote": "RESEARCHERS USED CANARY CREDENTIALS IN REQUESTS TO AI ROUTERS LIKE OPENROUTER AND VERCEL, EVEN UNDER “ZDR” POLICIES, AND SAW “PRIVACY” OFTEN BROKEN, KEYS STOLEN",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "OpenRouter", "aliases": ["Vercel"], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Microsoft to retire To Do app on June 30, 2027",
+      "quote": "MICROSOFT PLANS TO RETIRE ITS TO DO APP ON JUNE 30, 2027, OFFERING MIGRATION TO PLANNER FOR WORK AND SCHOOL ACCOUNTS, BUT NO REPLACEMENT FOR PERSONAL ACCOUNTS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Microsoft", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Tesla rolls out FSD V15 with photorealistic rendering of surroundings",
+      "quote": "TESLA ROLLS OUT FSD V15, FEATURING A PHOTOREALISTIC RENDERING OF CAR SURROUNDINGS; ELON MUSK SAYS IT IS REAL-TIME AI VIDEO GENERATION WITHOUT USING GAME ENGINES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Tesla", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Alice Huang reported in contact with MSS officer; tied to AI chip smuggling network",
+      "quote": "SOURCES: ALICE HUANG WAS IN TOUCH WITH AN OFFICER OF CHINA'S SPY AGENCY MSS FROM SPRING 2025 UNTIL THIS FALL; HER BUSINESS PARTNER KANG WEI ALSO WORKED WITH MSS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Alice Huang", "aliases": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Bessent says Jensen Huang's return should depend on probes of Nvidia China chip sales",
+      "quote": "A WEEK AFTER URGING AN NVIDIA SHAKE-UP, SCOTT BESSENT SAYS JENSEN HUANG'S RETURN SHOULD DEPEND ON PROBES OF ITS CHINA CHIP SALES AND PRESSES NVIDIA FOR ANSWERS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "facts": [], "confidence": "medium"
+    }
+  ]
+}

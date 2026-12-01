@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a21d226152-ce39dc7c-c43f-4b8a-ba3e-5e3f64e87efc-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T13:12:02.000Z",
+  "subject": "Nvidia Pauses Chip Shipments 🚧, AI Revives Self-Hosting 🤖, Deploy From Your Phone 📱",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Nvidia tells partners to pause server shipments to four Southeast Asian countries",
+      "quote": "Nvidia has instructed manufacturing partners including Dell and Super Micro to temporarily pause server shipments to Malaysia, Singapore, Thailand, and Indonesia.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SAP weighs cutting at least 10,000 positions, about 9% of workforce",
+      "quote": "The cuts would affect approximately 9% of the company's global workforce, though the final total remains subject to ongoing labor negotiations.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "layoffs", "status": "reported", "mention_type": "story",
+      "company": "SAP", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "ServiceNow launches Flow, a conversational AI service desk",
+      "quote": "ServiceNow launched Flow, a conversational AI service desk designed to handle employee IT requests directly within communication platforms like Slack and Microsoft Teams.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "ServiceNow", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

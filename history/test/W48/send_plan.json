@@ -1,0 +1,16 @@
+{
+ "mode": "test",
+ "week": "W48",
+ "recipient": "guy@bigpi.vc",
+ "subject": "[TEST] Monday view W48",
+ "send": true,
+ "labels": [
+  "monday-view-test",
+  "mv-test-W48-20261201T114500Z"
+ ],
+ "html_bytes": 17645,
+ "html_sha256": "6e8addf49bf1b980dfcd32448519433f6c7af52319126393e02a635e4751189b",
+ "text_bytes": 3304,
+ "cc": [],
+ "bcc": []
+}

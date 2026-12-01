@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a20dafc4e7-41731553-61dd-40ed-b106-28d3ce25d84a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T13:12:32.000Z",
+  "subject": "Microsoft’s Outage Explained 📧, CrowdStrike’s $44B Buyout 🤝, Jensen Huang Returns 🚀",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "CrowdStrike announces all-stock acquisition of Zscaler for $43.9B",
+      "quote": "CrowdStrike has announced an all-stock acquisition of Zscaler, bringing endpoint protection, zero-trust networking, cloud security, and threat intelligence under one platform.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Zscaler", "aliases": [], "description": "zero-trust networking and cloud security platform", "hq": [],
+      "stake": null, "acquirer": "CrowdStrike", "acquirer_type": "company",
+      "price": {"amount": 43900000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "stock", "confirmed_by_company": true, "is_pe_buy_and_build": false,
+      "tech_area": "other_software_consumer", "is_press_release_reprint": false, "status_note": null,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Price stated in headline as $43.9 billion", "quote": "CROWDSTRIKE TO PURCHASE ZSCALER FOR $43.9 BILLION (3 MINUTE READ)"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Workday completes acquisition of C1.ai (formerly ConductorOne)",
+      "quote": "Workday has completed its acquisition of C1.ai, formerly ConductorOne, expanding into identity governance.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "story",
+      "company": "C1.ai", "aliases": ["ConductorOne"], "description": "identity governance and access management", "hq": [],
+      "stake": null, "acquirer": "Workday", "acquirer_type": "company",
+      "price": null, "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "other_software_consumer", "is_press_release_reprint": false, "status_note": null,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Amazon acquiring Decart's AI optimization technology and engineering talent",
+      "quote": "Amazon is acquiring Decart's AI optimization technology and engineering talent to improve hardware utilization across Nvidia GPUs, Google TPUs, and AWS Trainium chips",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Decart", "aliases": [], "description": "AI optimization technology for hardware utilization", "hq": [],
+      "stake": null, "acquirer": "Amazon", "acquirer_type": "company",
+      "price": null, "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "ai_infrastructure", "is_press_release_reprint": false, "status_note": null,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia board reinstates Jensen Huang as CEO less than two weeks after resignation",
+      "quote": "Nvidia's board has reinstated Jensen Huang as CEO less than two weeks after his resignation following consultations with senior US government officials.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Microsoft final incident report on Microsoft 365 outage",
+      "quote": "Microsoft's final incident report reveals how a Windows defect went undetected for months before overwhelming Microsoft 365 gateway servers.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Microsoft", "aliases": [], "facts": [], "confidence": "high"
+    }
+  ]
+}

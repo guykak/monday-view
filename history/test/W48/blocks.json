@@ -1,0 +1,670 @@
+{
+ "week": {
+  "monday": "2026-11-23",
+  "sunday": "2026-11-29",
+  "iso_week": 48,
+  "iso_year": 2026,
+  "label": "23–29 Nov 2026"
+ },
+ "headline": "Amazon agreed to buy most of Decart, and the largest group of Europe's early-stage rounds went to AI applications and agents.",
+ "block1": {
+  "id": "acquisition:decart:2026-11-22",
+  "company": "Decart",
+  "event_type": "acquisition",
+  "families": [
+   "Newcomer",
+   "TLDR",
+   "Techmeme"
+  ],
+  "n_families": 3,
+  "dots": "●●●",
+  "status_history": [
+   {
+    "status": "in_talks",
+    "date": "2026-11-22",
+    "family": "Techmeme"
+   },
+   {
+    "status": "announced",
+    "date": "2026-11-23",
+    "family": "Techmeme"
+   }
+  ],
+  "new_statuses": [
+   {
+    "status": "announced",
+    "date": "2026-11-23",
+    "family": "Techmeme"
+   }
+  ],
+  "title": "Amazon buys most of Decart",
+  "facts": [
+   {
+    "date": "2026-11-23",
+    "text": "Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B.",
+    "sources": [
+     {
+      "file": "2026-11-24_techmeme_10b0b848.json",
+      "quote": "AMAZON AGREES TO ACQUIRE MUCH OF STARTUP DECART, INCLUDING THE DECART OPTIMIZATION STACK AND ITS FOUNDING TEAM AND AI RESEARCHERS, A SOURCE SAYS FOR ~$7.5B"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-24",
+    "text": "the stated aim is better hardware utilization across Nvidia GPUs, Google TPUs and AWS Trainium chips: faster inference and lower computing costs.",
+    "sources": [
+     {
+      "file": "2026-11-24_tldr_61cc7f67.json",
+      "quote": "Amazon is acquiring Decart's AI optimization technology and engineering talent to improve hardware utilization across Nvidia GPUs, Google TPUs, and AWS Trainium chips"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "text": "Newcomer calls Decart the latest reverse acquihire target.",
+    "sources": [
+     {
+      "file": "2026-11-25_newcomer_b205a662.json",
+      "quote": "Decart becomes the latest reverse acquihire target, this time to Amazon."
+     }
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "text": "TLDR says the deal could improve Trainium performance and give AWS customers more alternatives to Nvidia's GPUs.",
+    "sources": [
+     {
+      "file": "2026-11-25_tldr_aad15a76.json",
+      "quote": "Amazon is acquiring Decart's team and optimization technology."
+     }
+    ]
+   }
+  ],
+  "for_us": "a cloud bought the team and the technology rather than the whole company. Founders and investors in AI infrastructure startups should expect offers of this shape.",
+  "runner_up": {
+   "company": "Archer",
+   "n_families": 2
+  }
+ },
+ "block2": {
+  "count_world": 30,
+  "count_europe": 15,
+  "mix_world": {
+   "family": "Sifted",
+   "carried": 16,
+   "total": 30,
+   "without": 17,
+   "dominant": true,
+   "label": "worldwide"
+  },
+  "mix_europe": {
+   "family": "Sifted",
+   "carried": 14,
+   "total": 15,
+   "without": 4,
+   "dominant": true,
+   "label": "Europe"
+  },
+  "big_early_world": 5,
+  "big_early_europe": [],
+  "big_early_rest_of_world": 5,
+  "area_table": [
+   {
+    "area": "ai_applications",
+    "label": "AI applications and agents",
+    "rounds": 6
+   },
+   {
+    "area": "energy_climate_hardware",
+    "label": "Energy and climate hardware",
+    "rounds": 3
+   },
+   {
+    "area": "health",
+    "label": "Health",
+    "rounds": 2
+   },
+   {
+    "area": "robotics_manufacturing",
+    "label": "Robotics and manufacturing",
+    "rounds": 1
+   },
+   {
+    "area": "fintech",
+    "label": "Fintech",
+    "rounds": 1
+   },
+   {
+    "area": "other_software_consumer",
+    "label": "Other software and consumer",
+    "rounds": 1
+   },
+   {
+    "area": "other",
+    "label": "Other",
+    "rounds": 1
+   }
+  ],
+  "area_total": 15,
+  "area_note_ok": true,
+  "named": [
+   {
+    "id": "round:korben:2026-11-27",
+    "company": "Korben",
+    "hq": "Paris",
+    "hq_list": [
+     {
+      "city": "Paris",
+      "country": "FR",
+      "mentions": 1
+     }
+    ],
+    "amount": "€10.2m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "Tiresias Angels"
+    ],
+    "status_note": null,
+    "description": "interoperability software for service robotics",
+    "valuation": "€36.2m",
+    "valuation_basis": null,
+    "families": [
+     "Maddyness",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "robotics_manufacturing",
+    "usd": 11016000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:ark-capture-solutions:2026-11-27",
+    "company": "ARK Capture Solutions",
+    "hq": "Louvain-la-Neuve",
+    "hq_list": [
+     {
+      "city": "Louvain-la-Neuve",
+      "country": "BE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€5.4m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "Aperam Ventures"
+    ],
+    "status_note": null,
+    "description": "develops all-electric systems to capture CO2 emissions",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 5832000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:starforge:2026-11-26",
+    "company": "Starforge",
+    "hq": "Munich",
+    "hq_list": [
+     {
+      "city": "Munich",
+      "country": "DE",
+      "mentions": 2
+     }
+    ],
+    "amount": "€6.6m",
+    "mixed": false,
+    "stage": "pre-seed",
+    "leads": [
+     "AENU",
+     "First Momentum Ventures"
+    ],
+    "status_note": null,
+    "description": "builds small nuclear fusion reactors",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 7128000.000000001,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:watersense:2026-11-27",
+    "company": "WaterSense",
+    "hq": "Warsaw",
+    "hq_list": [
+     {
+      "city": "Warsaw",
+      "country": "PL",
+      "mentions": 1
+     }
+    ],
+    "amount": "€5.75m",
+    "mixed": false,
+    "stage": "pre-seed",
+    "leads": [
+     "Movens Capital",
+     "b2venture"
+    ],
+    "status_note": null,
+    "description": "water intelligence infrastructure to monitor and manage water usage",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 6210000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "notable_team": [],
+  "ids_world": [
+   "round:acorda:2026-11-23",
+   "round:altair-semiconductor:2026-11-26",
+   "round:aqura-systems:2026-11-26",
+   "round:archer:2026-11-23",
+   "round:ark-capture-solutions:2026-11-27",
+   "round:backgrounder:2026-11-24",
+   "round:circul-egg:2026-11-25",
+   "round:compute-desk:2026-11-23",
+   "round:dante-security:2026-11-27",
+   "round:devengo:2026-11-23",
+   "round:elbic:2026-11-26",
+   "round:embo:2026-11-24",
+   "round:helix:2026-11-23",
+   "round:hoplite:2026-11-23",
+   "round:intelligent-legal-solutions:2026-11-25",
+   "round:korben:2026-11-27",
+   "round:lute-robotics:2026-11-26",
+   "round:marlowe:2026-11-23",
+   "round:rialto:2026-11-26",
+   "round:simplexity-robotics:2026-11-23",
+   "round:starforge:2026-11-26",
+   "round:supertake:2026-11-23",
+   "round:synature:2026-11-27",
+   "round:tagomics:2026-11-25",
+   "round:tasted:2026-11-25",
+   "round:undara-bio:2026-11-26",
+   "round:verra:2026-11-24",
+   "round:watersense:2026-11-27",
+   "round:zin-boats:2026-11-26",
+   "round:zipher:2026-11-24"
+  ],
+  "ids_europe": [
+   "round:aqura-systems:2026-11-26",
+   "round:archer:2026-11-23",
+   "round:ark-capture-solutions:2026-11-27",
+   "round:circul-egg:2026-11-25",
+   "round:devengo:2026-11-23",
+   "round:elbic:2026-11-26",
+   "round:hoplite:2026-11-23",
+   "round:intelligent-legal-solutions:2026-11-25",
+   "round:korben:2026-11-27",
+   "round:starforge:2026-11-26",
+   "round:synature:2026-11-27",
+   "round:tagomics:2026-11-25",
+   "round:tasted:2026-11-25",
+   "round:undara-bio:2026-11-26",
+   "round:watersense:2026-11-27"
+  ],
+  "lead_with_raw_count": false
+ },
+ "block3": {
+  "rows": [
+   {
+    "id": "round:acutronic-group:2026-11-23",
+    "company": "Acutronic Group",
+    "hq": "Zurich / Austin",
+    "hq_list": [
+     {
+      "city": "Zurich",
+      "country": "CH",
+      "mentions": 1
+     },
+     {
+      "city": "Austin",
+      "country": "US",
+      "mentions": 1
+     }
+    ],
+    "amount": "$100M",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "InterAlpen Partners",
+     "Hale Capital Partners"
+    ],
+    "status_note": null,
+    "description": "manufacturer of small jet engines and specialized aerospace equipment",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Term Sheet"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "defence_aerospace",
+    "usd": 100000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:agon:2026-11-23",
+    "company": "Agon",
+    "hq": "London",
+    "hq_list": [
+     {
+      "city": "London",
+      "country": "GB",
+      "mentions": 1
+     }
+    ],
+    "amount": "$70M",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "Northzone"
+    ],
+    "status_note": null,
+    "description": "defense simulation software startup",
+    "valuation": "$450M",
+    "valuation_basis": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "defence_aerospace",
+    "usd": 70000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "more": [],
+  "mega_count_world": 9,
+  "mega_ids": [
+   "round:acutronic-group:2026-11-23",
+   "round:altair-semiconductor:2026-11-26",
+   "round:avicena:2026-11-26",
+   "round:embo:2026-11-24",
+   "round:marlowe:2026-11-23",
+   "round:sierra:2026-11-23",
+   "round:sierra:2026-11-24",
+   "round:simplexity-robotics:2026-11-23",
+   "round:xpeng:2026-11-27"
+  ],
+  "in_talks": [
+   {
+    "id": "round:elevenlabs:2026-11-27:talks",
+    "company": "ElevenLabs",
+    "amount": null,
+    "valuation": "~$33B",
+    "families": [
+     "Sifted"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:bilt:2026-11-23:talks",
+    "company": "Bilt",
+    "amount": "$500M",
+    "valuation": "$18B",
+    "families": [
+     "TLDR"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:exa:2026-11-23:talks",
+    "company": "Exa",
+    "amount": null,
+    "valuation": "~$7B",
+    "families": [
+     "Newcomer"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:rogo:2026-11-23:talks",
+    "company": "Rogo",
+    "amount": "~$350M",
+    "valuation": "$3.75B",
+    "families": [
+     "TLDR"
+    ],
+    "status": "in_talks",
+    "status_note": "being finalised"
+   }
+  ]
+ },
+ "block4": {
+  "confirmed": [
+   {
+    "id": "acquisition:zscaler:2026-11-23",
+    "acquirer": "CrowdStrike",
+    "target": "Zscaler",
+    "price": "~$43.9B",
+    "price_usd": 43900000000.0,
+    "consideration": "stock",
+    "status": "announced",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "TLDR",
+     "Techmeme"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "description": "zero-trust networking and cloud security platform",
+    "note": "the combined company would start with more than $10B of ARR",
+    "confirmed_by_company": true
+   },
+   {
+    "id": "acquisition:decart:2026-11-22",
+    "acquirer": "Amazon",
+    "target": "Decart",
+    "price": "~$7.5B",
+    "price_usd": 7500000000.0,
+    "consideration": null,
+    "status": "announced",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Newcomer",
+     "TLDR",
+     "Techmeme"
+    ],
+    "n_families": 3,
+    "dots": "●●●",
+    "description": "startup with an optimization stack and AI researchers",
+    "note": "a source puts the price at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:bill-holdings:2026-11-23",
+    "acquirer": "TPG and Corpay",
+    "target": "BILL Holdings",
+    "price": "~$6B",
+    "price_usd": 6000000000.0,
+    "consideration": "cash",
+    "status": "announced",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "TLDR",
+     "Techmeme"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "description": "cloud-based software letting SMBs automate financial operations",
+    "note": "$63.25 a share; Corpay invests $1.1B for roughly one-third, with an option to buy the rest in 2030",
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source": [
+   {
+    "id": "acquisition:wacom:2026-11-23",
+    "acquirer": "MBK Partners",
+    "target": "Wacom",
+    "price": "~$860M",
+    "price_usd": 860000000.0,
+    "consideration": null,
+    "status": "announced",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "digital pen tech company",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:c1-ai:2026-11-24",
+    "acquirer": "Workday",
+    "target": "C1.ai",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "completed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "TLDR"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "identity governance and access management",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source_more": [],
+  "ipos": [],
+  "funds_european_early": [],
+  "funds_other": []
+ },
+ "block5": null,
+ "footer": {
+  "total": 53,
+  "per_family": {
+   "TLDR": 12,
+   "AlphaSignal": 8,
+   "Sifted": 8,
+   "Maddyness": 6,
+   "Techmeme": 6,
+   "Newcomer": 3,
+   "Term Sheet": 3,
+   "DeepLearning.AI": 2,
+   "Benedict Evans": 1,
+   "Import AI": 1,
+   "Not Boring": 1,
+   "Sunday CET": 1,
+   "TechCrunch Mobility": 1
+  },
+  "per_letter": {
+   "Techmeme": 6,
+   "Sifted Daily": 5,
+   "Maddyness": 5,
+   "AI & Deeptech by Sifted": 1,
+   "TLDR Data": 2,
+   "Term Sheet": 3,
+   "TLDR IT": 5,
+   "TLDR Hardware": 3,
+   "Import AI": 1,
+   "TLDR Fintech": 2,
+   "AlphaSignal": 8,
+   "Fintech by Sifted": 1,
+   "Benedict Evans": 1,
+   "Newcomer": 3,
+   "Startup Life by Sifted": 1,
+   "DeepLearning.AI": 2,
+   "Maddyness IA": 1,
+   "Not Boring": 1,
+   "TechCrunch Mobility": 1,
+   "Sunday CET": 1
+  },
+  "silent_families": [
+   "EU-Startups"
+  ],
+  "silent_letters": [],
+  "silent_deal_carrying": [],
+  "next_price_check": "4 Jan",
+  "withheld": 0
+ },
+ "fx_log": [
+  {
+   "currency": "GBP",
+   "usd_per_unit": 1.27,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "EUR",
+   "usd_per_unit": 1.08,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "CAD",
+   "usd_per_unit": 0.72,
+   "as_of": "2026-11-20"
+  }
+ ],
+ "context_note": null,
+ "extraction": {
+  "issues": 53,
+  "loaded": 49,
+  "failed": {
+   "2026-11-24_sifted_b5a1a82f.json": [
+    "stories/2/fund_size: '€1bn' is not of type 'object', 'null'"
+   ],
+   "2026-11-26_maddyness_3e323a5b.json": [
+    "stories/0/fund_size: \"50 milliards d'euros\" is not of type 'object', 'null'"
+   ],
+   "2026-11-26_techmeme_65d23727.json": [
+    "stories/3/fund_size: '~$20B' is not of type 'object', 'null'",
+    "stories/4/fund_size: '$20B+' is not of type 'object', 'null'",
+    "stories/5/fund_size: '€50B' is not of type 'object', 'null'"
+   ],
+   "2026-11-29_sunday-cet_27b95187.json": [
+    "stories/13/fund_size: '€50b' is not of type 'object', 'null'"
+   ]
+  },
+  "flags": {
+   "2026-11-27_not-boring_f4b483e2.json": [
+    "7:story_date_not_in_quote"
+   ]
+  },
+  "prior_used": true
+ },
+ "compact_level": 0
+}

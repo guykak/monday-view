@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a208be6e06-82fdc7d9-03d2-4e6b-a7d0-2d5f98f44487-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T14:10:27.000Z",
+  "subject": "Trump’s overseas data center tax 💸, Tesla rolls out FSD v15 🚗, Google's quantum processor ⚛️",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Ant Group leads $100M pre-Series A in Simplexity Robotics at $1.6B valuation",
+      "quote": "ANT GROUP LEADS A $100M PRE-SERIES A IN CHINESE HUMANOID STARTUP SIMPLEXITY ROBOTICS AT A $1.6B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Simplexity Robotics", "aliases": [], "description": "Chinese humanoid startup",
+      "hq": [{"city": null, "country": "CN"}],
+      "stage": "unstated", "stage_as_written": "pre-Series A", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1600000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Ant Group"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false, "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Existing backers Alibaba and Tencent also in the round", "quote": "The round also drew existing backers Alibaba and Tencent into the same cap table."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Trump promises tax on US firms building data centers overseas, naming proposed Google Finland facility",
+      "quote": "Trump promised a \"tremendous tax\" on US firms building data centers overseas, specifically naming a proposed Google facility in Finland.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "US intelligence reportedly tracked Megaspeed executive's contacts with China's spy agency",
+      "quote": "Megaspeed, the Singapore operator suspected of diverting restricted Nvidia chips, is now a focus of the investigations, which are continuing.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Megaspeed", "aliases": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Tesla rolls out FSD v15 with shared vision encoder",
+      "quote": "TESLA ROLLS OUT FSD V15 WITH A VISION ENCODER SHARED ACROSS FSD, ROBOTAXI, AND OPTIMUS, CLAIMING 25X BETTER CRITICAL INTERVENTION RATE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Tesla", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SpaceX lenders sought covenants on Nvidia chips securing $43B debt package led by Apollo and Goldman Sachs",
+      "quote": "SPACEX LENDERS SOUGHT COVENANTS BARRING NVIDIA CHIPS SECURING A $43B DEBT PACKAGE FROM BEING LAUNCHED INTO ORBIT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "SpaceX", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Debt package led by Apollo and Goldman Sachs; whether restriction made final documents unclear", "quote": "Whether the restriction made it into the final documents, led by Apollo and Goldman Sachs, remains unclear."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "SK Hynix becomes Kioxia's largest shareholder with 14.1% indirect stake",
+      "quote": "SK HYNIX BECOMES KIOXIA'S LARGEST SHAREHOLDER WITH A 14.1% INDIRECT STAKE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Kioxia", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Stake via bond conversion into 129,000 shares plus 1,001 bought from Bain Capital; Toshiba at 10.45%", "quote": "The stake comes from converting an investment vehicle's bonds into 129,000 Kioxia shares and buying 1,001 more from Bain Capital, which puts SK Hynix ahead of Toshiba at 10.45%."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "TSMC reportedly pauses China shipments of 16nm and below after new US rules",
+      "quote": "TSMC told Chinese designers to halt 16nm-and-below orders without a US license, leaving them on 28nm and 40nm.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "TSMC", "aliases": [], "facts": [], "confidence": "medium"
+    }
+  ]
+}

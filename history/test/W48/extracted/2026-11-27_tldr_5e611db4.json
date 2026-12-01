@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a21d58493d-29140ec0-1b4c-455a-8021-e9a02fdcd640-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T14:10:54.000Z",
+  "subject": "FCC approves SpaceX's Starmind 🛰️, TSMC's A14 node 🔬, 3D DRAM 🧱",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Xpeng robotics round of $900M at $6.3B valuation funds IRON humanoid push",
+      "quote": "Xpeng wants to sell tens of thousands next year, funded by a $900 million robotics round at a $6.3 billion valuation, while its stock is down 55% this year.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Xpeng", "aliases": ["Xpeng robotics"], "description": "maker of EVs and the IRON humanoid robot", "hq": [],
+      "stage": "unstated", "stage_as_written": "robotics round", "is_combined_round": false,
+      "equity_amount": 900000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 6300000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [], "leads": [], "founder_leads": [], "status_note": null,
+      "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "FCC authorizes SpaceX to launch up to 1 million orbital data center satellites",
+      "quote": "SpaceX has been authorized to launch a constellation of up to 1 million AI satellites that would link to each other optically and reach Earth through Starlink",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "SpaceX", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "TSMC A14 ready for design-in with PDK 0.9",
+      "quote": "TSMC claims 50% better energy efficiency and 23% higher logic density than N2P",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "TSMC", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "NERC first standards require data centers of 50 MW or more to share power models",
+      "quote": "On July 22, Northern Virginia facilities drawing 3,800 MW switched to backup after a routine line fault, spiking frequency and voltage",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "NERC", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SK hynix plans 3D DRAM mass production by 2031",
+      "quote": "SK hynix plans to start mass production of 3D DRAM by 2031, potentially utilizing 100-layer designs based on its current roadmap.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "SK hynix", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "CBS investigation: Chinese-owned California firms buying Nvidia advanced chips",
+      "quote": "California companies RiCloud AI and Aivres, linked to Chinese firms, have been involved in questionable dealings",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "EU delays vote on bloc-wide approval of Tesla driver assistance",
+      "quote": "The Technical Committee for Motor Vehicles had been expected to vote after skipping two earlier meetings, following the Netherlands' approval in April.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Tesla", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nvidia reportedly cuts gaming GPU supply another 20-30% for Q4",
+      "quote": "NVIDIA REPORTEDLY CUTS GAMING GPU SUPPLY BY ANOTHER 20-30% FOR Q4",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "facts": [], "confidence": "medium"
+    }
+  ]
+}
