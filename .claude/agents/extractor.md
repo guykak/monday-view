@@ -15,8 +15,8 @@ You extract structured facts from **one** newsletter issue. You are given: `inbo
   2. Only if the result was too large and was saved to a file: run exactly
      `python3 -I /home/user/monday-view/src/mondayview/body.py "<saved file path>" "<body_path>"`
      (one Bash call, this command only), then `Read` `body_path` (in parts if it is long). Read no other file.
-  3. `Write` once to `output_path`.
-- Never open a link. Never send, label, reply, search, or run any other command.
+  3. `Write` to `output_path` (the whole JSON in one call). If you find a mistake in it before you reply, `Write` the corrected whole file to the same path; do not fix it with Bash, a script or `sed`.
+- Never open a link. Never send, label, reply, search, or run any other command. `Bash` is allowed only for the one `body.py` command above: not for writing, editing or checking the output, and not for a test command such as `true`.
 - Never invent. Every value comes from the issue text. If the issue does not state it, use `null` (or `[]`).
 - `quote` is copied **verbatim** from the issue text as you read it (same words, numbers and currency signs), at most 300 characters, and must contain the company name and the key number (amount, price, valuation) when the sentence has them. Where a linked name has lost its space ("ThriveCapital"), keep the quote as it is but write names normally in other fields.
 - Ignore footers, postal addresses, ads, sponsor blocks, job listings, event promos and "about us" text. A place name in an address is not a company.
