@@ -6,6 +6,36 @@
   "issue_date": "2026-11-29",
   "sent_at": "2026-11-29T15:33:20.000Z",
   "subject": "📊 The Blind Spot in AI Agent Memory Benchmarks (and How to Fix It)",
-  "notes": "Sunday deep dive on one research paper (BRIDGE, a minimal RAG memory baseline from UChicago and UC Berkeley). No rounds, acquisitions, IPOs, funds, pricing changes or other company news in the issue; the Wiz blocks are sponsor content.",
-  "stories": []
+  "notes": null,
+  "stories": [
+    {
+      "headline": "UChicago and UC Berkeley study: minimal RAG memory system (BRIDGE) matches complex agent memory frameworks on standard benchmarks",
+      "quote": "A new study from researchers at the University of Chicago and UC Berkeley challenges all this complexity and the value it adds.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "BRIDGE matches leading complex memory frameworks on industry RAG benchmarks while using 17-154x fewer tokens than the full conversation history.",
+          "quote": "BRIDGE matches leading complex memory frameworks on industry RAG benchmarks while using 17-154x fewer tokens than feeding the full conversation history into the model."
+        },
+        {
+          "date": null,
+          "text": "On the RA+ rule-application probe, BRIDGE rose from 52.6% to 94.7% after an added LLM pass labelled the retrieved rules at the top of the prompt.",
+          "quote": "On RA+, BRIDGE jumped from 52.6% to 94.7%, passing LangMem (80.0%) and matching the full-history GPT-5 oracle (90.0%)."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
 }

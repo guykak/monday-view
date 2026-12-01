@@ -43,7 +43,7 @@
    "block": 1,
    "kind": "number",
    "item": "Decart",
-   "claim": "2026-11-23: Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B; the companies have not given one.",
+   "claim": "2026-11-23: Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B.",
    "event_id": "acquisition:decart:2026-11-22",
    "event_ref": "acquisition:decart",
    "sources": [
@@ -75,7 +75,7 @@
    "block": 1,
    "kind": "number",
    "item": "Decart",
-   "claim": "2026-11-24: Newcomer calls Decart the latest reverse acquihire target.",
+   "claim": "2026-11-25: Newcomer calls Decart the latest reverse acquihire target.",
    "event_id": "acquisition:decart:2026-11-22",
    "event_ref": "acquisition:decart",
    "sources": [
@@ -252,6 +252,38 @@
   },
   {
    "id": "c014",
+   "block": 2,
+   "kind": "dots",
+   "item": "WaterSense",
+   "claim": "WaterSense is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:watersense:2026-11-27",
+   "event_ref": "round:watersense",
+   "sources": [
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c015",
+   "block": 2,
+   "kind": "number",
+   "item": "WaterSense",
+   "claim": "WaterSense (Warsaw): €5.75m pre-seed; leads: Movens Capital, b2venture",
+   "event_id": "round:watersense:2026-11-27",
+   "event_ref": "round:watersense",
+   "sources": [
+    {
+     "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-11-27_sifted_88f04774.json"
+    }
+   ]
+  },
+  {
+   "id": "c016",
    "block": 3,
    "kind": "dots",
    "item": "Acutronic Group",
@@ -267,7 +299,7 @@
    ]
   },
   {
-   "id": "c015",
+   "id": "c017",
    "block": 3,
    "kind": "number",
    "item": "Acutronic Group",
@@ -283,7 +315,7 @@
    ]
   },
   {
-   "id": "c016",
+   "id": "c018",
    "block": 3,
    "kind": "dots",
    "item": "Agon",
@@ -309,7 +341,7 @@
    ]
   },
   {
-   "id": "c017",
+   "id": "c019",
    "block": 3,
    "kind": "number",
    "item": "Agon",
@@ -335,28 +367,7 @@
    ]
   },
   {
-   "id": "c018",
-   "block": 3,
-   "kind": "number",
-   "item": "Stripe",
-   "claim": "Stripe: in talks, not closed; amount not stated at $200B+",
-   "event_id": "round:stripe:2026-11-24:talks",
-   "event_ref": "round:stripe",
-   "sources": [
-    {
-     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261125010815.6e2a8a4068.12abb77e@mail189.atl101.mcdlv.net>",
-     "family": "Techmeme",
-     "file": "2026-11-25_techmeme_f578be24.json"
-    },
-    {
-     "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
-     "family": "TLDR",
-     "file": "2026-11-26_tldr_37a30c7c.json"
-    }
-   ]
-  },
-  {
-   "id": "c019",
+   "id": "c020",
    "block": 3,
    "kind": "number",
    "item": "Cognition",
@@ -372,7 +383,7 @@
    ]
   },
   {
-   "id": "c020",
+   "id": "c021",
    "block": 3,
    "kind": "number",
    "item": "Fireworks",
@@ -388,12 +399,12 @@
    ]
   },
   {
-   "id": "c021",
+   "id": "c022",
    "block": 3,
    "kind": "number",
    "item": "ElevenLabs",
-   "claim": "ElevenLabs: early talks, not closed; amount not stated at ~$33B",
-   "event_id": "round:elevenlabs:2026-11-25:talks",
+   "claim": "ElevenLabs: early talks, not closed; amount not stated at $33B",
+   "event_id": "round:elevenlabs:2026-11-27:talks",
    "event_ref": "round:elevenlabs",
    "sources": [
     {
@@ -409,7 +420,23 @@
    ]
   },
   {
-   "id": "c022",
+   "id": "c023",
+   "block": 3,
+   "kind": "number",
+   "item": "Bilt",
+   "claim": "Bilt: in talks, not closed; $500M at $18B",
+   "event_id": "round:bilt:2026-11-23:talks",
+   "event_ref": "round:bilt",
+   "sources": [
+    {
+     "message_id": "<010001a208c0f94b-2b34cbf5-9a28-400f-b670-1cbe69f0f17e-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-11-23_tldr_1a24f33f.json"
+    }
+   ]
+  },
+  {
+   "id": "c024",
    "block": 4,
    "kind": "dots",
    "item": "Zscaler",
@@ -435,7 +462,7 @@
    ]
   },
   {
-   "id": "c023",
+   "id": "c025",
    "block": 4,
    "kind": "number",
    "item": "Zscaler",
@@ -461,7 +488,7 @@
    ]
   },
   {
-   "id": "c024",
+   "id": "c026",
    "block": 4,
    "kind": "dots",
    "item": "Decart",
@@ -497,11 +524,11 @@
    ]
   },
   {
-   "id": "c025",
+   "id": "c027",
    "block": 4,
    "kind": "number",
    "item": "Decart",
-   "claim": "Amazon acquires Decart: $7.5B; status announced.",
+   "claim": "Amazon acquires Decart: $7.5B; status announced. Note: a source puts the price at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
    "event_id": "acquisition:decart:2026-11-22",
    "event_ref": "acquisition:decart",
    "sources": [
@@ -523,7 +550,7 @@
    ]
   },
   {
-   "id": "c026",
+   "id": "c028",
    "block": 4,
    "kind": "dots",
    "item": "BILL Holdings",
@@ -544,7 +571,7 @@
    ]
   },
   {
-   "id": "c027",
+   "id": "c029",
    "block": 4,
    "kind": "number",
    "item": "BILL Holdings",
@@ -565,28 +592,7 @@
    ]
   },
   {
-   "id": "c028",
-   "block": 4,
-   "kind": "number",
-   "item": "Global Payments",
-   "claim": "GTCR / Global Payments: ~$50B; full stake; status exploring; reported only by TLDR",
-   "event_id": "acquisition:global-payments:2026-11-23",
-   "event_ref": "acquisition:global payments",
-   "sources": [
-    {
-     "message_id": "<010001a208c0f94b-2b34cbf5-9a28-400f-b670-1cbe69f0f17e-000000@email.amazonses.com>",
-     "family": "TLDR",
-     "file": "2026-11-23_tldr_1a24f33f.json"
-    },
-    {
-     "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
-     "family": "TLDR",
-     "file": "2026-11-26_tldr_37a30c7c.json"
-    }
-   ]
-  },
-  {
-   "id": "c029",
+   "id": "c030",
    "block": 4,
    "kind": "number",
    "item": "C1.ai",
@@ -602,7 +608,7 @@
    ]
   },
   {
-   "id": "c030",
+   "id": "c031",
    "block": 4,
    "kind": "number",
    "item": "Kioxia",
@@ -618,27 +624,32 @@
    ]
   }
  ],
- "reopens": 16,
+ "reopens": 15,
  "sample_tags": [
   {
    "company": "Korben",
    "tech_area": "robotics_manufacturing",
-   "description": "Interoperability software for service robotics"
+   "description": "Interoperability software for service robotics, founded two years ago"
   },
   {
    "company": "Coprod",
    "tech_area": "robotics_manufacturing",
-   "description": "Modular robotics hardware components with a unified real-time software stack"
+   "description": "Modular robotics hardware with a unified real-time software stack"
   },
   {
    "company": "ARK Capture Solutions",
    "tech_area": "energy_climate_hardware",
-   "description": "Develops all-electric systems to capture CO2 emissions"
+   "description": "All-electric systems to capture CO2 emissions"
   },
   {
    "company": "Starforge",
    "tech_area": "energy_climate_hardware",
-   "description": "Builds small nuclear fusion reactors"
+   "description": "Develops small nuclear fusion reactors"
+  },
+  {
+   "company": "WaterSense",
+   "tech_area": "energy_climate_hardware",
+   "description": "Water intelligence infrastructure to monitor and manage water usage"
   }
  ]
 }

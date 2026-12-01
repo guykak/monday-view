@@ -14,6 +14,34 @@ NON_RAISE_WORDS = r"(run[- ]?rate|annuali[sz]ed|\bARR\b|revenue|sales|bookings|t
 RAISE_WORDS = r"(rais|secur|clos|funding|round|invest|financing|lev[ée]|backing|inject|pocket|land|bag|nab|scor|collect|get|got)"
 
 
+MONTHS = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7, "august": 8, "september": 9,
+          "october": 10, "november": 11, "december": 12, "janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5,
+          "juin": 6, "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12}
+_MONTH_RE = "(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + ")"
+# a date word: weekday, month, today/yesterday, numeric date, "this/last week"
+DATE_CUE = re.compile(r"\b(today|yesterday|tomorrow|tonight|hier|aujourd|demain|(?:mon|tues?|wed(?:nes)?|thu(?:rs)?|fri|sat(?:ur)?|sun)(?:day)?|"
+                      r"lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|this (?:week|morning|month)|last (?:week|month)|"
+                      r"jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)\w*|\b" + _MONTH_RE + r"\b|\d{1,2}[/.-]\d{1,2}\b", re.I)
+TENDER_WORDS = re.compile(r"tender offer|employee (?:share |stock )?(?:sale|liquidity|buy-?back)|share buy-?back|secondary (?:sale|offering)", re.I)
+FOUNDER_WORDS = re.compile(r"co-?found|found(?:ed|er)|fond(?:é|e|ateur|atrice)", re.I)
+
+
+def month_only_date(date_str, quote):
+    """A first-of-month date whose quote gives the month but no day ('janvier 2027', 'January 2027'):
+    the extractor filled in the 1st. Returns True when the quote does not support a day."""
+    if not (isinstance(date_str, str) and re.fullmatch(r"\d{4}-\d{2}-01", date_str) and isinstance(quote, str)):
+        return False
+    month = int(date_str[5:7])
+    for m in re.finditer(r"\b" + _MONTH_RE + r"\b", quote, re.I):
+        if MONTHS[m.group(1).lower()] != month:
+            continue
+        before, after = quote[:m.start()], quote[m.end():]
+        if re.search(r"\b\d{1,2}(?:er|st|nd|rd|th)?\s+(?:de\s+|of\s+)?$", before, re.I) or re.match(r"\s+\d{1,2}(?!\d)", after):
+            return False        # a day is written next to the month
+        return True
+    return False
+
+
 @lru_cache(maxsize=1)
 def schema():
     return json.loads((config.ROOT / "schemas" / "story.schema.json").read_text())
@@ -67,6 +95,16 @@ def clean_story(story):
     s.setdefault("other_finance", [])
     s.setdefault("facts", [])
     s.setdefault("non_raise_figures", [])
+    if s["event_type"] == "round" and not s.get("equity_amount") and not s.get("mixed_total") and s.get("stage") in (None, "unstated") \
+            and TENDER_WORDS.search(" ".join([s.get("quote") or "", s.get("stage_as_written") or ""] +
+                                             [str(o.get("note") or "") for o in s.get("other_finance") or [] if isinstance(o, dict)])):
+        # an employee tender offer / secondary sale is liquidity for existing holders, not a funding round (W48: Stripe)
+        for k in ("stage", "stage_as_written", "is_combined_round", "equity_amount", "currency", "amount_qualifier", "mixed_total",
+                  "other_finance", "valuation", "valuation_basis", "leads", "founder_leads", "tech_area"):
+            s.pop(k, None)
+        s.update(event_type="other", subtype="other", status="reported", timing=s.get("timing") or "new")
+        s.setdefault("other_finance", [])
+        flags.append("tender_offer_is_not_a_round")
     if s["event_type"] == "round":
         s.setdefault("stage", "unstated")
         if s.get("stage") is None:
@@ -91,6 +129,11 @@ def clean_story(story):
         if s.get("equity_amount") is not None and not s.get("currency"):
             s["equity_amount"] = None
             flags.append("amount_without_currency")
+    if s.get("story_date") and s.get("date_basis") == "stated" and not DATE_CUE.search(f"{s.get('quote') or ''} {s.get('headline') or ''}"):
+        flags.append("story_date_not_in_quote")      # may come from the sentence before the quote: flagged, not dropped
+    quotes = " ".join([s.get("quote") or ""] + [f.get("quote") or "" for f in s.get("facts") or [] if isinstance(f, dict)])
+    if FOUNDER_WORDS.search(s.get("description") or "") and not FOUNDER_WORDS.search(quotes):
+        flags.append("description_founder_claim_not_in_quote")
     if len(s.get("quote", "")) > config.settings()["thresholds"]["quote_max_chars"]:
         s["quote"] = s["quote"][:300]
         flags.append("quote_truncated")
@@ -104,7 +147,8 @@ INCLUDE_WORDS = [("equity", "equity"), ("grant", "grant"), ("public funding", "g
 def repair(issue):
     """Mechanical repairs of small format slips, each one flagged. Nothing here changes a figure.
     - a quote over 300 characters is cut to its first 300 (still verbatim);
-    - mixed_total.includes given as words ("grants and equity") becomes a list."""
+    - mixed_total.includes given as words ("grants and equity") becomes a list;
+    - `valuation_basis` (or `basis`) written inside `valuation` moves to the story's own `valuation_basis`."""
     flags = []
     for n, st in enumerate(issue.get("stories") or []):
         if not isinstance(st, dict):
@@ -112,13 +156,27 @@ def repair(issue):
         if isinstance(st.get("quote"), str) and len(st["quote"]) > 300:
             st["quote"] = st["quote"][:300]
             flags.append(f"{n}:quote_cut")
+        if month_only_date(st.get("story_date"), st.get("quote")):
+            st["story_date"], st["date_basis"] = None, "undated"
+            flags.append(f"{n}:month_only_date_nulled")
         for f in st.get("facts") or []:
+            if isinstance(f, dict) and month_only_date(f.get("date"), f.get("quote")):
+                f["date"] = None
+                flags.append(f"{n}:month_only_date_nulled")
             if isinstance(f, dict) and isinstance(f.get("quote"), str) and len(f["quote"]) > 300:
                 f["quote"] = f["quote"][:300]
                 flags.append(f"{n}:fact_quote_cut")
             if isinstance(f, dict) and isinstance(f.get("text"), str) and len(f["text"]) > 240:
                 f["text"] = f["text"][:240]
                 flags.append(f"{n}:fact_text_cut")
+        val = st.get("valuation")
+        if isinstance(val, dict):
+            for key in ("valuation_basis", "basis"):
+                if key in val:
+                    moved = val.pop(key)
+                    if st.get("valuation_basis") is None:
+                        st["valuation_basis"] = moved
+                    flags.append(f"{n}:valuation_basis_moved")
         mt = st.get("mixed_total")
         if isinstance(mt, dict) and isinstance(mt.get("includes"), str):
             words = mt["includes"].lower()

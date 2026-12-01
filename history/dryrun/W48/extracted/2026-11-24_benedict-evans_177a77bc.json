@@ -6,10 +6,10 @@
   "issue_date": "2026-11-24",
   "sent_at": "2026-11-24T15:03:18.000Z",
   "subject": "Benedict's Newsletter: No. 670",
-  "notes": "Free edition, written Sunday 22 Nov 2026 and sent two days later; 'this week' refers to the week ending 22 Nov. Other stories capped at 8; the Tesla robotaxi ownership item and the smaller hacking items (FBI, USDA, UK supermarket refrigerators) were left out.",
+  "notes": "Free edition, delayed two days. 'this week' and 'last month' items are left undated.",
   "stories": [
     {
-      "headline": "Intuit is selling Mailchimp to Bending Spoons for $3.68bn",
+      "headline": "Bending Spoons to buy Mailchimp from Intuit for $3.68bn",
       "quote": "Five years ago, Intuit bought MailChimp, the mail service provider I use to run this newsletter, for $12bn, and this week it’s selling to Bending Spoons for $3.68bn.",
       "story_date": null,
       "date_basis": "undated",
@@ -20,44 +20,28 @@
       "mention_type": "story",
       "company": "Mailchimp",
       "aliases": ["MailChimp"],
-      "description": "Mail service provider used to run newsletters",
+      "description": "Mail service provider used to run the newsletter",
       "hq": [],
-      "stake": null,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
       "acquirer": "Bending Spoons",
       "acquirer_type": "company",
+      "stake": null,
       "price": {"amount": 3680000000, "currency": "USD", "qualifier": "exact"},
       "consideration": "unstated",
       "confirmed_by_company": false,
-      "is_pe_buy_and_build": false,
-      "status_note": null,
-      "tech_area": "other_software_consumer",
-      "is_press_release_reprint": false,
+      "is_pe_buy_and_build": null,
       "facts": [
         {
           "date": null,
-          "text": "Intuit bought Mailchimp for $12bn five years ago.",
-          "quote": "Five years ago, Intuit bought MailChimp, the mail service provider I use to run this newsletter, for $12bn"
-        },
-        {
-          "date": null,
-          "text": "The seller is Intuit.",
-          "quote": "this week it’s selling to Bending Spoons for $3.68bn"
-        },
-        {
-          "date": null,
-          "text": "The issue describes Bending Spoons as having a PE model: buying SaaS companies with locked-in users, raising prices and funding the deals with high-yield bonds.",
-          "quote": "Bending Spoons has an interesting PE model, buying half-forgotten SaaS companies with locked-in user-bases, plugging them onto a common core of software developers, doubling the prices and paying for the whole thing with high-yield bonds."
-        },
-        {
-          "date": null,
-          "text": "The author attributes the price to the collapse in SaaS valuations with the rise of AI.",
-          "quote": "the price which reflects the collapse in SaaS valuations with the rise of AI"
+          "text": "Seller is Intuit; the deal is reported as a sale at $3.68bn, reflecting the fall in SaaS valuations.",
+          "quote": "But the other side of this, of course, is the price which reflects the collapse in SaaS valuations with the rise of AI."
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "Intuit bought Mailchimp for $12bn five years ago",
+      "headline": "Intuit bought Mailchimp for $12bn about five years earlier (background)",
       "quote": "Five years ago, Intuit bought MailChimp, the mail service provider I use to run this newsletter, for $12bn, and this week it’s selling to Bending Spoons for $3.68bn.",
       "story_date": null,
       "date_basis": "undated",
@@ -68,26 +52,25 @@
       "mention_type": "passing",
       "company": "Mailchimp",
       "aliases": ["MailChimp"],
-      "description": "Mail service provider used to run newsletters",
+      "description": "Mail service provider used to run the newsletter",
       "hq": [],
-      "stake": null,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
       "acquirer": "Intuit",
       "acquirer_type": "company",
+      "stake": null,
       "price": {"amount": 12000000000, "currency": "USD", "qualifier": "exact"},
       "consideration": "unstated",
       "confirmed_by_company": false,
-      "is_pe_buy_and_build": false,
-      "status_note": null,
-      "tech_area": "other_software_consumer",
-      "is_press_release_reprint": false,
+      "is_pe_buy_and_build": null,
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "Nvidia CEO Jensen Huang was fired; the issue notes he returned as CEO on Monday",
-      "quote": "There’s a lot more noise about Nvidia CEO Jensen Huang getting himself fired. He stated that he would be willing to return if asked, some shareholders think he should be brought back",
-      "story_date": "2026-11-23",
-      "date_basis": "stated",
+      "headline": "Nvidia CEO Jensen Huang reported fired; says he would return if asked",
+      "quote": "There’s a lot more noise about Nvidia CEO Jensen Huang getting himself fired.",
+      "story_date": null,
+      "date_basis": "undated",
       "timing": "new",
       "event_type": "other",
       "subtype": "leadership",
@@ -95,45 +78,15 @@
       "mention_type": "story",
       "company": "Nvidia",
       "aliases": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": "2026-11-23",
-          "text": "Jensen Huang returned as CEO of Nvidia on Monday morning, after the issue was written.",
-          "quote": "That means it was written before Jensen Huang returned as CEO of Nvidia on Monday morning."
-        },
-        {
-          "date": null,
-          "text": "Huang said he would return if asked and some shareholders wanted him back.",
-          "quote": "He stated that he would be willing to return if asked, some shareholders think he should be brought back"
-        }
-      ],
-      "confidence": "high"
+      "description": "Chipmaker; CEO Jensen Huang removed as CEO",
+      "hq": [],
+      "tech_area": "chips_photonics",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
     },
     {
-      "headline": "A scientist at Anthropic announced a solution to the Riemann Hypothesis",
-      "quote": "this week, a scientist at Anthropic announced a solution to another major problem, the Riemann Hypothesis. The solution is 250,000 pages, plus 17m lines of code.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "other",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "Anthropic",
-      "aliases": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "OpenAI announced a solution to the Navier-Stokes problem last month.",
-          "quote": "Last month, OpenAI announced a solution to a long-standing high-profile theoretical mathematics problem (Navier-Stokes)"
-        }
-      ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Rockstar Games launched GTA VI with $3.79bn of first-day sales",
+      "headline": "Rockstar Games launches GTA VI with $3.79bn first-day sales",
       "quote": "Rockstar Games launched GTA VI, with $3.79bn of sales on the first day.",
       "story_date": null,
       "date_basis": "undated",
@@ -144,13 +97,16 @@
       "mention_type": "story",
       "company": "Rockstar Games",
       "aliases": [],
-      "status_note": null,
+      "description": "Video game publisher behind GTA VI",
+      "hq": [],
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "Optimizely was compromised, letting an attacker run JavaScript on clients' webpages",
-      "quote": "this week Optimizely, which sells tools to do A/B testing on your website, was compromised, meaning that the attacker could run JavaScript on the company’s clients’ webpages. This seems to have been attacking crypto wallets.",
+      "headline": "Anthropic scientist announces claimed solution to Riemann Hypothesis",
+      "quote": "this week, a scientist at Anthropic announced a solution to another major problem, the Riemann Hypothesis.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -158,63 +114,23 @@
       "subtype": "other",
       "status": "reported",
       "mention_type": "story",
-      "company": "Optimizely",
+      "company": "Anthropic",
       "aliases": [],
-      "description": "Sells tools to do A/B testing on websites",
-      "status_note": null,
-      "facts": [],
-      "confidence": "high"
-    },
-    {
-      "headline": "European Commission computer systems were breached and employee data stolen",
-      "quote": "Someone broke into the European Commission’s computer systems and stole a bunch of employee data.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "other",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "European Commission",
-      "aliases": [],
-      "status_note": null,
-      "facts": [],
-      "confidence": "high"
-    },
-    {
-      "headline": "Liberty won a court case compelling the UK government to admit it is seeking an Apple iCloud backdoor",
-      "quote": "Liberty, a UK civil rights organisation, won a court case to compel the UK government to admit that it’s trying to force Apple to provide a backdoor into iCloud.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "legal",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "Apple",
-      "aliases": [],
-      "status_note": null,
-      "facts": [],
-      "confidence": "high"
-    },
-    {
-      "headline": "Microsoft announced its approach to integrating Copilot AI and standalone applications",
-      "quote": "Microsoft announced something about its approach to integrating Copilot AI and standalone applications. There’s a half-hour keynote from Satya Nadella with a lot of slides and diagrams",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "product",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "Microsoft",
-      "aliases": [],
-      "status_note": null,
-      "facts": [],
+      "description": "AI company",
+      "hq": [],
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Proof reported at 250,000 pages plus 17m lines of code.",
+          "quote": "The solution is 250,000 pages, plus 17m lines of code."
+        }
+      ],
       "confidence": "medium"
     },
     {
-      "headline": "OpenAI launched a personal finance layer for ChatGPT",
+      "headline": "OpenAI launches personal finance layer for ChatGPT",
       "quote": "Open AI launched a personal finance layer for ChatGPT - you can connect the model to your bank accounts and credit cards, and then ask it to make suggestions.",
       "story_date": null,
       "date_basis": "undated",
@@ -225,15 +141,50 @@
       "mention_type": "story",
       "company": "OpenAI",
       "aliases": ["Open AI"],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "OpenAI also said it is using AI to optimise the designs of its AI accelerators.",
-          "quote": "Open AI also announced that it’s using AI, of course, to optimise its designs for its AI accelerators."
-        }
-      ],
+      "description": "AI company behind ChatGPT",
+      "hq": [],
+      "tech_area": "ai_applications",
+      "is_press_release_reprint": false,
+      "facts": [],
       "confidence": "high"
+    },
+    {
+      "headline": "Microsoft outlines approach to integrating Copilot with standalone apps",
+      "quote": "Microsoft announced something about its approach to integrating Copilot AI and standalone applications.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": "Software company; Copilot AI and standalone applications",
+      "hq": [],
+      "tech_area": "ai_applications",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Court case forces UK government to admit pursuing Apple iCloud backdoor",
+      "quote": "Liberty, a UK civil rights organisation, won a court case to compel the UK government to admit that it’s trying to force Apple to provide a backdoor into iCloud.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Apple",
+      "aliases": [],
+      "description": "Technology company; iCloud",
+      "hq": [],
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
     }
   ]
 }

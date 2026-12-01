@@ -6,28 +6,10 @@
   "issue_date": "2026-11-25",
   "sent_at": "2026-11-25T11:00:26.000Z",
   "subject": "🧑‍🎄 The best Christmas gifts for founders",
-  "notes": "Feature issue (founder gift guide) with people moves; no rounds, acquisitions, IPOs, funds or pricing. The Starling item is a teaser: the new chief is not named in the visible text.",
+  "notes": "Issue is mainly a founder gift guide. No funding rounds, acquisitions, IPOs, funds or pricing reported. Staff moves (Asana, Zilch, Proxima Fusion, N8n) are hires and get no entry. The 108 cyber companies are a feature list with no names in the visible text and no event, so no entries.",
   "stories": [
     {
-      "headline": "Jensen Huang is back at Nvidia",
-      "quote": "Jensen Huang is back at Nvidia, which means our WhatsApps are suddenly stuffed with AI photos of him doing HR onboarding.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "leadership",
-      "status": "reported",
-      "mention_type": "passing",
-      "company": "Nvidia",
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "facts": [],
-      "confidence": "medium"
-    },
-    {
-      "headline": "Sifted reports the identity of the new head of Starling",
+      "headline": "Sifted reports Starling's new top executive is to be revealed; name not in visible text",
       "quote": "Sifted’s fintech lead Damisola Sulaiman with a big scoop: the identity of the new top dog at London bank Starling.",
       "story_date": null,
       "date_basis": "undated",
@@ -41,6 +23,7 @@
       "description": "London bank",
       "hq": [{"city": "London", "country": "GB"}],
       "status_note": null,
+      "is_press_release_reprint": false,
       "facts": [],
       "confidence": "medium"
     }

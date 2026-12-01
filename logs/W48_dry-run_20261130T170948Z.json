@@ -1,0 +1,100 @@
+{
+ "stamp_utc": "20261130T170948Z",
+ "plan": {
+  "mode": "dry-run",
+  "iso_year": 2026,
+  "week": "W48",
+  "monday": "2026-11-23",
+  "sunday": "2026-11-29",
+  "run_started_utc": "2026-11-30T16:50:42+00:00",
+  "history_dir": "history/dryrun/W48",
+  "sends": false,
+  "labels_issues": false,
+  "advances_cutoff": false,
+  "window_utc": [
+   "2026-11-23T00:00:00+00:00",
+   "2026-11-30T00:00:00+00:00"
+  ]
+ },
+ "issues": 53,
+ "skipped": [
+  {
+   "sender": "Maddyness",
+   "sender_email": "maddyness@news.maddyness.com",
+   "subject": "Vos Newsletters font peau neuve : donnez-nous votre avis",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "Sifted Pro",
+   "sender_email": "marketing@sifted.eu",
+   "subject": "£250 off Sifted Pro, this week only",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AI Dev",
+   "sender_email": "aidev@deeplearning.ai",
+   "subject": "Every AI Dev NYC ticket now includes $850+ in value in AI tools",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "Up Round by Sifted",
+   "sender_email": "sifted@sifted.eu",
+   "subject": "Welcome to VC feudalism",
+   "reason": "ignored subject"
+  },
+  {
+   "sender": "Rhianon Nasta",
+   "sender_email": "marketing@sifted.eu",
+   "subject": "Who will run Europe’s AI-native back office?",
+   "reason": "ignored sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W48",
+  "mode": "dry-run",
+  "words": 607,
+  "compact_level": 0,
+  "html_bytes": 18642,
+  "checks": {
+   "words_in_range": true,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": [
+    "Momentum"
+   ]
+  },
+  "extraction_failed": [
+   "2026-11-26_techmeme_65d23727.json"
+  ],
+  "repairs": {
+   "2026-11-29_sunday-cet_27b95187.json": [
+    "1:amount_was_non_raise"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "plan_collect": {
+    "start": "16:50:42Z",
+    "end": "16:52Z"
+   },
+   "extract": {
+    "start": "16:53Z",
+    "end": "16:59Z"
+   },
+   "retry_build_editor": {
+    "end": "~17:10Z"
+   },
+   "factcheck": {
+    "runs": 2
+   }
+  },
+  "subagents": 58,
+  "extractor_starts": 56,
+  "factcheck_starts": 2,
+  "main_session_list_threads_calls": 1,
+  "note": "W48 rerun from inbox; Stripe dropped per user; 3 extractions retried once (schema field), 1 still failing validation"
+ },
+ "note": "W48 dry-run re-run: 52/53 extractions loaded, Techmeme 26 Nov failed validation after one retry; fact-check 30/31 then 31/31 after Stripe dropped; nothing sent."
+}

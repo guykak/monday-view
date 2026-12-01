@@ -6,8 +6,29 @@
   "issue_date": "2026-11-24",
   "sent_at": "2026-11-24T13:04:22.000Z",
   "subject": "“The mistake has been corrected”",
-  "notes": "The two EXITS items are private-equity deals for non-software companies (life-sciences packaging, aerospace components); included with medium confidence so the caller can decide whether they are in scope.",
+  "notes": null,
   "stories": [
+    {
+      "headline": "Jensen Huang back at Nvidia 11 days after his exit",
+      "quote": "Six days after Nvidia’s board said it had no intention of reinstating Jensen Huang as CEO, he’s back—before the board’s own independent investigation has reported anything",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "confidence": "high",
+      "facts": [
+        {
+          "date": "2026-11-23",
+          "text": "Nvidia closed up about 31% the previous day, after a tech rout the week before",
+          "quote": "Nvidia closed yesterday up about 31%, after last week’s massive tech rout."
+        }
+      ]
+    },
     {
       "headline": "Marlowe raises $277M seed led by Accel",
       "quote": "Marlowe, a Bellevue, Washington- and Redwood City, California-based startup that builds data centers optimized to run AI models on chips from multiple suppliers, raised $277 million in seed financing.",
@@ -20,7 +41,7 @@
       "mention_type": "deal_list",
       "company": "Marlowe",
       "aliases": [],
-      "description": "Builds data centers optimized to run AI models on multi-supplier chips",
+      "description": "Data centers optimized to run AI models on chips from multiple suppliers",
       "hq": [
         {"city": "Bellevue", "country": "US"},
         {"city": "Redwood City", "country": "US"}
@@ -45,7 +66,7 @@
       "confidence": "high"
     },
     {
-      "headline": "Embo raises $110M seed led by Andreessen Horowitz",
+      "headline": "Embo raises $110M seed led by a16z",
       "quote": "Embo, a San Francisco-based startup building AI models that help humanoid robots adapt to unfamiliar situations, raised $110 million in seed funding.",
       "story_date": null,
       "date_basis": "undated",
@@ -56,8 +77,10 @@
       "mention_type": "deal_list",
       "company": "Embo",
       "aliases": [],
-      "description": "AI models that help humanoid robots adapt to unfamiliar situations",
-      "hq": [{"city": "San Francisco", "country": "US"}],
+      "description": "Builds AI models that help humanoid robots adapt to unfamiliar situations",
+      "hq": [
+        {"city": "San Francisco", "country": "US"}
+      ],
       "stage": "seed",
       "stage_as_written": "seed funding",
       "is_combined_round": false,
@@ -68,7 +91,7 @@
       "other_finance": [],
       "valuation": null,
       "non_raise_figures": [],
-      "leads": ["Andreessen Horowitz"],
+      "leads": ["AndreessenHorowitz"],
       "founder_leads": [],
       "status_note": null,
       "tech_area": "robotics_manufacturing",
@@ -78,7 +101,7 @@
       "confidence": "high"
     },
     {
-      "headline": "Zipher raises $53M across seed and Series A rounds",
+      "headline": "Zipher raises $53M across seed and Series A",
       "quote": "Zipher, a New York-based startup that uses AI agents to automate how enterprises run data workloads within cost and performance targets, raised $53 million across seed and Series A rounds.",
       "story_date": null,
       "date_basis": "undated",
@@ -89,9 +112,11 @@
       "mention_type": "deal_list",
       "company": "Zipher",
       "aliases": [],
-      "description": "AI agents that automate enterprise data workloads within cost and performance targets",
-      "hq": [{"city": "New York", "country": "US"}],
-      "stage": "series_a",
+      "description": "Uses AI agents to automate how enterprises run data workloads",
+      "hq": [
+        {"city": "New York", "country": "US"}
+      ],
+      "stage": "unstated",
       "stage_as_written": "seed and Series A rounds",
       "is_combined_round": true,
       "equity_amount": 53000000,
@@ -101,7 +126,7 @@
       "other_finance": [],
       "valuation": null,
       "non_raise_figures": [],
-      "leads": ["TLV Partners", "Maor Investments", "Glilot Capital"],
+      "leads": ["TLVPartners", "MaorInvestments", "GlilotCapital"],
       "founder_leads": [],
       "status_note": null,
       "tech_area": "ai_applications",
@@ -122,8 +147,10 @@
       "mention_type": "deal_list",
       "company": "Verra",
       "aliases": [],
-      "description": "AI that helps consulting firms reuse past work for new deliverables",
-      "hq": [{"city": "New York City", "country": "US"}],
+      "description": "Helps consulting firms reuse past work for new analyses and deliverables",
+      "hq": [
+        {"city": "New York City", "country": "US"}
+      ],
       "stage": "seed",
       "stage_as_written": "seed funding",
       "is_combined_round": false,
@@ -144,7 +171,7 @@
       "confidence": "high"
     },
     {
-      "headline": "Backgrounder raises $2M pre-seed led by Paladin Capital Group",
+      "headline": "Backgrounder raises $2M pre-seed led by Paladin Capital",
       "quote": "Backgrounder, a Washington, D.C.-based startup that combines AI and human expertise to help consumers and businesses spot scams before sending money, raised $2 million in pre-seed funding.",
       "story_date": null,
       "date_basis": "undated",
@@ -155,8 +182,10 @@
       "mention_type": "deal_list",
       "company": "Backgrounder",
       "aliases": [],
-      "description": "Combines AI and human expertise to spot scams before sending money",
-      "hq": [{"city": "Washington, D.C.", "country": "US"}],
+      "description": "Combines AI and human expertise to help spot scams before sending money",
+      "hq": [
+        {"city": "Washington, D.C.", "country": "US"}
+      ],
       "stage": "pre_seed",
       "stage_as_written": "pre-seed funding",
       "is_combined_round": false,
@@ -167,18 +196,18 @@
       "other_finance": [],
       "valuation": null,
       "non_raise_figures": [],
-      "leads": ["Paladin Capital Group"],
+      "leads": ["Paladin CapitalGroup"],
       "founder_leads": [],
       "status_note": null,
-      "tech_area": "ai_applications",
+      "tech_area": "other_software_consumer",
       "is_press_release_reprint": false,
       "founder_background": null,
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "Madison Dearborn Partners funds agree to acquire Peli BioThermal from Pelican Products",
-      "quote": "Peli BioThermal, a Maple Grove, Minnesota-based provider of temperature-controlled packaging for the life sciences industry, from Platinum Equity-backed PelicanProducts. Financial terms were not disclosed.",
+      "headline": "Madison Dearborn funds agree to buy Peli BioThermal",
+      "quote": "Funds managed by MadisonDearbornPartners agreed to acquire Peli BioThermal, a Maple Grove, Minnesota-based provider of temperature-controlled packaging for the life sciences industry",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -189,7 +218,11 @@
       "company": "Peli BioThermal",
       "aliases": [],
       "description": "Temperature-controlled packaging for the life sciences industry",
-      "hq": [{"city": "Maple Grove", "country": "US"}],
+      "hq": [
+        {"city": "Maple Grove", "country": "US"}
+      ],
+      "tech_area": "other",
+      "is_press_release_reprint": false,
       "stake": null,
       "acquirer": "Madison Dearborn Partners",
       "acquirer_type": "financial",
@@ -197,15 +230,18 @@
       "consideration": "unstated",
       "confirmed_by_company": false,
       "is_pe_buy_and_build": false,
-      "status_note": null,
-      "tech_area": "other",
-      "is_press_release_reprint": false,
-      "facts": [],
-      "confidence": "medium"
+      "facts": [
+        {
+          "date": null,
+          "text": "Seller is Platinum Equity-backed PelicanProducts; financial terms were not disclosed",
+          "quote": "from Platinum Equity-backed PelicanProducts. Financial terms were not disclosed."
+        }
+      ],
+      "confidence": "high"
     },
     {
-      "headline": "Tikehau Capital acquires majority stake in Sigma Components from Silverfleet Capital",
-      "quote": "Sigma Components, a Hinckley, U.K.-based manufacturer of precision components for civil and defense aerospace, from Silverfleet Capital. Financial terms were not disclosed.",
+      "headline": "Tikehau Capital buys majority stake in Sigma Components",
+      "quote": "TikehauCapital acquired a majority stake in Sigma Components, a Hinckley, U.K.-based manufacturer of precision components for civil and defense aerospace, from Silverfleet Capital.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -216,7 +252,11 @@
       "company": "Sigma Components",
       "aliases": [],
       "description": "Manufacturer of precision components for civil and defense aerospace",
-      "hq": [{"city": "Hinckley", "country": "GB"}],
+      "hq": [
+        {"city": "Hinckley", "country": "GB"}
+      ],
+      "tech_area": "defence_aerospace",
+      "is_press_release_reprint": false,
       "stake": "majority",
       "acquirer": "Tikehau Capital",
       "acquirer_type": "financial",
@@ -224,62 +264,13 @@
       "consideration": "unstated",
       "confirmed_by_company": false,
       "is_pe_buy_and_build": false,
-      "status_note": null,
-      "tech_area": "defence_aerospace",
-      "is_press_release_reprint": false,
-      "facts": [],
-      "confidence": "medium"
-    },
-    {
-      "headline": "Jensen Huang returns to Nvidia 11 days after his ouster",
-      "quote": "Jensen Huang’s affair with an alleged Chinese spy led to his ouster from Nvidia. 11 days later, he’s back—the outcome Silicon Valley founders, watchers, and luminaries wanted all along.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "leadership",
-      "status": "reported",
-      "mention_type": "story",
-      "company": "Nvidia",
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
       "facts": [
         {
           "date": null,
-          "text": "Huang reinstated as CEO six days after the board said it had no intention of doing so, before its independent investigation reported and before he answers questions from Congress next week.",
-          "quote": "“Six days after Nvidia’s board said it had no intention of reinstating Jensen Huang as CEO, he’s back—before the board’s own independent investigation has reported anything, before he answers questions from Congress next week, and with no conditions attached"
-        },
-        {
-          "date": null,
-          "text": "A “Stand With Jensen” petition circulated within hours of Huang's exit, demanding his return.",
-          "quote": "Within hours of Huang’s original (and ignominious) exit from Nvidia, a “Stand With Jensen” petition circulated online, demanding Huang’s return to the company he’d cofounded in 1993."
-        },
-        {
-          "date": "2026-11-23",
-          "text": "Sam Altman and Elon Musk posted reactions to Huang's return on Monday.",
-          "quote": "tweeted on X on Monday, \n\n“Jensen!” Musk, meanwhile, tweeted: “The mistake has been corrected.”"
+          "text": "Seller is Silverfleet Capital; financial terms were not disclosed",
+          "quote": "from Silverfleet Capital. Financial terms were not disclosed."
         }
       ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Nvidia shares close up about 31% after Huang's return",
-      "quote": "(The markets agreed vigorously, Nvidia closed yesterday up about 31%, after last week’s massive tech rout.)",
-      "story_date": "2026-11-23",
-      "date_basis": "stated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "market_move",
-      "status": "reported",
-      "mention_type": "passing",
-      "company": "Nvidia",
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "facts": [],
       "confidence": "high"
     }
   ]

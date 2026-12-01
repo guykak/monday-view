@@ -6,10 +6,10 @@
   "issue_date": "2026-11-25",
   "sent_at": "2026-11-25T16:48:12.000Z",
   "subject": "VC Funding Keeps Flowing as Nvidia Whiplash & Market Gyrations Shadow the AI Boom",
-  "notes": "Visible text ends at the 'One Big Chart' heading (defense tech chart not in the text). Sierra, Decart and defense tech items appear only as one-line summaries in 'The Week in Short'.",
+  "notes": "Sierra, Cognition and Decart are named without a description in the issue, so tech_area is 'other' with low confidence. Defense tech deal value line in 'One Big Chart' has no named company and was not extracted.",
   "stories": [
     {
-      "headline": "Sierra raises over $1 billion in a round valuing it at $30 billion",
+      "headline": "Sierra raises over $1B; round valued it at $30B",
       "quote": "Bret Taylor lands over $1 billion for Sierra’s latest funding round.",
       "story_date": null,
       "date_basis": "undated",
@@ -23,7 +23,7 @@
       "description": null,
       "hq": [],
       "stage": "unstated",
-      "stage_as_written": "latest funding round",
+      "stage_as_written": null,
       "is_combined_round": false,
       "equity_amount": 1000000000,
       "currency": "USD",
@@ -36,20 +36,52 @@
       "leads": [],
       "founder_leads": [],
       "status_note": null,
-      "tech_area": "ai_applications",
+      "tech_area": "other",
       "is_press_release_reprint": false,
       "founder_background": null,
       "facts": [
-        {
-          "date": null,
-          "text": "The round valued Sierra at $30 billion.",
-          "quote": "Sierra announced a round that valued it at $30 billion"
-        }
+        {"date": null, "text": "Round valued Sierra at $30 billion.", "quote": "Sierra announced a round that valued it at $30 billion ."}
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "headline": "Cognition reportedly discussing a $75 billion valuation with investors",
+      "headline": "Fireworks reportedly seeking $40B valuation",
+      "quote": "Fireworks, which is reportedly seeking a nosebleed $40 billion valuation after reporting just over $1 billion in annualized revenue this summer",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "in_talks",
+      "mention_type": "story",
+      "company": "Fireworks",
+      "aliases": [],
+      "description": "Runs AI inference on compute rented from neoclouds like CoreWeave",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 40000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {"kind": "arr", "text": "just over $1 billion in annualized revenue this summer"}
+      ],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Cognition reportedly discussing $75B valuation with investors",
       "quote": "Cognition was reportedly discussing a $75 billion valuation with investors.",
       "story_date": null,
       "date_basis": "undated",
@@ -57,7 +89,7 @@
       "event_type": "round",
       "subtype": null,
       "status": "in_talks",
-      "mention_type": "passing",
+      "mention_type": "story",
       "company": "Cognition",
       "aliases": [],
       "description": null,
@@ -75,51 +107,15 @@
       "non_raise_figures": [],
       "leads": [],
       "founder_leads": [],
-      "status_note": "reportedly discussing",
-      "tech_area": "ai_applications",
+      "status_note": null,
+      "tech_area": "other",
       "is_press_release_reprint": false,
       "founder_background": null,
       "facts": [],
       "confidence": "medium"
     },
     {
-      "headline": "Fireworks reportedly seeking a $40 billion valuation",
-      "quote": "Businesses like Fireworks, which is reportedly seeking a nosebleed $40 billion valuation after reporting just over $1 billion in annualized revenue this summer, run on compute rented from neoclouds like CoreWeave",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "round",
-      "subtype": null,
-      "status": "in_talks",
-      "mention_type": "passing",
-      "company": "Fireworks",
-      "aliases": [],
-      "description": "AI inference provider running on compute rented from neoclouds",
-      "hq": [],
-      "stage": "unstated",
-      "stage_as_written": null,
-      "is_combined_round": false,
-      "equity_amount": null,
-      "currency": null,
-      "amount_qualifier": null,
-      "mixed_total": null,
-      "other_finance": [],
-      "valuation": {"amount": 40000000000, "currency": "USD", "qualifier": "exact"},
-      "valuation_basis": "unstated",
-      "non_raise_figures": [
-        {"kind": "run_rate", "text": "just over $1 billion in annualized revenue this summer"}
-      ],
-      "leads": [],
-      "founder_leads": [],
-      "status_note": "reportedly seeking",
-      "tech_area": "ai_infrastructure",
-      "is_press_release_reprint": false,
-      "founder_background": null,
-      "facts": [],
-      "confidence": "medium"
-    },
-    {
-      "headline": "Decart is the target of a reverse acquihire by Amazon",
+      "headline": "Amazon to acquire Decart in reverse acquihire",
       "quote": "Decart becomes the latest reverse acquihire target, this time to Amazon.",
       "story_date": null,
       "date_basis": "undated",
@@ -139,19 +135,20 @@
       "consideration": "unstated",
       "confirmed_by_company": false,
       "is_pe_buy_and_build": false,
-      "status_note": "reverse acquihire",
+      "stage": "unstated",
+      "stage_as_written": null,
       "tech_area": "other",
       "is_press_release_reprint": false,
-      "founder_background": null,
+      "status_note": "reverse acquihire, terms not stated",
       "facts": [],
       "confidence": "medium"
     },
     {
-      "headline": "Anthropic, now public, is trading below its IPO price",
+      "headline": "Anthropic trading below its IPO price",
       "quote": "Anthropic is now trading below its IPO price.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "background",
+      "story_date": "2026-11-23",
+      "date_basis": "stated",
+      "timing": "new",
       "event_type": "ipo",
       "subtype": null,
       "status": "listed",
@@ -160,28 +157,32 @@
       "aliases": [],
       "description": null,
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": null,
-          "text": "Anthropic shares are trading below the IPO price.",
-          "quote": "Anthropic is now trading below its IPO price."
-        },
-        {
-          "date": null,
-          "text": "The issue asks whether Anthropic's post-IPO performance has shut the IPO window.",
-          "quote": "Has the messiness of Anthropic’s post-IPO performance shut the window for going public indefinitely?"
-        },
-        {
-          "date": null,
-          "text": "Anthropic is described as beginning life as a public company.",
-          "quote": "especially as Anthropic begins a new stage of corporate life as a public company"
-        }
+        {"date": null, "text": "Anthropic shares are trading below the IPO price, per the issue.", "quote": "Anthropic is now trading below its IPO price."}
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "headline": "Jensen Huang reinstated as Nvidia CEO after the board reversed his dismissal",
+      "headline": "Public AI stocks retreat; private markets not yet following",
+      "quote": "Public Markets Are in Retreat from AI. Will Private Markets Follow?",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {"date": null, "text": "Inference providers may be asked to pay up to 50% of a contract up front for compute, according to three sources.", "quote": "the neoclouds are now asking inference providers to pay as much as 50% of a contract up front to lock in compute, according to three sources."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia board reverses dismissal of Jensen Huang",
       "quote": "On Monday morning Huang was back and the optimism returned — but only for a day.",
       "story_date": "2026-11-23",
       "date_basis": "stated",
@@ -194,119 +195,28 @@
       "aliases": [],
       "description": null,
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": null,
-          "text": "The board reversed its decision before its own probe or federal national security investigations were complete.",
-          "quote": "by reversing its decision under pressure before either its own probe or the federal national security investigations are complete"
-        },
-        {
-          "date": null,
-          "text": "The reinstatement followed a White House intervention.",
-          "quote": "Huang’s resurrection came in the form of a White House intervention"
-        },
-        {
-          "date": null,
-          "text": "The issue says the board had hastily dismissed Huang.",
-          "quote": "The board erred in the first place with its hasty dismissal of Huang."
-        }
+        {"date": null, "text": "Nvidia board reversed its decision to dismiss Jensen Huang as CEO, under pressure, before its own probe or federal national security investigations were complete.", "quote": "by reversing its decision under pressure before either its own probe or the federal national security investigations are complete"}
       ],
       "confidence": "high"
     },
     {
-      "headline": "Public markets sell off AI stocks; private valuations have not pulled back so far",
-      "quote": "The overriding negativity among public investors seeped back in and stocks slid.",
+      "headline": "Anthropic mathematician says Claude proved the Riemann hypothesis",
+      "quote": "Anthropic mathematician Levent Alpöge announced this week that he had proved the Riemann hypothesis with the help of Claude",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
       "event_type": "other",
-      "subtype": "market_move",
-      "status": "reported",
-      "mention_type": "story",
-      "company": null,
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "AI sentiment in public markets was very poor last week.",
-          "quote": "It’s hard to overstate how bad the sentiment was around AI in the public markets last week."
-        },
-        {
-          "date": null,
-          "text": "No pullback in private valuations so far.",
-          "quote": "So far, we haven’t seen a pullback on private valuations."
-        }
-      ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Neoclouds ask inference providers to pay up to 50% of a contract up front",
-      "quote": "the neoclouds are now asking inference providers to pay as much as 50% of a contract up front to lock in compute, according to three sources",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "market_move",
-      "status": "reported",
-      "mention_type": "story",
-      "company": null,
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "Previously neoclouds often required no upfront payment.",
-          "quote": "Until recently, they often required no upfront payment at all, and inference companies could buy capacity on demand."
-        }
-      ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Anthropic mathematician announces a Claude-assisted proof of the Riemann hypothesis",
-      "quote": "Anthropic mathematician Levent Alpöge announced this week that he had proved the Riemann hypothesis with the help of Claude, toppling mathematics’ most famous problem.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "other",
+      "subtype": "product",
       "status": "reported",
       "mention_type": "story",
       "company": "Anthropic",
       "aliases": [],
       "description": null,
       "hq": [],
-      "status_note": null,
       "facts": [
-        {
-          "date": null,
-          "text": "The machine proof is about 17 million lines of code and has been validated by academic experts.",
-          "quote": "The machine proof, which runs to about 17 million lines of code, has been validated by academic experts and key certifying bodies"
-        }
+        {"date": null, "text": "Machine proof has been validated by academic experts and key certifying bodies, per the issue.", "quote": "The machine proof, which runs to about 17 million lines of code, has been validated by academic experts and key certifying bodies ."}
       ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Defense tech deal value hits new records",
-      "quote": "Defense tech deal value hits new records.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "new",
-      "event_type": "other",
-      "subtype": "market_move",
-      "status": "reported",
-      "mention_type": "story",
-      "company": null,
-      "aliases": [],
-      "description": null,
-      "hq": [],
-      "status_note": null,
-      "facts": [],
       "confidence": "medium"
     }
   ]

@@ -6,79 +6,85 @@
   "issue_date": "2026-11-25",
   "sent_at": "2026-11-25T14:05:15.000Z",
   "subject": "🖥️ Claude Artifacts become desktop apps with one click (beta)",
-  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. The GLM 5.3 on CompactifAI API price line ($0.20 per 1M input tokens, $0.64 per 1M output tokens) appears only in a sponsor block (Presented by Multiverse Computing) and was not extracted as a pricing story.",
+  "notes": null,
   "stories": [
     {
-      "headline": "Anthropic launches beta 'Install as app', turning Claude artifacts into Mac and Windows desktop apps",
-      "quote": "is now in beta, and it does exactly what it sounds like: any Claude artifact becomes a real Mac or Windows desktop app with its own icon, its own window, and real OS features.",
-      "story_date": "2026-11-23",
-      "date_basis": "stated",
+      "headline": "Anthropic makes Claude artifacts installable as desktop apps (beta)",
+      "quote": "Claude just let your AI-built tools escape the chat window.",
+      "story_date": null,
+      "date_basis": "undated",
       "timing": "new",
       "event_type": "other",
       "subtype": "product",
       "status": "reported",
       "mention_type": "story",
       "company": "Anthropic",
-      "aliases": ["Claude"],
-      "description": "Maker of the Claude AI models",
+      "aliases": [],
+      "description": null,
       "hq": [],
+      "stage": null,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
       "status_note": null,
+      "tech_area": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
       "facts": [
         {
           "date": null,
-          "text": "Apps need an internet connection and a signed-in Claude session to open.",
-          "quote": "One catch: apps need an active internet connection and a signed-in Claude session to open."
-        },
-        {
-          "date": null,
-          "text": "Anthropic does not review apps before install.",
-          "quote": "Anthropic does not review apps before install, so that responsibility lands on you."
-        },
-        {
-          "date": "2026-11-23",
-          "text": "The issue places the Anthropic launches on Monday.",
-          "quote": "Anthropic had a very busy Monday. Claude artifacts can now live on your desktop as real apps, and MCP just got Skills, Tasks, and Elicitation baked in."
+          "text": "\"Install as app\" is in beta; any Claude artifact can become a Mac or Windows desktop app. Apps need an active internet connection and a signed-in Claude session.",
+          "quote": "\"Install as app\" is now in beta, and it does exactly what it sounds like: any Claude artifact becomes a real Mac or Windows desktop app with its own icon, its own window, and real OS features."
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "Anthropic expands MCP with Skills, Tasks, Elicitation and File Uploads",
-      "quote": "MCP, the open standard that lets AI connect to external tools and data, just got four big upgrades. Here's what changed and what you can now build.",
-      "story_date": "2026-11-23",
-      "date_basis": "stated",
+      "headline": "Anthropic expands MCP with Skills, Tasks, Elicitation and direct file uploads",
+      "quote": "MCP, the open standard that lets AI connect to external tools and data, just got four big upgrades.",
+      "story_date": null,
+      "date_basis": "undated",
       "timing": "new",
       "event_type": "other",
       "subtype": "product",
       "status": "reported",
       "mention_type": "story",
       "company": "Anthropic",
-      "aliases": ["MCP"],
-      "description": "Maker of the Claude AI models",
+      "aliases": [],
+      "description": null,
       "hq": [],
+      "stage": null,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
       "status_note": null,
+      "tech_area": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
       "facts": [
         {
           "date": null,
-          "text": "Tool search cuts context usage by over 85% in multi-server setups.",
-          "quote": "Tool search also now cuts context usage by"
-        },
-        {
-          "date": null,
-          "text": "Skills are in beta for Pro, Max and Ultra plans.",
-          "quote": "in multi-server setups. Skills are live in beta for Pro, Max, and Ultra plans today."
-        },
-        {
-          "date": null,
-          "text": "Supabase and Railway already use Elicitation.",
-          "quote": ": pause mid-workflow to ask the user for approval before spending money or deleting data. Supabase and Railway already use this."
+          "text": "MCP gains Skills (beta for Pro, Max and Ultra plans), Tasks, Elicitation and File Uploads. Tool search cuts context usage by over 85% in multi-server setups.",
+          "quote": "Tool search also now cuts context usage by over 85% in multi-server setups. Skills are live in beta for Pro, Max, and Ultra plans today."
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "OpenAI's GPT-6.2 designs proteins that bound drug targets in lab tests with a biotech partner",
-      "quote": "OpenAI tested this with a biotech partner in actual lab experiments, not just simulations. The results:",
+      "headline": "OpenAI's GPT-6.2 designs proteins that bind drug targets in lab tests",
+      "quote": "Now GPT-6.2 handles all of that through plain prompts and Python code it writes itself.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -87,33 +93,73 @@
       "status": "reported",
       "mention_type": "story",
       "company": "OpenAI",
-      "aliases": ["GPT-6.2"],
-      "description": "Developer of the GPT-6.2 model",
+      "aliases": [],
+      "description": null,
       "hq": [],
+      "stage": null,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
       "status_note": null,
+      "tech_area": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
       "facts": [
         {
           "date": null,
-          "text": "35 of 322 candidates bound their targets across five proteins, including PD-L1.",
-          "quote": "across five different proteins including PD-L1, a key cancer immunotherapy target"
+          "text": "Out of 322 candidates, 35 bound their targets across five proteins, including PD-L1, in lab experiments with a biotech partner.",
+          "quote": "Out of 322 candidates, 35 bound their targets across five different proteins including PD-L1, a key cancer immunotherapy target"
         },
         {
           "date": null,
-          "text": "14 of 107 proteins designed from scratch bound their targets in a second test.",
-          "quote": "bound their targets using sequences GPT-6.2 designed from scratch"
-        },
-        {
-          "date": null,
-          "text": "Reported 93% accuracy on molecule docking benchmarks versus a previous best of 50%.",
-          "quote": ", beating the previous best of 50%"
-        },
-        {
-          "date": null,
-          "text": "Independent review is pending; structure prediction is still weaker than ESMFold2.",
-          "quote": "Big caveat: full protein structure prediction is still weak compared to tools like ESMFold2. And binding in a lab dish is not the same as a working drug. Independent review is pending."
+          "text": "In a second test, 14 of 107 proteins bound their targets using sequences GPT-6.2 designed from scratch.",
+          "quote": "In a second test, 14 of 107 proteins bound their targets using sequences GPT-6.2 designed from scratch"
         }
       ],
       "confidence": "high"
+    },
+    {
+      "headline": "Multiverse Computing lists GLM 5.3 pricing on its CompactifAI API",
+      "quote": "GLM 5.3 on CompactifAI API: $0.20 per 1M input tokens and $0.64 per 1M output tokens",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Multiverse Computing",
+      "aliases": ["CompactifAI"],
+      "description": "Presents GLM 5.3 on its CompactifAI API",
+      "hq": [],
+      "stage": null,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": null,
+      "is_press_release_reprint": true,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "GLM 5.3 on the CompactifAI API: $0.20 per 1M input tokens and $0.64 per 1M output tokens. Item sits under a 'Presented by Multiverse Computing' sponsor line.",
+          "quote": "GLM 5.3 on CompactifAI API: $0.20 per 1M input tokens and $0.64 per 1M output tokens"
+        }
+      ],
+      "confidence": "medium"
     }
   ]
 }

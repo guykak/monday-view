@@ -6,44 +6,10 @@
   "issue_date": "2026-11-23",
   "sent_at": "2026-11-23T05:12:49.000Z",
   "subject": "Anthropic’s European angels win big",
-  "notes": "Black Forest Labs appears only as an interview (no event), so it has no entry. The Anthropic valuations of $20bn (2024) and $183bn (last year) are kept as facts on the IPO entry; the issue names no specific round for them.",
+  "notes": null,
   "stories": [
     {
-      "headline": "Anthropic listed last week; European angels who backed it expect large returns",
-      "quote": "My colleague Daphné Leprince-Ringuet spoke to a host of European angels who backed the AI lab before its historic listing last week, with some expecting returns of 25x on their investments.",
-      "story_date": null,
-      "date_basis": "undated",
-      "timing": "recap",
-      "event_type": "ipo",
-      "subtype": null,
-      "status": "listed",
-      "mention_type": "story",
-      "company": "Anthropic",
-      "aliases": [],
-      "description": "AI lab",
-      "hq": [],
-      "status_note": null,
-      "facts": [
-        {
-          "date": null,
-          "text": "The issue calls Anthropic's IPO a blockbuster that gave some European angels a payday.",
-          "quote": "But Anthropic's blockbuster IPO has given some of the continent's angels a rather nice payday of their own."
-        },
-        {
-          "date": null,
-          "text": "Italian investor Gianluca Cocco missed investing at a $20bn valuation in 2024, got in at $183bn last year, and has a potential 6x return.",
-          "quote": "Take Italian investor Gianluca Cocco, who missed the chance to invest in Anthropic at a $20bn valuation in 2024, before finally getting in at $183bn last year. Despite the delay, he's now sitting on a potential 6x return."
-        },
-        {
-          "date": null,
-          "text": "Some European angels expect returns of 25x.",
-          "quote": "with some expecting returns of 25x on their investments"
-        }
-      ],
-      "confidence": "high"
-    },
-    {
-      "headline": "Aikido seeks a €4bn valuation in its latest round, sources say",
+      "headline": "Aikido, Storonsky-backed, seeking a €4bn valuation in its latest round (sources say)",
       "quote": "Exclusive: Storonsky-backed cyber security startup Aikido is seeking a €4bn valuation in its latest round, sources say.",
       "story_date": null,
       "date_basis": "undated",
@@ -57,27 +23,32 @@
       "description": "Cyber security startup",
       "hq": [],
       "stage": "unstated",
-      "stage_as_written": "latest round",
+      "stage_as_written": null,
       "is_combined_round": false,
       "equity_amount": null,
       "currency": null,
       "amount_qualifier": null,
       "mixed_total": null,
       "other_finance": [],
-      "valuation": {"amount": 4000000000, "currency": "EUR", "qualifier": "exact"},
-      "valuation_basis": "unstated",
+      "valuation": null,
       "non_raise_figures": [],
       "leads": [],
       "founder_leads": [],
-      "status_note": "seeking valuation",
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Sought valuation in the latest round is €4bn, per sources; raise amount not stated",
+          "quote": "Exclusive: Storonsky-backed cyber security startup Aikido is seeking a €4bn valuation in its latest round, sources say."
+        }
+      ],
       "tech_area": "other_software_consumer",
       "is_press_release_reprint": false,
       "founder_background": null,
-      "facts": [],
       "confidence": "medium"
     },
     {
-      "headline": "Acorda raises £1.8m pre-seed, backed by Eileen Burbidge",
+      "headline": "Acorda, anti-fraud startup founded by Monzo alums, raised £1.8m pre-seed",
       "quote": "Exclusive: Eileen Burbidge backed anti-fraud startup Acorda, founded by a team of Monzo alums, in a £1.8m pre-seed round.",
       "story_date": null,
       "date_basis": "undated",
@@ -103,14 +74,14 @@
       "leads": [],
       "founder_leads": [],
       "status_note": null,
+      "founder_background": "Founded by a team of Monzo alums",
       "tech_area": "fintech",
       "is_press_release_reprint": false,
-      "founder_background": "team of Monzo alums",
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "Hoplite raises $5.5m, backed by Paul Graham",
+      "headline": "Hoplite, AI agent swarm startup, raised $5.5m with Paul Graham backing",
       "quote": "Exclusive: YC cofounder Paul Graham backed AI agent swarm startup Hoplite in a $5.5m funding round.",
       "story_date": null,
       "date_basis": "undated",
@@ -124,7 +95,7 @@
       "description": "AI agent swarm startup",
       "hq": [],
       "stage": "unstated",
-      "stage_as_written": "funding round",
+      "stage_as_written": null,
       "is_combined_round": false,
       "equity_amount": 5500000,
       "currency": "USD",
@@ -136,21 +107,21 @@
       "leads": [],
       "founder_leads": [],
       "status_note": null,
+      "founder_background": null,
       "tech_area": "ai_applications",
       "is_press_release_reprint": false,
-      "founder_background": null,
       "facts": [
         {
           "date": null,
-          "text": "A separate headline in the issue says the Stripe founders back Hoplite.",
+          "text": "Teaser headline in the same issue describes the backers as Stripe founders",
           "quote": "Exclusive: Stripe founders back AI agent startup Hoplite"
         }
       ],
       "confidence": "high"
     },
     {
-      "headline": "Gradyent raises €20m in debt funding led by the European Investment Bank",
-      "quote": "Rotterdam, Netherlands-based Gradyent, which Develops digital-twin software that helps district heating and industrial heat networks cut energy waste and integrate renewable heat., raised €20m in Debt funding. European Investment Bank led the round",
+      "headline": "Gradyent, Rotterdam digital-twin software firm, raised €20m debt led by EIB",
+      "quote": "Rotterdam, Netherlands-based Gradyent, which Develops digital-twin software that helps district heating and industrial heat networks cut energy waste and integrate renewable heat., raised €20m in Debt funding.",
       "story_date": null,
       "date_basis": "undated",
       "timing": "new",
@@ -160,31 +131,36 @@
       "mention_type": "deal_list",
       "company": "Gradyent",
       "aliases": [],
-      "description": "Digital-twin software for district heating and industrial heat networks",
+      "description": "Digital-twin software for district and industrial heat networks",
       "hq": [{"city": "Rotterdam", "country": "NL"}],
       "stage": "unstated",
-      "stage_as_written": "Debt funding",
+      "stage_as_written": null,
       "is_combined_round": false,
       "equity_amount": null,
       "currency": null,
       "amount_qualifier": null,
       "mixed_total": null,
       "other_finance": [
-        {"type": "debt", "amount": 20000000, "currency": "EUR", "note": "debt funding led by European Investment Bank"}
+        {
+          "type": "debt",
+          "amount": 20000000,
+          "currency": "EUR",
+          "note": "Debt funding, as written in the issue"
+        }
       ],
       "valuation": null,
       "non_raise_figures": [],
       "leads": ["European Investment Bank"],
       "founder_leads": [],
       "status_note": null,
-      "tech_area": "other_software_consumer",
-      "is_press_release_reprint": false,
       "founder_background": null,
+      "tech_area": "energy_climate_hardware",
+      "is_press_release_reprint": false,
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "Archer raises $10m led by Volition Capital",
+      "headline": "Archer, London AI recruiting platform, raised $10m led by Volition Capital",
       "quote": "London-based Archer, which develops an AI-powered recruiting platform that automates candidate sourcing, qualification and introductions for employers and job seekers, raised $10m, led by Volition Capital and joined by investors including AVP.",
       "story_date": null,
       "date_basis": "undated",
@@ -195,7 +171,7 @@
       "mention_type": "deal_list",
       "company": "Archer",
       "aliases": [],
-      "description": "AI-powered recruiting platform automating candidate sourcing, qualification and introductions",
+      "description": "AI-powered recruiting platform",
       "hq": [{"city": "London", "country": "GB"}],
       "stage": "unstated",
       "stage_as_written": null,
@@ -210,14 +186,14 @@
       "leads": ["Volition Capital"],
       "founder_leads": [],
       "status_note": null,
+      "founder_background": null,
       "tech_area": "ai_applications",
       "is_press_release_reprint": false,
-      "founder_background": null,
       "facts": [],
       "confidence": "high"
     },
     {
-      "headline": "IdentifAI receives €2.5m grant funding from the European Innovation Council",
+      "headline": "IdentifAI, Cesena deepfake-detection firm, received €2.5m EIC grant funding",
       "quote": "Cesena, Italy-based IdentifAI, which Develops synthetic-media forensics and deepfake detection technology, raised €2.5m in grant funding from the European Innovation Council.",
       "story_date": null,
       "date_basis": "undated",
@@ -231,25 +207,107 @@
       "description": "Synthetic-media forensics and deepfake detection technology",
       "hq": [{"city": "Cesena", "country": "IT"}],
       "stage": "unstated",
-      "stage_as_written": "grant funding",
+      "stage_as_written": null,
       "is_combined_round": false,
       "equity_amount": null,
       "currency": null,
       "amount_qualifier": null,
       "mixed_total": null,
       "other_finance": [
-        {"type": "grant", "amount": 2500000, "currency": "EUR", "note": "grant funding from the European Innovation Council"}
+        {
+          "type": "grant",
+          "amount": 2500000,
+          "currency": "EUR",
+          "note": "Grant funding from the European Innovation Council"
+        }
       ],
       "valuation": null,
       "non_raise_figures": [],
       "leads": [],
       "founder_leads": [],
       "status_note": null,
+      "founder_background": null,
       "tech_area": "ai_applications",
       "is_press_release_reprint": false,
-      "founder_background": null,
       "facts": [],
       "confidence": "high"
+    },
+    {
+      "headline": "Anthropic IPO listed last week; European angels who backed it stand to gain",
+      "quote": "But Anthropic's blockbuster IPO has given some of the continent's angels a rather nice payday of their own.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "listed",
+      "mention_type": "passing",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": "AI lab",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "founder_background": null,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Listing happened the week before the issue, per the piece",
+          "quote": "who backed the AI lab before its historic listing last week"
+        },
+        {
+          "date": null,
+          "text": "Gianluca Cocco missed a 2024 chance to invest at a $20bn valuation, later invested at $183bn last year",
+          "quote": "Take Italian investor Gianluca Cocco, who missed the chance to invest in Anthropic at a $20bn valuation in 2024, before finally getting in at $183bn last year."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Feature: how European angels hit the Anthropic jackpot",
+      "quote": "But Anthropic's blockbuster IPO has given some of the continent's angels a rather nice payday of their own.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": "AI lab",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": null,
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "founder_background": null,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
     }
   ]
 }

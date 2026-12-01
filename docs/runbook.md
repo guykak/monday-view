@@ -87,6 +87,7 @@ Style: `CLAUDE.md` rule 8. No totals, no trend claims, no exclamation marks. The
 2. Rebuild with `--drop <history_dir>/factcheck.json` (failed items are left out and counted in the footer).
 3. If anything was dropped or you changed the editor's lines, run the `factcheck` agent once more on the new plan, writing `factcheck_recheck.json`, and rebuild with `--drop … --recheck <history_dir>/factcheck_recheck.json`. One re-check only.
 4. Hold if the fact-check failed block 1, or more than 20% of the numbers in blocks 1–4.
+5. A tech-area tag the fact-check disputes is not a failure: the build moves that company to "other" (from the first report's `tags`), and nothing is dropped or held for it.
 
 ## 7. Send (test and scheduled modes only)
 

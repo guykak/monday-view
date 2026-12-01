@@ -1,7 +1,7 @@
 {
  "week": "2026-W48",
  "mode": "dry-run",
- "built_for_run_date": "2026-11-30",
+ "built_for_run_date": "2026-12-01",
  "cutoff_utc": null,
  "issues": 53,
  "issues_per_family": {
@@ -21,15 +21,47 @@
  },
  "extraction_failed": [],
  "repairs": {
+  "2026-11-23_alphasignal_b2ad0c69.json": [
+   "0:story_date_not_in_quote"
+  ],
+  "2026-11-24_techmeme_10b0b848.json": [
+   "0:description_founder_claim_not_in_quote",
+   "15:story_date_not_in_quote"
+  ],
+  "2026-11-25_maddyness_ab612384.json": [
+   "2:month_only_date_nulled"
+  ],
+  "2026-11-25_newcomer_b205a662.json": [
+   "4:story_date_not_in_quote"
+  ],
+  "2026-11-25_techmeme_f578be24.json": [
+   "1:tender_offer_is_not_a_round"
+  ],
+  "2026-11-26_maddyness_3e323a5b.json": [
+   "0:story_date_not_in_quote"
+  ],
+  "2026-11-26_techmeme_65d23727.json": [
+   "3:valuation_basis_moved",
+   "5:valuation_basis_moved"
+  ],
+  "2026-11-27_maddyness_3ea298bb.json": [
+   "0:description_founder_claim_not_in_quote"
+  ],
+  "2026-11-27_not-boring_f4b483e2.json": [
+   "1:story_date_not_in_quote",
+   "5:story_date_not_in_quote"
+  ],
+  "2026-11-27_sifted_88f04774.json": [
+   "0:story_date_not_in_quote"
+  ],
   "2026-11-29_sunday-cet_27b95187.json": [
-   "6:amount_was_non_raise",
-   "7:amount_was_non_raise"
+   "1:amount_was_non_raise"
   ]
  },
- "events": 248,
- "words": 567,
+ "events": 229,
+ "words": 595,
  "compact_level": 0,
- "html_bytes": 17903,
+ "html_bytes": 18567,
  "checks": {
   "words_in_range": true,
   "html_under_limit": true,
@@ -696,7 +728,8 @@
    "closed"
   ],
   "round:noeri": [
-   "closed"
+   "closed",
+   "announced"
   ],
   "round:numa": [
    "closed"
@@ -984,9 +1017,6 @@
   "acquisition:bill": [
    "signed"
   ],
-  "acquisition:spacex": [
-   "in_talks"
-  ],
   "acquisition:airbus us space business": [
    "completed"
   ],
@@ -997,6 +1027,7 @@
    "in_talks"
   ],
   "acquisition:global payments": [
+   "rumour",
    "in_talks"
   ],
   "acquisition:kioxia": [
@@ -1008,28 +1039,31 @@
   "acquisition:sk hynix": [
    "abandoned"
   ],
-  "acquisition:score": [
+  "acquisition:scoregroup": [
    "signed"
   ],
   "acquisition:sigma components": [
    "completed"
   ],
+  "acquisition:spacex": [
+   "in_talks"
+  ],
+  "acquisition:spacex and tesla": [
+   "in_talks"
+  ],
   "acquisition:wacom": [
    "signed"
-  ],
-  "fund:eu": [
-   "planned"
-  ],
-  "fund:european commission": [
-   "planned"
-  ],
-  "fund:union europeenne": [
-   "planned"
   ],
   "fund:a16z": [
    "planned"
   ],
+  "fund:eu": [
+   "planned"
+  ],
   "ipo:phonepe": [
+   "planned"
+  ],
+  "ipo:revolut": [
    "planned"
   ],
   "ipo:starling": [
@@ -1044,37 +1078,82 @@
   "other:sap": [
    "reported"
   ],
-  "other:xpeng": [
-   "reported"
-  ],
   "other:z ai": [
    "reported"
   ],
-  "other:defense tech deal value hits new records": [
+  "other:a 125b parameter moe model reported running on a 12 gb consumer gpu with system ram offload": [
    "reported"
   ],
-  "other:european governments and regulated industries add digital sovereignty requirements to cloud procurement": [
+  "other:ai server demand straining circuit board supplies relief unlikely before mid 2028": [
    "reported"
   ],
-  "other:neoclouds ask inference providers to pay up to 50 of a contract up front": [
+  "other:appian research 96 of it leaders expect ai generated apps to add technical debt": [
    "reported"
   ],
-  "other:paper releases 120 000 decision benchmark showing voice ai models struggle with turn taking in group meetings": [
+  "other:delaware drafting legislation on ai agents running companies": [
    "reported"
   ],
-  "other:public markets sell off ai stocks private valuations have not pulled back so far": [
+  "other:eu plans a 50bn euro sovereign fund for strategic technologies such ai and quantum": [
+   "reported"
+  ],
+  "other:europe pushes digital sovereignty requirements into cloud procurement migration slow": [
+   "reported"
+  ],
+  "other:fbi investigating apparent breach of its ncic database sources say": [
+   "reported"
+  ],
+  "other:foreign investors sold record net 33 1b of taiwanese stocks in november": [
+   "reported"
+  ],
+  "other:france digitale publishes 24 tech policy proposals for 2027 presidential election": [
+   "reported"
+  ],
+  "other:gartner expects european it spending to rise 9 9 to 1 57 trillion in 2027": [
+   "reported"
+  ],
+  "other:government backs research tax credit cir and does not rule out adjustments": [
+   "reported"
+  ],
+  "other:introduction of claude ship a tool to automate pull request reviews and approvals": [
+   "reported"
+  ],
+  "other:jay clayton to be acting national cyber director pending kirsten davies senate confirmation sources say": [
+   "reported"
+  ],
+  "other:lean and mathlib communities state full confidence in alpoge riemann hypothesis proof": [
+   "reported"
+  ],
+  "other:nasdaq down 2 66 year to date dow and s and p 500 in correction": [
+   "reported"
+  ],
+  "other:nobo startups and coworking spaces in paris xe arrondissement band together a district brand with hexa and qonto": [
+   "reported"
+  ],
+  "other:obypay profile of qr code restaurant ordering platform and its founder": [
+   "reported"
+  ],
+  "other:public ai stocks retreat private markets not yet following": [
    "reported"
   ],
   "other:sources leading ai labs hold unreleased algorithmic breakthroughs that could break deployed cryptosystems": [
    "reported"
   ],
-  "other:sources rubio was not involved in efforts to reinstate jensen huang and was angered by his return": [
+  "other:sources say alice huang had contact with a china mss officer and her partner kang wei also worked with mss": [
    "reported"
   ],
-  "other:tech rout nasdaq down 2 66 year to date dow and s and p 500 close in correction territory": [
+  "other:trump says us will tax american companies that build data centers abroad": [
    "reported"
   ],
-  "other:wave of outages faa ground stoppage on nov 13 microsoft email outage and outages at chase bank of america apple and nsa internal": [
+  "other:uchicago and uc berkeley study minimal rag memory system bridge matches complex agent memory frameworks on standard benchmarks": [
+   "reported"
+  ],
+  "other:us senate passes baaja permitting reform 62 33 goes to house": [
+   "reported"
+  ],
+  "other:us smartphone shipments fell 9 yoy in q3 apple share rose to 57": [
+   "reported"
+  ],
+  "other:wave of outages across aviation banks microsoft email and nsa": [
    "reported"
   ],
   "other:1password": [
@@ -1083,25 +1162,7 @@
   "other:asml": [
    "reported"
   ],
-  "other:aircall": [
-   "reported"
-  ],
-  "other:appian": [
-   "reported"
-  ],
   "other:arianespace": [
-   "reported"
-  ],
-  "other:artemis": [
-   "reported"
-  ],
-  "other:bambu": [
-   "reported"
-  ],
-  "other:binance": [
-   "reported"
-  ],
-  "other:black forest": [
    "reported"
   ],
   "other:boom supersonic": [
@@ -1119,13 +1180,13 @@
   "other:citi": [
    "reported"
   ],
-  "other:claude ship": [
-   "reported"
-  ],
-  "other:coalition for language equity in ai research": [
+  "other:coalition for language equity in ai research clear": [
    "reported"
   ],
   "other:compendium": [
+   "reported"
+  ],
+  "other:conduct": [
    "reported"
   ],
   "other:datadog": [
@@ -1134,55 +1195,10 @@
   "other:deel": [
    "reported"
   ],
-  "other:deepmind": [
-   "reported"
-  ],
-  "other:delaware": [
-   "reported"
-  ],
-  "other:deutsche bank": [
-   "reported"
-  ],
-  "other:elevenlabs": [
-   "reported"
-  ],
-  "other:europe largest supercomputer": [
-   "reported"
-  ],
   "other:european commission": [
    "reported"
   ],
-  "other:fbi": [
-   "reported"
-  ],
-  "other:flipkart": [
-   "reported"
-  ],
-  "other:france digitale": [
-   "reported"
-  ],
-  "other:french": [
-   "reported"
-  ],
-  "other:global electronics association": [
-   "reported"
-  ],
-  "other:google antigravity": [
-   "reported"
-  ],
-  "other:gouvernement francais cir": [
-   "reported"
-  ],
-  "other:grafana": [
-   "reported"
-  ],
-  "other:hp": [
-   "reported"
-  ],
   "other:hadrian": [
-   "reported"
-  ],
-  "other:hardwood": [
    "reported"
   ],
   "other:hexa": [
@@ -1191,13 +1207,7 @@
   "other:huawei": [
    "reported"
   ],
-  "other:krak": [
-   "reported"
-  ],
-  "other:lean and mathlib communities": [
-   "reported"
-  ],
-  "other:maximilian228": [
+  "other:lawrence livermore national laboratory": [
    "reported"
   ],
   "other:megaspeed": [
@@ -1206,34 +1216,25 @@
   "other:meituan": [
    "reported"
   ],
+  "other:minimax": [
+   "reported"
+  ],
   "other:nerc": [
    "reported"
   ],
-  "other:national highway traffic safety administration": [
+  "other:nanjing university of aeronautics and astronautics and hong kong university of science and": [
    "reported"
   ],
   "other:neuralink": [
    "reported"
   ],
-  "other:nobo": [
-   "reported"
-  ],
-  "other:odola": [
-   "reported"
-  ],
-  "other:office of national cyber director": [
-   "reported"
-  ],
-  "other:openmetadata": [
-   "reported"
-  ],
   "other:openrouter": [
    "reported"
   ],
-  "other:polars": [
+  "other:rackspace": [
    "reported"
   ],
-  "other:rackspace": [
+  "other:ramp": [
    "reported"
   ],
   "other:rockstar games": [
@@ -1251,6 +1252,12 @@
   "other:shein": [
    "reported"
   ],
+  "other:shenzhen loop area institute": [
+   "reported"
+  ],
+  "other:slack": [
+   "reported"
+  ],
   "other:slush": [
    "reported"
   ],
@@ -1260,34 +1267,13 @@
   "other:stripe": [
    "reported"
   ],
-  "other:taiwanese stocks": [
-   "reported"
-  ],
-  "other:thinking machines": [
-   "reported"
-  ],
-  "other:u s senate": [
-   "reported"
-  ],
-  "other:uk": [
-   "reported"
-  ],
   "other:us air force": [
-   "reported"
-  ],
-  "other:us hyperscalers": [
    "reported"
   ],
   "other:university of sheffield": [
    "reported"
   ],
-  "other:volkswagen": [
-   "reported"
-  ],
   "other:x": [
-   "reported"
-  ],
-  "other:dbt": [
    "reported"
   ],
   "other:egenesis": [
@@ -1299,7 +1285,7 @@
   "other:llama cpp": [
    "reported"
   ],
-  "pricing:slack": [
+  "pricing:multiverse computing": [
    "reported"
   ],
   "round:agon": [
@@ -1311,9 +1297,6 @@
   "round:elevenlabs": [
    "in_talks"
   ],
-  "round:every": [
-   "closed"
-  ],
   "round:hoplite": [
    "closed"
   ],
@@ -1324,13 +1307,12 @@
    "closed"
   ],
   "round:simplexity": [
+   "announced",
    "closed"
-  ],
-  "round:stripe": [
-   "in_talks"
   ],
   "round:supertake": [
-   "closed"
+   "closed",
+   "announced"
   ],
   "round:zipher": [
    "closed"
@@ -1351,13 +1333,16 @@
    "in_talks"
   ],
   "round:altair semiconductor": [
+   "announced"
+  ],
+  "round:anthropic": [
    "closed"
   ],
   "round:aqura": [
    "closed"
   ],
   "round:avicena": [
-   "closed"
+   "announced"
   ],
   "round:backgrounder": [
    "closed"
@@ -1371,8 +1356,11 @@
   "round:bindwell": [
    "in_talks"
   ],
-  "round:circul egg": [
+  "round:callosum": [
    "closed"
+  ],
+  "round:circul egg": [
+   "announced"
   ],
   "round:compute desk": [
    "closed"
@@ -1386,16 +1374,25 @@
   "round:devengo": [
    "closed"
   ],
+  "round:duvo": [
+   "closed"
+  ],
   "round:elbic": [
    "closed"
   ],
   "round:embo": [
    "closed"
   ],
-  "round:epochal": [
+  "round:endra": [
    "closed"
   ],
+  "round:epochal": [
+   "announced"
+  ],
   "round:eticloud": [
+   "closed"
+  ],
+  "round:every": [
    "closed"
   ],
   "round:exa": [
@@ -1425,8 +1422,14 @@
   "round:myriota": [
    "closed"
   ],
+  "round:ona therapeutics": [
+   "closed"
+  ],
   "round:overland": [
    "in_talks"
+  ],
+  "round:philosopher king": [
+   "closed"
   ],
   "round:pliant": [
    "closed"
@@ -1438,10 +1441,10 @@
    "announced"
   ],
   "round:rialto": [
-   "closed"
+   "announced"
   ],
   "round:rogo": [
-   "announced"
+   "in_talks"
   ],
   "round:salvia bioelectronics": [
    "closed"
@@ -1469,6 +1472,9 @@
   ],
   "round:watersense": [
    "closed"
+  ],
+  "round:xpeng": [
+   "planned"
   ],
   "round:zin boats": [
    "closed"
