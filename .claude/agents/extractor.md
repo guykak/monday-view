@@ -48,7 +48,7 @@ If the issue has none of these, write `"stories": []`.
 
 - `headline`: your own short line, facts only.
 - `quote`: see above.
-- `story_date`: the date **the event happened** (YYYY-MM-DD), only if the issue states or clearly implies it ("on Tuesday", "yesterday", "today"); resolve against `issue_date`. Otherwise `null`. `date_basis`: `stated` or `undated`. Do not put the issue date in by default.
+- `story_date`: the date **the event happened** (YYYY-MM-DD), only if the issue states or clearly implies it ("on Tuesday", "yesterday", "today"); resolve against `issue_date`. Otherwise `null`. `date_basis`: `stated` or `undated`. Do not put the issue date in by default. "Now", "currently", "this week" give no date. A month without a day ("January 2027", "janvier 2027") gives `null`, never the 1st. The same holds for the `date` of a `facts[]` entry.
 - `status`:
   - rounds: `closed` or `announced` (raised, closed, secured, announced); `in_talks` (in talks, in discussions, seeking, "could raise", "up to" a figure being negotiated); `rumour` (unnamed sources say it may happen); `planned`.
   - acquisitions: `completed`, `signed`/`announced` (agreed deal), `bid` (offer made), `in_talks`, `rumour`, `refused`, `abandoned`.
@@ -62,7 +62,7 @@ If the issue has none of these, write `"stories": []`.
 - `status_note`: only when the issue's wording is weaker or narrower than the status you chose, two or three words in the issue's own sense: `considering` ("is considering raising"), `exploring`, `being finalised` ("is finalising a round", part still open), `first tranche`. Otherwise `null`. Do not use it to repeat the status.
 - `mention_type`: `story` (its own item), `deal_list` (one line in a list of deals), `passing` (referred to inside another story or essay).
 - `company`: the company the event is about, as the issue writes it (round: the company raising; acquisition: the **target**; ipo: the company listing; fund: the firm; pricing: the vendor). `aliases`: other spellings in the issue.
-- `description`: what the company does, at most 12 words, from the issue.
+- `description`: what the company does, at most 12 words, in the issue's own words. Say who founded it, or when, only if the issue says so and that sentence is in `quote` or a `facts[]` quote; "Bret Taylor's startup" does not mean Bret Taylor co-founded it.
 - `hq`: every HQ the issue states, as `{"city": ..., "country": "<ISO 3166 alpha-2>"}`. "London-based" gives `{"city":"London","country":"GB"}`. "Paris and San Carlos" gives two entries. Where the founders come from is not an HQ ("Bulgarian-founded Payhawk, based in London" is London only). A country adjective counts ("Dutch startup" → NL, city null). Do not guess from your own knowledge: if the issue gives no location, `[]`.
 - `stage`: `pre_seed, seed, series_a, series_b, series_c, series_d_plus, growth, extension, bridge` or `unstated`. `stage_as_written`: the words used. `is_combined_round`: true when one figure covers two rounds ("seed and Series A").
 - Money for a round:

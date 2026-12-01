@@ -43,3 +43,75 @@ def test_w48_1_an_unknown_basis_value_is_still_refused(tmp_path):
               valuation={"amount": 33_000_000_000, "currency": "USD", "qualifier": "exact", "valuation_basis": "whatever"})
     _, errs, _ = _load(tmp_path, [s])
     assert errs
+
+
+# ---------------------------------------------------------------- W48 error 2: dates and descriptions the issue does not support
+
+def _fact_issue(tmp_path, quote, date):
+    s = story("Hexa", "other", "reported", subtype="other", quote="Hexa lance un programme",
+              facts=[{"date": date, "text": "Programme starts in January 2027", "quote": quote}])
+    return _load(tmp_path, [s])
+
+
+@pytest.mark.parametrize("quote", ["Le nouveau programme doit débuter en janvier 2027.", "The programme starts in January 2027.",
+                                   "The programme starts in January, 2027."])
+def test_w48_2_a_month_only_date_is_not_turned_into_the_first_of_the_month(tmp_path, quote):
+    """Hexa: the issue says 'janvier 2027'; the extractor wrote 2027-01-01."""
+    issue_, errs, flags = _fact_issue(tmp_path, quote, "2027-01-01")
+    assert errs == []
+    assert issue_["stories"][0]["facts"][0]["date"] is None
+    assert any("month_only_date" in f for f in flags)
+
+
+@pytest.mark.parametrize("quote,date", [("Le programme débute le 1 janvier 2027.", "2027-01-01"),
+                                        ("The programme starts on January 1, 2027.", "2027-01-01"),
+                                        ("Le programme débute le 15 janvier 2027.", "2027-01-15"),
+                                        ("The programme starts in January 2027.", "2027-01-15")])
+def test_w48_2_a_stated_day_is_kept(tmp_path, quote, date):
+    """Only a first-of-month date with a month-only quote is nulled; a stated day, or any other day, is left alone."""
+    issue_, errs, _ = _fact_issue(tmp_path, quote, date)
+    assert errs == []
+    assert issue_["stories"][0]["facts"][0]["date"] == date
+
+
+def test_w48_2_a_month_only_story_date_becomes_undated(tmp_path):
+    s = story("Hexa", "other", "reported", subtype="other", quote="Le programme doit débuter en janvier 2027.",
+              story_date="2027-01-01", date_basis="stated")
+    issue_, errs, _ = _load(tmp_path, [s])
+    assert errs == []
+    st = issue_["stories"][0]
+    assert st["story_date"] is None and st["date_basis"] == "undated"
+
+
+def test_w48_2_a_stated_date_the_quote_cannot_support_is_flagged(tmp_path):
+    """Anthropic 'now trading below its IPO price' was dated 23 Nov although the quote carries no date. A date may
+    come from the sentence before the quote, so it is flagged, not dropped."""
+    s = story("Anthropic", "ipo", "listed", quote="Anthropic is now trading below its IPO price.",
+              story_date="2026-11-23", date_basis="stated")
+    issue_, errs, flags = _load(tmp_path, [s])
+    assert errs == []
+    assert issue_["stories"][0]["story_date"] == "2026-11-23"
+    assert "0:story_date_not_in_quote" in flags
+
+
+def test_w48_2_a_date_with_a_date_word_in_the_quote_is_not_flagged(tmp_path):
+    s = story("Acme", "round", "closed", quote="Acme raised $5M on Tuesday", story_date="2026-11-24", date_basis="stated")
+    _, _, flags = _load(tmp_path, [s])
+    assert not [f for f in flags if "story_date_not_in_quote" in f]
+
+
+def test_w48_2_a_founder_claim_in_a_description_needs_support_in_a_quote(tmp_path):
+    """Sierra: 'co-founded by Bret Taylor'; the issue only has the possessive 'Bret Taylor's ... startup'."""
+    s = story("Sierra", "round", "in_talks", quote="BRET TAYLOR'S CUSTOMER SERVICE AI STARTUP SIERRA SAYS IT'S FINALIZING A $1.75B+ ROUND",
+              description="Customer service AI startup co-founded by Bret Taylor")
+    issue_, errs, flags = _load(tmp_path, [s])
+    assert errs == []
+    assert "0:description_founder_claim_not_in_quote" in flags
+
+
+def test_w48_2_a_founder_claim_backed_by_a_fact_quote_is_not_flagged(tmp_path):
+    s = story("Korben", "round", "closed", quote="Korben raises 10 million euros", description="Robotics software, founded two years ago",
+              facts=[{"date": None, "text": "founded two years ago", "quote": "Korben, fondée il y a deux ans, lève 10 millions"}])
+    issue_, errs, flags = _load(tmp_path, [s])
+    assert errs == []
+    assert not [f for f in flags if "founder_claim" in f]

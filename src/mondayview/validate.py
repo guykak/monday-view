@@ -14,6 +14,33 @@ NON_RAISE_WORDS = r"(run[- ]?rate|annuali[sz]ed|\bARR\b|revenue|sales|bookings|t
 RAISE_WORDS = r"(rais|secur|clos|funding|round|invest|financing|lev[ée]|backing|inject|pocket|land|bag|nab|scor|collect|get|got)"
 
 
+MONTHS = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7, "august": 8, "september": 9,
+          "october": 10, "november": 11, "december": 12, "janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5,
+          "juin": 6, "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12}
+_MONTH_RE = "(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + ")"
+# a date word: weekday, month, today/yesterday, numeric date, "this/last week"
+DATE_CUE = re.compile(r"\b(today|yesterday|tomorrow|tonight|hier|aujourd|demain|(?:mon|tues?|wed(?:nes)?|thu(?:rs)?|fri|sat(?:ur)?|sun)(?:day)?|"
+                      r"lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|this (?:week|morning|month)|last (?:week|month)|"
+                      r"jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)\w*|\b" + _MONTH_RE + r"\b|\d{1,2}[/.-]\d{1,2}\b", re.I)
+FOUNDER_WORDS = re.compile(r"co-?found|found(?:ed|er)|fond(?:é|e|ateur|atrice)", re.I)
+
+
+def month_only_date(date_str, quote):
+    """A first-of-month date whose quote gives the month but no day ('janvier 2027', 'January 2027'):
+    the extractor filled in the 1st. Returns True when the quote does not support a day."""
+    if not (isinstance(date_str, str) and re.fullmatch(r"\d{4}-\d{2}-01", date_str) and isinstance(quote, str)):
+        return False
+    month = int(date_str[5:7])
+    for m in re.finditer(r"\b" + _MONTH_RE + r"\b", quote, re.I):
+        if MONTHS[m.group(1).lower()] != month:
+            continue
+        before, after = quote[:m.start()], quote[m.end():]
+        if re.search(r"\b\d{1,2}(?:er|st|nd|rd|th)?\s+(?:de\s+|of\s+)?$", before, re.I) or re.match(r"\s+\d{1,2}(?!\d)", after):
+            return False        # a day is written next to the month
+        return True
+    return False
+
+
 @lru_cache(maxsize=1)
 def schema():
     return json.loads((config.ROOT / "schemas" / "story.schema.json").read_text())
@@ -91,6 +118,11 @@ def clean_story(story):
         if s.get("equity_amount") is not None and not s.get("currency"):
             s["equity_amount"] = None
             flags.append("amount_without_currency")
+    if s.get("story_date") and s.get("date_basis") == "stated" and not DATE_CUE.search(f"{s.get('quote') or ''} {s.get('headline') or ''}"):
+        flags.append("story_date_not_in_quote")      # may come from the sentence before the quote: flagged, not dropped
+    quotes = " ".join([s.get("quote") or ""] + [f.get("quote") or "" for f in s.get("facts") or [] if isinstance(f, dict)])
+    if FOUNDER_WORDS.search(s.get("description") or "") and not FOUNDER_WORDS.search(quotes):
+        flags.append("description_founder_claim_not_in_quote")
     if len(s.get("quote", "")) > config.settings()["thresholds"]["quote_max_chars"]:
         s["quote"] = s["quote"][:300]
         flags.append("quote_truncated")
@@ -113,7 +145,13 @@ def repair(issue):
         if isinstance(st.get("quote"), str) and len(st["quote"]) > 300:
             st["quote"] = st["quote"][:300]
             flags.append(f"{n}:quote_cut")
+        if month_only_date(st.get("story_date"), st.get("quote")):
+            st["story_date"], st["date_basis"] = None, "undated"
+            flags.append(f"{n}:month_only_date_nulled")
         for f in st.get("facts") or []:
+            if isinstance(f, dict) and month_only_date(f.get("date"), f.get("quote")):
+                f["date"] = None
+                flags.append(f"{n}:month_only_date_nulled")
             if isinstance(f, dict) and isinstance(f.get("quote"), str) and len(f["quote"]) > 300:
                 f["quote"] = f["quote"][:300]
                 flags.append(f"{n}:fact_quote_cut")
