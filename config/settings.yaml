@@ -1,9 +1,9 @@
 # All run settings. Python reads this; nothing here is a secret.
 inbox: chief.geek@agentmail.to
-# Guy's checklist item 1: until he confirms the address, leave this empty and mode at dry-run.
+# Guy's checklist item 1: Guy confirmed this address on 1 Dec 2026 and asked for the Monday run to send to it.
 # guards.py refuses any send while recipient is empty.
 recipient: "guy@bigpi.vc"
-mode: dry-run            # dry-run | test | scheduled
+mode: scheduled          # dry-run | test | scheduled
 subject_prefix: "[TEST] "   # dropped at Phase 2 sign-off
 timezone: Europe/Athens
 run_time: "06:11"
