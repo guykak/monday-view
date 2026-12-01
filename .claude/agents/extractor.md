@@ -26,13 +26,13 @@ You extract structured facts from **one** newsletter issue. You are given: `inbo
 
 | event_type | Extract |
 |---|---|
-| `round` | Every funding round of a private company, any stage or size, including each company in a deal list. |
+| `round` | Every funding round of a private company, any stage or size, including each company in a deal list. An employee tender offer, a secondary share sale or a buyback is not a round: it is liquidity for existing holders (see `other`). |
 | `acquisition` | Every acquisition, merger or bid for a tech or venture-backed company. |
 | `ipo` | Any IPO status: planned, filed, priced, listed. Also commentary that refers to a specific IPO. |
 | `fund` | A VC/PE/growth fund raised, closed or launched. Not a hire, not a firm leading a round. |
 | `pricing` | A named AI model or API price change or new price list. |
 | `deal_mention` | A company named in a deals headline or list with no detail in the visible text ("Six notable deals: A, B, C and D", "X's $5B round (+ Y)"): one entry per named company, so its coverage is counted. Use this only when the text does not say what the deal is; if it does, use the proper type. Amounts stay null unless stated. |
-| `other` | The issue's other main news stories (top stories only, at most 8): leadership changes, regulation, lawsuits, market moves. Set `subtype` to one of `leadership, regulation, legal, market_move, product, earnings, layoffs, other`. |
+| `other` | The issue's other main news stories (top stories only, at most 8): leadership changes, regulation, lawsuits, market moves, employee tender offers and secondary sales (with the valuation in `facts[]`). Set `subtype` to one of `leadership, regulation, legal, market_move, product, earnings, layoffs, other`. |
 
 A mention counts even when brief: a company named in a deal list, or an essay that refers to "Anthropic's IPO", each get an entry (`mention_type`: `deal_list` or `passing`). A company named with no reference to the event does not.
 

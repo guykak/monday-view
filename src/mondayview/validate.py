@@ -22,6 +22,7 @@ _MONTH_RE = "(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + ")"
 DATE_CUE = re.compile(r"\b(today|yesterday|tomorrow|tonight|hier|aujourd|demain|(?:mon|tues?|wed(?:nes)?|thu(?:rs)?|fri|sat(?:ur)?|sun)(?:day)?|"
                       r"lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|this (?:week|morning|month)|last (?:week|month)|"
                       r"jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)\w*|\b" + _MONTH_RE + r"\b|\d{1,2}[/.-]\d{1,2}\b", re.I)
+TENDER_WORDS = re.compile(r"tender offer|employee (?:share |stock )?(?:sale|liquidity|buy-?back)|share buy-?back|secondary (?:sale|offering)", re.I)
 FOUNDER_WORDS = re.compile(r"co-?found|found(?:ed|er)|fond(?:é|e|ateur|atrice)", re.I)
 
 
@@ -94,6 +95,16 @@ def clean_story(story):
     s.setdefault("other_finance", [])
     s.setdefault("facts", [])
     s.setdefault("non_raise_figures", [])
+    if s["event_type"] == "round" and not s.get("equity_amount") and not s.get("mixed_total") and s.get("stage") in (None, "unstated") \
+            and TENDER_WORDS.search(" ".join([s.get("quote") or "", s.get("stage_as_written") or ""] +
+                                             [str(o.get("note") or "") for o in s.get("other_finance") or [] if isinstance(o, dict)])):
+        # an employee tender offer / secondary sale is liquidity for existing holders, not a funding round (W48: Stripe)
+        for k in ("stage", "stage_as_written", "is_combined_round", "equity_amount", "currency", "amount_qualifier", "mixed_total",
+                  "other_finance", "valuation", "valuation_basis", "leads", "founder_leads", "tech_area"):
+            s.pop(k, None)
+        s.update(event_type="other", subtype="other", status="reported", timing=s.get("timing") or "new")
+        s.setdefault("other_finance", [])
+        flags.append("tender_offer_is_not_a_round")
     if s["event_type"] == "round":
         s.setdefault("stage", "unstated")
         if s.get("stage") is None:

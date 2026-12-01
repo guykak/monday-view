@@ -136,3 +136,49 @@ def test_w48_3_the_prior_warning_is_printed(tmp_path, capsys):
     msg = build.prior_warning(None)
     assert msg and "prior" in msg.lower()
     assert build.prior_warning({}) is None
+
+
+# ---------------------------------------------------------------- W48 Stripe: an employee tender offer is not a round
+
+STRIPE_QUOTE = ("SOURCES: STRIPE IS IN DISCUSSIONS FOR AN EMPLOYEE SHARE TENDER OFFER THAT WOULD VALUE IT ABOVE $200B, "
+                "UP FROM $159B EARLIER IN 2026, SET TO CLOSE IN EARLY 2027")
+
+
+def _stripe(**kw):
+    s = story("Stripe", "round", "in_talks", quote=STRIPE_QUOTE, stage="unstated", equity_amount=None, currency=None,
+              valuation={"amount": 200_000_000_000, "currency": "USD", "qualifier": "more_than"},
+              other_finance=[{"type": "secondary", "amount": None, "currency": None, "note": "employee share tender offer"}])
+    s.update(kw)
+    return s
+
+
+def test_w48_4_a_tender_offer_typed_as_a_round_is_retyped(tmp_path):
+    issue_, errs, flags = _load(tmp_path, [_stripe()])
+    assert errs == []
+    st = issue_["stories"][0]
+    assert st["event_type"] == "other" and st["subtype"] == "other" and st["status"] == "reported"
+    assert "0:tender_offer_is_not_a_round" in flags
+
+
+def test_w48_4_stripe_is_not_in_the_round_blocks():
+    from conftest import build_blocks
+    _, b = build_blocks([issue("TLDR", "2026-11-26", [_stripe()]), issue("Techmeme", "2026-11-25", [_stripe()])], week="2026-W48")
+    names = [r["company"] for r in b["block3"]["in_talks"]] + [r["company"] for r in b["block3"]["rows"]]
+    assert "Stripe" not in names
+
+
+def test_w48_4_a_real_round_that_mentions_a_secondary_stays_a_round(tmp_path):
+    s = story("Acme", "round", "closed", quote="Acme raised $100M Series B, including a $20M secondary sale to employees",
+              stage="series_b", equity_amount=80_000_000, currency="USD",
+              other_finance=[{"type": "secondary", "amount": 20_000_000, "currency": "USD", "note": "employee secondary"}])
+    issue_, errs, _ = _load(tmp_path, [s])
+    assert errs == []
+    assert issue_["stories"][0]["event_type"] == "round"
+
+
+def test_w48_4_a_round_without_an_equity_figure_is_kept_when_the_issue_does_not_say_tender(tmp_path):
+    s = story("Acme", "round", "in_talks", quote="Acme is in talks to raise at a $5B valuation", stage="unstated", equity_amount=None,
+              currency=None, valuation={"amount": 5_000_000_000, "currency": "USD", "qualifier": "exact"})
+    issue_, errs, _ = _load(tmp_path, [s])
+    assert errs == []
+    assert issue_["stories"][0]["event_type"] == "round"
