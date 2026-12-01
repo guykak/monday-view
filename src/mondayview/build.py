@@ -46,12 +46,26 @@ def prior_warning(prior):
     return None
 
 
-def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, drop_ids=(), run_date=None, weeks_of_history=0):
+def tag_overrides_from(report):
+    """A tech-area tag the fact-check failed is not a failed check and never drops an event: the company's
+    area becomes 'other'. Returns the lower-cased company names to retag (the first report only)."""
+    return {str(t.get("company") or "").strip().lower() for t in (report or {}).get("tags", [])
+            if t.get("verdict") == "fail" and t.get("company")}
+
+
+def apply_retag(events, names):
+    """Copies of the events with tech_area 'other' for the named companies; the extraction is left as it is."""
+    names = {n.lower() for n in names}
+    return [dict(e, tech_area="other") if (e.get("company") or "").strip().lower() in names else e for e in events]
+
+
+def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, drop_ids=(), run_date=None, weeks_of_history=0, retag=()):
     y, w = week_id.split("-W")
     monday, sunday = week.week_bounds(int(y), int(w))
     issues, failed, flags = validate.load_dir(extracted, issue_list)
     all_events = merge.merge(issues)
     events = [e for e in all_events if e["id"] not in set(drop_ids) and event_ref(e) not in set(drop_ids)]
+    events = apply_retag(events, retag)
     blocks = blocks_mod.build(events, issue_list, monday, sunday, prior=prior, editorial=editorial or {},
                               run_date=run_date, weeks_of_history=weeks_of_history)
     blocks["footer"]["withheld"] = len(all_events) - len(events)
@@ -84,14 +98,15 @@ def main(argv=None):
     a = ap.parse_args(argv)
     editorial = json.loads(Path(a.editorial).read_text(encoding="utf-8")) if a.editorial and Path(a.editorial).exists() else {}
     prior = json.loads(Path(a.prior).read_text()).get("status_history") if a.prior and Path(a.prior).exists() else None
-    drop = []
+    drop, retag = [], set()
     if a.drop and Path(a.drop).exists():
         recheck = json.loads(Path(a.recheck).read_text()) if a.recheck and Path(a.recheck).exists() else None
         drop = sorted(drops_from(json.loads(Path(a.drop).read_text()), recheck))
+        retag = tag_overrides_from(json.loads(Path(a.drop).read_text()))
     if prior_warning(prior):
         print(prior_warning(prior))
     res = run(a.week, a.extracted, load_issue_list(a.issues), a.out, editorial, prior, drop,
-              date.fromisoformat(a.run_date) if a.run_date else None)
+              date.fromisoformat(a.run_date) if a.run_date else None, retag=retag)
     from . import config, factcheck_plan, guards, render_email
     render_email.write_all(res["blocks"], a.out)
     b = res["blocks"]

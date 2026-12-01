@@ -524,3 +524,19 @@ def test_fc5_a_lead_named_as_founder_by_another_source_is_marked():
                                                      founder_background="Armand Thiberge, founder of Brevo")])]
     _, b = build_blocks(iss)
     assert "Armand Thiberge (founder) and Impala" in render_email.render_md(b)
+
+
+def test_fc4_a_failed_tech_area_tag_goes_to_other_and_never_fails_or_drops_the_event():
+    """W48 WaterSense: the fact-check disputed a tech-area tag. A tag it fails is not a failed check: the company
+    stays in the email, and its area becomes 'other'. A passed tag is left alone."""
+    from mondayview import build
+    report = {"checks": [], "tags": [{"company": "WaterSense", "tech_area": "energy_climate_hardware", "verdict": "fail"},
+                                    {"company": "Starforge", "tech_area": "energy_climate_hardware", "verdict": "pass"}]}
+    assert build.tag_overrides_from(report) == {"watersense"}
+    assert build.drops_from(report) == set()                                     # a tag is never a reason to drop
+    events, _ = build_blocks([issue("Sifted", "2026-11-24", [story("WaterSense", tech_area="energy_climate_hardware", hq=[{"city": "Warsaw", "country": "PL"}]),
+                                                              story("Starforge", tech_area="energy_climate_hardware", hq=[{"city": "Munich", "country": "DE"}])])])
+    out = build.apply_retag(events, {"watersense"})
+    by = {e["company"]: e["tech_area"] for e in out}
+    assert by == {"WaterSense": "other", "Starforge": "energy_climate_hardware"}
+    assert {e["company"]: e["tech_area"] for e in events}["WaterSense"] == "energy_climate_hardware"   # the extraction itself is not changed
