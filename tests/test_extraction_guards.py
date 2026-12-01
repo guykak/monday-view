@@ -115,3 +115,24 @@ def test_w48_2_a_founder_claim_backed_by_a_fact_quote_is_not_flagged(tmp_path):
     issue_, errs, flags = _load(tmp_path, [s])
     assert errs == []
     assert not [f for f in flags if "founder_claim" in f]
+
+
+# ---------------------------------------------------------------- W48 reproducibility: a build without --prior counts differently
+
+def test_w48_3_the_build_records_whether_a_prior_summary_was_used(tmp_path):
+    """W48 built from the same extraction gave 35 early-stage rounds with the previous week's summary and 40 without it
+    (events already reported earlier are only excluded with it). The build must say which it was, and say it loudly."""
+    from mondayview import build
+    il = [{"file": "a.json", "family": "Sifted", "letter": "Sifted", "issue_date": "2026-11-24", "message_id": "<m@x>", "set": "counting"}]
+    (tmp_path / "a.json").write_text(json.dumps(issue("Sifted", "2026-11-24", [story("Acme")])), encoding="utf-8")
+    without = build.run("2026-W48", tmp_path, il)
+    with_prior = build.run("2026-W48", tmp_path, il, prior={})
+    assert without["blocks"]["extraction"]["prior_used"] is False
+    assert with_prior["blocks"]["extraction"]["prior_used"] is True
+
+
+def test_w48_3_the_prior_warning_is_printed(tmp_path, capsys):
+    from mondayview import build
+    msg = build.prior_warning(None)
+    assert msg and "prior" in msg.lower()
+    assert build.prior_warning({}) is None

@@ -37,6 +37,15 @@ def drops_from(report, recheck=None):
     return out
 
 
+def prior_warning(prior):
+    """A build without the previous week's status history counts events already reported earlier as new
+    (W48: 40 early-stage rounds instead of 35). Say so."""
+    if prior is None:
+        return ("WARNING: no prior summary (--prior missing or file not found): events already reported in earlier "
+                "weeks are counted again, so the numbers differ from a build with it.")
+    return None
+
+
 def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, drop_ids=(), run_date=None, weeks_of_history=0):
     y, w = week_id.split("-W")
     monday, sunday = week.week_bounds(int(y), int(w))
@@ -46,7 +55,8 @@ def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, dr
     blocks = blocks_mod.build(events, issue_list, monday, sunday, prior=prior, editorial=editorial or {},
                               run_date=run_date, weeks_of_history=weeks_of_history)
     blocks["footer"]["withheld"] = len(all_events) - len(events)
-    blocks["extraction"] = {"issues": len(issue_list), "loaded": len(issues), "failed": failed, "flags": flags}
+    blocks["extraction"] = {"issues": len(issue_list), "loaded": len(issues), "failed": failed, "flags": flags,
+                            "prior_used": prior is not None}
     result = {"events": events, "blocks": blocks, "issues": issues, "failed": failed}
     if out:
         out = Path(out)
@@ -78,6 +88,8 @@ def main(argv=None):
     if a.drop and Path(a.drop).exists():
         recheck = json.loads(Path(a.recheck).read_text()) if a.recheck and Path(a.recheck).exists() else None
         drop = sorted(drops_from(json.loads(Path(a.drop).read_text()), recheck))
+    if prior_warning(prior):
+        print(prior_warning(prior))
     res = run(a.week, a.extracted, load_issue_list(a.issues), a.out, editorial, prior, drop,
               date.fromisoformat(a.run_date) if a.run_date else None)
     from . import config, factcheck_plan, guards, render_email
