@@ -5,9 +5,9 @@
  "subject": "[TEST] Monday view W48",
  "send": false,
  "labels": [],
- "html_bytes": 18642,
- "html_sha256": "7fe609f47d5bdd70c762cf3b1bcd2c83558a44b4c31671e6456f168d2868b5d0",
- "text_bytes": 3576,
+ "html_bytes": 18567,
+ "html_sha256": "0e4fc531e1c44913768cd2e94316388f17f5dbdcc5ec0d5bdd3e94ae2ba24143",
+ "text_bytes": 3501,
  "cc": [],
  "bcc": []
 }

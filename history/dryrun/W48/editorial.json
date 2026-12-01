@@ -8,7 +8,7 @@
   "facts": [
    {
     "date": "2026-11-23",
-    "text": "Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B; the companies have not given one.",
+    "text": "Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B.",
     "sources": [
      {
       "file": "2026-11-24_techmeme_10b0b848.json",
@@ -65,7 +65,7 @@
    ]
   },
   "Decart": {
-   "text": "price not announced; a source puts it at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
+   "text": "a source puts the price at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
    "sources": [
     {
      "file": "2026-11-24_techmeme_10b0b848.json",

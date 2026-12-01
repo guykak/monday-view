@@ -51,7 +51,7 @@
   "facts": [
    {
     "date": "2026-11-23",
-    "text": "Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B; the companies have not given one.",
+    "text": "Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B.",
     "sources": [
      {
       "file": "2026-11-24_techmeme_10b0b848.json",
@@ -97,13 +97,13 @@
   }
  },
  "block2": {
-  "count_world": 32,
+  "count_world": 34,
   "count_europe": 17,
   "mix_world": {
    "family": "Sifted",
    "carried": 19,
-   "total": 32,
-   "without": 17,
+   "total": 34,
+   "without": 19,
    "dominant": true,
    "label": "worldwide"
   },
@@ -324,6 +324,7 @@
   "ids_world": [
    "round:acorda:2026-11-23",
    "round:agon:2026-11-23",
+   "round:aidenai:2026-11-25",
    "round:altair-semiconductor:2026-11-26",
    "round:aqura-systems:2026-11-26",
    "round:archer:2026-11-23",
@@ -335,6 +336,7 @@
    "round:devengo:2026-11-23",
    "round:elbic:2026-11-26",
    "round:embo:2026-11-24",
+   "round:every:2026-11-25",
    "round:helix:2026-11-23",
    "round:hoplite:2026-11-23",
    "round:intelligent-legal-solutions:2026-11-25",
@@ -493,12 +495,13 @@
     "id": "round:elevenlabs:2026-11-27:talks",
     "company": "ElevenLabs",
     "amount": null,
-    "valuation": "~$33B",
+    "valuation": "$33B",
     "families": [
-     "Sifted"
+     "Sifted",
+     "Techmeme"
     ],
     "status": "in_talks",
-    "status_note": null
+    "status_note": "early talks"
    },
    {
     "id": "round:bilt:2026-11-23:talks",
@@ -553,7 +556,7 @@
     "n_families": 3,
     "dots": "●●●",
     "description": "Team and optimization technology that could improve Trainium performance",
-    "note": "price not announced; a source puts it at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
+    "note": "a source puts the price at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
     "confirmed_by_company": false
    },
    {
@@ -667,8 +670,8 @@
   ],
   "silent_letters": [],
   "silent_deal_carrying": [],
-  "next_price_check": "7 Dec",
-  "withheld": 1
+  "next_price_check": "4 Jan",
+  "withheld": 0
  },
  "fx_log": [
   {
@@ -690,18 +693,47 @@
  "context_note": null,
  "extraction": {
   "issues": 53,
-  "loaded": 52,
-  "failed": {
-   "2026-11-26_techmeme_65d23727.json": [
-    "stories/3/valuation: Additional properties are not allowed ('valuation_basis' was unexpected)",
-    "stories/5/valuation: Additional properties are not allowed ('valuation_basis' was unexpected)"
-   ]
-  },
+  "loaded": 53,
+  "failed": {},
   "flags": {
+   "2026-11-23_alphasignal_b2ad0c69.json": [
+    "0:story_date_not_in_quote"
+   ],
+   "2026-11-24_techmeme_10b0b848.json": [
+    "0:description_founder_claim_not_in_quote",
+    "15:story_date_not_in_quote"
+   ],
+   "2026-11-25_maddyness_ab612384.json": [
+    "2:month_only_date_nulled"
+   ],
+   "2026-11-25_newcomer_b205a662.json": [
+    "4:story_date_not_in_quote"
+   ],
+   "2026-11-25_techmeme_f578be24.json": [
+    "1:tender_offer_is_not_a_round"
+   ],
+   "2026-11-26_maddyness_3e323a5b.json": [
+    "0:story_date_not_in_quote"
+   ],
+   "2026-11-26_techmeme_65d23727.json": [
+    "3:valuation_basis_moved",
+    "5:valuation_basis_moved"
+   ],
+   "2026-11-27_maddyness_3ea298bb.json": [
+    "0:description_founder_claim_not_in_quote"
+   ],
+   "2026-11-27_not-boring_f4b483e2.json": [
+    "1:story_date_not_in_quote",
+    "5:story_date_not_in_quote"
+   ],
+   "2026-11-27_sifted_88f04774.json": [
+    "0:story_date_not_in_quote"
+   ],
    "2026-11-29_sunday-cet_27b95187.json": [
     "1:amount_was_non_raise"
    ]
-  }
+  },
+  "prior_used": true
  },
  "compact_level": 0
 }

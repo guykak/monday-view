@@ -1,7 +1,7 @@
 {
  "week": "2026-W48",
  "mode": "dry-run",
- "built_for_run_date": "2026-11-30",
+ "built_for_run_date": "2026-12-01",
  "cutoff_utc": null,
  "issues": 53,
  "issues_per_family": {
@@ -19,18 +19,49 @@
   "Sunday CET": 1,
   "TechCrunch Mobility": 1
  },
- "extraction_failed": [
-  "2026-11-26_techmeme_65d23727.json"
- ],
+ "extraction_failed": [],
  "repairs": {
+  "2026-11-23_alphasignal_b2ad0c69.json": [
+   "0:story_date_not_in_quote"
+  ],
+  "2026-11-24_techmeme_10b0b848.json": [
+   "0:description_founder_claim_not_in_quote",
+   "15:story_date_not_in_quote"
+  ],
+  "2026-11-25_maddyness_ab612384.json": [
+   "2:month_only_date_nulled"
+  ],
+  "2026-11-25_newcomer_b205a662.json": [
+   "4:story_date_not_in_quote"
+  ],
+  "2026-11-25_techmeme_f578be24.json": [
+   "1:tender_offer_is_not_a_round"
+  ],
+  "2026-11-26_maddyness_3e323a5b.json": [
+   "0:story_date_not_in_quote"
+  ],
+  "2026-11-26_techmeme_65d23727.json": [
+   "3:valuation_basis_moved",
+   "5:valuation_basis_moved"
+  ],
+  "2026-11-27_maddyness_3ea298bb.json": [
+   "0:description_founder_claim_not_in_quote"
+  ],
+  "2026-11-27_not-boring_f4b483e2.json": [
+   "1:story_date_not_in_quote",
+   "5:story_date_not_in_quote"
+  ],
+  "2026-11-27_sifted_88f04774.json": [
+   "0:story_date_not_in_quote"
+  ],
   "2026-11-29_sunday-cet_27b95187.json": [
    "1:amount_was_non_raise"
   ]
  },
- "events": 223,
- "words": 607,
+ "events": 229,
+ "words": 595,
  "compact_level": 0,
- "html_bytes": 18642,
+ "html_bytes": 18567,
  "checks": {
   "words_in_range": true,
   "html_under_limit": true,
@@ -1023,7 +1054,13 @@
   "acquisition:wacom": [
    "signed"
   ],
+  "fund:a16z": [
+   "planned"
+  ],
   "fund:eu": [
+   "planned"
+  ],
+  "ipo:phonepe": [
    "planned"
   ],
   "ipo:revolut": [
@@ -1117,6 +1154,9 @@
    "reported"
   ],
   "other:wave of outages across aviation banks microsoft email and nsa": [
+   "reported"
+  ],
+  "other:1password": [
    "reported"
   ],
   "other:asml": [
@@ -1254,6 +1294,9 @@
   "round:archer": [
    "closed"
   ],
+  "round:elevenlabs": [
+   "in_talks"
+  ],
   "round:hoplite": [
    "closed"
   ],
@@ -1281,6 +1324,9 @@
    "closed"
   ],
   "round:acutronic": [
+   "closed"
+  ],
+  "round:aidenai": [
    "closed"
   ],
   "round:aikido": [
@@ -1334,9 +1380,6 @@
   "round:elbic": [
    "closed"
   ],
-  "round:elevenlabs": [
-   "in_talks"
-  ],
   "round:embo": [
    "closed"
   ],
@@ -1347,6 +1390,9 @@
    "announced"
   ],
   "round:eticloud": [
+   "closed"
+  ],
+  "round:every": [
    "closed"
   ],
   "round:exa": [

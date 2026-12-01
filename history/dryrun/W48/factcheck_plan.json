@@ -43,7 +43,7 @@
    "block": 1,
    "kind": "number",
    "item": "Decart",
-   "claim": "2026-11-23: Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B; the companies have not given one.",
+   "claim": "2026-11-23: Amazon agreed to acquire much of Decart, including its optimization stack, founding team and AI researchers. A source puts the price at about $7.5B.",
    "event_id": "acquisition:decart:2026-11-22",
    "event_ref": "acquisition:decart",
    "sources": [
@@ -403,10 +403,15 @@
    "block": 3,
    "kind": "number",
    "item": "ElevenLabs",
-   "claim": "ElevenLabs: in talks, not closed; amount not stated at ~$33B",
+   "claim": "ElevenLabs: early talks, not closed; amount not stated at $33B",
    "event_id": "round:elevenlabs:2026-11-27:talks",
    "event_ref": "round:elevenlabs",
    "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-11-26_techmeme_65d23727.json"
+    },
     {
      "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
      "family": "Sifted",
@@ -523,7 +528,7 @@
    "block": 4,
    "kind": "number",
    "item": "Decart",
-   "claim": "Amazon acquires Decart: $7.5B; status announced. Note: price not announced; a source puts it at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
+   "claim": "Amazon acquires Decart: $7.5B; status announced. Note: a source puts the price at about $7.5B; Amazon takes much of the company (optimization stack, founding team, researchers), not all of it",
    "event_id": "acquisition:decart:2026-11-22",
    "event_ref": "acquisition:decart",
    "sources": [
@@ -619,7 +624,7 @@
    ]
   }
  ],
- "reopens": 14,
+ "reopens": 15,
  "sample_tags": [
   {
    "company": "Korben",

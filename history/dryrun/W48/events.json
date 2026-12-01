@@ -1699,6 +1699,85 @@
   ]
  },
  {
+  "id": "fund:a16z:2026-11-25",
+  "event_type": "fund",
+  "subtype": null,
+  "company": "A16Z",
+  "aliases": [],
+  "description": null,
+  "headline": "a16z in talks to raise about $20B across its next set of funds, per sources",
+  "event_date": "2026-11-25",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "planned",
+  "status_history": [
+   {
+    "status": "planned",
+    "date": "2026-11-25",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Techmeme"
+  ],
+  "n_families": 1,
+  "hq": [],
+  "stage": null,
+  "stage_as_written": null,
+  "is_combined_round": false,
+  "equity_amount": null,
+  "currency": null,
+  "amount_qualifier": null,
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": null,
+  "valuation_basis": null,
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": {
+   "amount": 20000000000,
+   "currency": "USD",
+   "qualifier": "about"
+  },
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": null,
+  "tech_area_votes": {},
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "planned",
+    "mention_type": "story",
+    "headline": "a16z in talks to raise about $20B across its next set of funds, per sources",
+    "quote": "SOURCES: A16Z IS IN TALKS TO RAISE ~$20B ACROSS ITS NEXT SET OF FUNDS; ITS LAST SET, ANNOUNCED IN JANUARY AT $15B+, LATER GREW TO $20B+ WITH THREE ADD-ONS",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
   "id": "fund:eu:2026-11-28",
   "event_type": "fund",
   "subtype": null,
@@ -2246,6 +2325,98 @@
   ]
  },
  {
+  "id": "ipo:phonepe:2026-11-25",
+  "event_type": "ipo",
+  "subtype": null,
+  "company": "PhonePe",
+  "aliases": [],
+  "description": "Walmart-backed Indian fintech",
+  "headline": "PhonePe resumes IPO preparations, targeting Q1 2027 debut at $12B-$15B valuation",
+  "event_date": "2026-11-25",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "planned",
+  "status_history": [
+   {
+    "status": "planned",
+    "date": "2026-11-25",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Techmeme"
+  ],
+  "n_families": 1,
+  "hq": [
+   {
+    "city": null,
+    "country": "IN",
+    "mentions": 1
+   }
+  ],
+  "stage": null,
+  "stage_as_written": null,
+  "is_combined_round": false,
+  "equity_amount": null,
+  "currency": null,
+  "amount_qualifier": null,
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": null,
+  "valuation_basis": null,
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": "fintech",
+  "tech_area_votes": {
+   "fintech": 1
+  },
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [
+   {
+    "date": null,
+    "text": "Targets a Q1 2027 debut at a $12B to $15B valuation, raising $1.2B to $1.5B",
+    "quote": "TARGETING A Q1 2027 DEBUT AT A $12B TO $15B VALUATION AND RAISING $1.2B TO $1.5B",
+    "family": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>"
+   }
+  ],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "planned",
+    "mention_type": "story",
+    "headline": "PhonePe resumes IPO preparations, targeting Q1 2027 debut at $12B-$15B valuation",
+    "quote": "SOURCES: WALMART-BACKED INDIAN FINTECH PHONEPE RESUMES ITS IPO PREPARATIONS, TARGETING A Q1 2027 DEBUT AT A $12B TO $15B VALUATION AND RAISING $1.2B TO $1.5B",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
   "id": "ipo:revolut:2026-11-23",
   "event_type": "ipo",
   "subtype": null,
@@ -2680,6 +2851,23 @@
     "mention_type": "story",
     "headline": "Nvidia board reverses dismissal of Jensen Huang",
     "quote": "On Monday morning Huang was back and the optimism returned — but only for a day.",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   },
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "reported",
+    "mention_type": "story",
+    "headline": "Nvidia board reinstated Jensen Huang as CEO under pressure from President Trump, per WSJ editorial board",
+    "quote": "NVIDIA'S BOARD REINSTATING JENSEN HUANG AS CEO UNDER PRESSURE FROM PRESIDENT TRUMP REPRESENTS “ANOTHER INSTALLMENT OF HIS REGRETTABLE STATE CAPITALISM”",
     "equity_amount": null,
     "currency": null,
     "is_press_release_reprint": false
@@ -3321,6 +3509,126 @@
     "mention_type": "story",
     "headline": "Google's Antigravity coding agent gains Orchestrator, pairing a planner model with an executor model",
     "quote": "Antigravity, Google’s counterpart to OpenAI's Codex and Anthropic’s Claude Code, gained Orchestrator, an option that allows larger models like Carbon or Neon to plan a task and have smaller models like Hydrogen carry it out.",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
+  "id": "other:spacex:2026-11-25",
+  "event_type": "other",
+  "subtype": "regulation",
+  "company": "SpaceX",
+  "aliases": [],
+  "description": "Plans a million orbital compute satellites on reusable Starships",
+  "headline": "FCC authorises SpaceX to deploy a constellation of up to 1 million orbital compute satellites",
+  "event_date": "2026-11-25",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "reported",
+  "status_history": [
+   {
+    "status": "reported",
+    "date": "2026-11-25",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Not Boring",
+   "TLDR",
+   "Techmeme"
+  ],
+  "n_families": 3,
+  "hq": [],
+  "stage": null,
+  "stage_as_written": null,
+  "is_combined_round": false,
+  "equity_amount": null,
+  "currency": null,
+  "amount_qualifier": null,
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": null,
+  "valuation_basis": null,
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": null,
+  "tech_area_votes": {},
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [
+   {
+    "date": null,
+    "text": "FCC deployment milestones: 1 satellite by 2033, 100,000 by 2035, 500,000 by 2038, 1,000,000 by 2040 operational",
+    "quote": "2033: 1 satellite • 2035: 100,000 satellites • 2038: 500,000 satellites • 2040: 1,000,000 satellites",
+    "family": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>"
+   }
+  ],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "reported",
+    "mention_type": "story",
+    "headline": "FCC approves SpaceX request for 1M satellites for space data centers (Starmind)",
+    "quote": "THE US FCC AUTHORIZES SPACEX TO DEPLOY ITS “STARMIND” CONSTELLATION OF 1M SATELLITES FOR DATA CENTERS IN SPACE",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   },
+   {
+    "family": "Not Boring",
+    "letter": "Not Boring",
+    "file": "2026-11-27_not-boring_f4b483e2.json",
+    "message_id": "<20261127133726.3.67a20e243dbd0e5c@mg-d1.substack.com>",
+    "sent_at": "2026-11-27T13:37:26.000Z",
+    "issue_date": "2026-11-27",
+    "story_date": "2026-11-26",
+    "date_basis": "issue_date_minus_1",
+    "status": "reported",
+    "mention_type": "story",
+    "headline": "FCC authorises SpaceX to deploy a constellation of up to 1 million orbital compute satellites",
+    "quote": "The FCC has given SpaceX the first authorization in U.S. history for a constellation of data centers in space.",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   },
+   {
+    "family": "TLDR",
+    "letter": "TLDR Hardware",
+    "file": "2026-11-27_tldr_5e611db4.json",
+    "message_id": "<010001a21d58493d-29140ec0-1b4c-455a-8021-e9a02fdcd640-000000@email.amazonses.com>",
+    "sent_at": "2026-11-27T14:10:54.000Z",
+    "issue_date": "2026-11-27",
+    "story_date": "2026-11-27",
+    "date_basis": "issue_date",
+    "status": "reported",
+    "mention_type": "story",
+    "headline": "FCC authorises SpaceX to deploy up to 1 million orbital AI data centre satellites",
+    "quote": "SpaceX has been authorized to launch a constellation of up to 1 million AI satellites that would link to each other optically",
     "equity_amount": null,
     "currency": null,
     "is_press_release_reprint": false
@@ -4136,99 +4444,6 @@
     "mention_type": "story",
     "headline": "Elon Musk says every American child will receive two SpaceX shares",
     "quote": "“Every child in America will receive two SpaceX shares, one from the company” and one from Elon Musk personally.",
-    "equity_amount": null,
-    "currency": null,
-    "is_press_release_reprint": false
-   }
-  ]
- },
- {
-  "id": "other:spacex:2026-11-26",
-  "event_type": "other",
-  "subtype": "regulation",
-  "company": "SpaceX",
-  "aliases": [],
-  "description": "Plans a million orbital compute satellites on reusable Starships",
-  "headline": "FCC authorises SpaceX to deploy a constellation of up to 1 million orbital compute satellites",
-  "event_date": "2026-11-26",
-  "first_seen": "2026-11-27T13:37:26.000Z",
-  "first_family": "Not Boring",
-  "status": "reported",
-  "status_history": [
-   {
-    "status": "reported",
-    "date": "2026-11-26",
-    "family": "Not Boring"
-   }
-  ],
-  "families": [
-   "Not Boring",
-   "TLDR"
-  ],
-  "n_families": 2,
-  "hq": [],
-  "stage": null,
-  "stage_as_written": null,
-  "is_combined_round": false,
-  "equity_amount": null,
-  "currency": null,
-  "amount_qualifier": null,
-  "other_finance": [],
-  "mixed_total": null,
-  "valuation": null,
-  "valuation_basis": null,
-  "leads": [],
-  "acquirer": null,
-  "acquirer_type": null,
-  "stake": null,
-  "status_note": null,
-  "founder_leads": [],
-  "price": null,
-  "consideration": null,
-  "confirmed_by_company": false,
-  "is_pe_buy_and_build": false,
-  "fund_name": null,
-  "fund_size": null,
-  "fund_strategy": null,
-  "fund_geography": null,
-  "fund_focus": null,
-  "tech_area": null,
-  "tech_area_votes": {},
-  "founder_background": null,
-  "non_raise_figures": [],
-  "n_reprints": 0,
-  "facts": [],
-  "mentions": [
-   {
-    "family": "Not Boring",
-    "letter": "Not Boring",
-    "file": "2026-11-27_not-boring_f4b483e2.json",
-    "message_id": "<20261127133726.3.67a20e243dbd0e5c@mg-d1.substack.com>",
-    "sent_at": "2026-11-27T13:37:26.000Z",
-    "issue_date": "2026-11-27",
-    "story_date": "2026-11-26",
-    "date_basis": "issue_date_minus_1",
-    "status": "reported",
-    "mention_type": "story",
-    "headline": "FCC authorises SpaceX to deploy a constellation of up to 1 million orbital compute satellites",
-    "quote": "The FCC has given SpaceX the first authorization in U.S. history for a constellation of data centers in space.",
-    "equity_amount": null,
-    "currency": null,
-    "is_press_release_reprint": false
-   },
-   {
-    "family": "TLDR",
-    "letter": "TLDR Hardware",
-    "file": "2026-11-27_tldr_5e611db4.json",
-    "message_id": "<010001a21d58493d-29140ec0-1b4c-455a-8021-e9a02fdcd640-000000@email.amazonses.com>",
-    "sent_at": "2026-11-27T14:10:54.000Z",
-    "issue_date": "2026-11-27",
-    "story_date": "2026-11-27",
-    "date_basis": "issue_date",
-    "status": "reported",
-    "mention_type": "story",
-    "headline": "FCC authorises SpaceX to deploy up to 1 million orbital AI data centre satellites",
-    "quote": "SpaceX has been authorized to launch a constellation of up to 1 million AI satellites that would link to each other optically",
     "equity_amount": null,
     "currency": null,
     "is_press_release_reprint": false
@@ -6469,6 +6684,81 @@
   ]
  },
  {
+  "id": "other:1password:2026-11-25",
+  "event_type": "other",
+  "subtype": "other",
+  "company": "1Password",
+  "aliases": [],
+  "description": null,
+  "headline": "1Password says attacker used an employee's GitHub account to push malicious code; some user names and emails taken",
+  "event_date": "2026-11-25",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "reported",
+  "status_history": [
+   {
+    "status": "reported",
+    "date": "2026-11-25",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Techmeme"
+  ],
+  "n_families": 1,
+  "hq": [],
+  "stage": null,
+  "stage_as_written": null,
+  "is_combined_round": false,
+  "equity_amount": null,
+  "currency": null,
+  "amount_qualifier": null,
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": null,
+  "valuation_basis": null,
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": null,
+  "tech_area_votes": {},
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "reported",
+    "mention_type": "story",
+    "headline": "1Password says attacker used an employee's GitHub account to push malicious code; some user names and emails taken",
+    "quote": "1PASSWORD SAYS AN ATTACKER USED AN EMPLOYEE'S GITHUB ACCOUNT TO PUSH MALICIOUS CODE TO ITS BACKEND, TAKING SOME USERS' NAMES AND EMAILS; VAULTS WEREN'T ACCESSED",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
   "id": "other:amd:2026-11-27",
   "event_type": "other",
   "subtype": "product",
@@ -8299,7 +8589,7 @@
     "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261124063047.2512e7ca6e.86137c9f@mail5.sea172.mcdlv.net>"
    },
    {
-    "date": "2027-01-01",
+    "date": null,
     "text": "Programme due to start in January 2027 at WAT incubator in Brussels",
     "quote": "Le nouveau programme doit débuter en janvier 2027.",
     "family": "Maddyness",
@@ -11042,6 +11332,90 @@
   ]
  },
  {
+  "id": "other:stripe:2026-11-24",
+  "event_type": "other",
+  "subtype": "other",
+  "company": "Stripe",
+  "aliases": [],
+  "description": null,
+  "headline": "Stripe in talks on employee tender offer valuing it above $200B",
+  "event_date": "2026-11-24",
+  "first_seen": "2026-11-25T01:08:36.000Z",
+  "first_family": "Techmeme",
+  "status": "reported",
+  "status_history": [
+   {
+    "status": "reported",
+    "date": "2026-11-24",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Techmeme"
+  ],
+  "n_families": 1,
+  "hq": [],
+  "stage": null,
+  "stage_as_written": null,
+  "is_combined_round": false,
+  "equity_amount": null,
+  "currency": null,
+  "amount_qualifier": null,
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": null,
+  "valuation_basis": null,
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": null,
+  "tech_area_votes": {},
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [
+   {
+    "date": null,
+    "text": "Earlier 2026 valuation of $159B",
+    "quote": "SOURCES: STRIPE IS IN DISCUSSIONS FOR AN EMPLOYEE SHARE TENDER OFFER THAT WOULD VALUE IT ABOVE $200B, UP FROM $159B EARLIER IN 2026, SET TO CLOSE IN EARLY 2027",
+    "family": "Techmeme",
+    "file": "2026-11-25_techmeme_f578be24.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261125010815.6e2a8a4068.12abb77e@mail189.atl101.mcdlv.net>"
+   }
+  ],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-25_techmeme_f578be24.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261125010815.6e2a8a4068.12abb77e@mail189.atl101.mcdlv.net>",
+    "sent_at": "2026-11-25T01:08:36.000Z",
+    "issue_date": "2026-11-25",
+    "story_date": "2026-11-24",
+    "date_basis": "issue_date_minus_1",
+    "status": "reported",
+    "mention_type": "story",
+    "headline": "Stripe in talks on employee tender offer valuing it above $200B",
+    "quote": "SOURCES: STRIPE IS IN DISCUSSIONS FOR AN EMPLOYEE SHARE TENDER OFFER THAT WOULD VALUE IT ABOVE $200B, UP FROM $159B EARLIER IN 2026, SET TO CLOSE IN EARLY 2027",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
   "id": "other:stripe:2026-11-26",
   "event_type": "other",
   "subtype": "market_move",
@@ -12640,6 +13014,119 @@
   ]
  },
  {
+  "id": "round:elevenlabs:2026-11-27:talks",
+  "event_type": "round",
+  "subtype": null,
+  "company": "ElevenLabs",
+  "aliases": [],
+  "description": "AI voice startup",
+  "headline": "ElevenLabs in early talks for a new round at a reported $33bn valuation",
+  "event_date": "2026-11-27",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "in_talks",
+  "status_history": [
+   {
+    "status": "in_talks",
+    "date": "2026-11-27",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Sifted",
+   "Techmeme"
+  ],
+  "n_families": 2,
+  "hq": [],
+  "stage": "unstated",
+  "stage_as_written": "funding round",
+  "is_combined_round": false,
+  "equity_amount": null,
+  "currency": null,
+  "amount_qualifier": null,
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": {
+   "amount": 33000000000,
+   "currency": "USD",
+   "qualifier": "exact"
+  },
+  "valuation_basis": null,
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": "early talks",
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": "ai_applications",
+  "tech_area_votes": {
+   "ai_applications": 2
+  },
+  "founder_background": null,
+  "non_raise_figures": [
+   {
+    "kind": "arr",
+    "text": "ITS ANNUAL RECURRING REVENUE IS NOW $700M"
+   }
+  ],
+  "n_reprints": 0,
+  "facts": [
+   {
+    "date": null,
+    "text": "Previous valuation was $22B in September",
+    "quote": "UP FROM $22B IN SEPTEMBER",
+    "family": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>"
+   }
+  ],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "in_talks",
+    "mention_type": "story",
+    "headline": "ElevenLabs in early talks for a 2027 round at a $33B target valuation, per sources",
+    "quote": "SOURCES: ELEVENLABS IS IN EARLY TALKS FOR A 2027 FUNDING ROUND AT A $33B TARGET VALUATION, UP FROM $22B IN SEPTEMBER; ITS ANNUAL RECURRING REVENUE IS NOW $700M",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   },
+   {
+    "family": "Sifted",
+    "letter": "Sifted Daily",
+    "file": "2026-11-27_sifted_88f04774.json",
+    "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
+    "sent_at": "2026-11-27T05:19:30.000Z",
+    "issue_date": "2026-11-27",
+    "story_date": "2026-11-27",
+    "date_basis": "stated",
+    "status": "in_talks",
+    "mention_type": "story",
+    "headline": "ElevenLabs in early talks for a new round at a reported $33bn valuation",
+    "quote": "AI voice startup ElevenLabs is in early talks for a new funding round that could value the company at $33bn, according to reports.",
+    "equity_amount": null,
+    "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
   "id": "round:genesis-ai:2026-11-23",
   "event_type": "round",
   "subtype": null,
@@ -13882,6 +14369,91 @@
     "headline": "Aevius raises $22M seed led by Insight Partners",
     "quote": "BOSTON-BASED AEVIUS, WHOSE FOUNDATION MODELS ANALYZE PATIENT HEALTH USING MEDICAL RECORDS, IMAGING, AND OTHER DATA, RAISED A $22M SEED LED BY INSIGHT PARTNERS",
     "equity_amount": 22000000,
+    "currency": "USD",
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
+  "id": "round:aidenai:2026-11-25",
+  "event_type": "round",
+  "subtype": null,
+  "company": "AidenAI",
+  "aliases": [],
+  "description": "helps enterprises integrate AI into apps, data infrastructure, and business workflows",
+  "headline": "AidenAI, New Jersey-based, raised a $32M Series A led by A91 Partners",
+  "event_date": "2026-11-25",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "closed",
+  "status_history": [
+   {
+    "status": "closed",
+    "date": "2026-11-25",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Techmeme"
+  ],
+  "n_families": 1,
+  "hq": [
+   {
+    "city": null,
+    "country": "US",
+    "mentions": 1
+   }
+  ],
+  "stage": "series_a",
+  "stage_as_written": "Series A",
+  "is_combined_round": false,
+  "equity_amount": 32000000,
+  "currency": "USD",
+  "amount_qualifier": "exact",
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": null,
+  "valuation_basis": null,
+  "leads": [
+   "A91 Partners"
+  ],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": "ai_applications",
+  "tech_area_votes": {
+   "ai_applications": 1
+  },
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "closed",
+    "mention_type": "story",
+    "headline": "AidenAI, New Jersey-based, raised a $32M Series A led by A91 Partners",
+    "quote": "NJ-BASED AIDENAI, WHICH HELPS ENTERPRISES INTEGRATE AI INTO APPS, DATA INFRASTRUCTURE, AND BUSINESS WORKFLOWS, RAISED A $32M SERIES A LED BY A91 PARTNERS",
+    "equity_amount": 32000000,
     "currency": "USD",
     "is_press_release_reprint": false
    }
@@ -15740,87 +16312,6 @@
   ]
  },
  {
-  "id": "round:elevenlabs:2026-11-27:talks",
-  "event_type": "round",
-  "subtype": null,
-  "company": "ElevenLabs",
-  "aliases": [],
-  "description": "AI voice startup",
-  "headline": "ElevenLabs in early talks for a new round at a reported $33bn valuation",
-  "event_date": "2026-11-27",
-  "first_seen": "2026-11-27T05:19:30.000Z",
-  "first_family": "Sifted",
-  "status": "in_talks",
-  "status_history": [
-   {
-    "status": "in_talks",
-    "date": "2026-11-27",
-    "family": "Sifted"
-   }
-  ],
-  "families": [
-   "Sifted"
-  ],
-  "n_families": 1,
-  "hq": [],
-  "stage": "unstated",
-  "stage_as_written": null,
-  "is_combined_round": false,
-  "equity_amount": null,
-  "currency": null,
-  "amount_qualifier": null,
-  "other_finance": [],
-  "mixed_total": null,
-  "valuation": {
-   "amount": 33000000000,
-   "currency": "USD",
-   "qualifier": "about"
-  },
-  "valuation_basis": null,
-  "leads": [],
-  "acquirer": null,
-  "acquirer_type": null,
-  "stake": null,
-  "status_note": null,
-  "founder_leads": [],
-  "price": null,
-  "consideration": null,
-  "confirmed_by_company": false,
-  "is_pe_buy_and_build": false,
-  "fund_name": null,
-  "fund_size": null,
-  "fund_strategy": null,
-  "fund_geography": null,
-  "fund_focus": null,
-  "tech_area": "ai_applications",
-  "tech_area_votes": {
-   "ai_applications": 1
-  },
-  "founder_background": null,
-  "non_raise_figures": [],
-  "n_reprints": 0,
-  "facts": [],
-  "mentions": [
-   {
-    "family": "Sifted",
-    "letter": "Sifted Daily",
-    "file": "2026-11-27_sifted_88f04774.json",
-    "message_id": "<1795756743925.8f11d543-75ce-44af-8370-a40512667488@20037605m.sifted.eu>",
-    "sent_at": "2026-11-27T05:19:30.000Z",
-    "issue_date": "2026-11-27",
-    "story_date": "2026-11-27",
-    "date_basis": "stated",
-    "status": "in_talks",
-    "mention_type": "story",
-    "headline": "ElevenLabs in early talks for a new round at a reported $33bn valuation",
-    "quote": "AI voice startup ElevenLabs is in early talks for a new funding round that could value the company at $33bn, according to reports.",
-    "equity_amount": null,
-    "currency": null,
-    "is_press_release_reprint": false
-   }
-  ]
- },
- {
   "id": "round:elysian:2026-11-22",
   "event_type": "round",
   "subtype": null,
@@ -16242,6 +16733,87 @@
     "quote": "Sheffield, UK-based EtiCloud, which provides cloud, cybersecurity and technology services to law firms and professional services businesses, secured £3.75m in debt financing from NatWest.",
     "equity_amount": null,
     "currency": null,
+    "is_press_release_reprint": false
+   }
+  ]
+ },
+ {
+  "id": "round:every:2026-11-25",
+  "event_type": "round",
+  "subtype": null,
+  "company": "Every",
+  "aliases": [],
+  "description": "media company providing consulting to help companies become AI-native",
+  "headline": "Every, an AI consulting and media company, raised a $17.5M Series A at a $110M post-money valuation",
+  "event_date": "2026-11-25",
+  "first_seen": "2026-11-26T01:03:44.000Z",
+  "first_family": "Techmeme",
+  "status": "closed",
+  "status_history": [
+   {
+    "status": "closed",
+    "date": "2026-11-25",
+    "family": "Techmeme"
+   }
+  ],
+  "families": [
+   "Techmeme"
+  ],
+  "n_families": 1,
+  "hq": [],
+  "stage": "series_a",
+  "stage_as_written": "Series A",
+  "is_combined_round": false,
+  "equity_amount": 17500000,
+  "currency": "USD",
+  "amount_qualifier": "exact",
+  "other_finance": [],
+  "mixed_total": null,
+  "valuation": {
+   "amount": 110000000,
+   "currency": "USD",
+   "qualifier": "exact"
+  },
+  "valuation_basis": "post_money",
+  "leads": [],
+  "acquirer": null,
+  "acquirer_type": null,
+  "stake": null,
+  "status_note": null,
+  "founder_leads": [],
+  "price": null,
+  "consideration": null,
+  "confirmed_by_company": false,
+  "is_pe_buy_and_build": false,
+  "fund_name": null,
+  "fund_size": null,
+  "fund_strategy": null,
+  "fund_geography": null,
+  "fund_focus": null,
+  "tech_area": "other",
+  "tech_area_votes": {
+   "other": 1
+  },
+  "founder_background": null,
+  "non_raise_figures": [],
+  "n_reprints": 0,
+  "facts": [],
+  "mentions": [
+   {
+    "family": "Techmeme",
+    "letter": "Techmeme",
+    "file": "2026-11-26_techmeme_65d23727.json",
+    "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261126010322.481df6dfff.96dd9647@mail109.atl31.mcdlv.net>",
+    "sent_at": "2026-11-26T01:03:44.000Z",
+    "issue_date": "2026-11-26",
+    "story_date": "2026-11-25",
+    "date_basis": "issue_date_minus_1",
+    "status": "closed",
+    "mention_type": "story",
+    "headline": "Every, an AI consulting and media company, raised a $17.5M Series A at a $110M post-money valuation",
+    "quote": "EVERY, A MEDIA COMPANY THAT PROVIDES CONSULTING SERVICES TO HELP COMPANIES BECOME AI-NATIVE, RAISED A $17.5M SERIES A AT A $110M POST-MONEY VALUATION",
+    "equity_amount": 17500000,
+    "currency": "USD",
     "is_press_release_reprint": false
    }
   ]
