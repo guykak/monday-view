@@ -15,16 +15,17 @@ def settings(**kw):
 HTML = "<html><body><table><tr><td>x</td></tr></table></body></html>"
 
 
-def test_default_mode_is_dry_run_with_one_test_recipient():
-    # Guy confirmed the address on 27 Nov 2026; the default mode stays dry-run.
+def test_default_mode_is_scheduled_with_one_test_recipient():
+    # Guy confirmed the address on 27 Nov 2026 and on 1 Dec 2026 asked for the Monday run to send to it.
+    # The subject keeps its [TEST] prefix until Phase 2 sign-off.
     s = config.settings()
-    assert s["mode"] == "dry-run" and s["subject_prefix"].startswith("[TEST]")
+    assert s["mode"] == "scheduled" and s["subject_prefix"].startswith("[TEST]")
     r = s["recipient"]
     assert isinstance(r, str) and r.count("@") == 1 and not any(c in r for c in ",; ")
 
 
 def test_dry_run_plan_sends_nothing_and_writes_under_dryrun():
-    p = plan.make_plan(datetime(2026, 11, 23, 4, 11, tzinfo=timezone.utc))
+    p = plan.make_plan(datetime(2026, 11, 23, 4, 11, tzinfo=timezone.utc), "mode=dry-run")
     assert (p["mode"], p["week"], p["sends"], p["labels_issues"], p["advances_cutoff"]) == ("dry-run", "W47", False, False, False)
     assert p["history_dir"] == "history/dryrun/W47"
     sp = guards.make_send_plan("dry-run", "W47", HTML, "x")
@@ -158,7 +159,7 @@ def test_editor_brief_holds_quotes_only(w47):
 def test_named_week_plan_has_a_whole_week_window():
     p = plan.make_plan(datetime(2026, 12, 9, 10, 0, tzinfo=timezone.utc), "mode=test week=W47")
     assert p["window_utc"] == ["2026-11-16T00:00:00+00:00", "2026-11-23T00:00:00+00:00"]
-    d = plan.make_plan(datetime(2026, 11, 30, 4, 11, tzinfo=timezone.utc))            # dry-run on a Monday: last week
+    d = plan.make_plan(datetime(2026, 11, 30, 4, 11, tzinfo=timezone.utc), "mode=dry-run")   # dry-run on a Monday: last week
     assert d["week"] == "W48" and d["window_utc"][0] == "2026-11-23T00:00:00+00:00"
 
 
@@ -174,3 +175,13 @@ def test_labels_match_whatever_case_agentmail_stores():
     out = collect.build_issue_list([collect.from_agentmail(x) for x in th])
     issues = out["issues"] if isinstance(out, dict) else out[0]
     assert not issues
+
+
+def test_the_7_dec_monday_run_sends_one_test_email_to_the_one_recipient():
+    """Guy, 1 Dec: the Monday run sends. One email, the confirmed address, [TEST] subject, mv-W49, no cc or bcc."""
+    p = plan.make_plan(datetime(2026, 12, 7, 4, 11, tzinfo=timezone.utc))
+    assert (p["mode"], p["week"], p["sends"], p["labels_issues"], p["advances_cutoff"]) == ("scheduled", "W49", True, True, True)
+    assert p["window_utc"][0] == "2026-11-30T04:00:00+00:00" and p["history_dir"] == "history/W49"
+    sp = guards.make_send_plan(p["mode"], p["week"], HTML, "x")
+    assert sp["recipient"] == "guy@bigpi.vc" and sp["subject"].startswith("[TEST] ")
+    assert sp["labels"] == ["monday-view", "mv-W49"] and sp["cc"] == [] and sp["bcc"] == [] and sp["send"] is True
