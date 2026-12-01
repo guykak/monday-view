@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2130c3d1b-a3803069-e58f-4f50-a377-f8ce7f8c85d9-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T14:11:38.000Z",
+  "subject": "The return of Jensen 🔄, Tesla-SpaceX merger advances 🤝, LLMs with Verilog 💻",
+  "notes": "Tesla/SpaceX: issue does not say which side is the target; SpaceX listed as company, acquirer left null.",
+  "stories": [
+    {
+      "headline": "Tesla and SpaceX reportedly aim to sign all-stock merger by year-end, roughly $3.5T company",
+      "quote": "TESLA AND SPACEX REPORTEDLY AIM TO SIGN AN ALL-STOCK MERGER BY YEAR-END, CREATING A ROUGHLY $3.5 TRILLION COMPANY",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "in_talks",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": ["Tesla"],
+      "description": null,
+      "hq": [],
+      "stake": null,
+      "acquirer": null,
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "stock",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": "2026-12-31",
+          "text": "FT says talks are moving toward a December 31 target; people familiar say agreement is not close",
+          "quote": "The FT says talks are moving toward a December 31 target, just before a new Congress where Democrats have vowed to probe Musk's companies, even though people familiar say an agreement isn't close."
+        }
+      ],
+      "status_note": null,
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia board unanimously reinstates Jensen Huang as CEO",
+      "quote": "NVIDIA'S BOARD UNANIMOUSLY REINSTATES JENSEN HUANG AS CEO",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Independent director investigation into foreign intelligence effort targeting Huang is pending; company searching for new Chief Compliance Officer",
+          "quote": "despite the pending independent director investigation into the foreign intelligence effort targeting him. The company is searching for a new Chief Compliance Officer"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Schumer accuses Nvidia CEO of shipping advanced chips to China in violation of export law",
+      "quote": "SCHUMER ACCUSES NVIDIA CEO JENSEN HUANG OF SHIPPING ADVANCED CHIPS TO CHINA IN VIOLATION OF EXPORT LAW, DAYS BEFORE A SENATE BANKING HEARING",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Uber and Nuro begin driverless testing of Lucid Gravity robotaxis in Bay Area; Q1 2027 launch",
+      "quote": "UBER AND NURO BEGIN DRIVERLESS TESTING OF LUCID GRAVITY ROBOTAXIS IN THE BAY AREA AHEAD OF A Q1 2027 COMMERCIAL LAUNCH",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nuro",
+      "aliases": ["Uber", "Lucid"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Uber committed to at least 20,000 Gravity SUVs over six years",
+          "quote": "Uber will own and operate the fleet and has committed to at least 20,000 Gravity SUVs over six years."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC files Texas tax-break application for $22.6B fab campus in Brazos County",
+      "quote": "TSMC FILES A TEXAS TAX-BREAK APPLICATION FOR A $22.6B, 3,232-ACRE 2NM-AND-BEYOND FAB CAMPUS IN BRAZOS COUNTY, WITH CONSTRUCTION TARGETED FOR 2027 TO 2031",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TSMC",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Filing proposes at least one logic fab and up to 2,099 direct jobs",
+          "quote": "The filing proposes at least one logic fab for AI, HPC, and mobile chips and up to 2,099 direct jobs."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

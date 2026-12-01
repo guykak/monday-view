@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a21838d8f8-3da780e5-6b1a-494c-954f-b4c04409dc2e-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T14:18:28.000Z",
+  "subject": "🔍 NVIDIA Nemotron Parse 2.0: OCR jumps 44%→91%, 2GB RAM",
+  "notes": "Model and repo digest; no funding, acquisition, IPO, fund or pricing events.",
+  "stories": [
+    {
+      "headline": "NVIDIA releases Nemotron Parse 2.0 document parsing model",
+      "quote": "NVIDIA just dropped Nemotron Parse 2.0, a small but capable model that turns scanned pages and PDFs into clean, structured data you can actually use.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "NVIDIA",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Multilingual OCR score went from 44% to 91%",
+          "quote": "Multilingual OCR score went from 44% to 91%"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261125073124.c239c4bc9c.a0351505@mail155.atl101.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T07:32:00.000Z",
+  "subject": "25.11 - Découvrez les 100 personnalités françaises de l'IA !",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Circul'egg opens a EUR 500,000 crowdfunding tranche to the public on Sowefund",
+      "quote": "Après avoir réuni 2 millions d'euros auprès d'industriels, elle ouvre une poche de 500 000 euros au grand public sur Sowefund.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Circul'egg", "aliases": [],
+      "description": "transforms discarded eggshells into ingredients for nutrition, cosmetics and materials",
+      "hq": [{"city": null, "country": "FR"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 500000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "crowdfunding open", "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Circul'egg earlier raised EUR 2 million from industrial investors",
+      "quote": "Après avoir réuni 2 millions d'euros auprès d'industriels, elle ouvre une poche de 500 000 euros au grand public sur Sowefund.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Circul'egg", "aliases": [],
+      "description": "transforms discarded eggshells into ingredients for nutrition, cosmetics and materials",
+      "hq": [{"city": null, "country": "FR"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 2000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Thibaud Elzière (Hexa) to launch programme for 200 European entrepreneurs in Brussels from January 2027",
+      "quote": "Au sein de WAT, futur incubateur XXL à Bruxelles, Thibaud Elzière s'apprête à prendre possession de l’ancien garage Renault Plaine, un bâtiment de 6 000 m² au sud de la capitale belge.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Hexa", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "NoBo district in Paris Xe unites startups under one banner, with Hexa and Qonto",
+      "quote": "Dans un périmètre d'environ 23 hectares dans le Xe arrondissement de Paris, startups, espaces de coworking, studios, cafés et restaurants pullulent.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "NoBo", "aliases": [], "description": null, "hq": [{"city": "Paris", "country": "FR"}],
+      "facts": [], "confidence": "medium"
+    }
+  ]
+}

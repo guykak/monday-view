@@ -1,0 +1,100 @@
+{
+ "stamp_utc": "20261201T110129Z",
+ "plan": {
+  "mode": "test",
+  "iso_year": 2026,
+  "week": "W48",
+  "monday": "2026-11-23",
+  "sunday": "2026-11-29",
+  "run_started_utc": "2026-12-01T10:50:14+00:00",
+  "history_dir": "history/test/W48",
+  "sends": true,
+  "labels_issues": false,
+  "advances_cutoff": false,
+  "window_utc": [
+   "2026-11-23T00:00:00+00:00",
+   "2026-11-30T00:00:00+00:00"
+  ]
+ },
+ "issues": 53,
+ "skipped": [
+  {
+   "sender": "Maddyness",
+   "sender_email": "maddyness@news.maddyness.com",
+   "subject": "Vos Newsletters font peau neuve : donnez-nous votre avis",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "Sifted Pro",
+   "sender_email": "marketing@sifted.eu",
+   "subject": "£250 off Sifted Pro, this week only",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AI Dev",
+   "sender_email": "aidev@deeplearning.ai",
+   "subject": "Every AI Dev NYC ticket now includes $850+ in value in AI tools",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "Up Round by Sifted",
+   "sender_email": "sifted@sifted.eu",
+   "subject": "Welcome to VC feudalism",
+   "reason": "ignored subject"
+  },
+  {
+   "sender": "Rhianon Nasta",
+   "sender_email": "marketing@sifted.eu",
+   "subject": "Who will run Europe’s AI-native back office?",
+   "reason": "ignored sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W48",
+  "mode": "test",
+  "words": 568,
+  "compact_level": 0,
+  "html_bytes": 17645,
+  "checks": {
+   "words_in_range": true,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": [
+    "Momentum"
+   ]
+  },
+  "extraction_failed": [
+   "2026-11-24_sifted_b5a1a82f.json",
+   "2026-11-26_maddyness_3e323a5b.json",
+   "2026-11-26_techmeme_65d23727.json",
+   "2026-11-29_sunday-cet_27b95187.json"
+  ],
+  "repairs": {
+   "2026-11-27_not-boring_f4b483e2.json": [
+    "7:story_date_not_in_quote"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "plan_collect": {
+    "start": "10:50Z"
+   },
+   "extract": {
+    "runs": 53,
+    "retries": 4
+   },
+   "build_editor": {},
+   "factcheck": {
+    "runs": 1
+   }
+  },
+  "subagents": 58,
+  "extractor_starts": 57,
+  "factcheck_starts": 1,
+  "main_session_list_threads_calls": 0,
+  "note": "test-mode rehearsal W48; issue list reused from the 1 Dec inbox listing; 4 of 53 extractions failed validation (fund_size as text) after one retry; fact-check 29/29; one [TEST] email sent to the recipient and verified"
+ },
+ "note": "Test-mode rehearsal W48: 49/53 extractions load (4 fund_size-as-text failures after one retry), fact-check 29/29, one [TEST] email sent to guy@bigpi.vc and verified; nothing labelled."
+}

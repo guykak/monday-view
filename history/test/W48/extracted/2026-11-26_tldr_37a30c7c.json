@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a218336fee-10b62a5b-8718-4a4c-8fc6-06aeafb44567-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T14:12:33.000Z",
+  "subject": "Stripe $200B valuation 💰, CrowdStrike to acquire Zscaler 🤝, Deel launches stablecoin card 💳",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Stripe discussing employee tender offer valuing it above $200B",
+      "quote": "Stripe is discussing a new employee tender offer that would value the payments company at more than $200 billion, with the transaction expected to close early next year.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Stripe", "aliases": [], "description": "payments company", "hq": [],
+      "facts": [
+        {"date": null, "text": "Tender offer would value Stripe at more than $200B; expected to close early next year", "quote": "a new employee tender offer that would value the payments company at more than $200 billion, with the transaction expected to close early next year."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "CrowdStrike agrees to acquire Zscaler for about $43.9B in all-stock deal",
+      "quote": "CrowdStrike agreed to acquire Zscaler for about $43.9 billion, combining CrowdStrike's endpoint and workload security with Zscaler's zero-trust network platform",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Zscaler", "aliases": [], "description": "zero-trust network security platform", "hq": [],
+      "stake": null, "acquirer": "CrowdStrike", "acquirer_type": "company",
+      "price": {"amount": 43900000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "stock", "confirmed_by_company": null, "is_pe_buy_and_build": false,
+      "tech_area": "other", "is_press_release_reprint": false, "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Combined company would start with more than $10B ARR and target about $1B revenue synergies", "quote": "The combined company would start with more than $10 billion of ARR, target roughly $1 billion of annual revenue synergies"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "GTCR exploring roughly $50B take-private of Global Payments",
+      "quote": "GTCR confirmed it is working on a potential take-private of Global Payments, where it already owns a 16.35% stake received through the Worldpay sale.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "in_talks", "status_note": "exploring", "mention_type": "story",
+      "company": "Global Payments", "aliases": [], "description": "payments company", "hq": [],
+      "stake": null, "acquirer": "GTCR", "acquirer_type": "financial",
+      "price": null, "consideration": "unstated", "confirmed_by_company": true, "is_pe_buy_and_build": false,
+      "tech_area": "fintech", "is_press_release_reprint": false, "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Deal could reportedly value Global Payments at around $50B", "quote": "A deal could reportedly value Global Payments at around $50 billion and would likely require additional partners"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Deel launches Stripe-powered stablecoin Visa card in 26 markets",
+      "quote": "Deel launched a Stripe-powered Visa card that lets eligible contractors spend DLUSD balances directly without first transferring funds to a bank",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Deel", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Rollout covers 26 markets; more than $45M held in DLUSD", "quote": "The rollout covers 26 markets across Latin America, the Caribbean, and Africa, builds on more than $45 million already held in DLUSD"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Payward's Krak plans early 2027 US credit cards with bitcoin cashback",
+      "quote": "PAYWARD'S KRAK PLANS EARLY 2027 LAUNCH OF US CREDIT CARDS WITH BITCOIN CASHBACK, INCLUDING ONE SECURED BY USDC",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Krak", "aliases": ["Payward"], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "WorldRemit founder launches Odola, a banking platform for migrants",
+      "quote": "WORLDREMIT FOUNDER LAUNCHES ODOLA TO BUILD A BROADER BANKING PLATFORM FOR MIGRANTS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Odola", "aliases": ["Odola Group"], "description": "fintech serving migrant workers with a fuller financial account", "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Adyen co-founder Pieter van der Does to retire as co-CEO at end of 2026",
+      "quote": "Adyen co-founder Pieter van der Does will retire as co-CEO at the end of 2026, with Ingo Uytdehaage becoming sole CEO after serving alongside him since 2023.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Adyen", "aliases": [], "description": null, "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Rialto raises $5M seed co-led by Robinhood",
+      "quote": "ROBINHOOD CO-LEADS $5 MILLION SEED ROUND FOR ONCHAIN TRADING PLATFORM RIALTO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Rialto", "aliases": [], "description": "onchain market-making and trade routing platform", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 5000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Robinhood"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Supertake raises $20M, seed round led by Adjacent",
+      "quote": "SUPERTAKE RAISES $20M TO LET AI AGENTS TURN YOUR MARKET PREDICTIONS INTO STOCK PORTFOLIOS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Supertake", "aliases": [], "description": "turns investment ideas in everyday language into shareable portfolio strategies", "hq": [],
+      "stage": "seed", "stage_as_written": "seed round", "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Adjacent"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    }
+  ]
+}

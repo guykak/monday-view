@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a20deab957-691db649-b51b-4872-a28a-df68189e5b96-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T14:16:56.000Z",
+  "subject": "🔧 Claude Ship auto-reviews PRs, Shirudo patches Linux live",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Anthropic ships Claude Code feature Claude Ship that reviews and fixes pull requests",
+      "quote": "Anthropic ships Claude Code feature that reviews and fixes your pull requests",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI and Cisco release open-source Shirudo for live Linux patching by agents",
+      "quote": "OpenAI and Cisco release open-source tool that lets agents patch Linux systems live",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Cisco"], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Z.ai ships GLM-5.4, 750B-parameter model with 1 million token context",
+      "quote": "A\n750B-parameter model\nthat Z.ai claims performs like models 3x its size.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Z.ai", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic launches Claude plugins with 10,000+ tools across all plans",
+      "quote": "Anthropic launches Claude plugins with 10,000+ tools across all plans",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

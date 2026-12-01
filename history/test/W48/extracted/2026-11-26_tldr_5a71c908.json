@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2178eaf67-02f6947d-0177-44e5-9de7-4eb4893161f1-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T11:12:36.000Z",
+  "subject": "dbt Evals 🧪, LinkedIn’s Browser Agent 🌐, How Salesforce Does Context Engineering 🍱",
+  "notes": "Engineering and tools issue; no funding, M&A, IPO, fund or pricing items.",
+  "stories": []
+}

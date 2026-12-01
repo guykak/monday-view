@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261126063048.5d180b0db2.95b66eb0@mail172.wdc02.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T06:31:23.000Z",
+  "subject": "26.11 - Présidentielle 2027 : France Digitale dévoile 24 propositions pour le prochain quinquennat",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "EU announces plan for a EUR 50bn sovereign fund for strategic technologies",
+      "quote": "l’Union européenne a annoncé ce mercredi vouloir créer un fonds souverain destiné à financer les technologies stratégiques, notamment l’intelligence artificielle et l’informatique quantique",
+      "story_date": "2026-11-25",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "planned",
+      "mention_type": "story",
+      "company": "Union européenne",
+      "aliases": ["European Union"],
+      "fund_name": null,
+      "fund_size": "50 milliards d'euros",
+      "fund_strategy": "other",
+      "fund_geography": "Europe",
+      "fund_focus": "strategic technologies, AI, quantum computing",
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Fund size of EUR 50 billion",
+          "quote": "L'Union européenne veut créer un fonds souverain de 50 milliards d'euros pour ses technologies de pointe"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "France Digitale publishes manifesto with 24 proposals for the 2027 presidential election",
+      "quote": "A moins de six mois de l'élection présidentielle, France Digitale publie un manifeste pour défendre plusieurs mesures en faveur de la tech.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "France Digitale",
+      "aliases": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

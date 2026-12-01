@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261126172455.e3560ffb8d.49f17fac@mail172.wdc02.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness IA",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T17:25:10.000Z",
+  "subject": "Nos 100 personnalités françaises de l'IA",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Genesis AI closes a roughly $500M Series A with Nvidia, Samsung, Zoom",
+      "quote": "Robotique : Genesis AI boucle une série A d’un demi-milliard de dollars auprès de Nvidia, Samsung et Zoom",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Genesis AI", "aliases": [], "description": "robotics company building a generalist robot", "hq": [],
+      "stage": "series_a", "stage_as_written": "série A", "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Investors include Nvidia, Samsung, Zoom, Xavier Niel and Eric Schmidt", "quote": "les deux fondateurs de Genesis AI rempilent avec Nvidia, Samsung, Zoom, Xavier Niel ou encore Eric Schmidt au capital."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang reinstated as Nvidia CEO by the board after two weeks of turmoil",
+      "quote": "Après deux semaines de tempête, Jensen Huang vient d’être rétabli à la tête de Nvidia par le conseil d’administration du groupe américain.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": "American group", "hq": [{"city": null, "country": "US"}],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

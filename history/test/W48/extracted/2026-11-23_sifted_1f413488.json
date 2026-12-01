@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "message_id": "<1795410767818.bcd46def-bd82-4c7f-b6f0-f176b9648dce@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T05:12:49.000Z",
+  "subject": "Anthropic’s European angels win big",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Anthropic listed last week; European angels see returns",
+      "quote": "But Anthropic's blockbuster IPO has given some of the continent's angels a rather nice payday of their own.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": "AI lab", "hq": [],
+      "facts": [
+        {"date": null, "text": "Angel Gianluca Cocco invested at a $183bn valuation last year, potential 6x return", "quote": "Take Italian investor Gianluca Cocco, who missed the chance to invest in Anthropic at a $20bn valuation in 2024, before finally getting in at $183bn last year."},
+        {"date": null, "text": "Some angels expect returns of 25x; listing was last week", "quote": "spoke to a host of European angels who backed the AI lab before its historic listing last week, with some expecting returns of 25x on their investments."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Aikido seeking €4bn valuation in latest round, sources say",
+      "quote": "Exclusive: Storonsky-backed cyber security startup Aikido is seeking a €4bn valuation in its latest round, sources say.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Aikido", "aliases": [], "description": "cyber security startup", "hq": [],
+      "stage": "unstated", "stage_as_written": "latest round", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Seeking a €4bn valuation, per sources", "quote": "Aikido is seeking a €4bn valuation in its latest round, sources say."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Acorda raises £1.8m pre-seed backed by Eileen Burbidge",
+      "quote": "Eileen Burbidge backed anti-fraud startup Acorda, founded by a team of Monzo alums, in a £1.8m pre-seed round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Acorda", "aliases": [], "description": "anti-fraud startup", "hq": [],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 1800000, "currency": "GBP", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": "Monzo alums", "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Hoplite raises $5.5m, backed by Paul Graham",
+      "quote": "Exclusive: YC cofounder Paul Graham backed AI agent swarm startup Hoplite in a $5.5m funding round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Hoplite", "aliases": [], "description": "AI agent swarm startup", "hq": [],
+      "stage": "unstated", "stage_as_written": "funding round", "is_combined_round": false,
+      "equity_amount": 5500000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Gradyent raises €20m debt led by European Investment Bank",
+      "quote": "Rotterdam, Netherlands-based Gradyent, which Develops digital-twin software that helps district heating and industrial heat networks cut energy waste and integrate renewable heat., raised €20m in Debt funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Gradyent", "aliases": [], "description": "digital-twin software for district heating and industrial heat networks",
+      "hq": [{"city": "Rotterdam", "country": "NL"}],
+      "stage": "unstated", "stage_as_written": "Debt funding", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [{"type": "debt", "amount": 20000000, "currency": "EUR", "note": "led by European Investment Bank"}],
+      "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["European Investment Bank"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Archer raises $10m led by Volition Capital",
+      "quote": "London-based Archer, which develops an AI-powered recruiting platform that automates candidate sourcing, qualification and introductions for employers and job seekers, raised $10m, led by Volition Capital and joined by investors including AVP.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Archer", "aliases": [], "description": "AI-powered recruiting platform",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": "unstated", "is_combined_round": false,
+      "equity_amount": 10000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Volition Capital"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "IdentifAI gets €2.5m grant from European Innovation Council",
+      "quote": "Cesena, Italy-based IdentifAI, which Develops synthetic-media forensics and deepfake detection technology, raised €2.5m in grant funding from the European Innovation Council.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "IdentifAI", "aliases": [], "description": "synthetic-media forensics and deepfake detection technology",
+      "hq": [{"city": "Cesena", "country": "IT"}],
+      "stage": "unstated", "stage_as_written": "grant funding", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [{"type": "grant", "amount": 2500000, "currency": "EUR", "note": "from European Innovation Council"}],
+      "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

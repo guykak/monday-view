@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261127010513.de893c39ce.035453d7@mail109.atl31.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T01:05:39.000Z",
+  "subject": "New AI models could break cryptography, Nvidia asks partners to halt SEA shipments",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Avicena raises $100M+ Series C led by Intervest",
+      "quote": "AVICENA, WHICH LINKS AI CHIPS WITH MICROLEDS INSTEAD OF LASERS, RAISED A $100M+ SERIES C LED BY INTERVEST, WITH PARTICIPATION FROM SK HYNIX, SAMSUNG, AND AMD",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Avicena", "aliases": [], "description": "links AI chips with microLEDs instead of lasers", "hq": [],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "at_least",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Intervest"], "founder_leads": [], "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Altair Semiconductor raises $100M Series A",
+      "quote": "ALTAIR SEMICONDUCTOR, AN ISRAELI CHIPMAKER SPUN OFF FROM SONY EARLIER IN 2026, RAISED A $100M SERIES A, AS IT PREPARES TO LAUNCH LOW-POWER CELLULAR MODEMS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Altair Semiconductor", "aliases": [], "description": "Israeli chipmaker spun off from Sony, low-power cellular modems", "hq": [{"city": null, "country": "IL"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "TrustedRouter, which raised $6M, now processes 6B+ tokens per day",
+      "quote": "TRUSTEDROUTER, WHICH RAISED $6M TO OFFER E2EE AND CONFIDENTIAL COMPUTING FOR ENTERPRISE AI QUERIES, SAYS IT PROCESSES 6B+ TOKENS PER DAY, UP FROM 1B IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "TrustedRouter", "aliases": [], "description": "E2EE and confidential computing for enterprise AI queries", "hq": [],
+      "stage": "unstated", "stage_as_written": "unstated", "is_combined_round": false,
+      "equity_amount": 6000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "users", "text": "processes 6B+ tokens per day, up from 1B in August"}],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Sources: leading AI labs may hold unreleased breakthroughs that could break deployed cryptosystems",
+      "quote": "SOURCES: LEADING AI LABS ARE SITTING ON MAJOR, UNRELEASED ALGORITHMIC BREAKTHROUGHS THAT COULD BREAK DEPLOYED CRYPTOSYSTEMS, BUT THEIR EXACT NATURE IS UNKNOWN",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": ["OpenAI"], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia tells partners to halt server shipments to four SEA countries amid new US export controls",
+      "quote": "SOURCES: NVIDIA HAS TOLD PARTNERS LIKE DELL AND SUPERMICRO TO HALT SERVER SHIPMENTS TO MALAYSIA, SINGAPORE, THAILAND, AND INDONESIA AMID NEW US EXPORT CONTROLS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SAP preparing to cut at least 10,000 jobs, 9% of staff",
+      "quote": "SOURCES: SAP IS PREPARING A PLAN TO ELIMINATE AT LEAST 10,000 POSITIONS, OR 9% OF ITS STAFF GLOBALLY, TO TRANSFORM ITS SOFTWARE BUSINESS FOR THE AI ERA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "layoffs", "status": "reported", "mention_type": "story",
+      "company": "SAP", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Z.ai's GLM-5.5 reportedly missed November release, may slip to Q1 2027",
+      "quote": "SOURCES: Z.AI'S 3T-PARAMETER FLAGSHIP GLM-5.5 MISSED ITS NOVEMBER RELEASE AND COULD BE DELAYED TO Q1 2027 OR LATER DUE TO US RULES AND LABS' DISTILLATION CURBS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Z.ai", "aliases": ["Zhipu"], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Binance finishes recovery work and lifts withdrawal suspension after $6.3B hack",
+      "quote": "BINANCE SAYS IT HAS FINISHED ITS RECOVERY WORK AND FULLY LIFTED ITS WITHDRAWAL SUSPENSION, AFTER A RECORD $6.3B WAS STOLEN IN A HACK LAST MONTH",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Binance", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Situational Awareness fund lost 65% after fees in Q3, up 88.5% for the year through September",
+      "quote": "LETTER: LEOPOLD ASCHENBRENNER TOLD INVESTORS SITUATIONAL AWARENESS LOST 65% AFTER FEES IN Q3; THE FUND IS UP 88.5% AFTER FEES FOR THE YEAR THROUGH SEPTEMBER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Situational Awareness", "aliases": [], "facts": [], "confidence": "high"
+    }
+  ]
+}

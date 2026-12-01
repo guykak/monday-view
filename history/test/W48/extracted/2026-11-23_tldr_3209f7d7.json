@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2081aa168-a45fa436-16bb-46b1-b613-61af74bb73ca-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T11:11:32.000Z",
+  "subject": "PostgreSQL 19 Released 🐘, Booking.com’s AI Rebuild 🏗️, Claude Starts Most Agent Pipelines 🤖",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "PostgreSQL 19 released",
+      "quote": "PostgreSQL 19 lets teams reclaim disk space without blocking reads or writes and gives them more control over query plans.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "PostgreSQL",
+      "aliases": [],
+      "description": "open-source database",
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

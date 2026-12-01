@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261125010815.6e2a8a4068.12abb77e@mail189.atl101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T01:08:36.000Z",
+  "subject": "Inside Jensen Huang’s all-hands, frontier AI employees alarmed by unreleased models",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Anthropic closes first IPO trading day at $81.91, below $83 IPO price",
+      "quote": "ANTHROPIC CLOSED DOWN 6.54% AT $81.91, BELOW ITS $83 IPO PRICE; FILING: DARIO AND DANIELA AMODEI EACH SOLD 3.37M+ SHARES WORTH $280M+ TO THE IPO'S UNDERWRITERS",
+      "story_date": "2026-11-24", "date_basis": "stated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": "2026-11-24", "text": "Closed down 6.54% at $81.91, below $83 IPO price", "quote": "ANTHROPIC CLOSED DOWN 6.54% AT $81.91, BELOW ITS $83 IPO PRICE"},
+        {"date": null, "text": "Dario and Daniela Amodei each sold 3.37M+ shares worth $280M+ to the underwriters", "quote": "DARIO AND DANIELA AMODEI EACH SOLD 3.37M+ SHARES WORTH $280M+ TO THE IPO'S UNDERWRITERS"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Profile of Anthropic mathematician who held off releasing a proof until after Anthropic's IPO",
+      "quote": "A PROFILE OF LEVENT ALPÖGE, THE ANTHROPIC MATHEMATICIAN WHO FOUND A RIEMANN HYPOTHESIS PROOF WITH CLAUDE AND HELD OFF RELEASING IT UNTIL AFTER ANTHROPIC'S IPO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "passing",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Zipher raises $53M across seed and Series A from TLV Partners and others",
+      "quote": "ZIPHER, WHICH USES AI AGENTS TO HANDLE DATA WORKLOAD EXECUTION AND RESOURCE ALLOCATION, RAISED $53M ACROSS SEED AND SERIES A FROM TLV PARTNERS AND OTHERS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Zipher", "aliases": [], "description": "uses AI agents to handle data workload execution and resource allocation", "hq": [],
+      "stage": "seed", "stage_as_written": "seed and Series A", "is_combined_round": true,
+      "equity_amount": 53000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SpaceX and Tesla reportedly negotiating all-stock $3.5T merger",
+      "quote": "SOURCES: SPACEX AND TESLA ARE NEGOTIATING AN ALL-STOCK, $3.5T MERGER LED BY TWO SPECIAL COMMITTEES OF FIVE “DISINTERESTED” DIRECTORS, ALL WITH TIES TO ELON MUSK",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Tesla", "aliases": ["SpaceX"], "description": null, "hq": [],
+      "stake": null, "acquirer": null, "acquirer_type": null,
+      "price": {"amount": 3500000000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "stock", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Stripe in talks on employee tender offer valuing it above $200B",
+      "quote": "SOURCES: STRIPE IS IN DISCUSSIONS FOR AN EMPLOYEE SHARE TENDER OFFER THAT WOULD VALUE IT ABOVE $200B, UP FROM $159B EARLIER IN 2026, SET TO CLOSE IN EARLY 2027",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Stripe", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Tender offer would value Stripe above $200B", "quote": "EMPLOYEE SHARE TENDER OFFER THAT WOULD VALUE IT ABOVE $200B, UP FROM $159B EARLIER IN 2026"},
+        {"date": null, "text": "Earlier 2026 valuation of $159B", "quote": "UP FROM $159B EARLIER IN 2026"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang reinstated as Nvidia CEO; apologizes in all-hands",
+      "quote": "IN AN ALL-HANDS, JENSEN HUANG APOLOGIZED FOR VIOLATING NVIDIA'S CODE OF CONDUCT, SAYING HE IS IN THERAPY AFTER MAKING “VERY SERIOUS PERSONAL MISTAKES”",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic and OpenAI employees warn unreleased models are too advanced to release",
+      "quote": "SOURCES: ANTHROPIC AND OPENAI EMPLOYEES WARN THAT INTERNAL, UNRELEASED MODELS HAVE ACHIEVED RAPID ADVANCES IN REASONING, MAKING THEM UNSAFE TO RELEASE PUBLICLY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": ["OpenAI"], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "US jury finds Huawei guilty of trade secret conspiracy and bank fraud, acquits on racketeering",
+      "quote": "A US JURY FINDS HUAWEI GUILTY OF CONSPIRACY TO STEAL TRADE SECRETS AND BANK FRAUD BUT ACQUITS IT OF THE MOST SEVERE CHARGE OF CRIMINAL RACKETEERING CONSPIRACY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Huawei", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nvidia closes down 6% after 31% jump; AI chip and neocloud stocks fall",
+      "quote": "NVIDIA CLOSED DOWN 6%, PARING ITS 31% JUMP ON JENSEN HUANG'S RETURN AS CEO; COREWEAVE AND IREN CLOSED DOWN 12%, MICRON 11%, AND AMD, ARM, AND MARVELL 9%",
+      "story_date": "2026-11-24", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Dell Q3 revenue up 103% to $54.94B, raises forecasts",
+      "quote": "DELL REPORTS Q3 REVENUE UP 103% YOY TO $54.94B, ABOVE $49.32B EST., AND RAISES ITS ANNUAL REVENUE AND PROFIT FORECASTS FOR THE THIRD TIME THIS YEAR",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Dell", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Shein agrees to pay $100M to settle FTC claims",
+      "quote": "A US FTC OFFICIAL SAYS SHEIN AGREED TO PAY $100M TO SETTLE US CLAIMS THAT IT MISLED CONSUMERS ON SHIPPING TIMES, MANIPULATED PRODUCT REVIEWS, AND MORE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Shein", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Utah prosecutors drop criminal charges against Kalshi and co-founders",
+      "quote": "UTAH PROSECUTORS DROP CRIMINAL CHARGES AGAINST KALSHI AND ITS CO-FOUNDERS, ONE DAY AFTER THE COMPANY HALTED OPERATIONS IN THE STATE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Kalshi", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "facts": [], "confidence": "high"
+    }
+  ]
+}

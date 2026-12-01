@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-1795612141847abf4d80e82e8@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T13:12:37.000Z",
+  "subject": "A ‘Philosopher King’ raises $17.5 million",
+  "notes": "Body text is empty (only the email-client fallback notice and unsubscribe text). Only the subject and preheader (Every's Dan Shipper on media by and for the AI era) are visible; they do not state which company raised the $17.5 million, so no story was extracted.",
+  "stories": []
+}

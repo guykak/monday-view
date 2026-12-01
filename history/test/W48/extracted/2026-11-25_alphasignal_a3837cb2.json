@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a2130663bd-0a7ec200-0b8d-4c61-960b-0bb7a29f9279-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T14:05:15.000Z",
+  "subject": "🖥️ Claude Artifacts become desktop apps with one click (beta)",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "GLM 5.3 on CompactifAI API priced at $0.20 per 1M input and $0.64 per 1M output tokens",
+      "quote": "GLM 5.3 on CompactifAI API: $0.20 per 1M input tokens and $0.64 per 1M output tokens",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "pricing", "subtype": null, "status": "reported", "mention_type": "story",
+      "company": "Multiverse Computing", "aliases": ["CompactifAI"],
+      "description": null, "hq": [],
+      "is_press_release_reprint": true,
+      "facts": [
+        {"date": null, "text": "Input price $0.20 per 1M tokens, output $0.64 per 1M tokens, GLM 5.3 on CompactifAI API (sponsored item)", "quote": "GLM 5.3 on CompactifAI API: $0.20 per 1M input tokens and $0.64 per 1M output tokens"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic adds Install as app (beta) turning Claude artifacts into desktop apps",
+      "quote": "Anthropic Turns Claude Artifacts Into Real Desktop Apps With One Click",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic expands MCP with Skills, Tasks, Elicitation and file uploads",
+      "quote": "Anthropic Expands MCP With Skills, Background Tasks, and Direct File Transfers",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI says GPT-6.2 designed proteins that bound drug targets in lab tests",
+      "quote": "OpenAI's GPT-6.2 Designs Real Proteins That Bind Drug Targets in the Lab",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [],
+      "facts": [
+        {"date": null, "text": "35 of 322 candidates bound their targets", "quote": "Out of 322 candidates, 35 bound their targets across five different proteins including PD-L1, a key cancer immunotherapy target"}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

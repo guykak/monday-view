@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261128005838.e58e86c0a4.bb464f0c@mail66.suw131.mcsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-11-28",
+  "sent_at": "2026-11-28T00:59:00.000Z",
+  "subject": "US Air Force breached, Blackwell chips found in Shanghai",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Verizon in talks to buy fiber operator Fidium for about $6B",
+      "quote": "Sources: Verizon is in talks to buy fiber-optic broadband operator Fidium for ~$6B, as part of its goal to expand its network to 50M US homes and businesses",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Fidium", "aliases": [], "description": "fiber-optic broadband operator", "hq": [],
+      "stake": null, "acquirer": "Verizon", "acquirer_type": "company",
+      "price": {"amount": 6000000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "other", "status_note": null, "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Dante Security raises $10M seed led by NFX",
+      "quote": "Dante Security, which has developed a platform for monitoring the activity of AI agents within organizations, raised a $10M seed led by NFX",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Dante Security", "aliases": [], "description": "platform for monitoring the activity of AI agents within organizations", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 10000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["NFX"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "US Air Force discovers breach of Cloud One platform",
+      "quote": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "US Air Force", "aliases": ["Cloud One"], "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Serial numbers show restricted Nvidia Blackwell chips at Shanghai data center tied to Megaspeed",
+      "quote": "Serial numbers in Chinese filings reveal that Nvidia's restricted Blackwell chips were installed at a Shanghai data center linked to Alice Huang and Megaspeed",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": ["Megaspeed"], "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI countersues Apple over alleged trade secret theft",
+      "quote": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and “coercing and threatening” suppliers that work with both",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Apple"], "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SAP confirms cybersecurity incident",
+      "quote": "SAP confirms a cybersecurity incident; report: hackers obtained its staffers' authentication tokens, letting them copy and alter source code stored on GitHub",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "SAP", "aliases": [], "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Meituan Q3 revenue up 21.6% to about $17.3B, back to adjusted profit",
+      "quote": "Meituan reports Q3 revenue up 21.6% YoY to ~$17.3B, above est., and an adjusted net profit of ~$285.1M, up from a ~$2.4B adjusted net loss",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Meituan", "aliases": [], "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Foreign investors sell record net $33.1B of Taiwanese stocks in November",
+      "quote": "Foreign investors sold a record net $33.1B of Taiwanese stocks in November, topping October's record outflow amid AI valuation fears and a broader tech sell-off",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Taiwanese stocks", "aliases": [], "hq": [],
+      "facts": [], "confidence": "medium"
+    }
+  ]
+}

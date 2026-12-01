@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a212d6c681-507fdf9c-931e-4c6e-b7a4-bdd201d94d4a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-25",
+  "sent_at": "2026-11-25T13:13:15.000Z",
+  "subject": "Microsoft Code Red 🚨, Vibe Coding Debt 💸, Claude Reviews Your Code 🤖",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Amazon acquiring Decart's team and optimization technology",
+      "quote": "Amazon is acquiring Decart's team and optimization technology.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Decart", "aliases": [], "description": "optimization technology and team", "hq": [],
+      "stake": null, "acquirer": "Amazon", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "status_note": null,
+      "facts": [
+        {"date": null, "text": "Deal could improve Trainium performance and give AWS customers alternatives to Nvidia GPUs", "quote": "The deal could improve Trainium performance and give AWS customers more alternatives to Nvidia's GPUs."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Microsoft overhauls engineering and incident response after 24-hour Microsoft 365 outage",
+      "quote": "Microsoft is overhauling its engineering and incident response practices following a 24-hour-long Microsoft 365 outage earlier this month.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Microsoft", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic's Claude Ship automates pull request reviews and approvals",
+      "quote": "Claude Ship is a new tool designed to automate pull request reviews, fixes, and approval decisions to help development teams ship code as fast as they write it.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Claude Ship", "aliases": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Cisco and OpenAI launch open-source Shirudo for Linux defence",
+      "quote": "Cisco and OpenAI have launched an open-source project called Shirudo designed to protect running Linux systems from cyberattacks at machine speed.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Cisco", "aliases": ["OpenAI"], "facts": [], "confidence": "high"
+    }
+  ]
+}

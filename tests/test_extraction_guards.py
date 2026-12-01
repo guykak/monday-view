@@ -182,3 +182,27 @@ def test_w48_4_a_round_without_an_equity_figure_is_kept_when_the_issue_does_not_
     issue_, errs, _ = _load(tmp_path, [s])
     assert errs == []
     assert issue_["stories"][0]["event_type"] == "round"
+
+
+# ---------------------------------------------------------------- W48 error 5: fund_size written as text
+
+def test_w48_5_the_extractor_prompt_gives_fund_size_its_shape():
+    """Test rehearsal, 1 Dec: 4 of 53 extractions wrote fund_size as text ("€1bn"), which the schema rejects, because the
+    prompt never said it is an object like `price`. The prompt must name the shape, and the schema must agree."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    prompt = (root / ".claude/agents/extractor.md").read_text(encoding="utf-8")
+    line = next(l for l in prompt.splitlines() if l.startswith("- Fund:"))
+    assert "`fund_size` (`{amount, currency, qualifier}`" in line and "never text" in line
+    schema = json.loads((root / "schemas/story.schema.json").read_text(encoding="utf-8"))
+    fs = schema["properties"]["stories"]["items"]["properties"]["fund_size"]
+    assert fs["type"] == ["object", "null"]
+    for q in ("exact", "about", "at_least"):                       # the qualifiers the prompt names exist in the schema
+        assert q in fs["properties"]["qualifier"]["enum"]
+
+
+def test_w48_5_a_text_fund_size_is_still_rejected_not_guessed(tmp_path):
+    """The validator does not parse text into a figure; a text fund_size fails the issue, and the retry fixes it."""
+    s = story("Plural", event_type="fund", status="closed", fund_name="Plural III", fund_size="€1bn", quote="Plural closed a €1bn fund")
+    _, errs, _ = _load(tmp_path, [s])
+    assert any("fund_size" in e for e in errs)

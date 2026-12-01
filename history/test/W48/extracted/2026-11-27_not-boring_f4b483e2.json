@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261127133726.3.67a20e243dbd0e5c@mg-d1.substack.com>",
+  "family": "Not Boring",
+  "letter": "Not Boring",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T13:37:26.000Z",
+  "subject": "Weekly Dose of Optimism #221",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Hadrian recently raised $1.37B at $7.87B valuation (cited in factory story)",
+      "quote": "having recently raised $1.37B at $7.87B (78.7% away from my prediction that it could become a $10B company, back when that was a huge number)",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Hadrian", "aliases": [], "description": "pairs humans and software to make parts American companies need", "hq": [],
+      "stage": "unstated", "stage_as_written": "raised", "is_combined_round": false,
+      "equity_amount": 1370000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 7870000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [], "leads": [], "founder_leads": [], "status_note": null,
+      "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Hadrian to open 1M sq ft development factory and engineering campus in San Francisco in January",
+      "quote": "They plan to open the SF development factory and engineering campus in January of next year.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Hadrian", "aliases": [], "description": "pairs humans and software to make parts American companies need", "hq": [{"city": "San Francisco", "country": "US"}],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic mathematician Levent Alpoge posts Lean proof of Riemann Hypothesis made with Claude",
+      "quote": "Anthropic mathematician Levent Alpöge dropped a 17-million-line formal proof in Lean of not just the Riemann Hypothesis",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Lean FRO and Mathlib Initiative certified the proof as valid", "quote": "the Lean FRO and Mathlib Initiative jointly certified that both the theorem statement and the proof are valid"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "FCC authorizes SpaceX constellation of 1 million orbital data-centre satellites",
+      "quote": "The FCC has given SpaceX the first authorization in U.S. history for a constellation of data centers in space.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "SpaceX", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SpaceX and Elon Musk to give every US child two SpaceX shares",
+      "quote": "“Every child in America will receive two SpaceX shares, one from the company” and one from Elon Musk personally.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "SpaceX", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Musk plans an additional share per child every year; controls about 6.4 billion shares", "quote": "He currently controls about 6.4 billion shares, and there are something like 72 million kids in America"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "FDA approves Neuralink pivotal trial LINK",
+      "quote": "On Wednesday, the FDA gave Neuralink approval to launch LINK, “the first pivotal trial for an implantable brain-computer interface in the US.”",
+      "story_date": "2026-11-25", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Neuralink", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "US Senate passes permitting reform bill BAAJA 62-33; House vote next",
+      "quote": "By a 62–33 vote, the Senate approved the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA, H.R. 2347)",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "US Senate", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "eGenesis pig kidney patient reaches one year off dialysis; trials in 33 patients planned Q1",
+      "quote": "eGenesis is launching formal trials in Q1 next year in 33 patients.",
+      "story_date": "2026-11-22", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "eGenesis", "aliases": [], "description": "George Church spinout making genetically engineered pig kidneys", "hq": [],
+      "facts": [
+        {"date": "2026-11-22", "text": "Molly Falco first person to live a full year off dialysis with a pig kidney", "quote": "On Sunday, November 22, the field crossed its biggest threshold yet: Molly Falco"}
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

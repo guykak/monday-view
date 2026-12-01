@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a217fcc35e-4b686d7c-1ad5-4d74-8fa5-a3cbb8aa3048-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-26",
+  "sent_at": "2026-11-26T13:12:50.000Z",
+  "subject": "Rackspace Pulls the Plug ☁️, Claude Gets Smarter 🤖, AI Takes on IT Patching 🛠️",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Rackspace to discontinue Spot Kubernetes service on Dec 8 after security breach",
+      "quote": "Rackspace will permanently discontinue its Spot Kubernetes service on December 8 at 5 PM Central following a security breach.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Rackspace", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "HPE shares fall about 16% on margin outlook; Q4 revenue up 50% to $14.55B",
+      "quote": "HPE shares fell about 16% after lower margin expectations overshadowed an improved fiscal 2027 revenue-growth forecast of 27–35%.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "HPE", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Fourth-quarter revenue rose 50% to $14.55 billion", "quote": "Fourth-quarter revenue increased 50% to $14.55 billion, helped by strong AI server demand."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Gartner forecasts European IT spending of $1.57 trillion in 2027, up 9.9%",
+      "quote": "Gartner expects European IT spending to reach $1.57 trillion in 2027, up 9.9% from 2026.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Gartner", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic launches Skills over MCP in public beta for Claude",
+      "quote": "Anthropic has launched Skills over MCP in public beta for Claude, allowing Model Context Protocol servers to publish specific workflows and guidance alongside their tools.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Datadog introduces Bits Maintenance AI teammate for infrastructure patching, in preview",
+      "quote": "Datadog is introducing Bits Maintenance, an AI teammate designed to automate infrastructure patching and upgrades for open source software.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Datadog", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

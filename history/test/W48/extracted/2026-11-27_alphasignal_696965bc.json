@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a21d5e6312-8c906e27-db1e-4ebf-861e-6b6b533fceab-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T14:17:34.000Z",
+  "subject": "🧠 Qwen3.5-9B beats GPT-120B on GPQA, fits in 6 GB",
+  "notes": "Research and model digest; no funding, M&A, IPO, fund or pricing items.",
+  "stories": []
+}

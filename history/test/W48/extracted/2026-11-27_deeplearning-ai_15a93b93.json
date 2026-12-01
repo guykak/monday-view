@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "message_id": "<1795748956149.0bd59a0a-3cda-4b74-be2b-ea995524812e@bf54x.hubspotemail.net>",
+  "family": "DeepLearning.AI",
+  "letter": "DeepLearning.AI",
+  "issue_date": "2026-11-27",
+  "sent_at": "2026-11-27T03:09:45.000Z",
+  "subject": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Google releases Gemini 4 Hydrogen, priced $1.50/$7.50 per million input/output tokens",
+      "quote": "Price: Hydrogen $1.50/$7.50 per million input/output tokens via API; Neon $3.00/$15.00 per million input/tokens",
+      "story_date": "2026-11-12",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Gemini 4 Hydrogen"],
+      "description": "Faster, lower-cost Gemini 4 model for coding and agentic tasks",
+      "hq": [],
+      "facts": [
+        {"date": "2026-11-12", "text": "Hydrogen API price per million input/output tokens", "quote": "Price: Hydrogen $1.50/$7.50 per million input/output tokens via API"},
+        {"date": null, "text": "Hydrogen at xhigh cost $3.16 per task per Artificial Analysis", "quote": "Set to xhigh, Hydrogen scored 54, took 14.9 minutes, and cost $3.16 per task."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google adds Gemini 4 Neon, priced $3.00/$15.00 per million input/output tokens",
+      "quote": "Price: Hydrogen $1.50/$7.50 per million input/output tokens via API; Neon $3.00/$15.00 per million input/tokens",
+      "story_date": "2026-11-18",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Gemini 4 Neon"],
+      "description": "Gemini 4 model rivaling Carbon at intermediate speed and cost",
+      "hq": [],
+      "facts": [
+        {"date": "2026-11-18", "text": "Neon price per million tokens (issue says input/tokens for the second figure)", "quote": "Neon $3.00/$15.00 per million input/tokens"},
+        {"date": null, "text": "Neon at xhigh cost $6.44 per task per Artificial Analysis", "quote": "Neon at xhigh scored 61, costing $6.44 per task and taking 25.8 minutes per task."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google's Antigravity coding agent gains Orchestrator, planner/executor model switching",
+      "quote": "Antigravity, Google's counterpart to OpenAI's Codex and Anthropic's Claude Code, gained Orchestrator, an option that allows larger models like Carbon or Neon to plan a task and have smaller models like Hydrogen carry it out.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Antigravity"],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "llama.cpp and ggml reach version 1.0.0",
+      "quote": "The llama.cpp team at Hugging Face released version 1.0.0 of llama.cpp and of ggml, the library that performs its underlying math.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "llama.cpp",
+      "aliases": ["ggml"],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "CLEAR study: token counts up to 17 times higher for worst-served languages",
+      "quote": "token counts (and therefore cost) for identical content can be up to 17 times higher for the worst-served languages than for the most efficiently tokenized ones.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Coalition for Language Equity in AI Research (CLEAR)",
+      "aliases": ["CLEAR"],
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

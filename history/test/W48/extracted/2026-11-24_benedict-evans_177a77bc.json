@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "message_id": "<b98e2de85f03865f1d38de74f.529cc53ee0.20261124150059.8b27142e33.e1c21c89@mail53.suw13.rsgsv.net>",
+  "family": "Benedict Evans",
+  "letter": "Benedict Evans",
+  "issue_date": "2026-11-24",
+  "sent_at": "2026-11-24T15:03:18.000Z",
+  "subject": "Benedict's Newsletter: No. 670",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Intuit selling Mailchimp to Bending Spoons for $3.68bn",
+      "quote": "this week it’s selling to Bending Spoons for $3.68bn.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Mailchimp", "aliases": ["MailChimp"], "description": "mail service provider", "hq": [],
+      "stake": null, "acquirer": "Bending Spoons", "acquirer_type": "financial",
+      "price": {"amount": 3680000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "other_software_consumer", "is_press_release_reprint": false, "founder_background": null,
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Intuit bought Mailchimp for $12bn five years ago", "quote": "Five years ago, Intuit bought MailChimp, the mail service provider I use to run this newsletter, for $12bn"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Intuit bought Mailchimp for $12bn five years ago",
+      "quote": "Five years ago, Intuit bought MailChimp, the mail service provider I use to run this newsletter, for $12bn",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "Mailchimp", "aliases": ["MailChimp"], "description": "mail service provider", "hq": [],
+      "stake": null, "acquirer": "Intuit", "acquirer_type": "company",
+      "price": {"amount": 12000000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "other_software_consumer", "is_press_release_reprint": false, "founder_background": null,
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang fired, returns as CEO Monday morning",
+      "quote": "That means it was written before Jensen Huang returned as CEO of Nvidia on Monday morning.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Rockstar launches GTA VI with $3.79bn first-day sales",
+      "quote": "Rockstar Games launched GTA VI, with $3.79bn of sales on the first day.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Rockstar Games", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic scientist announces Riemann Hypothesis solution, after OpenAI's Navier-Stokes claim",
+      "quote": "this week, a scientist at Anthropic announced a solution to another major problem, the Riemann Hypothesis.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "OpenAI launches personal finance layer for ChatGPT",
+      "quote": "Open AI launched a personal finance layer for ChatGPT - you can connect the model to your bank accounts and credit cards, and then ask it to make suggestions.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Open AI"], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

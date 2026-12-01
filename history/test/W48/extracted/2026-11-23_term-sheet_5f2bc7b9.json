@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "message_id": "<1ada26b2-be4e-4b6a-9c85-0d453ca687e9@iad4s13mta0239.xt.local>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-11-23",
+  "sent_at": "2026-11-23T13:05:57.000Z",
+  "subject": "What just happened?",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Acutronic Group raises $100M",
+      "quote": "Acutronic Group, a Zurich- and Austin-based manufacturer of small jet engines and specialized aerospace equipment, raised $100 million in funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Acutronic Group", "aliases": [], "description": "manufacturer of small jet engines and specialized aerospace equipment",
+      "hq": [{"city": "Zurich", "country": "CH"}, {"city": "Austin", "country": "US"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["InterAlpen Partners", "Hale Capital Partners"], "founder_leads": [], "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Promise Robotics raises C$40M Series B",
+      "quote": "Promise Robotics, a Toronto-based company that uses AI and robotics to manufacture prefabricated components for homebuilders, raised C$40 million ($27.9 million) in Series B funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Promise Robotics", "aliases": [], "description": "uses AI and robotics to manufacture prefabricated components for homebuilders",
+      "hq": [{"city": "Toronto", "country": "CA"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "CAD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["White Star Capital"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Archer raises $10M",
+      "quote": "Archer, a New York- and London-based AI recruiting platform that matches candidates with employers and recommends roles to job seekers, raised $10 million in funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Archer", "aliases": [], "description": "AI recruiting platform matching candidates with employers",
+      "hq": [{"city": "New York", "country": "US"}, {"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 10000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Volition Capital"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Helix raises $6M pre-seed",
+      "quote": "Helix, a Los Angeles-based startup that uses on-device voice checks to detect bots and verify users’ age and identity, raised $6 million in pre-seed funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Helix", "aliases": [], "description": "on-device voice checks to detect bots and verify age and identity",
+      "hq": [{"city": "Los Angeles", "country": "US"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 6000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Chicago Ventures"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Hoplite raises $5.5M",
+      "quote": "Hoplite, a San Francisco- and Dublin-based startup that lets developers run AI coding agents in the cloud, raised $5.5 million from Y Combinator, RelationalCapital, UpsideVentures, and others.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Hoplite", "aliases": [], "description": "lets developers run AI coding agents in the cloud",
+      "hq": [{"city": "San Francisco", "country": "US"}, {"city": "Dublin", "country": "IE"}],
+      "stage": "unstated", "stage_as_written": "raised $5.5 million", "is_combined_round": false,
+      "equity_amount": 5500000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OrbeNovo Capital and Stellex Capital Management agree to acquire ScoreGroup",
+      "quote": "OrbeNovoCapital and StellexCapitalManagement agreed to acquire \n\nScoreGroup, a Peterhead, Scotland-based provider of valve management, emissions management and precision engineering services, from D2Zero, backed by SCFPartners. Financial terms were not disclosed.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "ScoreGroup", "aliases": [], "description": "provider of valve management, emissions management and precision engineering services",
+      "hq": [{"city": "Peterhead", "country": "GB"}],
+      "stake": null, "acquirer": "OrbeNovo Capital and Stellex Capital Management", "acquirer_type": "financial",
+      "price": null, "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "tech_area": "other", "is_press_release_reprint": false, "founder_background": null,
+      "facts": [{"date": null, "text": "Seller is D2Zero, backed by SCF Partners; terms undisclosed", "quote": "from D2Zero, backed by SCFPartners. Financial terms were not disclosed."}],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic went public last week with 17% day-one pop; stock fell 8% on Friday",
+      "quote": "Anthropic last week went public in a day-one 17% stock pop that mutated pretty quickly into a widespread tech rout.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": "the Claude maker",
+      "hq": [], "tech_area": null, "is_press_release_reprint": false, "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Day-one stock gain of 17%", "quote": "Anthropic last week went public in a day-one 17% stock pop"},
+        {"date": "2026-11-20", "text": "Stock dropped 8% on Friday; still valued over $1 trillion", "quote": "still valued over $1 trillion even after its stock dropped 8% on Friday"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Tech rout: Nasdaq down 2.66% YTD, Dow and S&P 500 in correction",
+      "quote": "The Nasdaq finished the week down 2.66% year-to-date, and both the Dow and the S&P 500 closed in correction territory.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nasdaq", "aliases": [], "hq": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia reports earnings beats after Jensen Huang's ouster",
+      "quote": "After Jensen Huang’s shocking ouster, Nvidia reported earnings last week, revealing beats across the board.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "hq": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang ousted as Nvidia CEO; successor open, Arm's Rene Haas mentioned",
+      "quote": "Arm’s Rene Haas keeps coming up, but nothing’s over until it’s over.",
+      "story_date": null, "date_basis": "undated", "timing": "recap",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "hq": [], "facts": [], "confidence": "medium"
+    }
+  ]
+}
