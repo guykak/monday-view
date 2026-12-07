@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a24166dc1d-f1b659fc-bb49-4bba-be0e-2f83cf9c4f87-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T14:13:09.000Z",
+  "subject": "Big Tech backs post-quantum migration 🔐, Universal Robots integrates AI vision 🦾, Amazon books 120 launches 🚀",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or AI pricing items in this issue; only top news stories recorded as 'other'.",
+  "stories": [
+    {
+      "headline": "Eight big tech firms sign joint statement backing CISA and NSA advisory on faster post-quantum cryptography migration",
+      "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle signed a joint statement backing a CISA and NSA advisory.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "CISA and NSA",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The advisory tells organizations to move to NIST post-quantum cryptography standards as fast as possible, with AI as the trigger.",
+          "quote": "The advisory tells organizations to move to NIST's post-quantum cryptography standards as fast as possible, with the trigger being AI, not quantum hardware."
+        },
+        {
+          "date": null,
+          "text": "Anthropic reported an algorithm that theoretically weakens the ML-KEM and ML-DSA lattice standards.",
+          "quote": "Days earlier, Anthropic reported an algorithm that theoretically weakens the ML-KEM and ML-DSA lattice standards."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Insiders say Commerce Department leaders blocked scrutiny in dozens of suspected Nvidia chip smuggling probes",
+      "quote": "According to insiders, Commerce Department export investigators started sending suspected Nvidia chip diversion cases to the FBI in 2025. They say Secretary Howard Lutnick and BIS head Jeffrey Kessler blocked scrutiny of foreign buyers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "alleged by insiders",
+      "facts": [
+        {
+          "date": null,
+          "text": "Singapore's Megaspeed, one of the foreign buyers, bought up to $13 billion in Nvidia servers.",
+          "quote": "They include Singapore's Megaspeed, which bought up to $13 billion in Nvidia servers."
+        },
+        {
+          "date": null,
+          "text": "The Justice Department charged a Super Micro co-founder with smuggling $2.5 billion in Nvidia chips.",
+          "quote": "The Justice Department has since charged a Super Micro co-founder with smuggling $2.5 billion in Nvidia chips, a case that started inside Commerce."
+        },
+        {
+          "date": null,
+          "text": "Lutnick's spokesman denies the claims.",
+          "quote": "Lutnick's spokesman says the claims are false."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Universal Robots and Inbolt integrate Inbolt 3D AI Vision Guidance into the CB7 Core controller",
+      "quote": "Universal Robots and Inbolt announced integration of Inbolt's 3D AI Vision Guidance into the CB7 Core controller, eliminating the need for an external vision PC.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Universal Robots",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "At Stellantis' Trenton plant the setup cut bolt non-engagement rates from 2.55% to 0.24%.",
+          "quote": "At Stellantis' Trenton plant, this setup reduced bolt non-engagement rates from 2.55% to 0.24%, demonstrating significant production improvements."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Snap Specs standalone AR glasses start shipping at $2,195",
+      "quote": "SNAP SPECS AR GLASSES START SHIPPING AT $2,195",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Snap",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Pre-orders ship now; new orders ship in early 2027.",
+          "quote": "Pre-orders ship now, and new orders ship in early 2027."
+        },
+        {
+          "date": null,
+          "text": "Cellular versions come in early 2027 through Verizon, EE and Orange.",
+          "quote": "Cellular versions will also come in early 2027 through Verizon, EE, and Orange."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon orders 120 Blue Origin New Glenn flights, the largest launch contract ever",
+      "quote": "Amazon ordered 120 Blue Origin New Glenn flights, starting in 2029, to put more than 5,000 second-generation Amazon Leo broadband and direct-to-device satellites in orbit.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": ["Amazon Leo"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The deal exceeds Amazon's 2022 multi-provider order as the biggest launch contract ever.",
+          "quote": "The deal beats Amazon's own 2022 multi-provider order as the biggest launch contract ever."
+        },
+        {
+          "date": null,
+          "text": "The order more than doubles Amazon's booked launches; terms are not disclosed.",
+          "quote": "The order more than doubles Amazon's booked launches, and specific terms are not disclosed."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Chang Guang Satellite Technology trained its imagery model on export-controlled Nvidia A800 chips; a satellite was later sold to Iran's Revolutionary Guard",
+      "quote": "Chang Guang Satellite Technology trained its CGEarthEye imagery model on 16 Nvidia A800 chips.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Chang Guang Satellite Technology",
+      "aliases": ["Chang Guang"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The A800 was put under US export controls in 2023.",
+          "quote": "The A800 was put under US export controls in 2023."
+        },
+        {
+          "date": null,
+          "text": "Chang Guang sold a satellite to Iran's Revolutionary Guard, which used it to watch US bases in Saudi Arabia and Jordan.",
+          "quote": "Chang Guang later sold a satellite from the network to Iran's Revolutionary Guard, which used it to watch US bases in Saudi Arabia and Jordan around its March strikes."
+        },
+        {
+          "date": null,
+          "text": "Jensen Huang told senators he would investigate.",
+          "quote": "Jensen Huang told senators the same day that he would investigate."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Quantum Machines releases open-source software for automating spin-qubit calibration",
+      "quote": "Quantum Machines unveiled open-source software for automating spin-qubit calibration, streamlining the process from tune-up to experiments.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Quantum Machines",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

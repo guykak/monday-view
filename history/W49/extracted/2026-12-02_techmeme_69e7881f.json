@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261202010419.f0873db3f7.7f8b1e45@mail212.suw101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-02",
+  "sent_at": "2026-12-02T01:04:47.000Z",
+  "subject": "Jensen Huang testifies before Congress, Amazon releases Ergo",
+  "notes": "Issue is headed 'Tue, Dec 1'. Headlines only; no article bodies.",
+  "stories": [
+    {
+      "headline": "OpenAI struggling to close a $20B round at a $1.25T valuation; deadline for investors extended",
+      "quote": "SOURCES: OPENAI HAS BEEN STRUGGLING TO CLOSE A $20B ROUND AT A $1.25T VALUATION, AFTER CUTTING ITS $30B TARGET AT $1.4T+, AND EXTENDS THE DEADLINE FOR INVESTORS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": "round", "is_combined_round": false,
+      "equity_amount": 20000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1250000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "struggling to close", "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier target was $30B at a valuation of $1.4T or more, since cut.", "quote": "AFTER CUTTING ITS $30B TARGET AT $1.4T+, AND EXTENDS THE DEADLINE FOR INVESTORS"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Aries Global raised $500M from General Catalyst",
+      "quote": "LONDON-BASED ARIES GLOBAL, WHICH ACQUIRES ESTABLISHED ENTERPRISE SOFTWARE COMPANIES AND MODERNIZES THEM WITH AI, RAISED $500M FROM GENERAL CATALYST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Aries Global", "aliases": [], "description": "Acquires established enterprise software companies and modernizes them with AI", "hq": [{"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Kepler Communications raised a $430M Series D led by Georgian",
+      "quote": "KEPLER COMMUNICATIONS, WHICH IS BUILDING AN ORBITAL RELAY NETWORK OF SATELLITES THAT COMMUNICATE USING OPTICAL DEVICES, RAISED A $430M SERIES D LED BY GEORGIAN",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Kepler Communications", "aliases": [], "description": "Building an orbital relay network of satellites that communicate using optical devices", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series D", "is_combined_round": false,
+      "equity_amount": 430000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Georgian"], "founder_leads": [], "status_note": null, "tech_area": "space", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Terrafirma raised a $290M Series B at a $2.9B valuation",
+      "quote": "TERRAFIRMA, WHICH RETROFITS CONSTRUCTION MACHINES TO MAKE THEM SEMI-AUTONOMOUS, RAISED A $290M SERIES B AT A $2.9B VALUATION, MONTHS AFTER A $100M SERIES A",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Terrafirma", "aliases": [], "description": "Retrofits construction machines to make them semi-autonomous", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 290000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 2900000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Terrafirma's earlier $100M Series A, months before its Series B",
+      "quote": "TERRAFIRMA, WHICH RETROFITS CONSTRUCTION MACHINES TO MAKE THEM SEMI-AUTONOMOUS, RAISED A $290M SERIES B AT A $2.9B VALUATION, MONTHS AFTER A $100M SERIES A",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Terrafirma", "aliases": [], "description": "Retrofits construction machines to make them semi-autonomous", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Eon raised a $250M Series E at a $7B valuation",
+      "quote": "EON, A CLOUD BACKUP STARTUP THAT SIMULATES CUSTOMERS' COMPANIES TO HELP MITIGATE AI AGENT RISKS, RAISED A $250M SERIES E AT A $7B VALUATION, UP FROM $4B IN 2025",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Eon", "aliases": [], "description": "Cloud backup startup that simulates customers' companies to mitigate AI agent risks", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series E", "is_combined_round": false,
+      "equity_amount": 250000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 7000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $4B in 2025.", "quote": "RAISED A $250M SERIES E AT A $7B VALUATION, UP FROM $4B IN 2025"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "MWM raised $150M",
+      "quote": "MWM, WHICH OFFERS 70+ CONSUMER APPS ACROSS MUSIC, CREATIVITY, PHOTO, VIDEO, AND WELLBEING, INCLUDING THE EDJING DJ APP, WHICH HAS 250M+ DOWNLOADS, RAISED $150M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "MWM", "aliases": [], "description": "Offers 70+ consumer apps across music, creativity, photo, video, and wellbeing", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 150000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "users", "text": "edjing DJ app has 250M+ downloads"}],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Quandela raised €130M led by ALC Capital, Firgun and Equans",
+      "quote": "FRANCE-BASED QUANDELA, WHICH BUILDS QUANTUM COMPUTERS USING PARTICLES OF LIGHT TO ENCODE INFORMATION, RAISED €130M LED BY ALC CAPITAL, FIRGUN, AND EQUANS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Quandela", "aliases": [], "description": "Builds quantum computers using particles of light to encode information", "hq": [{"city": null, "country": "FR"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 130000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["ALC Capital", "Firgun", "Equans"], "founder_leads": [], "status_note": null, "tech_area": "quantum", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Kernel raised a $60M Series B at a $600M valuation",
+      "quote": "KERNEL, WHICH BUILDS CLOUD BROWSER INFRASTRUCTURE TO LET AI AGENTS NAVIGATE WEBSITES, MAINTAIN LOGINS, AND MORE, RAISED A $60M SERIES B AT A $600M VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Kernel", "aliases": [], "description": "Builds cloud browser infrastructure to let AI agents navigate websites", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 60000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 600000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Reonic raised a Series B of more than €40M led by Lazard Elaia",
+      "quote": "BERLIN-BASED REONIC, WHICH USES AI TO HELP SOLAR AND HEAT PUMP INSTALLERS QUOTE, DESIGN, AND MANAGE PROJECTS, RAISED A €40M+ SERIES B LED BY LAZARD ELAIA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Reonic", "aliases": [], "description": "Uses AI to help solar and heat pump installers quote, design, manage projects", "hq": [{"city": "Berlin", "country": "DE"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "EUR", "amount_qualifier": "at_least",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Lazard Elaia"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Petual raised a $25M Series A led by Iconiq, total funding $45M",
+      "quote": "PETUAL, WHICH BUILDS AI TOOLS TO HELP COMPANIES WITH SARBANES-OXLEY FINANCIAL COMPLIANCE, RAISED A $25M SERIES A LED BY ICONIQ, TAKING ITS TOTAL FUNDING TO $45M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Petual", "aliases": [], "description": "Builds AI tools to help companies with Sarbanes-Oxley financial compliance", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 25000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "other", "text": "total funding to $45M"}],
+      "leads": ["Iconiq"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Soket AI raised a $27M seed led by the Indian government",
+      "quote": "BENGALURU-BASED SOKET AI, WHICH RELEASED EKA-1, A 26.3B-PARAMETER OPEN MODEL OPTIMIZED FOR 22 INDIAN LANGUAGES, RAISED A $27M SEED LED BY THE INDIAN GOVERNMENT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Soket AI", "aliases": [], "description": "Released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages", "hq": [{"city": "Bengaluru", "country": "IN"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 27000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["the Indian government"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Tacit's earlier $68.5M raise in June, cited as it unveils test headphones",
+      "quote": "SILENT SPEECH STARTUP TACIT, WHICH RAISED $68.5M IN JUNE AND $20M IN 2024, UNVEILS TEST HEADPHONES THAT USE RADIO WAVES AND AI TO TURN MOUTHED WORDS INTO TEXT",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Tacit", "aliases": [], "description": "Silent speech startup", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 68500000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Tacit's earlier $20M raise in 2024, cited as it unveils test headphones",
+      "quote": "SILENT SPEECH STARTUP TACIT, WHICH RAISED $68.5M IN JUNE AND $20M IN 2024, UNVEILS TEST HEADPHONES THAT USE RADIO WAVES AND AI TO TURN MOUTHED WORDS INTO TEXT",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Tacit", "aliases": [], "description": "Silent speech startup", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "AWS acquired DuckDB developer DuckLabs three months ago (context for its DuckDB analytics move)",
+      "quote": "AWS PLANS TO MOVE ITS ANALYTICS PORTFOLIO ONTO OPEN-SOURCE DATABASE DUCKDB, STARTING WITH AMAZON ATHENA, THREE MONTHS AFTER ACQUIRING DUCKDB DEVELOPER DUCKLABS",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "DuckLabs", "aliases": [], "description": "DuckDB developer", "hq": [],
+      "stake": null, "acquirer": "AWS", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "AWS plans to move its analytics portfolio onto DuckDB, starting with Amazon Athena",
+      "quote": "AWS PLANS TO MOVE ITS ANALYTICS PORTFOLIO ONTO OPEN-SOURCE DATABASE DUCKDB, STARTING WITH AMAZON ATHENA, THREE MONTHS AFTER ACQUIRING DUCKDB DEVELOPER DUCKLABS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "AWS", "aliases": ["Amazon"], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Amazon releases Ergo open-weight model priced at $1 per 1M input and $3 per 1M output tokens",
+      "quote": "AMAZON RELEASES ERGO, A 1.1T-PARAMETER OPEN-WEIGHT MOE MODEL IT SAYS RANKS FIRST OR SECOND AMONG OPEN MODELS IN CODING, AT $1/1M INPUT AND $3/1M OUTPUT TOKENS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "pricing", "subtype": null, "status": "reported", "mention_type": "story",
+      "company": "Amazon", "aliases": ["AWS"], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Ergo price: $1 per 1M input tokens, $3 per 1M output tokens.", "quote": "AT $1/1M INPUT AND $3/1M OUTPUT TOKENS"},
+        {"date": null, "text": "Quoted social post: served on standard Bedrock on Trainium3 at over 400 output tokens/s, $1/M input, $3/M output, $0.03/M cache read.", "quote": "“Served at Standard Bedrock on Trainium3: >400 output tok/s at $1/M input, $3/M output ($0.03/M cache read)"},
+        {"date": null, "text": "Amazon says the model ranks first or second among open models in coding (Amazon's own claim).", "quote": "A 1.1T-PARAMETER OPEN-WEIGHT MOE MODEL IT SAYS RANKS FIRST OR SECOND AMONG OPEN MODELS IN CODING"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang appears before a closed-door House hearing; prepared remarks deny giving sensitive information to an alleged Chinese spy",
+      "quote": "PREPARED REMARKS: JENSEN HUANG SAYS HE DID NOT GIVE SENSITIVE INFORMATION TO ALLEGED CHINESE SPY ALICE HUANG, AS HE APPEARS BEFORE A CLOSED-DOOR HOUSE HEARING",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Huang says Nvidia complied with all US export controls and Megaspeed did not divert chips to China, to the best of his knowledge.", "quote": "PREPARED REMARKS: JENSEN HUANG SAYS NVIDIA COMPLIED WITH ALL US EXPORT CONTROLS AND “MEGASPEED DID NOT DIVERT CHIPS TO CHINA, TO THE BEST OF MY KNOWLEDGE”"},
+        {"date": null, "text": "CFO Colette Kress, interim CEO during Huang's ouster, says momentum and revenue growth remain intact.", "quote": "NVIDIA CFO COLETTE KRESS, WHO SERVED AS INTERIM CEO DURING JENSEN HUANG'S OUSTER, SAYS THE COMPANY'S MOMENTUM AND REVENUE GROWTH REMAIN INTACT AFTER THE SCANDAL"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NYT investigation: $800M+ of Nvidia chips went to Megaspeed after Nvidia put it on a block list in 2025",
+      "quote": "INVESTIGATION: NVIDIA FAVORED BUSINESS AS USUAL OVER US RULES TO LIMIT CHINA; $800M+ OF CHIPS WENT TO MEGASPEED AFTER NVIDIA ADDED IT TO A “BLOCK LIST” IN 2025",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": ["Megaspeed"],
+      "facts": [
+        {"date": null, "text": "Internal documents: Megaspeed logged $13.3B across 110 contract approvals in 2024 and 2025, including a $2.12B Alibaba deposit.", "quote": "INTERNAL DOCS: MEGASPEED LOGGED $13.3B ACROSS 110 CONTRACT APPROVALS IN 2024 AND 2025 FOR EXPORT-CONTROLLED NVIDIA HARDWARE, INCLUDING A $2.12B ALIBABA DEPOSIT"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia unveils Kyber Galaxy, a space-designed AI system set to launch via SpaceX in 2027",
+      "quote": "NVIDIA UNVEILS KYBER GALAXY, A SPACE-DESIGNED AI SYSTEM THAT PACKS 72 RUBIN GPUS AND 36 VERA CPUS INTO A COMPACT BOX, SET TO LAUNCH VIA SPACEX IN 2027",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI on track to burn $45B in cash this year and expects $35B in 2026 revenue",
+      "quote": "SOURCES: OPENAI IS ON TRACK TO BURN $45B IN CASH THIS YEAR, UP ~80% FROM PROJECTIONS, AND $40B IN 2027; IT EXPECTS $35B IN 2026 REVENUE, UP 16% FROM PROJECTIONS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Cash burn of $45B this year (up about 80% from projections) and $40B in 2027; 2026 revenue expected at $35B (up 16% from projections).", "quote": "OPENAI IS ON TRACK TO BURN $45B IN CASH THIS YEAR, UP ~80% FROM PROJECTIONS, AND $40B IN 2027; IT EXPECTS $35B IN 2026 REVENUE, UP 16% FROM PROJECTIONS"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid and seeks to amend its lawsuit",
+      "quote": "FILING: APPLE SAYS IT HAS IDENTIFIED 481+ TRADE SECRETS STOLEN BY OPENAI IN A TALENT RAID, CALLING THEM “THE TIP OF THE ICEBERG”, AND SEEKS TO AMEND ITS LAWSUIT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Apple"], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Warren Buffett dies at 96",
+      "quote": "WARREN BUFFETT, WHO LONG SHUNNED TECH STOCKS BEFORE APPROVING A $1B APPLE BET IN 2016 THAT BERKSHIRE BUILT INTO A STAKE WORTH $175B+ BY LATE 2023, DIES AT 96",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Berkshire", "aliases": [], "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic's rollout of its Lattice findings described as chaotic and said to have fueled panic",
+      "quote": "HOW ANTHROPIC'S CHAOTIC ROLLOUT OF LATTICE FINDINGS FUELED PANIC: IT SENT ACADEMICS A DRAFT, DIDN'T SHOW UP AT MIT TO EXPLAIN, AND PUBLISHED TWO WEEKS LATER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Amazon plans to sell $13B in convertible notes due January 2030",
+      "quote": "AMAZON PLANS TO SELL $13B IN CONVERTIBLE NOTES DUE IN JANUARY 2030, ITS FIRST SUCH FINANCING SINCE THE DOT-COM ERA, AFTER SELLING ~$97B IN REGULAR BONDS IN 2026",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Amazon", "aliases": [],
+      "facts": [
+        {"date": null, "text": "Amazon sold about $97B in regular bonds in 2026.", "quote": "AFTER SELLING ~$97B IN REGULAR BONDS IN 2026"}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

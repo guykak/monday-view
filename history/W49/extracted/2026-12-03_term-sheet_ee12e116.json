@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-17963030241581eea441f752b@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-03",
+  "sent_at": "2026-12-03T13:05:23.000Z",
+  "subject": "Roger Healthcare: $30M Series A, 17X revenue growth",
+  "notes": "The plain-text body produced by body.py holds only the subject line, the preheader and a 'your email client might not support HTML' stub (872 chars). The issue's articles and deal lists are in the HTML part and were not readable, so only the one story visible in the subject and preheader is extracted. This issue is incomplete.",
+  "stories": [
+    {
+      "headline": "Roger Healthcare $30M Series A",
+      "quote": "Roger Healthcare: $30M Series A, 17X revenue growth",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "story",
+      "company": "Roger Healthcare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "series_a",
+      "stage_as_written": "Series A",
+      "is_combined_round": false,
+      "equity_amount": 30000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [
+        {"kind": "revenue", "text": "17X revenue growth"}
+      ],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "health",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "M13 is named in the preheader in connection with the pitch; its role in the round is not stated in the visible text.",
+          "quote": "M13 has seen plenty of healthcare pitches. This one has ‘probably the strongest ROI’ of them all."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

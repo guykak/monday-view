@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261206035526.3.ef58b6f208a7fc96@mg-d0.substack.com>",
+  "family": "Sunday CET",
+  "letter": "Sunday CET",
+  "issue_date": "2026-12-06",
+  "sent_at": "2026-12-06T03:55:26.000Z",
+  "subject": "predictions",
+  "notes": "Annual predictions essay; most deals are cited as background for 2026. Forecasts (e.g. Mistral raising above EUR 30b post-money, a defence-tech IPO prep) are not events and have no entry. Vinted '16b' is given without currency and without saying whether it is a valuation or an amount, so both are left null. 'SpaceX-Tesla merger math' is a bare link title, recorded as deal_mention.",
+  "stories": [
+    {
+      "headline": "Ineffable Intelligence raised $1.1b pre-Series A in 2026",
+      "quote": "Ineffable Intelligence ($1.1b), AMI Labs ($1b), Emulate ($700m) and Aire ($400m) did together $3.23b while 2025’s biggest seed was General Intuition at $134m.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Ineffable Intelligence", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "pre-series A", "is_combined_round": false,
+      "equity_amount": 1100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "AMI Labs raised $1b pre-Series A in 2026",
+      "quote": "Ineffable Intelligence ($1.1b), AMI Labs ($1b), Emulate ($700m) and Aire ($400m) did together $3.23b while 2025’s biggest seed was General Intuition at $134m.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "AMI Labs", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "pre-series A", "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Emulate raised $700m pre-Series A in 2026",
+      "quote": "Ineffable Intelligence ($1.1b), AMI Labs ($1b), Emulate ($700m) and Aire ($400m) did together $3.23b while 2025’s biggest seed was General Intuition at $134m.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Emulate", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "pre-series A", "is_combined_round": false,
+      "equity_amount": 700000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Aire raised $400m pre-Series A in 2026",
+      "quote": "Ineffable Intelligence ($1.1b), AMI Labs ($1b), Emulate ($700m) and Aire ($400m) did together $3.23b while 2025’s biggest seed was General Intuition at $134m.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Aire", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "pre-series A", "is_combined_round": false,
+      "equity_amount": 400000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "General Intuition's $134m seed was the biggest of 2025",
+      "quote": "Ineffable Intelligence ($1.1b), AMI Labs ($1b), Emulate ($700m) and Aire ($400m) did together $3.23b while 2025’s biggest seed was General Intuition at $134m.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "General Intuition", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 134000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Mistral's last round was led by a South Korean company",
+      "quote": "Mistral’s last round was led by a South Korean company while the captable is predominant American.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Mistral", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "arr", "text": "on track for $1b ARR by year-end"}],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Vinted has a large round at 16b in the works",
+      "quote": "Vinted’s 2025 sales volume grew 47% to €10.8b, and it’s moving into electronics and homeware (and a monster round at 16b in the works).",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "passing",
+      "company": "Vinted", "aliases": [], "description": "second-hand marketplace moving into electronics and homeware", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "other", "text": "2025 sales volume grew 47% to €10.8b"}],
+      "leads": [], "founder_leads": [], "status_note": "in the works", "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [{"date": null, "text": "Round described as 'at 16b'; no currency given and not stated whether this is a valuation or an amount", "quote": "(and a monster round at 16b in the works)"}],
+      "confidence": "low"
+    },
+    {
+      "headline": "Bolt bought Bird and Spin's business in the US, Italy and Spain",
+      "quote": "Bolt bought competing Bird and Spin’s business in US, Italy and Spain.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "story",
+      "company": "Bird", "aliases": ["Spin", "Bird and Spin"], "description": "competitor of Bolt", "hq": [],
+      "stake": null, "acquirer": "Bolt", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nvidia's purchase of Hugging Face cited as 2026 precedent",
+      "quote": "if we consider Nvidia’s purchase of Hugging Face to be European, expect a second $1b+ US big-tech deal for a European AI company.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "passing",
+      "company": "Hugging Face", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "Nvidia", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "facts": [{"date": null, "text": "Listed among 2026 acqui-hires of European AI teams", "quote": "More acqui-hires of European AI teams - Nvidia with Hugging Face, Meta/Stilla and SAP/Prior Labs are good 2026 precedents."}],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Meta/Stilla cited as a 2026 acqui-hire of a European AI team",
+      "quote": "More acqui-hires of European AI teams - Nvidia with Hugging Face, Meta/Stilla and SAP/Prior Labs are good 2026 precedents.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "passing",
+      "company": "Stilla", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "Meta", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "acqui-hire", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "SAP/Prior Labs cited as a 2026 acqui-hire of a European AI team",
+      "quote": "More acqui-hires of European AI teams - Nvidia with Hugging Face, Meta/Stilla and SAP/Prior Labs are good 2026 precedents.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "passing",
+      "company": "Prior Labs", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "SAP", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "acqui-hire", "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "SpaceX-Tesla merger referred to in a link title",
+      "quote": "SpaceX-Tesla merger math .",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "deal_mention", "subtype": null, "status": "reported", "mention_type": "deal_list",
+      "company": "SpaceX", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "SpaceX-Tesla merger referred to in a link title",
+      "quote": "SpaceX-Tesla merger math .",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "deal_mention", "subtype": null, "status": "reported", "mention_type": "deal_list",
+      "company": "Tesla", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "Revolut CEO says an IPO is 2028 at the earliest",
+      "quote": "Revolut’s CEO says an IPO is 2028 at the earliest, Stripe did another employee tender instead, at $159b.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "passing",
+      "company": "Revolut", "aliases": [], "description": null, "hq": [],
+      "status_note": "2028 at earliest",
+      "facts": [{"date": null, "text": "Author expects Revolut not to list in 2027 and to do another secondary instead", "quote": "Revolut doesn’t list - Nik said that himself. He will probably do another secondary at a higher price and calls it ‘IPO readiness’."}],
+      "confidence": "high"
+    },
+    {
+      "headline": "MDP raised a defence fund of $1b or more in 2026",
+      "quote": "This year we tracked 15 new funds dedicated to defense, not counting MDP’s $1b + plus Warburg Pincus with no amount given.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "fund", "subtype": null, "status": "launched", "mention_type": "passing",
+      "company": "MDP", "aliases": [], "description": null, "hq": [],
+      "fund_name": null, "fund_size": {"amount": 1000000000, "currency": "USD", "qualifier": "at_least"},
+      "fund_strategy": "other", "fund_geography": null, "fund_focus": "defence",
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Warburg Pincus has a new defence fund, amount not given",
+      "quote": "This year we tracked 15 new funds dedicated to defense, not counting MDP’s $1b + plus Warburg Pincus with no amount given.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "fund", "subtype": null, "status": "launched", "mention_type": "passing",
+      "company": "Warburg Pincus", "aliases": [], "description": null, "hq": [],
+      "fund_name": null, "fund_size": null,
+      "fund_strategy": "other", "fund_geography": null, "fund_focus": "defence",
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Matt Miller's new fund from last year cited as a model for ex-tier-one spinouts",
+      "quote": "we will see a handful of new ambitious funds done by ex-employees of tier ones (i.e. Sequoia, Lightspeed), similar to Matt Miller’s from last year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "fund", "subtype": null, "status": "launched", "mention_type": "passing",
+      "company": "Matt Miller", "aliases": [], "description": null, "hq": [],
+      "fund_name": null, "fund_size": null,
+      "fund_strategy": null, "fund_geography": null, "fund_focus": null,
+      "status_note": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "Stripe did another employee tender at $159b",
+      "quote": "Revolut’s CEO says an IPO is 2028 at the earliest, Stripe did another employee tender instead, at $159b.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "passing",
+      "company": "Stripe", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Employee tender at a $159b valuation", "quote": "Stripe did another employee tender instead, at $159b."},
+        {"date": null, "text": "Stripe processed $20 million in AI agentic spend between Black Friday and Cyber Monday", "quote": "Stripe’s processed a mere $20 million in AI agentic spend between Black Friday and Cyber ​​Monday this year."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Mistral launched Crashtral, a physics foundation model for vehicle crashes",
+      "quote": "Mistral launched Crashtral , a physics foundation model that predicts a vehicle’s full crash trajectory in seconds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Mistral", "aliases": [], "description": null, "hq": [{"city": null, "country": "FR"}],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI made its Dots AI agents available in Europe, the UK and Switzerland for paying accounts",
+      "quote": "OpenAI made its Dots AI agents available across Europe, the UK, and Switzerland - only for paying accounts.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [{"date": null, "text": "Meta's Muse launched the week before; British regulators asked Meta for more consumer protection than in the US", "quote": "Muse did so last week and the British regulators already asked Meta to give consumers far more protection than in the US, if the personal AI agent makes mistakes that is."}],
+      "confidence": "high"
+    },
+    {
+      "headline": "AI Act high-risk obligations moved to December 2027, embedded-product AI to August 2028",
+      "quote": "AI Act high-risk obligations moved to December 2027 and embedded-product AI moved to August 2028.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "passing",
+      "company": "European Union", "aliases": ["EU", "Brussels"], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "France threatens to oppose the Made in Europe deal over Japan and South Korea",
+      "quote": "France threatens to oppose the Made in Europe deal over inclusion of Japan and South Korea.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "France", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "NYSE and Nasdaq to start 23-hour trading five days a week",
+      "quote": "NYSE and Nasdaq will start 23-hour trading , five days a week, with a daily one-hour pause.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "NYSE", "aliases": ["Nasdaq"], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Volvo's quarterly global sales fell 17%",
+      "quote": "Volvo’s quarterly global sales fell 17% as it battles both increased competition in China and slashed EV incentives in the US.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Volvo", "aliases": [], "description": null, "hq": [{"city": null, "country": "SE"}],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sequoia closed its London office earlier this year",
+      "quote": "US funds will put more partners on the ground in Europe - in contrast to Sequoia’s London closing earlier this year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "passing",
+      "company": "Sequoia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    }
+  ]
+}

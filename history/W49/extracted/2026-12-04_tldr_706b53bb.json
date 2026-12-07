@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2412f8d30-886443be-c386-482c-9f3b-a6f210619f75-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T13:12:45.000Z",
+  "subject": "Quantum-safe encryption push 🔐, HPE revives DDR4 💾, Devin now in AWS Transform 🤖",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or AI pricing changes in this issue; only product and security news. The Devin item does not name the company behind Devin ('The company has launched').",
+  "stories": [
+    {
+      "headline": "Eight tech companies back US guidance to speed up post-quantum cryptography; Cloudflare moves its migration deadline from 2029 to 2027",
+      "quote": "Eight major technology companies are backing US government guidance to accelerate the transition to post-quantum cryptography following new AI-related security discoveries. Cloudflare has moved its migration deadline from 2029 to 2027",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Authorities say there is no immediate widespread threat to existing encryption.",
+          "quote": "although authorities say there is no immediate widespread threat to existing encryption"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "HPE introduces CXL expansion cards to reuse DDR4 memory in DDR5 servers, arriving July 2027",
+      "quote": "HPE is introducing CXL expansion cards that allow enterprises to reuse DDR4 memory in servers designed for DDR5. The cards will arrive in July 2027 alongside expanded refurbished hardware offerings aimed at offsetting rising equipment costs.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "HPE",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Devin launched in AWS Transform for application modernization",
+      "quote": "The company has launched Devin in AWS Transform, enabling users to start a Devin session directly from the AWS Transform job chat to handle application modernizations, run tests, and open pull requests.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Devin", "AWS Transform"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The orchestrator runs inside the user's AWS account on Amazon Bedrock AgentCore Runtime.",
+          "quote": "The orchestrator runs securely within the user's AWS account using Amazon Bedrock AgentCore Runtime, with strict IAM scoping and OIDC federation for access."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Cloud announces public preview of Conversational Analytics for Bigtable and Firestore",
+      "quote": "Google Cloud has announced the public preview of Conversational Analytics for Bigtable and Firestore, allowing users to query and interact with non-relational databases using natural language.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google Cloud",
+      "aliases": ["Google"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Salesforce expands AgentExchange with new MCP integrations",
+      "quote": "Salesforce expanded its AIforce Ecosystem and AgentExchange with new MCP integrations, enabling external AI applications to access live Salesforce data and governed workflows securely.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Salesforce",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

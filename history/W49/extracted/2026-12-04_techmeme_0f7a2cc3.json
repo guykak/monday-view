@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261204012451.819eedcf92.80d72f68@mail212.suw101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T01:25:29.000Z",
+  "subject": "Big Tech’s post-quantum warning, Huang’s Senate grilling",
+  "notes": "Issue is headed 'Thu, Dec 3'. Headlines only; quotes are the headlines as printed (upper case). Baseten: two tranches at $26B and $30B valuations; the valuation field holds the higher one, both are in the quote. Hiverge is 'Cambridge-based' with no country stated. Methodical Games is described as 'joining' Activision; the word acquisition is not used.",
+  "stories": [
+    {
+      "headline": "Cognition raised more than $3B at a $78B valuation",
+      "quote": "COGNITION RAISED $3B+ AT A $78B VALUATION, UP FROM $26B IN MAY AND $48B IN SEPTEMBER, AND SAYS ITS REVENUE RUN RATE JUMPED FROM $900M IN SEPTEMBER TO $1.4B+",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Cognition", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 3000000000, "currency": "USD", "amount_qualifier": "at_least",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 78000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {"kind": "run_rate", "text": "revenue run rate jumped from $900M in September to $1.4B+"}
+      ],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuations: $26B in May and $48B in September", "quote": "COGNITION RAISED $3B+ AT A $78B VALUATION, UP FROM $26B IN MAY AND $48B IN SEPTEMBER"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Baseten raised $3B in two tranches, at $26B and $30B valuations",
+      "quote": "BASETEN RAISED $3B ACROSS TWO TRANCHES, ONE AT A $26B VALUATION AND ANOTHER AT $30B, UP FROM ITS $13B VALUATION IN JUNE AND BRINGING ITS TOTAL FUNDING TO $5B+",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Baseten", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 3000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 30000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Two tranches: one at a $26B valuation, another at $30B", "quote": "BASETEN RAISED $3B ACROSS TWO TRANCHES, ONE AT A $26B VALUATION AND ANOTHER AT $30B"},
+        {"date": null, "text": "Earlier valuation of $13B in June", "quote": "UP FROM ITS $13B VALUATION IN JUNE"},
+        {"date": null, "text": "Total funding now more than $5B", "quote": "BRINGING ITS TOTAL FUNDING TO $5B+"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Aikido Security raised a $370M Series C led by PSG at a $4B valuation",
+      "quote": "BELGIUM-BASED AIKIDO SECURITY RAISED A $370M SERIES C LED BY PSG, QUADRUPLING ITS VALUATION TO $4B AND BECOMING EUROPE'S MOST VALUABLE CYBERSECURITY STARTUP",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Aikido Security", "aliases": [], "description": "cybersecurity startup", "hq": [{"city": null, "country": "BE"}],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 370000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 4000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["PSG"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Antidote Health raised a $200M Series B led by Flint Capital at a $1.2B valuation",
+      "quote": "ANTIDOTE HEALTH, AN AI-POWERED HEALTH INSURER WITH ITS OWN VIRTUAL PRIMARY CARE PROVIDERS, RAISED A $200M SERIES B LED BY FLINT CAPITAL AT A $1.2B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Antidote Health", "aliases": [], "description": "AI-powered health insurer with its own virtual primary care providers", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 200000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1200000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Flint Capital"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Method Security raised a $140M Series B led by Thrive and Elad Gil at a $1.4B valuation",
+      "quote": "METHOD SECURITY, WHOSE FORWARD DEPLOYED ENGINEERS SECURE CRITICAL INSTITUTIONS USING AI, RAISED A $140M SERIES B LED BY THRIVE AND ELAD GIL AT A $1.4B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Method Security", "aliases": [], "description": "forward deployed engineers secure critical institutions using AI", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 140000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1400000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Thrive", "Elad Gil"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Pangram raised a $50M Series A led by a16z",
+      "quote": "AI DETECTION STARTUP PANGRAM, WHICH CLAIMS A 1 IN 10,000 FALSE POSITIVE RATE FOR TEXTS OF 50+ WORDS, RAISED A $50M SERIES A LED BY A16Z, AFTER ITS JULY $9M SEED",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Pangram", "aliases": [], "description": "AI detection startup", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 50000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [
+        {"kind": "other", "text": "claims a 1 in 10,000 false positive rate for texts of 50+ words"}
+      ],
+      "leads": ["a16z"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Pangram raised a $9M seed in July (earlier round)",
+      "quote": "AI DETECTION STARTUP PANGRAM, WHICH CLAIMS A 1 IN 10,000 FALSE POSITIVE RATE FOR TEXTS OF 50+ WORDS, RAISED A $50M SERIES A LED BY A16Z, AFTER ITS JULY $9M SEED",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Pangram", "aliases": [], "description": "AI detection startup", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 9000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Hiverge raised $40M led by Plural",
+      "quote": "CAMBRIDGE-BASED HIVERGE, WHICH USES A SANDBOXED “SOCIETY OF AGENTS” TO PROPOSE, TEST, AND EVOLVE COMPLEX ALGORITHMS IN PARALLEL, RAISED $40M LED BY PLURAL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Hiverge", "aliases": [], "description": "uses a sandboxed society of agents to evolve complex algorithms", "hq": [{"city": "Cambridge", "country": null}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Plural"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Roger Healthcare raised a $30M Series A led by M13",
+      "quote": "ROGER HEALTHCARE, WHOSE APP FOR NURSES USES AI TO RECORD HOME VISITS, TAKE NOTES, AND FLAG ISSUES A CLINICIAN MAY HAVE MISSED, RAISED A $30M SERIES A LED BY M13",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Roger Healthcare", "aliases": [], "description": "app for nurses uses AI to record home visits, take notes", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 30000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["M13"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "CXMT investment arm plans to invest about $135M for 20% of ASR Microelectronics' edge AI chip design subsidiary",
+      "quote": "FILING: AN INVESTMENT ARM OF CHINESE MEMORY CHIPMAKER CXMT PLANS TO INVEST ~$135M FOR A 20% STAKE IN ASR MICROELECTRONICS' CUSTOM EDGE AI CHIP DESIGN SUBSIDIARY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "ASR Microelectronics' custom edge AI chip design subsidiary", "aliases": ["ASR Microelectronics"], "description": "custom edge AI chip design subsidiary", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 135000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Investor is an investment arm of Chinese memory chipmaker CXMT; the stake is 20%", "quote": "AN INVESTMENT ARM OF CHINESE MEMORY CHIPMAKER CXMT PLANS TO INVEST ~$135M FOR A 20% STAKE"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Activision says Methodical Games is joining as a dedicated studio to lead Halo development",
+      "quote": "ACTIVISION SAYS RALEIGH-BASED METHODICAL GAMES, FOUNDED IN 2022 BY FORTNITE, APEX, AND COD VETERANS, IS JOINING AS A DEDICATED STUDIO TO LEAD HALO DEVELOPMENT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Methodical Games", "aliases": [], "description": "games studio founded in 2022 by Fortnite, Apex, and CoD veterans", "hq": [{"city": "Raleigh", "country": "US"}],
+      "stake": null, "acquirer": "Activision", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": true, "is_pe_buy_and_build": false,
+      "status_note": "joining as studio", "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": "Fortnite, Apex, and CoD veterans", "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "AWS acquiring DuckDB, referred to in a Q&A with AWS CEO Matt Garman",
+      "quote": "Q&A WITH AWS CEO MATT GARMAN ON AWS'S CUSTOM SILICON STRATEGY, TRAINIUM, ACQUIRING DUCKDB TO OPTIMIZE ANALYTICS FOR AGENTIC WORKLOADS, AWS GREENLIGHT, AND MORE",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "passing",
+      "company": "DuckDB", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "AWS", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "Nscale pushed its IPO to 2027, likely March",
+      "quote": "SOURCES: NSCALE PUSHED ITS IPO UNTIL 2027, LIKELY IN MARCH, AS INVESTOR CONFIDENCE IN THE AI BUILDOUT WAVERS; NSCALE NEEDS $30B+ FOR A DATA CENTER FOR ANTHROPIC",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "Nscale", "aliases": [], "description": null, "hq": [],
+      "status_note": "postponed to 2027",
+      "facts": [
+        {"date": null, "text": "IPO pushed until 2027, likely in March, as investor confidence in the AI buildout wavers", "quote": "SOURCES: NSCALE PUSHED ITS IPO UNTIL 2027, LIKELY IN MARCH, AS INVESTOR CONFIDENCE IN THE AI BUILDOUT WAVERS"},
+        {"date": null, "text": "Nscale needs more than $30B for a data center for Anthropic", "quote": "NSCALE NEEDS $30B+ FOR A DATA CENTER FOR ANTHROPIC"}
+      ],
+      "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "Flipkart IPO plans cited as source of reported rifts with Walmart as CEO leaves",
+      "quote": "WALMART-OWNED FLIPKART NAMES FORMER BLACKROCK EXECUTIVE ROHIT BHAGAT AS CEO; KALYAN KRISHNAMURTHY IS LEAVING AMID REPORTED RIFTS WITH WALMART OVER IPO PLANS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "passing",
+      "company": "Flipkart", "aliases": [], "description": "Walmart-owned", "hq": [],
+      "status_note": null, "facts": [], "is_press_release_reprint": false, "confidence": "medium"
+    },
+    {
+      "headline": "Waymo in talks for an about $500M employee tender offer at an about $140B valuation",
+      "quote": "SOURCES: WAYMO IS IN TALKS FOR A ~$500M EMPLOYEE TENDER OFFER AT A ~$140B VALUATION, UP FROM $126B IN FEBRUARY; BLACKSTONE AND SEQUOIA MAY CO-LEAD THE TENDER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Waymo", "aliases": [], "description": null, "hq": [],
+      "status_note": "in talks",
+      "facts": [
+        {"date": null, "text": "Employee tender offer of about $500M at a valuation of about $140B, under discussion", "quote": "WAYMO IS IN TALKS FOR A ~$500M EMPLOYEE TENDER OFFER AT A ~$140B VALUATION"},
+        {"date": null, "text": "Valuation was $126B in February", "quote": "AT A ~$140B VALUATION, UP FROM $126B IN FEBRUARY"},
+        {"date": null, "text": "Blackstone and Sequoia may co-lead the tender", "quote": "BLACKSTONE AND SEQUOIA MAY CO-LEAD THE TENDER"}
+      ],
+      "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "Eight big tech companies jointly back US guidance urging faster adoption of NIST post-quantum cryptography",
+      "quote": "AMAZON, ANTHROPIC, APPLE, CLOUDFLARE, GOOGLE, MICROSOFT, OPENAI, AND ORACLE JOINTLY BACK US GUIDANCE URGING FASTER ADOPTION OF NIST'S POST-QUANTUM CRYPTOGRAPHY",
+      "story_date": "2026-12-02", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": "2026-12-02", "text": "A quoted post dates the joint statement to Dec 2", "quote": "Dec 2 (today): 8 big tech companies say migrate as soon as possible"},
+        {"date": "2026-11-30", "text": "A quoted post says Anthropic found a quantum attack on the math behind ML-KEM and ML-DSA on Nov 30, not a practical threat", "quote": "Nov 30: Anthropic finds a quantum attack on the math behind ML-KEM and ML-DSA. It is “galactic” and not a practical threat, but it lowers long-term confidence in structured lattices"},
+        {"date": null, "text": "Sources: OpenAI and Anthropic breakthroughs prompted the NSA's encryption alert; RSA-2048 not compromised", "quote": "SOURCES: OPENAI AND ANTHROPIC BREAKTHROUGHS, NOT ANTHROPIC'S PUBLISHED PAPERS, PROMPTED THE NSA'S ENCRYPTION ALERT; THE FINDINGS DID NOT COMPROMISE RSA-2048"},
+        {"date": null, "text": "Sources: the NSA asked OpenAI and Anthropic to pause cryptography research", "quote": "SOURCES: THE NSA RECENTLY ASKED OPENAI AND ANTHROPIC TO PAUSE CRYPTOGRAPHY RESEARCH AND LIMIT FURTHER WORK TO A SMALL TEAM COORDINATING CLOSELY WITH THE AGENCY"},
+        {"date": null, "text": "Cloudflare moved its fully post-quantum target date from 2029 to 2027", "quote": "CLOUDFLARE IS ACCELERATING ITS TRANSITION TO BE FULLY POST-QUANTUM, MOVING ITS TARGET DATE FROM 2029 TO 2027, AFTER INTERNAL RISK ANALYSIS AND THE NSA'S WARNING"}
+      ],
+      "is_press_release_reprint": false, "confidence": "medium"
+    },
+    {
+      "headline": "Jensen Huang faces bipartisan scrutiny at the Senate Banking Committee; leaders may subpoena Nvidia board members",
+      "quote": "JENSEN HUANG FACES INTENSE BIPARTISAN SCRUTINY BEFORE THE SENATE BANKING COMMITTEE; ITS LEADERS SAY THEY'LL CONSIDER SUBPOENAING NVIDIA BOARD MEMBERS TO TESTIFY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Huang blames a complicated supply chain for Nvidia chips reaching China", "quote": "JENSEN HUANG BLAMES A “COMPLICATED SUPPLY CHAIN” FOR NVIDIA CHIPS REACHING CHINA, SAYS “LEAKAGES” HAPPEN “DOWN THE ROAD FROM OUR CUSTOMERS' CUSTOMER'S CUSTOMER”"},
+        {"date": null, "text": "Huang says Nvidia put Megaspeed on a no-ship list in 2025", "quote": "JENSEN HUANG SAYS NVIDIA'S TIM TETER PLACED MEGASPEED ON A NO-SHIP LIST IN 2025 AFTER IT REFUSED TO LET NVIDIA INSPECT BOXED SERVERS DURING A SITE VISIT"},
+        {"date": null, "text": "Sources: Commerce officials impeded probes into Nvidia chip smuggling", "quote": "SOURCES: HOWARD LUTNICK AND DEPUTIES IMPEDED DOZENS OF PROBES INTO NVIDIA CHIP SMUGGLING, LEADING FRUSTRATED COMMERCE INVESTIGATORS TO SEND CASES TO THE FBI"},
+        {"date": null, "text": "Sources: Nvidia issuing one-time RSUs after shares fell more than 30% from an October peak", "quote": "SOURCES: NVIDIA IS ISSUING ONE-TIME RSUS TO SOME EMPLOYEES THAT VEST IN TWO YEARS, VS. THE USUAL FOUR, AFTER ITS SHARES FELL 30%+ FROM AN OCTOBER PEAK"}
+      ],
+      "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "Crypto markets tumble after post-quantum cryptography calls; Bitcoin falls more than 11%, Ether more than 9%",
+      "quote": "CRYPTO MARKETS TUMBLE AFTER THE NSA AND TECH COMPANIES CALL FOR ADOPTING POST-QUANTUM CRYPTOGRAPHY; BITCOIN FALLS 11%+ TO ~$52K AND ETHER FALLS 9%+ TO ~$1,500",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Bitcoin", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Bitcoin fell more than 11% to about $52K; Ether fell more than 9% to about $1,500", "quote": "BITCOIN FALLS 11%+ TO ~$52K AND ETHER FALLS 9%+ TO ~$1,500"},
+        {"date": null, "text": "Four Satoshi-era wallets moved 50 bitcoin each after the NSA alert", "quote": "WHALE ALERT: FOUR SATOSHI-ERA BITCOIN WALLETS DORMANT SINCE AROUND 2010 MOVED 50 BITCOIN EACH, WORTH ~$11M, TO MODERN P2WSH SEGWIT ADDRESSES AFTER THE NSA ALERT"}
+      ],
+      "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "European Commission issues preliminary DSA ruling against Meta over AI scam ads",
+      "quote": "THE EUROPEAN COMMISSION ISSUES A PRELIMINARY DSA RULING WARNING META TO OVERHAUL SAFEGUARDS FOR DECEPTIVE AI SCAM ADS ON FACEBOOK AND INSTAGRAM OR RISK A FINE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Meta", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "DeepSeek says it may stop open-sourcing its top models, citing safety concerns",
+      "quote": "DEEPSEEK SAYS IT MAY NO LONGER MAKE ITS TOP MODELS OPEN-SOURCE, CITING SAFETY CONCERNS INCLUDING CYBERATTACKS, CHEMICAL OR BIOLOGICAL RISKS, AND MANIPULATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "DeepSeek", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "Flipkart names Rohit Bhagat CEO; Kalyan Krishnamurthy is leaving",
+      "quote": "WALMART-OWNED FLIPKART NAMES FORMER BLACKROCK EXECUTIVE ROHIT BHAGAT AS CEO; KALYAN KRISHNAMURTHY IS LEAVING AMID REPORTED RIFTS WITH WALMART OVER IPO PLANS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Flipkart", "aliases": [], "description": "Walmart-owned", "hq": [],
+      "status_note": null, "facts": [], "is_press_release_reprint": false, "confidence": "high"
+    },
+    {
+      "headline": "CoreWeave lowering the borrowing cost on a $4.3B six-year loan backed by AI chips deployed for Meta",
+      "quote": "SOURCES: COREWEAVE IS LOWERING THE BORROWING COST ON A $4.3B, SIX-YEAR INVESTMENT-GRADE LOAN BACKED BY AI CHIPS DEPLOYED FOR META, AFTER DRAWING $10B+ IN ORDERS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "CoreWeave", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "The $4.3B loan drew more than $10B in orders", "quote": "A $4.3B, SIX-YEAR INVESTMENT-GRADE LOAN BACKED BY AI CHIPS DEPLOYED FOR META, AFTER DRAWING $10B+ IN ORDERS"}
+      ],
+      "is_press_release_reprint": false, "confidence": "high"
+    }
+  ]
+}

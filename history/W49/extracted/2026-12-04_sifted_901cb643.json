@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796361605473.e31a6bd4-c174-4c7e-8746-45f378de4f65@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T05:20:33.000Z",
+  "subject": "Cybersecurity startups to watch",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Vinted in talks to raise funds at a €16bn valuation, according to reports",
+      "quote": "Secondhand marketplace Vinted is in talks to raise funds at a €16bn valuation , according to reports.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Vinted", "aliases": [], "description": "Secondhand marketplace", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 16000000000, "currency": "EUR", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "The talks would double Vinted's valuation", "quote": "Vinted in talks to double its valuation"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "AI rollup Aries Global raises $500m and eyes US acquisitions",
+      "quote": "AI rollup Aries Global eyes US acquisitions after $500m raise.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Aries Global", "aliases": ["Aries"], "description": "AI rollup", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Planted raises €20m in debt funding led by the European Investment Bank",
+      "quote": "Zurich, Switzerland-based Planted, which produces plant-based meat alternatives, raised €20m in debt funding led by European Investment Bank.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Planted", "aliases": [], "description": "Produces plant-based meat alternatives",
+      "hq": [{"city": "Zurich", "country": "CH"}],
+      "stage": "unstated", "stage_as_written": "debt funding", "is_combined_round": false,
+      "equity_amount": null, "currency": "EUR", "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [{"type": "debt", "amount": 20000000, "currency": "EUR", "note": "debt funding led by European Investment Bank"}],
+      "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["European Investment Bank"], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Askel Healthcare raises €10m Series A",
+      "quote": "Helsinki-based Askel Healthcare, which develops biodegradable implants designed to repair knee cartilage damage and support joint health, raised €10m in Series A funding. Investors include the European Innovation Council.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Askel Healthcare", "aliases": [], "description": "Develops biodegradable implants designed to repair knee cartilage damage",
+      "hq": [{"city": "Helsinki", "country": "FI"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 10000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Tolergyx raises €8m led by Paris Business Angels and UI Investissement",
+      "quote": "Clermont-Ferrand, France-based Tolergyx, which develops a treatment to address peanut allergy, raised €8m in funding. Paris Business Angels and UI Investissement led the round and was joined by investors including Bpifrance, Crédit Agricole Centre France and Key Ventures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Tolergyx", "aliases": [], "description": "Develops a treatment to address peanut allergy",
+      "hq": [{"city": "Clermont-Ferrand", "country": "FR"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 8000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Paris Business Angels", "UI Investissement"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Assuric raises €2.39m seed led by Eka Ventures",
+      "quote": "London-based Assuric, which develops AI-powered tools to help healthcare organisations safely adopt and manage artificial intelligence technologies, raised €2.39m in seed funding. Eka Ventures led the round and was joined by Founders Capital and Proximo Ventures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Assuric", "aliases": [], "description": "AI-powered tools to help healthcare organisations safely adopt and manage AI",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 2390000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Eka Ventures"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI, Anthropic, Google and other AI companies issue joint statement urging businesses to upgrade encryption",
+      "quote": "This week, a host of world-leading AI companies — including OpenAI, Anthropic and Google — issued a joint statement urging businesses to urgently upgrade their encryption systems",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Anthropic", "Google"], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "US intelligence officials warned that AI advances threaten the security of sensitive information", "quote": "amid warnings from US intelligence officials that advances in the technology threaten the security of sensitive information"},
+        {"date": null, "text": "European cybersecurity startups have raised €1.7bn so far this year, more than double 2024, per Sifted data", "quote": "European cybersecurity startups have raised €1.7bn so far this year, according to Sifted data — more than double the amount raised in 2024."}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

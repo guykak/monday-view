@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-17961307331488daec876bad5@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T13:12:39.000Z",
+  "subject": "Elon Musk’s dream deal",
+  "notes": "INCOMPLETE: body.py produced only the plain-text stub (757 chars: subject line, preheader and a 'your email client might not support HTML' notice). The issue's actual content (lead essay, deal lists) is in the HTML part and was not read, so rounds, acquisitions, IPOs and funds in this issue are missing. The two entries below come from the subject and preheader only.",
+  "stories": [
+    {
+      "headline": "Issue's lead item discusses a SpaceX-Tesla merger; no detail in the visible text",
+      "quote": "Who actually wins a SpaceX-Tesla merger?",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "deal_mention",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "Issue's lead item discusses a SpaceX-Tesla merger; no detail in the visible text",
+      "quote": "Who actually wins a SpaceX-Tesla merger?",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "deal_mention",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Tesla",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "low"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+ "week": 49,
+ "inbox": "chief.geek@agentmail.to",
+ "checks": [
+  {
+   "id": "c001",
+   "block": 1,
+   "kind": "dots",
+   "item": "Tesla",
+   "claim": "Tesla is carried by exactly these families: Sunday CET, TLDR, TechCrunch Mobility, Techmeme, Term Sheet (5). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:tesla:2026-11-30",
+   "event_ref": "acquisition:tesla",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261201011413.bbaa5cac05.a3b3fc8f@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-01_techmeme_d40f58f7.json"
+    },
+    {
+     "message_id": "<mid-17961307331488daec876bad5@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-01_term-sheet_1639c476.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261203012456.35aab43755.9d94fe60@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-03_techmeme_974bd09c.json"
+    },
+    {
+     "message_id": "<010001a23c3eb84d-df299837-2e56-42e4-812d-acf643771190-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-03_tldr_fd045d55.json"
+    },
+    {
+     "message_id": "<g6XvoF0ZQtCurCE-iNPHjg@geopod-ismtpd-69>",
+     "family": "TechCrunch Mobility",
+     "file": "2026-12-04_techcrunch-mobility_4b535fb6.json"
+    },
+    {
+     "message_id": "<20261206035526.3.ef58b6f208a7fc96@mg-d0.substack.com>",
+     "family": "Sunday CET",
+     "file": "2026-12-06_sunday-cet_13a09a8d.json"
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "block": 1,
+   "kind": "number",
+   "item": "Tesla",
+   "claim": "2026-11-30: a potential merger would likely face scrutiny in the EU and in China, a major Tesla market where SpaceX's status as a military contractor may raise concerns.",
+   "event_id": "acquisition:tesla:2026-11-30",
+   "event_ref": "acquisition:tesla",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261201011413.bbaa5cac05.a3b3fc8f@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-01_techmeme_d40f58f7.json"
+    }
+   ]
+  },
+  {
+   "id": "c003",
+   "block": 1,
+   "kind": "number",
+   "item": "Tesla",
+   "claim": "2026-12-03: the two are reported to be nearing an all-stock merger, described as a $3T deal. An agreement could come before year-end or shortly after.",
+   "event_id": "acquisition:tesla:2026-11-30",
+   "event_ref": "acquisition:tesla",
+   "sources": [
+    {
+     "message_id": "<010001a23c3eb84d-df299837-2e56-42e4-812d-acf643771190-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-03_tldr_fd045d55.json"
+    },
+    {
+     "message_id": "<010001a23c3eb84d-df299837-2e56-42e4-812d-acf643771190-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-03_tldr_fd045d55.json"
+    },
+    {
+     "message_id": "<010001a23c3eb84d-df299837-2e56-42e4-812d-acf643771190-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-03_tldr_fd045d55.json"
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "block": 1,
+   "kind": "number",
+   "item": "Tesla",
+   "claim": "2026-12-03: Tesla's board chair Robyn Denholm said the companies have not yet reached an agreement and cannot guarantee that they will.",
+   "event_id": "acquisition:tesla:2026-11-30",
+   "event_ref": "acquisition:tesla",
+   "sources": [
+    {
+     "message_id": "<g6XvoF0ZQtCurCE-iNPHjg@geopod-ismtpd-69>",
+     "family": "TechCrunch Mobility",
+     "file": "2026-12-04_techcrunch-mobility_4b535fb6.json"
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "block": 2,
+   "kind": "dots",
+   "item": "LionVolt",
+   "claim": "LionVolt is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:lionvolt:2026-12-02",
+   "event_ref": "round:lionvolt",
+   "sources": [
+    {
+     "message_id": "<1796188678261.80519437-3e9e-415e-9113-f2932f32b02d@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-02_sifted_de2033ce.json"
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "block": 2,
+   "kind": "number",
+   "item": "LionVolt",
+   "claim": "LionVolt (Eindhoven): €31m Series A; leads: none stated",
+   "event_id": "round:lionvolt:2026-12-02",
+   "event_ref": "round:lionvolt",
+   "sources": [
+    {
+     "message_id": "<1796188678261.80519437-3e9e-415e-9113-f2932f32b02d@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-02_sifted_de2033ce.json"
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "block": 2,
+   "kind": "dots",
+   "item": "Re-Twin Energy",
+   "claim": "Re-Twin Energy is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:re-twin-energy:2026-12-03",
+   "event_ref": "round:re-twin energy",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "block": 2,
+   "kind": "number",
+   "item": "Re-Twin Energy",
+   "claim": "Re-Twin Energy (Frankfurt): €4.5m ; leads: none stated",
+   "event_id": "round:re-twin-energy:2026-12-03",
+   "event_ref": "round:re-twin energy",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    }
+   ]
+  },
+  {
+   "id": "c009",
+   "block": 2,
+   "kind": "dots",
+   "item": "Suprema",
+   "claim": "Suprema is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:suprema:2026-12-03",
+   "event_ref": "round:suprema",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    }
+   ]
+  },
+  {
+   "id": "c010",
+   "block": 2,
+   "kind": "number",
+   "item": "Suprema",
+   "claim": "Suprema (IT): €25m seed; leads: Balderton, Vsquared",
+   "event_id": "round:suprema:2026-12-03",
+   "event_ref": "round:suprema",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    }
+   ]
+  },
+  {
+   "id": "c011",
+   "block": 2,
+   "kind": "dots",
+   "item": "Thermosphr",
+   "claim": "Thermosphr is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:thermosphr:2026-12-03",
+   "event_ref": "round:thermosphr",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    }
+   ]
+  },
+  {
+   "id": "c012",
+   "block": 2,
+   "kind": "number",
+   "item": "Thermosphr",
+   "claim": "Thermosphr (Berlin): €9m Series A; leads: Noria",
+   "event_id": "round:thermosphr:2026-12-03",
+   "event_ref": "round:thermosphr",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    }
+   ]
+  },
+  {
+   "id": "c013",
+   "block": 3,
+   "kind": "dots",
+   "item": "Quandela",
+   "claim": "Quandela is carried by exactly these families: Maddyness, Sifted, Techmeme (3). Each listed issue reports or refers to this same event.",
+   "event_id": "round:quandela:2026-12-01",
+   "event_ref": "round:quandela",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261202010419.f0873db3f7.7f8b1e45@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-02_techmeme_69e7881f.json"
+    },
+    {
+     "message_id": "<1796188678261.80519437-3e9e-415e-9113-f2932f32b02d@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-02_sifted_de2033ce.json"
+    },
+    {
+     "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261202063057.5f8601f8e4.5bbbe2f6@mail5.sea172.mcdlv.net>",
+     "family": "Maddyness",
+     "file": "2026-12-02_maddyness_4b1701cb.json"
+    }
+   ]
+  },
+  {
+   "id": "c014",
+   "block": 3,
+   "kind": "number",
+   "item": "Quandela",
+   "claim": "Quandela: closed equity round of €130m, stage not stated, valuation not stated; HQ Paris (every stated HQ, at least one in Europe)",
+   "event_id": "round:quandela:2026-12-01",
+   "event_ref": "round:quandela",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261202010419.f0873db3f7.7f8b1e45@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-02_techmeme_69e7881f.json"
+    },
+    {
+     "message_id": "<1796188678261.80519437-3e9e-415e-9113-f2932f32b02d@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-02_sifted_de2033ce.json"
+    },
+    {
+     "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261202063057.5f8601f8e4.5bbbe2f6@mail5.sea172.mcdlv.net>",
+     "family": "Maddyness",
+     "file": "2026-12-02_maddyness_4b1701cb.json"
+    }
+   ]
+  },
+  {
+   "id": "c015",
+   "block": 3,
+   "kind": "number",
+   "item": "OpenAI",
+   "claim": "OpenAI: in talks, not closed; $20B at $1250B",
+   "event_id": "round:openai:2026-12-01:talks",
+   "event_ref": "round:openai",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261202010419.f0873db3f7.7f8b1e45@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-02_techmeme_69e7881f.json"
+    }
+   ]
+  },
+  {
+   "id": "c016",
+   "block": 3,
+   "kind": "number",
+   "item": "Vinted",
+   "claim": "Vinted: in talks, not closed; amount not stated at €16bn",
+   "event_id": "round:vinted:2026-12-04:talks",
+   "event_ref": "round:vinted",
+   "sources": [
+    {
+     "message_id": "<1796361605473.e31a6bd4-c174-4c7e-8746-45f378de4f65@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-04_sifted_901cb643.json"
+    },
+    {
+     "message_id": "<20261206035526.3.ef58b6f208a7fc96@mg-d0.substack.com>",
+     "family": "Sunday CET",
+     "file": "2026-12-06_sunday-cet_13a09a8d.json"
+    }
+   ]
+  },
+  {
+   "id": "c017",
+   "block": 3,
+   "kind": "number",
+   "item": "Chaos Industries",
+   "claim": "Chaos Industries: in talks, not closed; $750M at $8.25B",
+   "event_id": "round:chaos-industries:2026-12-02:talks",
+   "event_ref": "round:chaos industries",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261203012456.35aab43755.9d94fe60@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-03_techmeme_974bd09c.json"
+    }
+   ]
+  },
+  {
+   "id": "c018",
+   "block": 3,
+   "kind": "number",
+   "item": "Valarian",
+   "claim": "Valarian: in talks, not closed; ~$250M at up to $1.5B",
+   "event_id": "round:valarian:2026-12-01:talks",
+   "event_ref": "round:valarian",
+   "sources": [
+    {
+     "message_id": "<20261202201002.3.1c595f20335466a1@mg-d0.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-12-02_newcomer_c59f5ace.json"
+    }
+   ]
+  },
+  {
+   "id": "c019",
+   "block": 4,
+   "kind": "dots",
+   "item": "Bird",
+   "claim": "Bird is carried by exactly these families: Sunday CET, TechCrunch Mobility (2). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:bird:2026-12-03",
+   "event_ref": "acquisition:bird",
+   "sources": [
+    {
+     "message_id": "<g6XvoF0ZQtCurCE-iNPHjg@geopod-ismtpd-69>",
+     "family": "TechCrunch Mobility",
+     "file": "2026-12-04_techcrunch-mobility_4b535fb6.json"
+    },
+    {
+     "message_id": "<20261206035526.3.ef58b6f208a7fc96@mg-d0.substack.com>",
+     "family": "Sunday CET",
+     "file": "2026-12-06_sunday-cet_13a09a8d.json"
+    }
+   ]
+  },
+  {
+   "id": "c020",
+   "block": 4,
+   "kind": "number",
+   "item": "Bird",
+   "claim": "Bolt acquires Bird: price not stated; status signed. Note: select North American markets plus the rider apps and technology; terms not disclosed",
+   "event_id": "acquisition:bird:2026-12-03",
+   "event_ref": "acquisition:bird",
+   "sources": [
+    {
+     "message_id": "<g6XvoF0ZQtCurCE-iNPHjg@geopod-ismtpd-69>",
+     "family": "TechCrunch Mobility",
+     "file": "2026-12-04_techcrunch-mobility_4b535fb6.json"
+    },
+    {
+     "message_id": "<20261206035526.3.ef58b6f208a7fc96@mg-d0.substack.com>",
+     "family": "Sunday CET",
+     "file": "2026-12-06_sunday-cet_13a09a8d.json"
+    }
+   ]
+  },
+  {
+   "id": "c021",
+   "block": 4,
+   "kind": "number",
+   "item": "Zenity",
+   "claim": "F5 / Zenity: $900M; status announced; reported only by Techmeme",
+   "event_id": "acquisition:zenity:2026-12-04",
+   "event_ref": "acquisition:zenity",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261205011943.49491e523a.3034d091@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-05_techmeme_7c7516ff.json"
+    }
+   ]
+  },
+  {
+   "id": "c022",
+   "block": 4,
+   "kind": "number",
+   "item": "BioCatch",
+   "claim": "Visa / BioCatch: no price; status completed; reported only by TLDR",
+   "event_id": "acquisition:biocatch:2026-12-03",
+   "event_ref": "acquisition:biocatch",
+   "sources": [
+    {
+     "message_id": "<010001a23c3eb84d-df299837-2e56-42e4-812d-acf643771190-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-03_tldr_fd045d55.json"
+    }
+   ]
+  },
+  {
+   "id": "c023",
+   "block": 4,
+   "kind": "number",
+   "item": "PICadvanced",
+   "claim": "STMicro / PICadvanced: no price; status signed; reported only by Techmeme",
+   "event_id": "acquisition:picadvanced:2026-12-04",
+   "event_ref": "acquisition:picadvanced",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261205011943.49491e523a.3034d091@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-05_techmeme_7c7516ff.json"
+    }
+   ]
+  },
+  {
+   "id": "c024",
+   "block": 4,
+   "kind": "number",
+   "item": "Varlock",
+   "claim": "Cloudflare / Varlock: no price; status announced; reported only by TLDR",
+   "event_id": "acquisition:varlock:2026-12-03",
+   "event_ref": "acquisition:varlock",
+   "sources": [
+    {
+     "message_id": "<010001a23c0a2f8e-875bd9cc-6362-4885-a9f6-14d60dd5a4c8-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-03_tldr_34d1929a.json"
+    }
+   ]
+  },
+  {
+   "id": "c025",
+   "block": 4,
+   "kind": "dots",
+   "item": "Planet A",
+   "claim": "Planet A is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "fund:planet-a:2026-12-03",
+   "event_ref": "fund:planet a",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    },
+    {
+     "message_id": "<1796382413506.25283316-c7f8-4946-84df-7c1a3379b1a5@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-04_sifted_825f7114.json"
+    }
+   ]
+  },
+  {
+   "id": "c026",
+   "block": 4,
+   "kind": "number",
+   "item": "Planet A",
+   "claim": "Planet A closed a fund of €200m; strategy early_stage; geography None; focus deeptech",
+   "event_id": "fund:planet-a:2026-12-03",
+   "event_ref": "fund:planet a",
+   "sources": [
+    {
+     "message_id": "<1796275145212.d0181ce5-606c-49df-8494-4a076a8ee3c0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-03_sifted_9e39150e.json"
+    },
+    {
+     "message_id": "<1796382413506.25283316-c7f8-4946-84df-7c1a3379b1a5@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-04_sifted_825f7114.json"
+    }
+   ]
+  },
+  {
+   "id": "c027",
+   "block": 5,
+   "kind": "number",
+   "item": "market move",
+   "claim": "Amazon released Ergo, an open-weight model, at $1 / $3 per million input/output tokens on Bedrock (Techmeme, Not Boring). That is the list price per token. Amazon says it ranks first or second among open models in coding, which is its own claim. The weights can be downloaded and self-hosted commercially.",
+   "event_id": null,
+   "event_ref": null,
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261202010419.f0873db3f7.7f8b1e45@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-02_techmeme_69e7881f.json"
+    },
+    {
+     "message_id": "<20261204135921.3.197dab90f6d5fb36@mg-d1.substack.com>",
+     "family": "Not Boring",
+     "file": "2026-12-04_not-boring_7ce6b6be.json"
+    },
+    {
+     "message_id": "<20261204135921.3.197dab90f6d5fb36@mg-d1.substack.com>",
+     "family": "Not Boring",
+     "file": "2026-12-04_not-boring_7ce6b6be.json"
+    }
+   ]
+  }
+ ],
+ "reopens": 16,
+ "sample_tags": [
+  {
+   "company": "LionVolt",
+   "tech_area": "energy_climate_hardware",
+   "description": "Makes high-energy-density battery cells"
+  },
+  {
+   "company": "Re-Twin Energy",
+   "tech_area": "energy_climate_hardware",
+   "description": "Develops digital twin technology for battery storage systems"
+  },
+  {
+   "company": "Suprema",
+   "tech_area": "energy_climate_hardware",
+   "description": "Manufactures HTS tape, a super-conducting material"
+  },
+  {
+   "company": "Thermosphr",
+   "tech_area": "energy_climate_hardware",
+   "description": "Provides automated energy management software to commercial buildings"
+  }
+ ]
+}

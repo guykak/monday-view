@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-17963898398709e878bf20af3@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T13:11:49.000Z",
+  "subject": "A mozzarella stick with no mozzarella",
+  "notes": "Issue content not read. get_message returned 174,394 characters, but body.py produced only 850 characters: the plain-text part is a stub ('your email client might not support HTML formatted email') with the subject and preheader and no articles or deal list. The newsletter content is presumably in the HTML part, which the extracted text does not contain. The empty stories list reflects the stub, not the issue. The preheader mentions an unnamed frozen-food startup with no event stated.",
+  "stories": []
+}

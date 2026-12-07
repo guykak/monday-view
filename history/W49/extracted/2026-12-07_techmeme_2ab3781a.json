@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261207005931.5e908fc17a.20f0a512@mail66.suw131.mcsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-07",
+  "sent_at": "2026-12-07T01:00:01.000Z",
+  "subject": "AI giants to NSA: we could plausibly crack encryption, Huang hearing transcripts released",
+  "notes": "Headline-only issue (dated Sun, Dec 6). No funding rounds, IPOs, funds or pricing items. The SoftBank/SkyVault AI acquisition is described only as having happened 'this year' and since reversed, so it is marked recap.",
+  "stories": [
+    {
+      "headline": "SoftBank acquired the US arm of SkyVault AI this year, then divested it over Megaspeed ties, sources say",
+      "quote": "SOURCES: THIS YEAR SOFTBANK ACQUIRED THE US ARM OF DATA CENTER COMPANY SKYVAULT AI, BUT THEN DIVESTED IT AS CONCERNS ABOUT ITS MEGASPEED TIES GREW",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": "later divested",
+      "mention_type": "story",
+      "company": "SkyVault AI",
+      "aliases": ["SKYVAULT AI"],
+      "description": "Data center company (US arm acquired)",
+      "hq": [],
+      "stake": null,
+      "acquirer": "SoftBank",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "SoftBank divested the US arm of SkyVault AI as concerns about its Megaspeed ties grew.",
+          "quote": "BUT THEN DIVESTED IT AS CONCERNS ABOUT ITS MEGASPEED TIES GREW"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sources: Anthropic, OpenAI and Google told the NSA they could plausibly crack current encryption with enough compute",
+      "quote": "SOURCES: ANTHROPIC, OPENAI, AND GOOGLE TOLD THE NSA THEY COULD PLAUSIBLY CRACK CURRENT ENCRYPTION WITH ENOUGH COMPUTE; THE NSA AT TIMES SLOWS NEW MODEL RELEASES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": ["OpenAI", "Google"],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Anthropic and OpenAI confirm their researchers found weaknesses in some internet cryptography; the findings do not affect NIST PQC.",
+          "quote": "ANTHROPIC AND OPENAI CONFIRM THEIR RESEARCHERS FOUND “WEAKNESSES IN SOME OF THE CRYPTOGRAPHY THAT PROTECTS THE INTERNET”, BUT THE FINDINGS DON'T AFFECT NIST PQC"
+        },
+        {
+          "date": null,
+          "text": "The NSA is weighing security clearances and a first look at AI cryptography findings after asking the labs to pause such research.",
+          "quote": "SOURCES: THE NSA IS WEIGHING SECURITY CLEARANCES AND A FIRST LOOK AT AI CRYPTOGRAPHY FINDINGS AFTER ASKING GOOGLE, OPENAI, AND ANTHROPIC TO PAUSE SUCH RESEARCH"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Hearing transcripts: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026",
+      "quote": "TRANSCRIPT: JENSEN HUANG CONFIRMED HE WAS AWARE OF EVIDENCE OF CHIP DIVERSION TO CHINA BY EARLY 2026; HUANG ALSO SAID HE USED MESSENGER WHEN HE WOULD TEXT TRUMP",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and they settled on 25%.",
+          "quote": "TRANSCRIPT: JENSEN HUANG SAID TRUMP INITIALLY ASKED FOR A 50% US GOVERNMENT CUT ON NVIDIA'S CHINA CHIP SALES, HUANG PROPOSED 15%, AND BOTH SIDES SETTLED ON 25%"
+        },
+        {
+          "date": null,
+          "text": "The House Foreign Affairs Committee says Huang claims to lack basic knowledge of Megaspeed and refuses to repeat previous denials of AI chip smuggling.",
+          "quote": "THE HOUSE FOREIGN AFFAIRS COMMITTEE SAYS JENSEN HUANG “CLAIMS TO LACK BASIC KNOWLEDGE OF MEGASPEED” AND REFUSES TO REPEAT PREVIOUS DENIALS OF AI CHIP SMUGGLING"
+        },
+        {
+          "date": null,
+          "text": "Lawyers see Huang's testimonies as helping pending investor lawsuits and derivative complaints against Nvidia officers and directors.",
+          "quote": "LAWYERS SEE JENSEN HUANG'S TESTIMONIES AS A BOON FOR INVESTOR LAWSUITS, ALREADY PENDING ALONGSIDE DERIVATIVE COMPLAINTS TARGETING NVIDIA OFFICERS AND DIRECTORS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI CFO says its ad business annualized a $3B run rate off Cyber Monday, under a month after hitting $2B",
+      "quote": "OPENAI CFO SAYS ITS AD BUSINESS “ANNUALIZED A $3B RUN RATE” OFF CYBER MONDAY, “LESS THAN A MONTH” AFTER HITTING $2B, BUT “IT WILL TAKE A BIT” TO BECOME STEADY",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["OPENAI"],
+      "description": null,
+      "hq": [],
+      "non_raise_figures": [
+        {
+          "kind": "run_rate",
+          "text": "ad business “ANNUALIZED A $3B RUN RATE” off Cyber Monday, “LESS THAN A MONTH” after hitting $2B"
+        }
+      ],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "MI6 head calls for crisis hotlines between the West and China on AI and warns of broad cyber disruption",
+      "quote": "THE HEAD OF MI6 CALLS FOR “CRISIS HOTLINES” BETWEEN THE WEST AND CHINA ON AI AND SAYS THE WORLD SHOULD PREPARE FOR “A PERIOD OF BROAD, COMPLEX CYBER DISRUPTION”",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "MI6",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "The UK business secretary rejects calls for a new AI law, saying it could cost the UK access to frontier models.",
+          "quote": "UK BUSINESS SECRETARY REJECTS CALLS FOR A NEW AI LAW AFTER WARNINGS FROM THE PM, THE KING, AND MI6'S HEAD, SAYING IT COULD COST THE UK ACCESS TO FRONTIER MODELS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: DOJ is investigating Alice Huang for possible Foreign Agents Registration Act violations",
+      "quote": "SOURCES: THE DOJ IS INVESTIGATING ALICE HUANG FOR POSSIBLY VIOLATING THE FOREIGN AGENTS REGISTRATION ACT OR ACTING AS AN UNDISCLOSED FOREIGN GOVERNMENT AGENT",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Alice Huang",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "CIA Director John Ratcliffe says the agency identified national security concerns and made sure policymakers are aware of them.",
+          "quote": "WHEN ASKED ABOUT ALICE HUANG, CIA DIRECTOR JOHN RATCLIFFE SAYS THE AGENCY IDENTIFIED NATIONAL SECURITY CONCERNS AND MADE SURE “POLICYMAKERS ARE AWARE OF THEM”"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: Apple weighs an App Store for AI agents and explores a TechWoven replacement",
+      "quote": "APPLE NEEDS TO REINVENT IOS FOR AI ERA; SOURCES: APPLE WEIGHS AN APP STORE FOR AI AGENTS, EXPLORES TECHWOVEN REPLACEMENT; OPENAI'S DEVICE IS BUILT AROUND DOTS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Apple",
+      "aliases": ["APPLE"],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law",
+      "quote": "FILING: NVIDIA IS REEVALUATING SOME TAIWAN PRODUCT SHIPMENTS FOR COMPLIANCE WITH US LAW, AS SCRUTINY GROWS OVER HOW ITS MOST ADVANCED AI CHIPS REACHED CHINA",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Fired CTO of Danish startup Float used Claude in a plot to steal the company's entire codebase",
+      "quote": "HOW A NOW-FIRED CTO OF FLOAT USED CLAUDE IN A PLOT TO STEAL THE DANISH STARTUP'S ENTIRE CODEBASE, HIGHLIGHTING HOW AI TOOLS COULD SUPERCHARGE INSIDER THREATS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Float",
+      "aliases": ["FLOAT"],
+      "description": "Danish startup",
+      "hq": [{"city": null, "country": "DK"}],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

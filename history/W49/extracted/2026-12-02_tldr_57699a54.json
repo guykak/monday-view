@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2371818a4-21c83736-5ea4-4ea9-963b-ff90deebd967-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-02",
+  "sent_at": "2026-12-02T14:10:55.000Z",
+  "subject": "Nvidia & SpaceX unveil Kyber Galaxy 🛰️, Amazon's Trainium3SR ⚡, AI on chip in 65ms ⏱️",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Newtwen raises €7.5 million to run physics models on microcontrollers",
+      "quote": "NEWTWEN RAISES €7.5 MILLION TO RUN PHYSICS MODELS ON MICROCONTROLLERS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Newtwen",
+      "aliases": [],
+      "description": "Platform turning engineering simulations into compact physics, AI, or hybrid models",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 7500000,
+      "currency": "EUR",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Twin Fabrica platform lets motors, converters and batteries estimate internal temperatures sensors cannot measure.",
+          "quote": "Its Twin Fabrica platform turns engineering simulations into compact physics, AI, or hybrid models that let motors, converters, and batteries estimate internal temperatures that sensors can't measure."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia and SpaceX unveil Kyber Galaxy, a space-qualified Vera Rubin NVL72 rack for orbital data centers",
+      "quote": "NVIDIA AND SPACEX UNVEIL KYBER GALAXY, A SPACE-QUALIFIED VERA RUBIN NVL72 FOR ORBITAL DATA CENTERS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["SpaceX"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The rack links 72 Rubin GPUs and 36 Vera CPUs over NVLink with radiation tolerance.",
+          "quote": "The rack links 72 Rubin GPUs and 36 Vera CPUs over NVLink, adding radiation tolerance, single-event upset recovery, and low-outgassing materials in a cableless design."
+        },
+        {
+          "date": null,
+          "text": "Nvidia says it delivers terrestrial compute density in one-third the size.",
+          "quote": "Nvidia says it delivers terrestrial compute density in one-third the size."
+        },
+        {
+          "date": null,
+          "text": "It will fly primarily on solar-powered SpaceX Starmind satellites.",
+          "quote": "It will fly primarily on solar-powered SpaceX Starmind satellites, with liquid cooling loops and deployable radiators dumping heat into vacuum."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon's Trainium3SR pairs Trainium3 with an SRAM-based decode chip; limited preview",
+      "quote": "AMAZON'S TRAINIUM3SR PAIRS TRAINIUM3 WITH AN SRAM-BASED DECODE CHIP, HITTING UP TO 2,200 TOKENS PER SECOND ON ITS ERGO MODEL",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Amazon says Ergo reaches nearly 5x its Trainium3-only speed; Trainium3SR is in limited preview.",
+          "quote": "Amazon says Ergo reaches nearly 5x its Trainium3-only speed, and Trainium3SR is in limited preview."
+        },
+        {
+          "date": null,
+          "text": "Trainium4 is tracking 10x Trainium3's compute and 5x its memory bandwidth, arriving in the second half of 2027.",
+          "quote": "Trainium4 is now tracking 10x Trainium3's compute and 5x its memory bandwidth. It will arrive in the second half of 2027."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia and Cerebras pair GB300 NVL72 racks for prefill with CS-3 wafer-scale systems for decode",
+      "quote": "NVIDIA AND CEREBRAS PAIR GB300 NVL72 RACKS FOR PREFILL WITH CS-3 WAFER-SCALE SYSTEMS FOR DECODE",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cerebras",
+      "aliases": ["Nvidia"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The 2027 roadmap extends to Vera Rubin NVL72 with CS-4 and CS-5 systems.",
+          "quote": "The 2027 roadmap extends to Vera Rubin NVL72 with CS-4 and CS-5 systems, and the companies are exploring NVLink Fusion and MGX."
+        },
+        {
+          "date": null,
+          "text": "The first configuration arrives in Cerebras Cloud this year.",
+          "quote": "The first configuration arrives in Cerebras Cloud this year."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Starlink will deorbit about 1,000 satellites under a new rule requiring continuous ground contact",
+      "quote": "STARLINK WILL DEORBIT ABOUT 1,000 SATELLITES UNDER A NEW RULE REQUIRING CONTINUOUS GROUND CONTACT",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Starlink",
+      "aliases": ["SpaceX"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "SpaceX earlier retired about 100 early satellites flagged for elevated risk of losing maneuverability.",
+          "quote": "SpaceX earlier retired about 100 early satellites flagged for an elevated risk of losing maneuverability."
+        },
+        {
+          "date": null,
+          "text": "SpaceX has not said which models are affected, how long it will take, or whether service changes.",
+          "quote": "It hasn't said which models are affected, how long it will take, or whether service changes."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Post describes three routes by which China gets banned Nvidia chips; Commerce closed the remote-leasing loophole in November",
+      "quote": "HOW CHINA GETS BANNED NVIDIA CHIPS: SMUGGLING, LEASED REMOTE ACCESS, AND STOCKPILING",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Remote leasing is the loophole Commerce closed in November.",
+          "quote": "Remote leasing is the loophole Commerce closed in November."
+        },
+        {
+          "date": null,
+          "text": "Institute for Progress estimates remote data centers supply about 24% of China's AI computing power.",
+          "quote": "The Institute for Progress estimates remote data centers supply about 24% of China's AI computing power."
+        },
+        {
+          "date": null,
+          "text": "Nvidia has paused server shipments to four Southeast Asian countries over compliance.",
+          "quote": "Nvidia has paused server shipments to four Southeast Asian countries over compliance."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI in talks to put about 300 MW of its Jalapeño chips in an SB Energy data center",
+      "quote": "OPENAI IN TALKS TO PUT ABOUT 300 MW OF ITS JALAPEÑO CHIPS IN AN SB ENERGY DATA CENTER",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["SB Energy"],
+      "description": null,
+      "hq": [],
+      "status_note": "in talks",
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI would lease the facility from SoftBank-backed SB Energy, which is discussing borrowing billions to build it.",
+          "quote": "OpenAI would lease the facility from SoftBank-backed SB Energy, which is discussing borrowing billions to build it."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

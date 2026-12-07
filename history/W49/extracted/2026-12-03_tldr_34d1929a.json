@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a23c0a2f8e-875bd9cc-6362-4885-a9f6-14d60dd5a4c8-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-03",
+  "sent_at": "2026-12-03T13:13:50.000Z",
+  "subject": "Copilot is now standalone 🤖, AWS brings AI on-prem 🏢, DuckDB goes distributed 🦆",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Cloudflare is acquiring Varlock, an open-source secrets management toolkit",
+      "quote": "Cloudflare is acquiring Varlock, an open-source toolkit for validating environment variables and securely managing application secrets.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "story",
+      "company": "Varlock",
+      "aliases": [],
+      "description": "Open-source toolkit for validating environment variables and securely managing application secrets",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Cloudflare",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Varlock will remain vendor-neutral; its capabilities are being integrated into Cloudflare Secrets Store.",
+          "quote": "The toolkit will remain vendor-neutral while its capabilities are integrated into Cloudflare Secrets Store."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft offers a standalone business Copilot subscription from $18 per user per month",
+      "quote": "Microsoft is offering a standalone business Copilot subscription starting at $18 per user per month with annual billing.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Standalone Copilot starts at $18 per user per month with annual billing.",
+          "quote": "Microsoft is offering a standalone business Copilot subscription starting at $18 per user per month with annual billing."
+        },
+        {
+          "date": null,
+          "text": "Includes enterprise security features and Google Workspace integrations; aimed at organizations outside Microsoft's productivity ecosystem.",
+          "quote": "The offering includes enterprise security features and integrations with Google Workspace, targeting organizations outside Microsoft's productivity ecosystem."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Salesforce launches Missionforce Foundry, a sovereign AI platform for government and regulated organizations",
+      "quote": "Salesforce has launched Missionforce Foundry, a sovereign AI platform designed for government, national security, and regulated organizations to build custom applications, autonomous agents, and train specialized models within their own security boundaries.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Salesforce",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Salesforce announced an expanded collaboration with NVIDIA to integrate Nemotron open models and CUDA-X libraries into the platform.",
+          "quote": "The company also announced an expanded collaboration with NVIDIA to integrate enhanced Nemotron open models and CUDA-X libraries into the platform to process text, audio, and imagery."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS AI Factories now support Claude and OpenAI models on-premises through Amazon Bedrock",
+      "quote": "AWS AI Factories now support Claude and OpenAI models through Amazon Bedrock, with inference running inside customers' own data centers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Amazon Bedrock"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The managed infrastructure targets organizations with strict regulatory, security and data sovereignty requirements.",
+          "quote": "The managed infrastructure targets organizations with strict regulatory, security, and data sovereignty requirements."
+        },
+        {
+          "date": null,
+          "text": "OpenAI became Amazon Bedrock's fastest-growing model provider in less than 6 months.",
+          "quote": "OpenAI became Amazon Bedrock's fastest-growing model provider in less than 6 months."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Cloud receives security approval for NATO Restricted workloads",
+      "quote": "Google Cloud received security approval for eligible NATO Restricted workloads.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google Cloud",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Its NATO Data Boundary provides controls for data residency, AI processing, encryption keys and audit logging.",
+          "quote": "Its NATO Data Boundary provides controls for data residency, AI processing, encryption keys, and audit logging within authorized jurisdictions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "DuckLabs introduces DuckDB Scales, an extension for distributed queries, in preview in Amazon Athena",
+      "quote": "DuckLabs has introduced DuckDB Scales, a new extension that enables DuckDB to execute distributed queries across multiple nodes for petabyte-scale workloads.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "DuckLabs",
+      "aliases": ["DuckDB"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Available now as a preview in Amazon Athena.",
+          "quote": "Available now as a preview in Amazon Athena, the system splits optimized logical plans into stages and utilizes object storage for intermediate data exchange to ensure fault-tolerance."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "HPE plans CXL expansion cards to reuse DDR4 memory in newer ProLiant servers from July 2027",
+      "quote": "HPE plans to introduce CXL expansion cards that allow customers to reuse DDR4 memory in select newer ProLiant servers starting in July 2027.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "HPE",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "HPE is also expanding its refurbished hardware program.",
+          "quote": "The company is also expanding its refurbished hardware program to help customers manage rising infrastructure costs."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

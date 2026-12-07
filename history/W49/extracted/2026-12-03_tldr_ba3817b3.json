@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a23b9a5c79-f91efc14-d969-4330-affc-52f03dc0870a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-12-03",
+  "sent_at": "2026-12-03T11:11:41.000Z",
+  "subject": "AWS Bets on DuckDB 🦆, Ask for a Forecast 🔮, Datadog’s Distributed DataFusion ⚙️",
+  "notes": "Mostly engineering articles. The Omni deal is for Cotera's agent platform, not stated to be the whole company; no price given.",
+  "stories": [
+    {
+      "headline": "Omni acquires Cotera's agent platform to launch AI agents in beta",
+      "quote": "Omni acquired Cotera's agent platform to launch AI agents in beta\nthat act on analytics data, automatically updating Salesforce records\nor triaging Zendesk tickets.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": "agent platform only",
+      "mention_type": "story",
+      "company": "Cotera",
+      "aliases": [],
+      "description": "Agent platform; AI agents that act on analytics data",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Omni",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "ai_applications",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon Athena runs on DuckDB in preview; AWS says DuckDB is coming to EMR and Redshift",
+      "quote": "Amazon Athena now runs on DuckDB in preview, up to twice as fast as\nAthena engine version 3 and up to 50% cheaper on queries of 100 GB or\nmore.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Amazon Athena", "Amazon"],
+      "description": "Athena query service now running on DuckDB in preview",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "AWS says DuckDB is also coming to EMR and will be built into Redshift.",
+          "quote": "AWS\nsays DuckDB is also coming to EMR and will be built into Redshift,\nmaking DuckDB SQL one dialect across its analytics."
+        },
+        {
+          "date": null,
+          "text": "DuckDB Scales: 256 nodes ran the 22 TPC-H queries on 100 TB at a median of 57.1 seconds; in preview in AWS Athena.",
+          "quote": "On 100 TB of TPC-H data, 256 nodes ran the 22 queries at\na median of 57.1 seconds, against 1.19 hours on one large server a\nyear ago. It is in preview in AWS Athena."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

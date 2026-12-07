@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796102425553.3e43874e-fa7d-4cb9-b13b-47fbfc581c7e@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T05:20:56.000Z",
+  "subject": "ARIA contractor in court over file downloads",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "ARIA took a contractor to court over alleged download of more than 24k files",
+      "quote": "Exclusive: UK moonshot factory ARIA took a contractor to court after he allegedly downloaded more than 24k files from its systems.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "ARIA", "aliases": [], "description": "UK moonshot factory", "hq": [{"city": null, "country": "GB"}],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sunrise Robotics raises $40m Series A led by Atomico",
+      "quote": "Exclusive: Sunrise Robotics has raised a $40m Series A round led by Atomico as it looks to scale its robotic cells for manufacturing.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Sunrise Robotics", "aliases": [], "description": "Robotic cells for manufacturing", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Atomico"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Reonic announces €40m Series B led by Lazard Elaia Capital",
+      "quote": "Exclusive: Reonic, a software platform for renewable installers, has announced a €40m Series B led by Lazard Elaia Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Reonic", "aliases": [], "description": "A software platform for renewable installers", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Lazard Elaia Capital"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Riverlane raises $140m Series D at a $1.2bn valuation",
+      "quote": "Riverlane, which builds chips that help quantum computers make fewer errors, raised a $140m Series D funding at a $1.2bn valuation.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Riverlane", "aliases": [], "description": "Builds chips that help quantum computers make fewer errors", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series D", "is_combined_round": false,
+      "equity_amount": 140000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1200000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "quantum", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Nvidia and AMD backed Riverlane in the $140m raise.", "quote": "Nvidia and AMD back quantum startup Riverlane in $140m raise"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Antler research: investors regularly backing UK seed-stage startups almost halved since 2022",
+      "quote": "new research from VC firm Antler, shared exclusively with Sifted, reveals the number of investors regularly backing UK seed-stage startups has almost halved since 2022.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Antler", "aliases": [], "description": "VC firm", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Ace Waves raises $10m in funding",
+      "quote": "Kaunas, Lithuania-based Ace Waves, which develops AI agents for B2C customer service, raised $10m in funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Ace Waves", "aliases": [], "description": "Develops AI agents for B2C customer service", "hq": [{"city": "Kaunas", "country": "LT"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 10000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Now Vision raises €2m pre-seed led by Techshop Capital",
+      "quote": "Pescara, Italy-based Now Vision, which uses AI agents and physical AI models to monitor construction sites, raised €2m in pre-seed funding. Techshop Capital led the round and was joined by investors including CDP Venture Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Now Vision", "aliases": [], "description": "Uses AI agents and physical AI models to monitor construction sites", "hq": [{"city": "Pescara", "country": "IT"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 2000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Techshop Capital"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "BugBiome raises a combined £2.5m in grant and equity funding",
+      "quote": "Norwich, UK-based BugBiome, which discovers and develops insecticides from microbial diversity, raised a combined £2.5m in grant and equity funding.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "BugBiome", "aliases": [], "description": "Discovers and develops insecticides from microbial diversity", "hq": [{"city": "Norwich", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": "grant and equity funding", "is_combined_round": false,
+      "equity_amount": null, "currency": "GBP", "amount_qualifier": null,
+      "mixed_total": {"amount": 2500000, "currency": "GBP", "qualifier": "exact", "includes": ["grant", "equity"]},
+      "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Granite raises €1.5m in debt financing from the Export and Investment Fund of Denmark",
+      "quote": "Copenhagen, Denmark-based Granite, which builds cloud infrastructure for AI agents across a network of data centres, raised €1.5m in debt financing. The Export and Investment Fund of Denmark provided the loan.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Granite", "aliases": [], "description": "Builds cloud infrastructure for AI agents across a network of data centres", "hq": [{"city": "Copenhagen", "country": "DK"}],
+      "stage": "unstated", "stage_as_written": "debt financing", "is_combined_round": false,
+      "equity_amount": null, "currency": "EUR", "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [{"type": "debt", "amount": 1500000, "currency": "EUR", "note": "loan provided by the Export and Investment Fund of Denmark"}],
+      "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Briqs raises €1.5m pre-seed led by Arches Capital",
+      "quote": "Amsterdam, Netherlands-based Briqs, which provides infrastructure that lets licensed payment companies offer financing to merchants under their own brand, raised €1.5m in pre-seed funding. Arches Capital led the round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Briqs", "aliases": [], "description": "Infrastructure letting licensed payment companies offer financing to merchants", "hq": [{"city": "Amsterdam", "country": "NL"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 1500000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Arches Capital"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

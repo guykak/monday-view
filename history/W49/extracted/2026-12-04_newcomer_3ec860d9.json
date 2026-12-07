@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261204145703.3.915c38b5fa155202@mg2.substack.com>",
+  "family": "Newcomer",
+  "letter": "Newcomer",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T14:57:03.000Z",
+  "subject": "Cybersecurity Fears & the Jensen Huang Scandal Make for a Volatile Week in AI",
+  "notes": "Visible text is cut off after the 'One Big Chart' section (ends with '...'); the funding items appear only in the opening summary, without amounts, investors or dates. An unnamed Indian rocket company's funding is mentioned but not extracted because no company is named.",
+  "stories": [
+    {
+      "headline": "Cognition raises a round described as billions",
+      "quote": "Cognition and Baseten raise billions while Discovery Loop closes a 9-figure seed round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Cognition", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Baseten raises a round described as billions",
+      "quote": "Cognition and Baseten raise billions while Discovery Loop closes a 9-figure seed round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Baseten", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Discovery Loop closes a 9-figure seed round",
+      "quote": "Cognition and Baseten raise billions while Discovery Loop closes a 9-figure seed round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Discovery Loop", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "9-figure seed round", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Databricks continues to raise in the private markets",
+      "quote": "Databricks continues to raise in the private markets.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Databricks", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "continues to raise", "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "Circle Internet shares fall to an all-time low, less than half the 2025 IPO price",
+      "quote": "The security worries also took a big toll on Coinbase and stablecoin leader Circle Internet, whose shares fell to an all-time low at less than half their 2025 IPO price.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "passing",
+      "company": "Circle Internet", "aliases": ["Circle"], "description": "stablecoin leader", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Circle Internet shares fell to an all-time low, below half of the 2025 IPO price, amid security fears.",
+          "quote": "stablecoin leader Circle Internet, whose shares fell to an all-time low at less than half their 2025 IPO price"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "US cyber agencies and eight tech firms urge companies to migrate to quantum-proof encryption standards",
+      "quote": "Agencies including the NSA said on Wednesday that AI advances did “not present an immediate and widespread threat” to cryptographic security, but that frontier labs had discovered advances which could soon be a danger.",
+      "story_date": "2026-12-02", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "NSA", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Eight firms including OpenAI, Anthropic, Cloudflare and Google issued a joint statement backing the guidance and urging migration to quantum-proof standards.",
+          "quote": "Shortly after, a joint statement from eight firms including OpenAI, Anthropic, Cloudflare, and Google backed up this guidance and urged companies to migrate from older standards to so-called quantum-proof ones as soon as possible."
+        },
+        {
+          "date": null,
+          "text": "Cloudflare CEO Matthew Prince warned on X of further upcoming news about threats to encryption.",
+          "quote": "“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.”"
+        },
+        {
+          "date": null,
+          "text": "Shares of leading cybersecurity companies rallied.",
+          "quote": "shares of leading companies including Cloudflare, CrowdStrike, and Palo Alto Networks have rallied hard."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Bitcoin and crypto-related stocks fall sharply on fears AI could break encryption",
+      "quote": "Fears that AI-enabled hackers could break the encryption that all but define cryptocurrencies sent Bitcoin and crypto-related stocks plummeting, while shares in cybersecurity companies raced in the other direction.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Bitcoin", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Bitcoin is trading at a two-year low.",
+          "quote": "One analyst noted that Bitcoin, now trading at a two-year low, is functionally a prediction market on the vulnerability of encryption technologies."
+        },
+        {
+          "date": null,
+          "text": "Coinbase and Circle Internet shares were hit; Circle fell to an all-time low.",
+          "quote": "The security worries also took a big toll on Coinbase and stablecoin leader Circle Internet, whose shares fell to an all-time low at less than half their 2025 IPO price."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Federal Reserve official suggests the January 18 deadline for stablecoin rules may be missed",
+      "quote": "A Federal Reserve official, in little-noticed comments , suggested the central bank may not meet a January 18 deadline for signing off on stablecoin rules.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Federal Reserve", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic-linked cryptographers' working group CIRG launched amid rumours of broken internet encryption",
+      "quote": "The confusing week of cyber panic began on Monday when an Anthropic-linked working group of elite cryptographers called CIRG was launched amid rumors of the frontier lab breaking internet encryption.",
+      "story_date": "2026-11-30", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": ["CIRG"], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The disclosed result was an incremental improvement in lattice cryptography that still weakens post-quantum encryption.",
+          "quote": "The result ended up being an incremental academic improvement in lattice cryptography rather than a big breakthrough, although, worryingly, it creates a chink in the armor of post-quantum encryption"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Senators grill Nvidia CEO Jensen Huang over chip exports and Megaspeed's Alice Huang",
+      "quote": "lawmakers from both sides of the aisle tore apart any triumphant narrative Thursday as they grilled him hard about Megaspeed’s Alice Huang and Nvidia’s China business in a public hearing.",
+      "story_date": "2026-12-03", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Huang and Nvidia general counsel Tim Teter appeared in closed-door House hearings on Tuesday and Wednesday; lawmakers said Huang was evasive.",
+          "quote": "Huang and Nvidia’s general counsel Tim Teter had appeared in closed-door House hearings Tuesday and Wednesday, with multiple lawmakers complaining afterwards that Huang had been evasive."
+        },
+        {
+          "date": null,
+          "text": "Huang said he did not know of chip diversions to China that took place in 2025.",
+          "quote": "When Huang said he didn’t know of chip diversions to China that took place in 2025, Sen. Elizabeth Warren (D-MA) asked him, “Are you the only CEO in the world who doesn’t read front-page stories about your own business?”"
+        },
+        {
+          "date": null,
+          "text": "President Trump told the New York Times that Republicans should feel free to investigate Nvidia.",
+          "quote": "the president told the New York Times that Republicans should feel free to investigate Nvidia."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ramp report: business AI token usage falls sharply on weekends",
+      "quote": "Business AI token usage stays stable through the work week and falls sharply on weekends, Ramp’s latest report shows.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Ramp", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Ramp's economists say agentic AI has not produced 'software factories' in their dataset.",
+          "quote": "“Agentic versions of AI have not, in our dataset, yielded the ‘software factories’ that many in the tech sector suggest have already taken hold,” wrote Ara Kharazian and Ryan Stevens, Ramp’s lead economist and director of applied science"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Dario Amodei calls for more AI regulation",
+      "quote": "Dario Amodei calls for more AI regulation.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "passing",
+      "company": "Dario Amodei", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Layoffs at Business Insider and TechCrunch",
+      "quote": "Layoffs hit Business Insider and TechCrunch.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "layoffs", "status": "reported", "mention_type": "passing",
+      "company": "Business Insider", "aliases": ["TechCrunch"], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

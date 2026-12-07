@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "message_id": "<b98e2de85f03865f1d38de74f.529cc53ee0.20261201150044.f49d58e7a2.7cf4656c@mail152.suw16.rsgsv.net>",
+  "family": "Benedict Evans",
+  "letter": "Benedict Evans",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T15:02:05.000Z",
+  "subject": "Benedict's Newsletter: No. 671",
+  "notes": "Free edition, headed 'Sunday 29 Nov 2026' and sent on 1 Dec 2026; 'on Monday morning' resolved against the edition date (Mon 23 Nov 2026). No funding rounds, acquisitions, funds or pricing items in this issue.",
+  "stories": [
+    {
+      "headline": "Essay refers to Anthropic's IPO prospectus and its claims on compute efficiency",
+      "quote": "Anthropic spent a lot of its IPO prospectus talking about how good it is at using compute more efficiently.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "filed",
+      "status_note": "prospectus cited",
+      "mention_type": "passing",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia's board brings Jensen Huang back as CEO",
+      "quote": "It feels like months ago now, but on Monday morning Nvidia’s board chickened out and brought Jensen Huang back as CEO, partly on the basis of rather vague assurances from some parts of the US government",
+      "story_date": "2026-11-23",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Nvidia told its distribution partners not to ship to Southeast Asia.",
+          "quote": "Nvidia has told its distribution partners (Dell, etc.) not to ship anything to SE Asia."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Trump says he is closing the cloud AI loophole for Chinese access to Nvidia chips; data centres and their financing frozen",
+      "quote": "Now Trump has said that he’s closing the cloud AI loophole, but no one quite knows what that means or how it’s going to work, so those data centres and their financing are frozen.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Export restrictions banned Nvidia chips going to China but allowed data centres outside China to rent the chips to Chinese companies.",
+          "quote": "Donald Trump’s export restrictions banned Nvidia chips from going to China but allowed people to build data centres outside China and rent the chips to Chinese companies"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AI-driven cyber attacks continue: banks patching, UK benefit system down, FIFA hacked, US air force system possibly breached",
+      "quote": "The AI cyber wave continues: banks around the world are scrambling to patch their systems (which of course are 40 or 50 years worth of accumulated spaghetti), the UK benefit system went down at the end of last week, someone hacked FIFA",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Reuters reports a US air force system used to manage radars and satellites may have been breached.",
+          "quote": "Reuters reports that a US airforce system used to manage radars and satellites may also have been breached."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon reportedly in conversations with Meta about allowing access to Muse",
+      "quote": "That makes it interesting that Amazon is apparently in conversations with Meta now about allowing access to Muse.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": "in conversations",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Muse has launched in the UK.",
+          "quote": "Muse has launched in the UK."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Rumours that a big AI lab has found something fundamental in the maths behind public key encryption",
+      "quote": "Hence there are rumours swirling that one or more of the big labs has worked out something fundamental to the maths behind the public key encryption that secures most of the internet, and is keeping it quiet",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": "rumours",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "Complaints that the Claude API may have made opinionated judgement calls on requests without telling customers",
+      "quote": "this week some people got very upset to discover that the Claude API might have been making very opinionated judgement calls in how it responded to requests, changing product decisions without telling the customer.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "OpenAI announces OpenWorks, a programme to credential local IT consultants to advise small businesses on AI",
+      "quote": "Open AI announced OpenWorks, a program to credential local IT consultants across America to help small businesses work out what to do with AI.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["Open AI"],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "UK government proposes a levy on streaming subscriptions to fund the BBC",
+      "quote": "The government now proposes adding a levy to streaming subscriptions (which has some pretty obvious practical problems - how does ad-supported work?) but doesn't fix the core challenge",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": "proposed",
+      "mention_type": "story",
+      "company": "BBC",
+      "aliases": [],
+      "description": "UK public service broadcaster",
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

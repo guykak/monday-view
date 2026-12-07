@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261202201002.3.1c595f20335466a1@mg-d0.substack.com>",
+  "family": "Newcomer",
+  "letter": "Newcomer",
+  "issue_date": "2026-12-02",
+  "sent_at": "2026-12-02T20:10:02.000Z",
+  "subject": "SCOOP: Khosla Ventures to Back UK Sovereign AI Startup Valarian in Tranched Round",
+  "notes": "Visible body is a one-sentence teaser ending in an ellipsis; the rest of the post is not in the email.",
+  "stories": [
+    {
+      "headline": "Valarian in talks with Khosla Ventures and others to raise around $250M at a valuation of up to $1.5B",
+      "quote": "Valarian, a British sovereign AI company, is in talks with Khosla Ventures and others to raise around $250 million at a valuation of up to $1.5 billion, according to four sources familiar with the matter...",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "in_talks",
+      "mention_type": "story",
+      "company": "Valarian",
+      "aliases": [],
+      "description": "British sovereign AI company",
+      "hq": [
+        {"city": null, "country": "GB"}
+      ],
+      "stage": "unstated",
+      "stage_as_written": "Tranched Round",
+      "is_combined_round": false,
+      "equity_amount": 250000000,
+      "currency": "USD",
+      "amount_qualifier": "about",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 1500000000, "currency": "USD", "qualifier": "up_to"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

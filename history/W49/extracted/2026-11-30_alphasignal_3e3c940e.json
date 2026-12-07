@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a22cc9a884-c3ed3c6a-b0e0-457a-beca-f4bb373a508c-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T14:09:03.000Z",
+  "subject": "🖥️ Alibaba Qwen2.5 GGUF: 800K downloads, runs at 1.12GB",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or price changes in this issue. Only the three top model releases are recorded, as other/product. Sponsor blocks (Fireworks.ai, Google Cloud, Wispr Flow), event promos and headline-only signals were ignored.",
+  "stories": [
+    {
+      "headline": "Alibaba releases official GGUF builds of Qwen2.5-1.5B-Instruct; 800K downloads",
+      "quote": "Alibaba just dropped official GGUF builds of\nQwen2.5-1.5B-Instruct\n, and it already has 800K downloads.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Alibaba",
+      "aliases": ["Qwen"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Three build sizes: Q2_K 753 MB, Q4_K_M 1.12 GB, Q8_0 1.89 GB.",
+          "quote": "Q4_K_M (1.12 GB)\n: Best starting point for most use cases"
+        },
+        {
+          "date": null,
+          "text": "Apache 2.0 licensed; commercial use allowed.",
+          "quote": "Apache 2.0 licensed\n, so commercial use is fair game."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Alibaba's Qwen team releases Qwen3-30B-A3B-Instruct-2507-FP8, halving memory for single-GPU serving",
+      "quote": "Alibaba's Qwen team just dropped\nQwen3-30B-A3B-Instruct-2507-FP8\n, a version of their 30B model that cuts memory in half by using FP8 precision",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Alibaba",
+      "aliases": ["Qwen"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "30.5B total parameters, 3.3B activated per token.",
+          "quote": "it has 30.5B total parameters but only activates\n3.3B per token"
+        },
+        {
+          "date": null,
+          "text": "Can be self-hosted on a single H100 80GB GPU; about 30.5 GB for weights.",
+          "quote": "single H100 80GB GPU\n, around 30.5 GB for weights alone"
+        },
+        {
+          "date": null,
+          "text": "262K token context window.",
+          "quote": "262K token context window\n, enough to load large codebases directly into the prompt"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Tencent releases HunyuanVideo-1.5, an open-source video model targeting a 14GB VRAM minimum",
+      "quote": "Tencent just dropped\nHunyuanVideo-1.5\n, an open-source video model that runs on a consumer GPU.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Tencent",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "8.3 billion parameters, down 36% from the 13B original; 14GB VRAM minimum with CPU offloading.",
+          "quote": "8.3 billion parameters\n, down 36% from the 13B original, and officially targets a\n14GB VRAM minimum\nusing CPU offloading"
+        },
+        {
+          "date": null,
+          "text": "Licence blocks use in the EU, UK and South Korea; organisations over 100 million monthly users need extra permission.",
+          "quote": "the license blocks use in the EU, UK, and South Korea, and organizations over 100 million monthly users need extra permission."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

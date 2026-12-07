@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261130133136.3.54294f8212580dac@mg-d1.substack.com>",
+  "family": "Import AI",
+  "letter": "Import AI",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T13:31:36.000Z",
+  "subject": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+  "notes": "Research-focused issue: no rounds, acquisitions, IPOs, funds or pricing. Two company items kept as 'other/product'; the two academic benchmark items (WorldLeague, MatScope), the image and video links and the fiction section are not extracted.",
+  "stories": [
+    {
+      "headline": "Google publishes details of HardwareDx, a graph foundation model for diagnosing datacenter hardware failures",
+      "quote": "Google has published details on HardwareDx, software for helping it rapidly characterize and fix failures in its globe-spanning fleet of computers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": "AI-driven hardware diagnosis system for automated datacenter maintenance",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "HardwareDx has run at Google for 6 months across 50+ machine learning clusters.",
+          "quote": "HardwareDx has been running at Google for 6 months across 50+ clusters dedicated to machine learning."
+        },
+        {
+          "date": null,
+          "text": "Google reports production downtime reduced by 18.3% on GPU platforms and 16.1% on TPUs; QA time cut by 28.3% for GPUs and 25.1% for TPUs.",
+          "quote": "Real-world evaluations demonstrate that it reduces production downtime by 18.3% on GPU platforms and 16.1% on TPUs. Furthermore, it significantly accelerates hardware deployment, cutting quality assurance (QA) time by 28.3% for GPUs and 25.1% for TPUs"
+        },
+        {
+          "date": null,
+          "text": "Google reports the system classifies each component as faulty or not with >95% precision at >95% recall.",
+          "quote": "HardwareDx classifies each component as (faulty, not-faulty) with >95% precision at >95% recall"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Startup Evident Machines releases FrontierEE Bench, a test of AI systems on electrical engineering tasks using a physical lab bench",
+      "quote": "A startup, Evident Machines, that aims to teach AI systems electrical engineering via giving them access to a physical lab bench has made FrontierEE Bench, a test that sees how well AI systems can perform electrical engineering tasks.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Evident Machines",
+      "aliases": [],
+      "description": "Startup that aims to teach AI systems electrical engineering",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Top FrontierEE Bench pass@1: Claude Fable 5.2 36.7%, GPT-6 Astra and Claude Opus 5.5 30% each, Gemini 4 Carbon 26.7%.",
+          "quote": "The top-performing model is Claude Fable 5.2 with a pass@1 rate of 36.7%, followed by GPT-6 Astra and Claude Opus 5.5 (both 30%) then Gemini 4 Carbon (26.7%)."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

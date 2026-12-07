@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261202063057.5f8601f8e4.5bbbe2f6@mail5.sea172.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-12-02",
+  "sent_at": "2026-12-02T06:31:23.000Z",
+  "subject": "02.12 - Quantique : Quandela lève 130 millions d’euros",
+  "notes": "Teaser-only issue (headlines and two-line summaries). MWM: the issue calls the $150M both a 'financement' and an 'LBO' backed by Agila Capital and a banking syndicate; the equity/debt split is not stated, so it is recorded as other_finance, not equity.",
+  "stories": [
+    {
+      "headline": "Quandela raises €130M in a new round to move to industrialisation",
+      "quote": "Quantique : Quandela lève 130 millions d’euros pour changer de dimension",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Quandela",
+      "aliases": [],
+      "description": "Quantique",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": "nouveau tour de table",
+      "is_combined_round": false,
+      "equity_amount": 130000000,
+      "currency": "EUR",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "quantum",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The round is meant to take Quandela into its industrialisation phase.",
+          "quote": "Quandela boucle un nouveau tour de table pour basculer vers la phase d'industrialisation."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "MWM completes a $150M LBO financing with Agila Capital and a banking syndicate to triple its acquisitions",
+      "quote": "MWM vient de réaliser un LBO de 150 millions de dollars avec l’appui d’Agila Capital et d’un syndicat bancaire. Une opération qui intervient après une dizaine d'acquisitions bouclées en 2026.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "MWM",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": "LBO",
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": "USD",
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [
+        {
+          "type": "other",
+          "amount": 150000000,
+          "currency": "USD",
+          "note": "LBO financing backed by Agila Capital and a banking syndicate; equity/debt split not stated"
+        }
+      ],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [
+        {
+          "kind": "other",
+          "text": "une dizaine d'acquisitions bouclées en 2026"
+        }
+      ],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": "LBO financing",
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The financing is intended to triple MWM's number of acquisitions.",
+          "quote": "MWM décroche un financement de 150 millions de dollars pour tripler son nombre d’acquisitions"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Emmanuel Macron calls for Europe to reduce its dependence on Nvidia by diversifying chip suppliers",
+      "quote": "Alors que Nvidia domine le marché des puces dédiées à l’intelligence artificielle, Emmanuel Macron plaide pour une diversification des fournisseurs de semi-conducteurs en Europe afin de réduire sa dépendance technologique aux États-Unis.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": "Domine le marché des puces dédiées à l’intelligence artificielle",
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Édouard Philippe sets out his AI proposals during a visit to the Saclay plateau",
+      "quote": "En déplacement hier dans l’Essonne, Édouard Philippe a détaillé sa vision de l’intelligence artificielle. Le candidat Horizons à la présidentielle en fait un enjeu de puissance et de compétitivité pour la France.",
+      "story_date": "2026-12-01",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a22ccebce9-dccc9d95-1420-4d22-8258-1f20ee5703c6-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T14:14:36.000Z",
+  "subject": "OpenAI countersues Apple ⚖️, Nvidia OEMs pause shipments ⏸️, datacenters in skyscrapers 🏙️",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or pricing items in this issue; only general hardware news.",
+  "stories": [
+    {
+      "headline": "OpenAI countersues Apple, alleging it took device plans via a rehired ex-employee and pressured suppliers",
+      "quote": "It also accuses Apple of discouraging suppliers from working on OpenAI devices. The filing answers Apple's July suit against OpenAI, io Products, and two ex-Apple employees, which Apple says is about deliberate theft.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI says a former employee sent over 100 confidential files on an unreleased device to personal accounts and presented its hardware plans to senior Apple staff.",
+          "quote": "OpenAI says a former employee sent over 100 confidential files on an unreleased device to personal accounts, then presented its hardware plans to senior Apple staff."
+        },
+        {
+          "date": null,
+          "text": "Apple sued OpenAI, io Products and two ex-Apple employees in July.",
+          "quote": "The filing answers Apple's July suit against OpenAI, io Products, and two ex-Apple employees, which Apple says is about deliberate theft."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia tells Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia",
+      "quote": "The pause has no end date and lasts while Nvidia checks whether regional partners meet US export rules.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-11-19",
+          "text": "Commerce closed the remote chip-rental loophole with a November 19 license rule.",
+          "quote": "Chinese firms had been renting Nvidia chips remotely from data centers in those countries, a loophole Commerce closed with a November 19 license rule."
+        },
+        {
+          "date": null,
+          "text": "Institute for Progress estimates remote data centers supply about 24% of China's AI computing power.",
+          "quote": "The Institute for Progress estimates such remote data centers supply about 24% of China's AI computing power."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SpaceX denies Washington Post report that Iran used Starlink for command and control and drone guidance against US forces",
+      "quote": "The Washington Post, citing four sources and a classified CENTCOM report, says Iranian forces ran command and control and drone operations over Starlink, and US one-way drones flew on Starshield under a cheaper ground-operations plan. SpaceX calls the report \"patently false.\"",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": ["Starlink", "Starshield"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Kioxia and Nvidia test 144 SSDs as extended GPU memory in a GB200 NVL72 rack",
+      "quote": "Nvidia's SCADA software lets the GPUs read the 7.68 TB XD8 drives (eight per node, about 60 TB each) in 512-byte units, enough for 2 trillion vectors.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Kioxia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Flash capacity is roughly 80 times the rack's 13.4 TB of HBM3E; no latency or throughput figures were released.",
+          "quote": "That is roughly 80 times the rack's 13.4 TB of HBM3E in capacity, but flash adds capacity, not bandwidth, and no latency or throughput figures were released."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AI data centers proposed for downtown towers in San Jose, Los Angeles and Chicago; Kansas City plan rejected",
+      "quote": "Proposals include San Jose, downtown Los Angeles, and a 99-year-old Chicago tower, while a 20-story Kansas City plan was rejected.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Chips overtook oil and gas as the world's top export by value, per Deutsche Bank analysis",
+      "quote": "The AI boom has pushed semiconductors past oil and gas in global export value for the first time, according to a Deutsche Bank analysis of International Trade Centre data.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Second-quarter export value: $1.60 trillion for chips versus $1.47 trillion for oil and gas.",
+          "quote": "The gap widened in the second quarter, to $1.60 trillion for chips versus $1.47 trillion for oil and gas, helped by Strait of Hormuz disruptions after the Iran war."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Samsung shows its first humanoid prototype to its board, with a CES 2027 reveal planned",
+      "quote": "The prototype focuses on full-body control and hand manipulation.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Samsung",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "SMIC says chip equipment lead times have stretched to 16 to 24 months",
+      "quote": "China's foundries keep adding capacity, but the global equipment supply chain remains tight.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SMIC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a23c3eb84d-df299837-2e56-42e4-812d-acf643771190-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-12-03",
+  "sent_at": "2026-12-03T14:11:13.000Z",
+  "subject": "Record agentic commerce spend 📈, Capping credit interest rates 🧢, Card dispensing ATMs 💳",
+  "notes": "SpaceX/Tesla merger: the issue does not say which company is the acquirer or the target; company is set to the first-named party (SpaceX), Tesla is in aliases and acquirer is null. The $3T figure appears only in the item headline as the size of the merger, so it is kept in facts and price is null.",
+  "stories": [
+    {
+      "headline": "SpaceX and Tesla reportedly nearing an all-stock merger described as a $3T deal",
+      "quote": "SpaceX and Tesla are reportedly nearing an all-stock merger that would consolidate Elon Musk's business empire and rank as the largest corporate acquisition in history.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "in_talks",
+      "status_note": "reportedly nearing",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": ["Tesla"],
+      "description": "Space exploration and satellite connectivity; Tesla: electric vehicles, robotics",
+      "hq": [],
+      "stake": null,
+      "acquirer": null,
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "stock",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The item headline describes the merger as a historic $3T merger.",
+          "quote": "SPACEX AND TESLA CLOSE IN ON HISTORIC $3T MERGER"
+        },
+        {
+          "date": null,
+          "text": "An agreement could come before year-end or shortly thereafter.",
+          "quote": "An agreement could come before year-end or shortly thereafter, bringing electric vehicles, robotics, space exploration, satellite connectivity, and AI infrastructure under one corporate entity."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Visa completes acquisition of behavioral fraud-detection firm BioCatch",
+      "quote": "Visa closed its purchase of behavioral fraud-detection firm BioCatch, which more than 400 financial institutions use, and is folding it into Visa's Value-Added Services unit.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "BioCatch",
+      "aliases": [],
+      "description": "Behavioral fraud-detection firm used by more than 400 financial institutions",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Visa",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "non_raise_figures": [
+        {"kind": "users", "text": "more than 400 financial institutions use"}
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "BioCatch is being folded into Visa's Value-Added Services unit.",
+          "quote": "Visa closed its purchase of behavioral fraud-detection firm BioCatch, which more than 400 financial institutions use, and is folding it into Visa's Value-Added Services unit."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Stripe Link data: agentic spending nearly doubled on Black Friday versus the previous Friday",
+      "quote": "Stripe's Link data shows agentic spending nearly doubled on Black\nFriday compared with the previous Friday, with 71% more purchases, 49%\nmore shoppers, and one-third of agentic shoppers making their first\nAI-powered purchase.",
+      "story_date": "2026-11-27",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Stripe",
+      "aliases": [],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Agentic spending over the past seven days reached 99x September 1 levels; retail became the largest category.",
+          "quote": "Agentic spending over the past seven days reached\n99x September 1 levels, with retail overtaking other categories as the\nlargest source of agentic spending."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Trump signals willingness to work with Democrats on a 10% credit card interest rate cap",
+      "quote": "Trump signaled willingness to work with Democrats on a 10% credit\ncard interest rate cap, while bipartisan support for the Credit Card\nCompetition Act could revive efforts to reduce merchant processing\nfees by introducing alternatives to Visa and Mastercard.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Visa and Mastercard",
+      "aliases": ["Visa", "Mastercard"],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Banks and payment networks oppose both the rate cap and interchange reform.",
+          "quote": "Banks and\npayment networks oppose both measures, arguing that rate caps could\nrestrict consumer access to credit and that interchange reform could\nundermine lucrative card rewards and travel loyalty programs."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Revolut launches its first UK ATMs at London City Airport with instant debit card issuance",
+      "quote": "Revolut is launching its first UK ATMs at London City Airport,\noffering free sterling withdrawals to both customers and\nnon-customers, alongside instant physical debit card issuance linked\nthrough its app.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Revolut",
+      "aliases": [],
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Shopify adds payment authorization records to chargeback responses for AI-assistant orders",
+      "quote": "Shopify now automatically adds a payment authorization record to\nchargeback responses on orders placed by AI shopping assistants.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Shopify",
+      "aliases": [],
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "The record includes the customer's spending limit, the checkout approval and the assistant's name when known.",
+          "quote": "The\nrecord includes the spending limit the customer set, the approval\nrecorded at checkout, and the assistant's name when known."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "WLFI token falls more than 50% to a record low of $0.0158 after World Liberty Financial sells about $20M in ether at a loss",
+      "quote": "World Liberty Financial's WLFI token fell more than 50% to a record\nlow of $0.0158 on Binance, hours after the Trump-backed project sold\nroughly $20 million in ether at a loss to shore up a WLFI-backed loan\non Dolomite.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "World Liberty Financial",
+      "aliases": ["WLFI"],
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

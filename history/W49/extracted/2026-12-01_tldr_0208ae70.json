@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a231bca680-444e2eaf-e603-4708-8f19-73791049ed98-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T13:12:56.000Z",
+  "subject": "Amazon Challenges Office 📝, AI Spending Cuts 💸, Anthropic Delays Training 🤖",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue; only product and industry news.",
+  "stories": [
+    {
+      "headline": "AWS introduces Quick Docs, Sheets and Slides, AI-native office apps",
+      "quote": "AWS has introduced Quick Docs, Sheets, and Slides as part of its AI-powered enterprise workspace.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Amazon", "Amazon Web Services"],
+      "description": "AI-powered enterprise workspace with Quick Docs, Sheets, and Slides",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "AI agents can work inside the files: tracked changes, replies to comments, use of earlier workplace conversations.",
+          "quote": "AI agents can collaborate directly within files, make tracked changes, respond to comments, and incorporate information from previous workplace conversations."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic postpones initial training of its next AI model from November to January",
+      "quote": "Anthropic has postponed the initial training of its next AI model from November to January. The decision comes amid growing concerns about the safety implications of increasingly capable AI systems.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Gartner survey: 54% of finance executives plan to fund 2027 AI spending through cost and headcount cuts",
+      "quote": "A Gartner survey found that 54% of finance executives plan to fund increased AI spending in 2027 through administrative cost and headcount reductions.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Gartner",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Gartner warns that cutting staff before AI workflows mature could create bottlenecks and undermine returns.",
+          "quote": "Gartner warns that cutting staff before AI workflows mature could create operational bottlenecks and undermine investment returns."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS announces gated preview of Amazon EC2 at the edge",
+      "quote": "AWS' EC2 at the edge replaces self-managed edge facilities, peering routers, and security appliances with virtual machines launched in a few clicks.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Amazon"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Preview available in four locations across the United States, Ireland and Singapore.",
+          "quote": "The preview is currently available in four locations across the United States, Ireland, and Singapore."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS announces public preview of AWS IAM Credential Broker",
+      "quote": "AWS has announced the public preview of AWS IAM Credential Broker, a service designed to let applications and agents access external systems like Snowflake, Databricks, and Salesforce using existing identity providers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "No additional cost during the preview, in all commercial AWS regions.",
+          "quote": "It supports machine-to-machine, user-delegated, and on-behalf-of OAuth flows across all commercial AWS regions at no additional cost during the preview."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Check Point makes its managed cloud firewall generally available on AWS, Azure and Google Cloud",
+      "quote": "Check Point has made its managed cloud firewall generally available across AWS, Azure, and Google Cloud.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Check Point",
+      "aliases": [],
+      "description": "Managed cloud firewall",
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "DE-CIX offers private connectivity to Oracle's European Sovereign Cloud via Frankfurt and Madrid",
+      "quote": "DE-CIX is enabling enterprises to connect directly to Oracle's European Sovereign Cloud through Frankfurt and Madrid.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "DE-CIX",
+      "aliases": [],
+      "description": "On-demand private connectivity",
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Analysts warn opposition to data center construction could constrain cloud capacity and raise AI costs",
+      "quote": "Growing opposition to data center construction could constrain cloud capacity and increase AI costs.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

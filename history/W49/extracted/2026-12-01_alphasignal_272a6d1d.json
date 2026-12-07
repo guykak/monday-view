@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a231f12aff-43528569-44ea-4b68-96bd-70a1a30830e3-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T14:10:18.000Z",
+  "subject": "🔐 Claude cracks post-quantum crypto math before humans do",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or price changes in this issue. Only product and research news; sponsor blocks (CoreWeave, Sonar, Buoyant.io) and event promos ignored. The four 'Signals' items are headlines only, with no body text.",
+  "stories": [
+    {
+      "headline": "Anthropic publishes four cryptography papers; unreleased Claude model finds a theoretical quantum algorithm against ML-KEM and ML-DSA",
+      "quote": "Anthropic just published four cryptography papers, and the headline result is a bit of a head-turner. An unreleased Claude model discovered a quantum algorithm that can theoretically crack the math behind ML-KEM and ML-DSA",
+      "story_date": "2026-11-30",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-11-30",
+          "text": "The issue places Anthropic's announcements on Monday.",
+          "quote": "Anthropic had a very busy Monday . Claude cracked a theoretical hole in post-quantum encryption standards, then shipped a plugin to guard your CI pipeline."
+        },
+        {
+          "date": null,
+          "text": "The algorithm only works at key sizes far larger than those in use; an independent review group called the cost 'galactic'.",
+          "quote": "it only works at astronomically large key sizes that nobody actually uses. The independent review group put it bluntly, calling the cost \"galactic.\""
+        },
+        {
+          "date": null,
+          "text": "The smallest real-world parameter set is not broken even with 2^1,000 quantum operations.",
+          "quote": "Even 2 to the power of 1,000 quantum operations would not be enough to break the smallest real-world parameter set."
+        },
+        {
+          "date": null,
+          "text": "The proofs are still under independent review.",
+          "quote": "Independent cryptographers are still reviewing the proofs."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic ships Claude Security plugin that scans pull requests and can block GitHub merges",
+      "quote": "Anthropic just plugged Claude directly into your CI pipeline, and it can now block pull request merges if it finds serious security issues.",
+      "story_date": "2026-11-30",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-11-30",
+          "text": "The issue places the plugin release on Monday.",
+          "quote": "Anthropic had a very busy Monday . Claude cracked a theoretical hole in post-quantum encryption standards, then shipped a plugin to guard your CI pipeline."
+        },
+        {
+          "date": null,
+          "text": "Multiple agents scan pull requests, verify findings independently and suggest patches.",
+          "quote": "Multiple AI agents inspect incoming code, verify findings independently, and suggest ready-to-apply patches"
+        },
+        {
+          "date": null,
+          "text": "It requires API billing credentials, not a Pro subscription, and scans are token-heavy.",
+          "quote": "Heads up: it needs API billing credentials, not your Pro subscription. Scans are token-heavy since several agents re-verify each finding."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "ACE Studio releases ACE-Step 1.5, open-source song generation for consumer GPUs",
+      "quote": "ACE Studio's ACE-Step 1.5 Brings Open-Source Song Generation to Consumer GPUs",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "ACE Studio",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google's Gemini 4 Carbon solves a 67-year-old maths problem with a machine-checked proof",
+      "quote": "Google's Gemini 4 Carbon Cracks a 67-Year-Old Math Mystery With Machine-Checked Proof",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Alibaba's Qwen-Audio-3.1-Live keeps talking while backend agents work",
+      "quote": "Alibaba's Qwen-Audio-3.1-Live Keeps Talking While Backend Agents Work",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Alibaba",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Mistral's Clipstral unifies image, video and text search in one index",
+      "quote": "Mistral's Clipstral Unifies Image, Video, and Text Search Into one Index",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Mistral",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

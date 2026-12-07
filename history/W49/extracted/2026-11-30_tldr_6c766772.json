@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a22ccbe0f9-f0202506-d067-440d-a063-f62302a87e8f-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T14:11:28.000Z",
+  "subject": "United Fidelity Bank seized 😬, Agentic Black Friday 🦃, Claude equity research analyst 🤖",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Rialto raises $5 million seed round co-led by Robinhood",
+      "quote": "ROBINHOOD CO-LEADS $5 MILLION SEED ROUND FOR ONCHAIN TRADING PLATFORM RIALTO",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "story",
+      "company": "Rialto",
+      "aliases": [],
+      "description": "Onchain trading platform combining onchain market-making and trade routing",
+      "hq": [],
+      "stage": "seed",
+      "stage_as_written": "seed round",
+      "is_combined_round": false,
+      "equity_amount": 5000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [
+        {
+          "kind": "other",
+          "text": "over $600 million in trading volume since July"
+        }
+      ],
+      "leads": ["Robinhood"],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Rialto reports over $600 million in trading volume since July; quote response times cut from 250 ms to 20 ms.",
+          "quote": "The company reports over $600 million in trading volume since July and says a recent upgrade reduced average quote response times from 250 milliseconds to 20 milliseconds."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OCC closes United Fidelity Bank; FDIC hands assets and deposits to First Citizens",
+      "quote": "The OCC closed Evansville, Indiana-based United Fidelity Bank on Friday after finding it in unsafe or unsound condition.",
+      "story_date": "2026-11-27",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "United Fidelity Bank",
+      "aliases": [],
+      "description": "Bank with 22 branches",
+      "hq": [
+        {
+          "city": "Evansville",
+          "country": "US"
+        }
+      ],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Roughly $5.9 billion in assets and $5.4 billion in deposits handed to First Citizens; 22 branches reopen as First Citizens.",
+          "quote": "The FDIC handed the bank's roughly $5.9 billion in assets and $5.4 billion in deposits to First Citizens, and its 22 branches reopen as First Citizens by Monday."
+        },
+        {
+          "date": null,
+          "text": "FDIC estimates a $1.83 billion cost to the Deposit Insurance Fund.",
+          "quote": "The FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion."
+        },
+        {
+          "date": null,
+          "text": "Largest US bank failure by assets since Republic First in April 2024; no cause given beyond the OCC's finding.",
+          "quote": "That makes it the largest US bank failure by assets since Republic First in April 2024, though the AP report gives no cause beyond the OCC's finding."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Kalshi pitches prediction markets as microinsurance for small businesses amid state legal challenges",
+      "quote": "Kalshi is positioning prediction markets as a form of microinsurance for small businesses, helping roughly 500 companies hedge risks such as tariffs, extreme weather, commodity prices, and power outages.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Kalshi",
+      "aliases": [],
+      "description": "Prediction markets",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Sports contracts are most of Kalshi's trading volume and face legal challenges in more than 20 US states.",
+          "quote": "The strategy could diversify revenue away from sports contracts, which account for most of its trading volume but face legal challenges in more than 20 US states"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Stripe says agentic transaction volume on Link hit a record on Black Friday",
+      "quote": "Stripe chief economist Ernie Tedeschi says agentic transaction volume on Stripe's Link hit a record on Black Friday. Volume was 36% above the previous daily high and 95% above the prior Friday, and retail's share of agent spending was twice its October average.",
+      "story_date": "2026-11-27",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Stripe",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-11-20",
+          "text": "Data from November 20 showed daily Link Agent Wallet spend at nearly 80 times its early-September level.",
+          "quote": "The update follows data from November 20 that showed daily Link Agent Wallet spend at nearly 80 times its early-September level."
+        },
+        {
+          "date": null,
+          "text": "Stripe gives growth rates, not dollar totals.",
+          "quote": "Stripe shares growth rates, not dollar totals, and Link is only one slice of agentic payments."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Shopify pays AI shopping agents a commission on sales sent to its merchants",
+      "quote": "Shopify now pays AI shopping agents a commission on the sales they send to its merchants. The base rate is 0.3%, paid by Shopify, and it rises to 1.5% in Shopify's example when merchants add Shop Campaign budget, but only if the buyer checks out in the Shop app or on shop.com.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Shopify",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "At the base rate an agent earns 12 cents on a $40 order, versus 4% from Amazon Associates in most categories.",
+          "quote": "At the base rate, an agent earns 12 cents on a $40 order, versus 4% from Amazon Associates in most categories."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Claude's Equity Research plugin automates nine analyst workflows",
+      "quote": "Claude's Equity Research plugin automates nine traditional analyst workflows, including stock screening, initiation reports, financial modeling, earnings analysis, and investment thesis tracking.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Claude",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Deel launches a Visa stablecoin spending card in 26 markets on Stripe infrastructure",
+      "quote": "Deel launched a Visa card across 26 markets that lets contractors hold, earn rewards, and spend stablecoin balances without leaving its payroll platform.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Deel",
+      "aliases": [],
+      "description": "Payroll platform",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The card uses Stripe's stablecoin stack: Bridge, Privy, Tempo Zones and Stripe Issuing.",
+          "quote": "The launch showcases Stripe's integrated stablecoin infrastructure: Bridge issues DLUSD, Privy powers the wallets, Tempo Zones keeps transactions private, and Stripe Issuing enables everyday card purchases."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SAP reportedly considering cutting at least 10,000 jobs in AI restructuring",
+      "quote": "SAP is reportedly considering cutting at least 10,000 positions across its workforce of more than 110,000 employees, with product, engineering, and sales among the areas under review.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "layoffs",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SAP",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "considering",
+      "facts": [
+        {
+          "date": null,
+          "text": "SAP says no final decisions have been made on further workforce reductions.",
+          "quote": "although the company says no final decisions have been made on further workforce reductions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "California regulator fines Block's Afterpay $2.68 million",
+      "quote": "California's Department of Financial Protection and Innovation fined Block's Afterpay $2.68 million for failing to assess customers' ability to repay.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Afterpay",
+      "aliases": ["Block's Afterpay"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

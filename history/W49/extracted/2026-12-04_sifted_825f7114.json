@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796382413506.25283316-c7f8-4946-84df-7c1a3379b1a5@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Up Round by Sifted",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T11:07:19.000Z",
+  "subject": "70+ VCs vulnerable to cyber attacks",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Aries Global raised $500m from General Catalyst",
+      "quote": "Elsewhere, I chatted with London-based Aries Global, the two-year-old AI rollup startup which just raised $500m from General Catalyst.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Aries Global", "aliases": ["Aries"], "description": "AI rollup startup", "hq": [{"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Aries is eyeing US acquisition targets and more cybersecurity companies", "quote": "CEO Michael Mitterlehner told me the company is increasingly eyeing acquisition targets in the US, and is also keen to snap up more cybersecurity companies amid the growing concerns around AI attacks."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Ineffable Intelligence raised around $1bn in seed funding this year",
+      "quote": "It’s part of a cohort that includes London’s Ineffable Intelligence, led by former Google DeepMind scientist David Silver, and Paris-based AMI Labs, launched by Meta’s former chief AI scientist Yann LeCun. Both raised around $1bn in seed funding this year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Ineffable Intelligence", "aliases": [], "description": "Neolab led by former Google DeepMind scientist David Silver", "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": "led by former Google DeepMind scientist David Silver", "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "AMI Labs raised around $1bn in seed funding this year",
+      "quote": "It’s part of a cohort that includes London’s Ineffable Intelligence, led by former Google DeepMind scientist David Silver, and Paris-based AMI Labs, launched by Meta’s former chief AI scientist Yann LeCun. Both raised around $1bn in seed funding this year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "AMI Labs", "aliases": [], "description": "Neolab launched by Meta’s former chief AI scientist Yann LeCun", "hq": [{"city": "Paris", "country": "FR"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": "launched by Meta’s former chief AI scientist Yann LeCun", "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Benevolent Capital invested in world models startup Odyssey (no amount given)",
+      "quote": "Benevolent has made one neolab bet: it invested in London world models startup Odyssey.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Odyssey", "aliases": [], "description": "World models startup", "hq": [{"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "Balderton Capital reportedly in talks for two new funds worth a combined $1.5bn",
+      "quote": "London-based Balderton Capital is reportedly in talks for two new funds worth a combined $1.5bn, according to Bloomberg.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "planned", "mention_type": "deal_list",
+      "company": "Balderton Capital", "aliases": [], "description": null, "hq": [{"city": "London", "country": "GB"}],
+      "fund_name": null, "fund_size": {"amount": 1500000000, "currency": "USD", "qualifier": "exact"},
+      "fund_strategy": null, "fund_geography": null, "fund_focus": null,
+      "status_note": "in talks", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Planet A closed its second fund at €200m",
+      "quote": "Berlin-based VC firm Planet A, which backs early-stage deeptech founders, has closed its second fund at €200m.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Planet A", "aliases": [], "description": "VC firm which backs early-stage deeptech founders", "hq": [{"city": "Berlin", "country": "DE"}],
+      "fund_name": "second fund", "fund_size": {"amount": 200000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": "early_stage", "fund_geography": null, "fund_focus": "deeptech: climate, space, techbio, critical digital infrastructure",
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Fund broadens beyond climate tech", "quote": "The firm, which previously focused mostly on climate tech, will invest in other areas like space, techbio, and critical digital infrastructure, as well as climate technologies."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Porsche Ventures spun out of Porsche and raised more than €100m in a first close, target €150m",
+      "quote": "Stuttgart, Germany-based Porsche Ventures, formerly the venture arm of the automaker, spun out of Porsche and raised more than €100m in a first close for its new multiple-LP fund, with a target of €150m.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "first_close", "mention_type": "deal_list",
+      "company": "Porsche Ventures", "aliases": [], "description": "Formerly the venture arm of the automaker, spun out", "hq": [{"city": "Stuttgart", "country": "DE"}],
+      "fund_name": null, "fund_size": {"amount": 100000000, "currency": "EUR", "qualifier": "more_than"},
+      "fund_strategy": null, "fund_geography": null, "fund_focus": null,
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Fund target is €150m", "quote": "raised more than €100m in a first close for its new multiple-LP fund, with a target of €150m."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Wire Group's Join Impact Fund, a fund of funds, launched with €50m of a €100m target",
+      "quote": "Utrecht, Netherlands-based Join Impact Fund, a new fund of funds started by impact investor Wire Group, launched with €50m of a target €100m for its first vehicle.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "launched", "mention_type": "deal_list",
+      "company": "Join Impact Fund", "aliases": ["Wire Group"], "description": "New fund of funds started by impact investor Wire Group", "hq": [{"city": "Utrecht", "country": "NL"}],
+      "fund_name": "Join Impact Fund", "fund_size": {"amount": 50000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": "other", "fund_geography": null, "fund_focus": "social challenges like housing shortages and mental health",
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Target for the first vehicle is €100m", "quote": "launched with €50m of a target €100m for its first vehicle."},
+        {"date": null, "text": "Focus on social challenges", "quote": "The fund of funds will focus on social challenges like housing shortages and mental health."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Green Flag Ventures raised €20.1m of a €100m target for its second fund",
+      "quote": "US- and Ukraine-based VC Green Flag Ventures raised €20.1m of a target €100m for its second fund.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Green Flag Ventures", "aliases": [], "description": "VC focused on Ukrainian and Eastern Flank companies", "hq": [{"city": null, "country": "US"}, {"city": null, "country": "UA"}],
+      "fund_name": "second fund", "fund_size": {"amount": 20100000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": null, "fund_geography": "Ukraine and Eastern Flank", "fund_focus": null,
+      "status_note": "partial, of target", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Target for the second fund is €100m", "quote": "Green Flag Ventures raised €20.1m of a target €100m for its second fund."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Hoxton Ventures cofounder Rob Kniaz launched legal proceedings against the firm and cofounder Hussein Kanji",
+      "quote": "Hoxton Ventures cofounder Rob Kniaz has launched legal proceedings against his firm and former business partner Hussein Kanji, with whom he founded Hoxton in 2013.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Hoxton Ventures", "aliases": ["Hoxton"], "description": "VC firm, early backer of Deliveroo and Darktrace", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Case filed last month as a Part 7 claim", "quote": "The case, filed earlier last month, is listed in court records as a Part 7 claim — the standard procedure for bringing civil proceedings involving disputes of fact."},
+        {"date": null, "text": "Kniaz seeks non-monetary relief, per Hoxton spokesperson", "quote": "In a statement, Hoxton spokesperson Mark Herr said Kniaz was seeking “non-monetary relief”, but declined to elaborate on the nature of the claim."},
+        {"date": null, "text": "Hoxton will defend the claim in full", "quote": "Hoxton Ventures was an early backer of Deliveroo and Darktrace, and the firm told Martin and Maya that it will defend the claim in full."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Falkin research: more than 70 FCA-authorised VC firms vulnerable to email spoofing",
+      "quote": "According to new research shared exclusively with Sifted, more than 70 FCA-authorised venture capital firms are vulnerable to email spoofing campaigns, where attackers can impersonate email addresses.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Falkin", "aliases": [], "description": "Cybersecurity startup", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "68.5% of 32,000 FCA-authorised firms analysed had weak email security", "quote": "Valkin found that more than two-thirds (68.5%) had weak email security."},
+        {"date": null, "text": "Of 152 VC firms checked, 24 had no protection and 48 limited protection", "quote": "She writes that of the 152 FCA-authorised venture capital firms whose email security could be checked, 24 had no protection at all and 48 had limited protection."},
+        {"date": null, "text": "Only 19% of 118 early-stage firms had secure email settings", "quote": "Of the 152 venture capital funds analysed by Falkin, 118 invested at an early-stage, in pre-seed, seed, and Series A rounds. Of these, only 19% had secure email settings."}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

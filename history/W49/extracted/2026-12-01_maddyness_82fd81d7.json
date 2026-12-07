@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261201063051.62ecc86a7c.8704bf03@mail61.suw151.rsgsv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T06:31:22.000Z",
+  "subject": "01.12 - IA : pourquoi Photoroom accélère dans la vidéo",
+  "notes": "Teaser-only issue: no funding round, acquisition, IPO, fund or pricing item in the visible text. The Fundtruck 2026 winner is not named in the issue.",
+  "stories": [
+    {
+      "headline": "Photoroom makes video its development priority after photo",
+      "quote": "Après la photo, Photoroom a fait de la vidéo sa priorité dans son développement. Un segment porteur alors que les acteurs de l'e-commerce adoptent de plus en plus l'IA agentique.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Photoroom",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Fundtruck 2026 startup contest names its winner at final in Paris (winner not named in the issue)",
+      "quote": "13 startups étaient en lice pour la finale du Fundtruck 2026. Le concours a rendu son verdict au siège historique du Crédit Lyonnais, à Paris.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Fundtruck",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

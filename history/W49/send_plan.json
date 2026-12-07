@@ -1,0 +1,16 @@
+{
+ "mode": "scheduled",
+ "week": "W49",
+ "recipient": "guy@bigpi.vc",
+ "subject": "[TEST] Monday view W49",
+ "send": true,
+ "labels": [
+  "monday-view",
+  "mv-W49"
+ ],
+ "html_bytes": 16290,
+ "html_sha256": "f57445d6cf9761b5a8aa31275e85c5b0187b8d11e512461e98b3e895dd8b07be",
+ "text_bytes": 3347,
+ "cc": [],
+ "bcc": []
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "message_id": "<1f9e9e85c9528007cd57c0250.68f8285b8b.20261130063105.79ebade448.5486ddde@mail62.atl18.mcdlv.net>",
+  "family": "Maddyness",
+  "letter": "Maddyness",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T06:31:48.000Z",
+  "subject": "30.11 - La tech française veut sortir du cliché de la «Startup Nation»",
+  "notes": "Daily digest of article teasers; no individual funding round, acquisition, IPO or fund is named. The weekly MaddyMoney tally is an aggregate only (no company named). The lead essay on the 'Startup Nation' image reports no specific event and has no entry. The Agryco item is a board chair appointment, kept as a leadership story because it is one of the issue's three top items.",
+  "stories": [
+    {
+      "headline": "Mission French Tech unveils the 36 laureates of its new French Tech Nova programme",
+      "quote": "La Mission French Tech dévoile aujourd’hui les 36 lauréats de French Tech Nova, son nouveau programme destiné aux startups déjà matures fondées par des entrepreneurs sous-représentés dans la tech.",
+      "story_date": "2026-11-30",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Mission French Tech",
+      "aliases": ["French Tech Nova"],
+      "description": "State programme for mature startups founded by under-represented entrepreneurs",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Nova aims to take startups up to the Next 40, where French Tech Tremplin helped them launch.",
+          "quote": "Là où French Tech Tremplin aidait à se lancer, Nova veut les emmener jusqu'au Next 40."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Former Amazon France head Frédéric Duval becomes chairman of the board of Agryco",
+      "quote": "Après près de vingt ans passés chez le géant américain du e-commerce, dont onze à la tête de sa filiale française, Frédéric Duval prend la présidence du conseil d’administration d’Agryco.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Agryco",
+      "aliases": [],
+      "description": "Spécialiste français de la distribution agricole en ligne",
+      "hq": [{"city": null, "country": "FR"}],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Agryco targets one billion euros in revenue (a target, not a raise).",
+          "quote": "Le spécialiste français de la distribution agricole en ligne vise le milliard d'euros de chiffre d'affaires."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "MaddyMoney weekly tally: seven French startups raised €27m this week, against €526m in nine deals the week before",
+      "quote": "Cette semaine dans le MaddyMoney, sept startups françaises ont levé 27 millions d’euros, avec un ticket moyen de 3,81 millions d’euros. La semaine précédente, neuf opérations avaient permis de lever 526 millions d’euros.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "MaddyMoney",
+      "aliases": [],
+      "description": "Maddyness weekly tally of French startup fundraising",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Seven French startups raised €27m in total this week; average ticket €3.81m.",
+          "quote": "sept startups françaises ont levé 27 millions d’euros, avec un ticket moyen de 3,81 millions d’euros"
+        },
+        {
+          "date": null,
+          "text": "The previous week, nine deals raised €526m.",
+          "quote": "La semaine précédente, neuf opérations avaient permis de lever 526 millions d’euros."
+        },
+        {
+          "date": null,
+          "text": "Four startups using AI raised €16m together.",
+          "quote": "Quatre startups qui utilisent l’IA ont réuni 16 millions d’euros."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "CNRS, source of many deeptech startups, is in a serious financial crisis",
+      "quote": "Alors que l’Europe multiplie les initiatives pour financer ses futurs champions technologiques, le CNRS, premier organisme de recherche européen à l’origine de nombreuses startups deeptech, traverse une grave crise financière.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "CNRS",
+      "aliases": [],
+      "description": "Premier organisme de recherche européen à l’origine de nombreuses startups deeptech",
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

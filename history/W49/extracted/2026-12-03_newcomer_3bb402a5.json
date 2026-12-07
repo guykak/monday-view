@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261203123450.3.724f9cf5cbd31e5b@mg-d0.substack.com>",
+  "family": "Newcomer",
+  "letter": "Newcomer",
+  "issue_date": "2026-12-03",
+  "sent_at": "2026-12-03T12:34:50.000Z",
+  "subject": "Startups Work to Impress on X as VCs Look for Buzz — and Wonder What’s Real",
+  "notes": "Only the free preview of the post is in the email (three paragraphs, then cut off). Subquadratic is named as a Jev competitor with no funding event, so it has no entry.",
+  "stories": [
+    {
+      "headline": "TypeSafe AI, developer of Jev, received investment offers valuing it at $7.5 billion after a viral launch video in September",
+      "quote": "In short order, that translated to investment offers that valued TypeSafe AI, Jev’s developer, at $7.5 billion, a 40x jump in less than a month for a company with no revenue.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "round",
+      "subtype": null,
+      "status": "in_talks",
+      "mention_type": "story",
+      "company": "TypeSafe AI",
+      "aliases": ["Jev"],
+      "description": "Developer of Jev, an AI model offering concise alternatives to wordy outputs",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": "USD",
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 7500000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {"kind": "revenue", "text": "a company with no revenue"},
+        {"kind": "other", "text": "launch video drew 36 million views on X"}
+      ],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": "investment offers",
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": "Founder Diogo Almeida is a veteran of OpenAI and Google",
+      "facts": [
+        {
+          "date": null,
+          "text": "Jev's launch video went viral on X in September with 36 million views",
+          "quote": "In September, Jev, an AI model that offers concise alternatives to wordy text-based outputs, went viral on X with its launch video, drawing 36 million views."
+        },
+        {
+          "date": null,
+          "text": "The $7.5 billion valuation in the offers was a 40x jump in less than a month",
+          "quote": "investment offers that valued TypeSafe AI, Jev’s developer, at $7.5 billion, a 40x jump in less than a month for a company with no revenue"
+        },
+        {
+          "date": null,
+          "text": "Founder Diogo Almeida is a veteran of OpenAI and Google",
+          "quote": "Jev was already drawing attention for the pedigree of founder Diogo Almeida, a veteran of OpenAI and Google, and an interesting product."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

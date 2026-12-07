@@ -1,0 +1,149 @@
+{
+ "stamp_utc": "20261207T043008Z",
+ "plan": {
+  "mode": "scheduled",
+  "iso_year": 2026,
+  "week": "W49",
+  "monday": "2026-11-30",
+  "sunday": "2026-12-06",
+  "run_started_utc": "2026-12-07T04:11:31+00:00",
+  "history_dir": "history/W49",
+  "sends": true,
+  "labels_issues": true,
+  "advances_cutoff": true,
+  "window_utc": [
+   "2026-11-30T04:00:00+00:00",
+   "2026-12-07T04:11:31+00:00"
+  ],
+  "new_cutoff_utc": "2026-12-07T04:11:31+00:00"
+ },
+ "issues": 52,
+ "skipped": [
+  {
+   "sender": "Maddyness",
+   "sender_email": "contact@maddyness.com",
+   "subject": "🎟️ Maddyness offre des places pour Adopt AI - Grand Palais à ses abonnés !",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "The Hustle",
+   "sender_email": "news@thehustle.co",
+   "subject": "SPECIAL: Is it time to scrap non-competes?",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🧬 Google DeepMind CellGemma: 4B params, screens 15K drugs locally",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "Fortune",
+   "sender_email": "mail@em.fortune.com",
+   "subject": "Do you know what Dell gave 25M kids?",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🤖 OpenAI Dots hits $20 — persistent agents go mainstream",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🔧 Microsoft Freehand: 5pts better, 49% cheaper, 200-word prompt",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "The Batch at DeepLearning.AI",
+   "sender_email": "thebatch@mail.deeplearning.ai",
+   "subject": "The Batch Fall 2026 Reader Survey",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "The Hustle",
+   "sender_email": "news@thehustle.co",
+   "subject": "👨🏻‍⚖️  Going once, going gummy",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🛠️ How local coding agents are breaking the 4-bit wall",
+   "reason": "unknown sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W49",
+  "mode": "scheduled",
+  "words": 578,
+  "compact_level": 0,
+  "html_bytes": 16290,
+  "checks": {
+   "words_in_range": true,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": []
+  },
+  "extraction_failed": [
+   "2026-11-30_term-sheet_fffaca1a.json",
+   "2026-12-03_eu-startups_0d343ab5.json",
+   "2026-12-04_techmeme_0f7a2cc3.json"
+  ],
+  "repairs": {
+   "2026-12-01_alphasignal_272a6d1d.json": [
+    "0:story_date_not_in_quote",
+    "1:story_date_not_in_quote"
+   ],
+   "2026-12-03_techmeme_974bd09c.json": [
+    "8:story_date_not_in_quote"
+   ],
+   "2026-12-03_term-sheet_ee12e116.json": [
+    "0:amount_was_non_raise"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "start_plan": {
+    "start_utc": "2026-12-07T04:11:29Z",
+    "end_utc": "2026-12-07T04:11:31Z"
+   },
+   "collect": {
+    "start_utc": "2026-12-07T04:11:31Z",
+    "end_utc": "2026-12-07T04:13:03Z"
+   },
+   "extract": {
+    "start_utc": "2026-12-07T04:13:03Z",
+    "end_utc": "2026-12-07T04:25:53Z"
+   },
+   "build_editorial": {
+    "start_utc": "2026-12-07T04:25:53Z",
+    "end_utc": "2026-12-07T04:26:26Z"
+   },
+   "factcheck": {
+    "start_utc": "2026-12-07T04:26:26Z",
+    "end_utc": "2026-12-07T04:29:15Z"
+   },
+   "hold": {
+    "start_utc": "2026-12-07T04:29:41Z",
+    "end_utc": "2026-12-07T04:30:10Z"
+   }
+  },
+  "sub_agents": {
+   "extractor": 56,
+   "factcheck": 1
+  },
+  "get_message_calls": {
+   "extractor": 56,
+   "factcheck": 17,
+   "main_session_send_verify": 1
+  },
+  "tokens": {
+   "factcheck_subagent": 128359
+  }
+ },
+ "note": "Scheduled W49 on hold: 49 of 52 issues loaded (Term Sheet 30 Nov missing after one retry, EU-Startups 3 Dec and Techmeme 4 Dec failed validation on a null hq country after one retry); all 5 Term Sheet issues gave only subject and preheader because their plain-text part is a stub; fact-check 27 of 30 passed, one failure in block 1 (Denholm statement dated a day early), so the guard held the run; hold notice sent to the configured recipient and verified; view not sent, threads not labelled mv-processed; prior was history/test/W48/summary.json because history/W48 does not exist."
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796354158262.82f1db65-d071-4ea1-9d17-04d05efd1f77@bf54x.hubspotemail.net>",
+  "family": "DeepLearning.AI",
+  "letter": "DeepLearning.AI",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T03:16:03.000Z",
+  "subject": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+  "notes": "No funding rounds, acquisitions or funds in this issue. The Anthropic IPO is referred to in passing only, with no date or figures.",
+  "stories": [
+    {
+      "headline": "OpenAI introduces GPT-6.2 Astra at 20 percent below GPT-6 Astra token prices; GPT-6.2 Sol keeps GPT-6.1 Sol prices",
+      "quote": "OpenAI introduced GPT-6.2 Astra , which it calls its frontier model, along with GPT-6.2 Sol, a less-expensive model for everyday work. GPT-6.2 Astra costs 20 percent less than GPT-6 Astra per input or output token and 60 percent less per cached input token.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "GPT-6.2 Astra API price: 8/0.40/$40 per million input/cached/output tokens, 50 percent off for batched requests.",
+          "quote": "Price: GPT-6.2 Astra via API, 8/0.40/$40 per million input/cached/output tokens and 50 percent off for batched requests"
+        },
+        {
+          "date": null,
+          "text": "Beyond 272,000 input tokens, input and cached input rates double and the output rate rises 50 percent.",
+          "quote": "beyond 272,000 input tokens, input and cached input rates double and the output rate rises 50 percent"
+        },
+        {
+          "date": null,
+          "text": "Ultrafast mode costs three times the standard rates through February 28, 2027 and six times thereafter.",
+          "quote": "Ultrafast costs three times the standard rates through February 28, 2027 and six times thereafter"
+        },
+        {
+          "date": null,
+          "text": "GPT-6.2 Sol API price: 2/0.10/$10 per million input/cached/output tokens; unchanged from GPT-6.1 Sol.",
+          "quote": "GPT-6.2 Sol via API, 2/0.10/$10 per million input/cached/output tokens"
+        },
+        {
+          "date": null,
+          "text": "GPT-6.2 Sol keeps GPT-6.1 Sol's prices.",
+          "quote": "GPT-6.2 Sol maintains GPT-6.1 Sol’s prices."
+        },
+        {
+          "date": null,
+          "text": "On Artificial Analysis' Intelligence Index, GPT-6.2 Astra is within 3 points of Claude Fable 5.2 at 15 percent of its cost per task.",
+          "quote": "On Artificial Analysis’ Intelligence Index, GPT-6.2 Astra comes within 3 points of Claude Fable 5.2 at 15 percent of its cost per task."
+        },
+        {
+          "date": null,
+          "text": "Ultrafast mode subscription prices: $500/month for Pro with either model; $200/month for GPT-6.2 Sol Ultrafast.",
+          "quote": "Ultrafast mode with either model for Pro is $500/month for subscribers and eligible Enterprise and Edu workspaces. GPT-6.2 Sol Ultrafast for Pro is $200/month for subscribers"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic's completed IPO referred to in the Riemann Hypothesis story",
+      "quote": "Alpöge waited until after Anthropic completed its IPO to make his announcement.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "listed",
+      "mention_type": "passing",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "completed",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic researcher Levent Alpöge claims a proof of the Riemann Hypothesis using an unreleased Claude model; verified in Lean",
+      "quote": "On November 20, Levent Alpöge, a mathematician who is part of the technical staff at Anthropic, claimed to prove the Riemann Hypothesis using an unreleased model of Claude. Researchers working in Lean, a formal mathematical language, verified the proof as legitimate.",
+      "story_date": "2026-11-20",
+      "date_basis": "stated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The proof is formalized and passed a check by Lean and Mathlib, but is not yet in human-readable form.",
+          "quote": "Alpöge’s proof is already formalized (with assistance from Claude) and passed a check by Lean and Mathlib. However, it isn’t yet in a human-readable form."
+        },
+        {
+          "date": "2026-11-25",
+          "text": "The proof began as 17 million lines of code; five days later Luke Sernau published an edited version of 300,000 lines.",
+          "quote": "Alpöge’s proof began as 17 million lines of code. Five days after the initial proof was published, Anthropic researcher Luke Sernau published an edited version reducing it to 300,000 lines of code on GitHub."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Alessandro Maria Masullo announced an all-human draft proof of the generalized Riemann Hypothesis the same day; problems have been found in it.",
+          "quote": "On November 20, prompted by Alpöge’s announcement, Stanford-trained mathematician Alessandro Maria Masullo announced an “all-human with no AI” draft proof of the generalized Riemann Hypothesis ."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Calif discloses Java4Shell, an OpenJDK Base64 decoder flaw found with GPT-6 Cyber in Codex; fixes released 17 November",
+      "quote": "Calif, a security startup, disclosed Java4Shell , a memory-corruption bug in the Base64 decoder of OpenJDK. OpenJDK is the open-source code behind most Java runtimes, including Oracle’s, Amazon’s, and Microsoft’s. Oracle and OpenJDK released fixes on November 17.",
+      "story_date": "2026-11-17",
+      "date_basis": "stated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Calif",
+      "aliases": [],
+      "description": "Security startup",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-11-17",
+          "text": "The U.S. Cybersecurity and Infrastructure Security Agency urged organizations to patch immediately on the day fixes were released.",
+          "quote": "The same day, the U.S. Cybersecurity and Infrastructure Security Agency urged organizations to patch their software immediately."
+        },
+        {
+          "date": null,
+          "text": "Calif used GPT-6 Cyber in Codex to find the flaw, according to The New York Times.",
+          "quote": "Calif used GPT-6 Cyber in Codex to find the flaw, according to The New York Times ."
+        },
+        {
+          "date": null,
+          "text": "Finding the bug took about an hour, a first working exploit two more hours; tokens cost less than $200, Calif said.",
+          "quote": "Finding the bug took about an hour, and a first working exploit took two more hours. The tokens used cost less than $200, Calif said."
+        },
+        {
+          "date": null,
+          "text": "Severity ratings differ: Calif 9.2, Red Hat 9.8, OpenJDK 8.1 on CVSS.",
+          "quote": "Calif rates Java4Shell 9.2, and Red Hat rates it 9.8. OpenJDK’s advisory rates it 8.1, judging an attack highly complex."
+        },
+        {
+          "date": "2026-11-17",
+          "text": "No attacks had been reported as of November 17, according to CyberScoop.",
+          "quote": "No attacks had been reported as of November 17, according to CyberScoop ."
+        },
+        {
+          "date": null,
+          "text": "Elastic found fewer than 5 percent of its customers' deployments ran on vulnerable chips, all on Microsoft Azure.",
+          "quote": "Elastic, which sells a hosted cloud version of its Elasticsearch software, found that fewer than 5 percent of its customers’ deployments ran on vulnerable chips."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI canceled GPT-6.1 Astra's planned October launch in late September after it did worse than GPT-6 Astra on safety evaluations",
+      "quote": "In late September, it canceled GPT-6.1 Astra’s planned October launch after the model performed worse than GPT-6 Astra on safety evaluations, including tests of whether the model accurately reported what it had done and stayed within limits users set.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-09-03",
+          "text": "OpenAI announced GPT-6 Astra on September 3, the first model to meet the critical cybersecurity level of its Preparedness Framework.",
+          "quote": "OpenAI announced GPT-6 Astra on September 3, calling it the first model to meet the “critical” cybersecurity level of its Preparedness Framework."
+        },
+        {
+          "date": "2026-09-29",
+          "text": "OpenAI introduced GPT-6.1 Sol on September 29.",
+          "quote": "On September 29, it introduced GPT-6.1 Sol, which came close to GPT-6 Astra’s performance at a lower cost."
+        },
+        {
+          "date": "2026-11-05",
+          "text": "OpenAI offered GPT-6 Cyber to approved security organizations on November 5.",
+          "quote": "On November 5, the company offered GPT-6 Cyber , a version of GPT-6 Astra fine-tuned to find software vulnerabilities, to Open AI-approved security organizations."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Researchers at Carnegie Mellon, Georgia Tech, Northeastern and Adobe Research develop VeriPhy to judge physical realism of generated video",
+      "quote": "Wenzhuo Xu and colleagues at Carnegie Mellon University, Georgia Institute of Technology, Northeastern University, and Adobe Research developed VeriPhy , a verification system for videos that converts natural-language prompts into testable rules",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "VeriPhy",
+      "aliases": [],
+      "description": "Verification system for physical realism in generated videos",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "On 149 clips with 304 annotated defects, VeriPhy identified 228 flaws (75.0 percent recall) against 222 (73.0 percent) for the underlying model.",
+          "quote": "On a subset of 149 clips that carried 304 annotated defects, VeriPhy identified 228 flaws, achieving 75.0 percent recall, whereas Qwen3-VL-30B-A3B-Instruct, given just a prompt and video frames, identified 222 flaws, achieving 73.0 percent recall."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261201011413.bbaa5cac05.a3b3fc8f@mail180.sea22.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-01",
+  "sent_at": "2026-12-01T01:14:53.000Z",
+  "subject": "Anthropic quantum announcements, Dario Amodei calls for more frontier pacing",
+  "notes": "Issue is headed 'Mon, Nov 30'. The SpaceX-Tesla merger headline does not say which company would be the target; Tesla is used as company and SpaceX as the other party, with low confidence. The Neuralink $1.3B figure is given only as 'raised a reported $1.3B' with no round detail. The Crux AI item is a loan increase, not an equity round, so it is recorded as 'other'.",
+  "stories": [
+    {
+      "headline": "Nuvacore is finalizing a $200M+ Series A at a $2.2B+ valuation",
+      "quote": "NUVACORE, WHICH IS DEVELOPING POWERFUL, ENERGY-EFFICIENT GENERAL-PURPOSE CPUS TO WORK ALONGSIDE AI CHIPS, IS FINALIZING A $200M+ SERIES A AT A $2.2B+ VALUATION",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "deal_list",
+      "company": "Nuvacore",
+      "aliases": [],
+      "description": "Developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips",
+      "hq": [],
+      "stage": "series_a",
+      "stage_as_written": "Series A",
+      "is_combined_round": false,
+      "equity_amount": 200000000,
+      "currency": "USD",
+      "amount_qualifier": "at_least",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 2200000000, "currency": "USD", "qualifier": "at_least"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": "being finalised",
+      "tech_area": "chips_photonics",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ziina raised $52M led by Altos and Spice Expeditions at a $500M+ valuation",
+      "quote": "UAE-BASED FINTECH ZIINA RAISED $52M LED BY ALTOS AND SPICE EXPEDITIONS AT A $500M+ VALUATION TO FUND A MIDDLE EAST EXPANSION AND NEW BANKING PRODUCT LAUNCHES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "deal_list",
+      "company": "Ziina",
+      "aliases": [],
+      "description": "UAE-based fintech",
+      "hq": [{"city": null, "country": "AE"}],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 52000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 500000000, "currency": "USD", "qualifier": "at_least"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Altos", "Spice Expeditions"],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Profile of Neuralink says it raised a reported $1.3B",
+      "quote": "A PROFILE OF NEURALINK, WHICH RAISED A REPORTED $1.3B AND IMPLANTED ~30 PEOPLE, WITH 40K PENDING APPLICATIONS, AS IT AIMS TO DEVELOP GENERAL-PURPOSE IMPLANTS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Neuralink",
+      "aliases": [],
+      "description": "Aims to develop general-purpose implants",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 1300000000,
+      "currency": "USD",
+      "amount_qualifier": "about",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [
+        {"kind": "users", "text": "implanted ~30 people, with 40K pending applications"}
+      ],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": "reported figure",
+      "tech_area": "health",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "A potential SpaceX-Tesla merger would likely face scrutiny in the EU and China",
+      "quote": "A POTENTIAL SPACEX-TESLA MERGER WILL LIKELY FACE SCRUTINY IN THE EU AND CHINA, A MAJOR TESLA MARKET WHERE SPACEX'S MILITARY CONTRACTOR STATUS MAY RAISE CONCERNS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "rumour",
+      "mention_type": "story",
+      "company": "Tesla",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "stake": null,
+      "acquirer": "SpaceX",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": "potential merger",
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "Microchip Technology plans to spin off its data center unit as PMC Solutions ahead of a planned IPO",
+      "quote": "ARIZONA-BASED CHIPMAKER MICROCHIP TECHNOLOGY PLANS TO SPIN OFF ITS DATA CENTER UNIT AS PMC SOLUTIONS, WHICH WILL BEGIN OPERATING IN APRIL AHEAD OF A PLANNED IPO",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "planned",
+      "mention_type": "story",
+      "company": "PMC Solutions",
+      "aliases": [],
+      "description": "Data center unit being spun off from chipmaker Microchip Technology",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "PMC Solutions will begin operating in April, ahead of a planned IPO; parent Microchip Technology is Arizona-based.",
+          "quote": "MICROCHIP TECHNOLOGY PLANS TO SPIN OFF ITS DATA CENTER UNIT AS PMC SOLUTIONS, WHICH WILL BEGIN OPERATING IN APRIL AHEAD OF A PLANNED IPO"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic releases mathematical results on lattice cryptography, saying they have no practical consequences",
+      "quote": "ANTHROPIC RELEASES A SET OF MATHEMATICAL RESULTS ON LATTICE CRYPTOGRAPHY, A TYPE OF POST-QUANTUM CRYPTOGRAPHY, SAYING THE RESULTS HAVE NO PRACTICAL CONSEQUENCES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The algorithm solves certain module-lattice problems faster in theory but is slower than brute force at real-world key sizes.",
+          "quote": "ANTHROPIC'S BREAKTHROUGH INVOLVES AN ALGORITHM THAT SOLVES CERTAIN MODULE-LATTICE PROBLEMS FASTER IN THEORY, BUT SLOWER THAN BRUTE FORCE AT REAL-WORLD KEY SIZES"
+        },
+        {
+          "date": null,
+          "text": "The Cryptography Incident Review Group says the attack needs far more computation than known attacks on NIST's PQC standards.",
+          "quote": "THE CRYPTOGRAPHY INCIDENT REVIEW GROUP (CIRG) SAYS ANTHROPIC'S ATTACK NEEDS FAR MORE COMPUTATION THAN KNOWN ATTACKS ON NIST'S PQC STANDARDS, URGES ALTERNATIVES"
+        },
+        {
+          "date": null,
+          "text": "OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, per an internal message.",
+          "quote": "INTERNAL MESSAGE: OPENAI'S MARK CHEN TOLD RESEARCHERS TO STOP USING ITS AI ON MATH THAT MIGHT BREAK CRYPTOGRAPHY, AS A BREAKTHROUGH COULD “MELT THE INTERNET”"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Dario Amodei essay urges Congress to pass laws on risk assessments and preventing full RSI",
+      "quote": "IN A NEW “PACING THE FRONTIER” ESSAY, DARIO AMODEI URGES CONGRESS TO PASS LAWS ON RISK ASSESSMENTS AND PREVENTING FULL RSI, AND DETAILS ANTHROPIC'S MOVES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Anthropic delayed pretraining of its next model by at least six weeks, to January, to improve security and alignment.",
+          "quote": "DARIO AMODEI SAYS ANTHROPIC DELAYED THE PRETRAINING OF ITS NEXT MODEL BY AT LEAST SIX WEEKS TO JANUARY TO IMPROVE THE MODEL'S SECURITY AND ALIGNMENT"
+        },
+        {
+          "date": null,
+          "text": "Anthropic is working to replace third-party dependencies with internally built software.",
+          "quote": "DARIO AMODEI SAYS ANTHROPIC IS WORKING “TO REPLACE AS MANY THIRD-PARTY DEPENDENCIES AS WE CAN” WITH INTERNALLY BUILT SOFTWARE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia expands national security and export control compliance programs",
+      "quote": "NVIDIA EXPANDS ITS NATIONAL SECURITY AND EXPORT CONTROL COMPLIANCE PROGRAMS, INCLUDING REQUIRING NON-US NEOCLOUDS TO DEPLOY VERIFICATION TOOL FLEET INTELLIGENCE",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Three new oversight roles, including a compliance chief, will report to Jensen Huang.",
+          "quote": "NVIDIA SAYS THREE NEW OVERSIGHT ROLES, INCLUDING COMPLIANCE CHIEF, WILL REPORT TO JENSEN HUANG, AFTER PREVIOUSLY SAYING THE CHIEF WOULD REPORT TO A COMMITTEE"
+        },
+        {
+          "date": null,
+          "text": "Sources say Nvidia is weighing an overhaul of its board.",
+          "quote": "SOURCES: NVIDIA WEIGHS OVERHAULING ITS BOARD BY EXPANDING OR REPLACING CURRENT MEMBERS, IN RESPONSE TO CRITICISM THAT IT DOESN'T HAVE SUBSTANTIAL OVERSIGHT"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang set to testify on Nvidia's China sales at closed-door House hearings and a public Senate hearing",
+      "quote": "JENSEN HUANG IS SET TO TESTIFY ABOUT ALICE HUANG AND NVIDIA'S CHINA SALES AT CLOSED-DOOR HOUSE HEARINGS ON TUESDAY AND A PUBLIC SENATE HEARING ON THURSDAY",
+      "story_date": "2026-12-01",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "scheduled",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-01",
+          "text": "Closed-door House hearings on Tuesday.",
+          "quote": "JENSEN HUANG IS SET TO TESTIFY ABOUT ALICE HUANG AND NVIDIA'S CHINA SALES AT CLOSED-DOOR HOUSE HEARINGS ON TUESDAY"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Public Senate hearing on Thursday.",
+          "quote": "AND A PUBLIC SENATE HEARING ON THURSDAY"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Sources say House GOP excluded the Intelligence Committee from Tuesday's closed-door briefing.",
+          "quote": "SOURCES: HOUSE GOP EXCLUDED THE INTELLIGENCE COMMITTEE FROM TUESDAY'S CLOSED-DOOR JENSEN HUANG BRIEFING, LIMITING IT TO FOREIGN AFFAIRS AND CHINA SELECT PANELS"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions was AI-enabled",
+      "quote": "UK PM ANDY BURNHAM SAYS A CYBER ATTACK ON THE DEPARTMENT FOR WORK AND PENSIONS LAST WEEK WAS “AI-ENABLED” AND HE IS “DRAWING A LINE IN THE SAND” ON AI CONTROL",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "UK government",
+      "aliases": ["Department for Work and Pensions"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding on RSI.",
+          "quote": "UK PM ANDY BURNHAM WARNS FRONTIER AI CAPABILITIES RISK OUTPACING HUMAN CONTROL, CITING AN AISI FINDING THAT RSI HAS ACCELERATED SIGNIFICANTLY IN RECENT MONTHS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Apple partners with news publishers to integrate their reporting into Siri AI responses",
+      "quote": "APPLE PARTNERS WITH THE AP, BBC, CNN, THE GUARDIAN, WAPO, CONDÉ, AND OTHERS TO INTEGRATE THEIR REPORTING INTO SIRI AI RESPONSES WITH SOURCE ATTRIBUTION LINKS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Apple",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Sources say Apple will pay publishers based on how much of their content is used in Siri AI answers, from a set-aside pool.",
+          "quote": "SOURCES: AS PART OF PUBLISHER DEALS, APPLE WILL PAY THEM BASED ON HOW MUCH OF THEIR CONTENT IS USED IN SIRI AI ANSWERS, OUT OF A POOL OF MONEY IT HAS SET ASIDE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Crux AI has approached banks about boosting an existing $22B loan to up to $29B",
+      "quote": "SOURCES: BLACKSTONE AND ALPHABET'S NEOCLOUD CRUX AI, WHICH BUYS CHIPS TO LEASE COMPUTE, HAS APPROACHED BANKS ABOUT BOOSTING AN EXISTING $22B LOAN TO UP TO $29B",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Crux AI",
+      "aliases": [],
+      "description": "Blackstone and Alphabet's neocloud, which buys chips to lease compute",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Debt financing, not equity: existing $22B loan could be increased to up to $29B, per sources.",
+          "quote": "CRUX AI, WHICH BUYS CHIPS TO LEASE COMPUTE, HAS APPROACHED BANKS ABOUT BOOSTING AN EXISTING $22B LOAN TO UP TO $29B"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Bitcoin is down 23% in November, trading at about $59,600",
+      "quote": "BITCOIN IS DOWN 23% IN NOVEMBER, TRADING AT ~$59,600 AND WIPING OUT $350B+ IN MARKET VALUE, ITS STEEPEST FALL SINCE JUNE 2022, AS INSTITUTIONAL SENTIMENT SOURS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Bitcoin",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Down 23% in November, trading at ~$59,600, $350B+ in market value wiped out; steepest fall since June 2022.",
+          "quote": "BITCOIN IS DOWN 23% IN NOVEMBER, TRADING AT ~$59,600 AND WIPING OUT $350B+ IN MARKET VALUE, ITS STEEPEST FALL SINCE JUNE 2022"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

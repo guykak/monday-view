@@ -1,0 +1,650 @@
+{
+ "week": {
+  "monday": "2026-11-30",
+  "sunday": "2026-12-06",
+  "iso_week": 49,
+  "iso_year": 2026,
+  "label": "30 Nov–6 Dec 2026"
+ },
+ "headline": "SpaceX and Tesla are reported to be nearing an all-stock merger, and Europe's early-stage money went to AI applications, energy hardware and health.",
+ "block1": {
+  "id": "acquisition:tesla:2026-11-30",
+  "company": "Tesla",
+  "event_type": "acquisition",
+  "families": [
+   "Sunday CET",
+   "TLDR",
+   "TechCrunch Mobility",
+   "Techmeme",
+   "Term Sheet"
+  ],
+  "n_families": 5,
+  "dots": "●●●●●",
+  "status_history": [
+   {
+    "status": "rumour",
+    "date": "2026-11-30",
+    "family": "Techmeme"
+   },
+   {
+    "status": "in_talks",
+    "date": "2026-12-03",
+    "family": "TLDR"
+   }
+  ],
+  "new_statuses": [
+   {
+    "status": "rumour",
+    "date": "2026-11-30",
+    "family": "Techmeme"
+   }
+  ],
+  "title": "SpaceX and Tesla in merger talks",
+  "facts": [
+   {
+    "date": "2026-11-30",
+    "text": "a potential merger would likely face scrutiny in the EU and in China, a major Tesla market where SpaceX's status as a military contractor may raise concerns.",
+    "sources": [
+     {
+      "file": "2026-12-01_techmeme_d40f58f7.json",
+      "quote": "A POTENTIAL SPACEX-TESLA MERGER WILL LIKELY FACE SCRUTINY IN THE EU AND CHINA, A MAJOR TESLA MARKET WHERE SPACEX'S MILITARY CONTRACTOR STATUS MAY RAISE CONCERNS"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "the two are reported to be nearing an all-stock merger, described as a $3T deal. An agreement could come before year-end or shortly after.",
+    "sources": [
+     {
+      "file": "2026-12-03_tldr_fd045d55.json",
+      "quote": "SpaceX and Tesla are reportedly nearing an all-stock merger that would consolidate Elon Musk's business empire and rank as the largest corporate acquisition in history."
+     },
+     {
+      "file": "2026-12-03_tldr_fd045d55.json",
+      "quote": "SPACEX AND TESLA CLOSE IN ON HISTORIC $3T MERGER"
+     },
+     {
+      "file": "2026-12-03_tldr_fd045d55.json",
+      "quote": "An agreement could come before year-end or shortly thereafter, bringing electric vehicles, robotics, space exploration, satellite connectivity, and AI infrastructure under one corporate entity."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Tesla's board chair Robyn Denholm said the companies have not yet reached an agreement and cannot guarantee that they will.",
+    "sources": [
+     {
+      "file": "2026-12-04_techcrunch-mobility_4b535fb6.json",
+      "quote": "For instance, the [merger with SpaceX is not a done deal] . Board chair Robyn Denholm said the companies “have not yet reached an agreement, and we cannot guarantee that we will."
+     }
+    ]
+   }
+  ],
+  "for_us": "nothing is signed. If it happens it combines one founder's companies, and it says little about how early-stage rounds are priced.",
+  "runner_up": {
+   "company": "Quandela",
+   "n_families": 3
+  }
+ },
+ "block2": {
+  "count_world": 29,
+  "count_europe": 15,
+  "mix_world": {
+   "family": "Sifted",
+   "carried": 18,
+   "total": 29,
+   "without": 11,
+   "dominant": true,
+   "label": "worldwide"
+  },
+  "mix_europe": {
+   "family": "Sifted",
+   "carried": 15,
+   "total": 15,
+   "without": 0,
+   "dominant": true,
+   "label": "Europe"
+  },
+  "big_early_world": 4,
+  "big_early_europe": [],
+  "big_early_rest_of_world": 4,
+  "area_table": [
+   {
+    "area": "ai_applications",
+    "label": "AI applications and agents",
+    "rounds": 5
+   },
+   {
+    "area": "energy_climate_hardware",
+    "label": "Energy and climate hardware",
+    "rounds": 4
+   },
+   {
+    "area": "health",
+    "label": "Health",
+    "rounds": 4
+   },
+   {
+    "area": "fintech",
+    "label": "Fintech",
+    "rounds": 1
+   },
+   {
+    "area": "other",
+    "label": "Other",
+    "rounds": 1
+   }
+  ],
+  "area_total": 15,
+  "area_note_ok": true,
+  "named": [
+   {
+    "id": "round:lionvolt:2026-12-02",
+    "company": "LionVolt",
+    "hq": "Eindhoven",
+    "hq_list": [
+     {
+      "city": "Eindhoven",
+      "country": "NL",
+      "mentions": 1
+     }
+    ],
+    "amount": "€31m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [],
+    "status_note": null,
+    "description": "Makes high-energy-density battery cells",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 33480000.000000004,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:re-twin-energy:2026-12-03",
+    "company": "Re-Twin Energy",
+    "hq": "Frankfurt",
+    "hq_list": [
+     {
+      "city": "Frankfurt",
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€4.5m",
+    "mixed": false,
+    "stage": null,
+    "leads": [],
+    "status_note": null,
+    "description": "Develops digital twin technology for battery storage systems",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 4860000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:suprema:2026-12-03",
+    "company": "Suprema",
+    "hq": "IT",
+    "hq_list": [
+     {
+      "city": null,
+      "country": "IT",
+      "mentions": 1
+     }
+    ],
+    "amount": "€25m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "Balderton",
+     "Vsquared"
+    ],
+    "status_note": null,
+    "description": "Manufactures HTS tape, a super-conducting material",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 27000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:thermosphr:2026-12-03",
+    "company": "Thermosphr",
+    "hq": "Berlin",
+    "hq_list": [
+     {
+      "city": "Berlin",
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€9m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [
+     "Noria"
+    ],
+    "status_note": null,
+    "description": "Provides automated energy management software to commercial buildings",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 9720000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "notable_team": [],
+  "ids_world": [
+   "round:ace-waves:2026-12-01",
+   "round:agentwork:2026-12-03",
+   "round:askel-healthcare:2026-12-04",
+   "round:assuric:2026-12-04",
+   "round:audun:2026-11-30",
+   "round:briqs:2026-12-01",
+   "round:bugbiome:2026-12-01",
+   "round:discovery-loop:2026-12-02",
+   "round:initiativ:2026-12-02",
+   "round:lampsy-health:2026-11-30",
+   "round:lionvolt:2026-12-02",
+   "round:narrative:2026-12-02",
+   "round:newtwen:2026-12-02",
+   "round:nextesy:2026-11-30",
+   "round:now-vision:2026-12-01",
+   "round:nuvacore:2026-11-30",
+   "round:ocean-atomics:2026-12-03",
+   "round:ora:2026-12-02",
+   "round:petual:2026-12-01",
+   "round:rangeview:2026-12-02",
+   "round:re-twin-energy:2026-12-03",
+   "round:rialto:2026-11-30",
+   "round:roger-healthcare:2026-12-03",
+   "round:soket-ai:2026-12-01",
+   "round:spctr:2026-11-30",
+   "round:sunrise-robotics:2026-12-01",
+   "round:suprema:2026-12-03",
+   "round:thermosphr:2026-12-03",
+   "round:tolergyx:2026-12-04"
+  ],
+  "ids_europe": [
+   "round:ace-waves:2026-12-01",
+   "round:agentwork:2026-12-03",
+   "round:askel-healthcare:2026-12-04",
+   "round:assuric:2026-12-04",
+   "round:briqs:2026-12-01",
+   "round:bugbiome:2026-12-01",
+   "round:lampsy-health:2026-11-30",
+   "round:lionvolt:2026-12-02",
+   "round:nextesy:2026-11-30",
+   "round:now-vision:2026-12-01",
+   "round:re-twin-energy:2026-12-03",
+   "round:spctr:2026-11-30",
+   "round:suprema:2026-12-03",
+   "round:thermosphr:2026-12-03",
+   "round:tolergyx:2026-12-04"
+  ],
+  "lead_with_raw_count": false
+ },
+ "block3": {
+  "rows": [
+   {
+    "id": "round:quandela:2026-12-01",
+    "company": "Quandela",
+    "hq": "Paris",
+    "hq_list": [
+     {
+      "city": "Paris",
+      "country": "FR",
+      "mentions": 1
+     }
+    ],
+    "amount": "€130m",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "ALC Capital",
+     "Firgun"
+    ],
+    "status_note": null,
+    "description": "Quantique",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Maddyness",
+     "Sifted",
+     "Techmeme"
+    ],
+    "n_families": 3,
+    "dots": "●●●",
+    "tech_area": "quantum",
+    "usd": 140400000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "more": [],
+  "mega_count_world": 8,
+  "mega_ids": [
+   "round:augment:2026-12-03",
+   "round:discovery-loop:2026-12-02",
+   "round:eon:2026-12-01",
+   "round:kepler-communications:2026-12-01",
+   "round:mwm:2026-12-01",
+   "round:nuvacore:2026-11-30",
+   "round:quandela:2026-12-01",
+   "round:terrafirma:2026-12-01"
+  ],
+  "in_talks": [
+   {
+    "id": "round:openai:2026-12-01:talks",
+    "company": "OpenAI",
+    "amount": "$20B",
+    "valuation": "$1250B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:vinted:2026-12-04:talks",
+    "company": "Vinted",
+    "amount": null,
+    "valuation": "€16bn",
+    "families": [
+     "Sifted",
+     "Sunday CET"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:chaos-industries:2026-12-02:talks",
+    "company": "Chaos Industries",
+    "amount": "$750M",
+    "valuation": "$8.25B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:valarian:2026-12-01:talks",
+    "company": "Valarian",
+    "amount": "~$250M",
+    "valuation": "up to $1.5B",
+    "families": [
+     "Newcomer"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   }
+  ]
+ },
+ "block4": {
+  "confirmed": [
+   {
+    "id": "acquisition:bird:2026-12-03",
+    "acquirer": "Bolt",
+    "target": "Bird",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Sunday CET",
+     "TechCrunch Mobility"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "description": "Shared scooter operators Bird and Spin, owned by Third Lane Mobility",
+    "note": "select North American markets plus the rider apps and technology; terms not disclosed",
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source": [
+   {
+    "id": "acquisition:zenity:2026-12-04",
+    "acquirer": "F5",
+    "target": "Zenity",
+    "price": "$900M",
+    "price_usd": 900000000.0,
+    "consideration": "cash_and_stock",
+    "status": "announced",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Israeli cybersecurity company",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:biocatch:2026-12-03",
+    "acquirer": "Visa",
+    "target": "BioCatch",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "completed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "TLDR"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Behavioral fraud-detection firm used by more than 400 financial institutions",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:picadvanced:2026-12-04",
+    "acquirer": "STMicro",
+    "target": "PICadvanced",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Photonics specialist",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:varlock:2026-12-03",
+    "acquirer": "Cloudflare",
+    "target": "Varlock",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "announced",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "TLDR"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Open-source toolkit for validating environment variables and securely managing application secrets",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source_more": [],
+  "ipos": [],
+  "funds_european_early": [
+   {
+    "id": "fund:planet-a:2026-12-03",
+    "firm": "Planet A",
+    "fund_name": "second fund",
+    "size": "€200m",
+    "strategy": "early_stage",
+    "geography": null,
+    "focus": "deeptech",
+    "description": null,
+    "european_early": true,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "note": null,
+    "status": "closed",
+    "size_usd": 216000000.0
+   }
+  ],
+  "funds_other": []
+ },
+ "block5": {
+  "text": "Amazon released Ergo, an open-weight model, at $1 / $3 per million input/output tokens on Bedrock (Techmeme, Not Boring). That is the list price per token. Amazon says it ranks first or second among open models in coding, which is its own claim. The weights can be downloaded and self-hosted commercially.",
+  "sources": [
+   {
+    "file": "2026-12-02_techmeme_69e7881f.json",
+    "quote": "AMAZON RELEASES ERGO, A 1.1T-PARAMETER OPEN-WEIGHT MOE MODEL IT SAYS RANKS FIRST OR SECOND AMONG OPEN MODELS IN CODING, AT $1/1M INPUT AND $3/1M OUTPUT TOKENS"
+   },
+   {
+    "file": "2026-12-04_not-boring_7ce6b6be.json",
+    "quote": "costs $1 per million input tokens and $3 per million output tokens on Amazon’s Bedrock"
+   },
+   {
+    "file": "2026-12-04_not-boring_7ce6b6be.json",
+    "quote": "If you’re feeling adventurous, you can download the weights off Hugging Face and modify or self-host it commercially."
+   }
+  ]
+ },
+ "footer": {
+  "total": 52,
+  "per_family": {
+   "TLDR": 12,
+   "Sifted": 9,
+   "Techmeme": 6,
+   "Term Sheet": 5,
+   "AlphaSignal": 4,
+   "Newcomer": 4,
+   "Maddyness": 3,
+   "DeepLearning.AI": 2,
+   "Not Boring": 2,
+   "Benedict Evans": 1,
+   "EU-Startups": 1,
+   "Import AI": 1,
+   "Sunday CET": 1,
+   "TechCrunch Mobility": 1
+  },
+  "per_letter": {
+   "Sifted Daily": 5,
+   "Maddyness": 3,
+   "AI & Deeptech by Sifted": 1,
+   "TLDR Data": 2,
+   "Term Sheet": 5,
+   "TLDR IT": 5,
+   "Import AI": 1,
+   "AlphaSignal": 4,
+   "TLDR Fintech": 2,
+   "TLDR Hardware": 3,
+   "Techmeme": 6,
+   "Fintech by Sifted": 1,
+   "Newcomer": 4,
+   "Benedict Evans": 1,
+   "Startup Life by Sifted": 1,
+   "Not Boring": 2,
+   "DeepLearning.AI": 2,
+   "EU-Startups": 1,
+   "Up Round by Sifted": 1,
+   "TechCrunch Mobility": 1,
+   "Sunday CET": 1
+  },
+  "silent_families": [],
+  "silent_letters": [
+   "Maddyness IA"
+  ],
+  "silent_deal_carrying": [],
+  "next_price_check": "4 Jan",
+  "withheld": 2
+ },
+ "fx_log": [
+  {
+   "currency": "EUR",
+   "usd_per_unit": 1.08,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "GBP",
+   "usd_per_unit": 1.27,
+   "as_of": "2026-11-20"
+  }
+ ],
+ "context_note": "Term Sheet's deal lists could not be read this week, so rounds that only Term Sheet carried are missing.",
+ "extraction": {
+  "issues": 52,
+  "loaded": 49,
+  "failed": {
+   "2026-11-30_term-sheet_fffaca1a.json": [
+    "missing"
+   ],
+   "2026-12-03_eu-startups_0d343ab5.json": [
+    "stories/11/hq/0/country: None is not of type 'string'"
+   ],
+   "2026-12-04_techmeme_0f7a2cc3.json": [
+    "stories/7/hq/0/country: None is not of type 'string'"
+   ]
+  },
+  "flags": {
+   "2026-12-01_alphasignal_272a6d1d.json": [
+    "0:story_date_not_in_quote",
+    "1:story_date_not_in_quote"
+   ],
+   "2026-12-03_techmeme_974bd09c.json": [
+    "8:story_date_not_in_quote"
+   ],
+   "2026-12-03_term-sheet_ee12e116.json": [
+    "0:amount_was_non_raise"
+   ]
+  },
+  "prior_used": true
+ },
+ "compact_level": 0
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796036587820.a6695f1f-2afe-419e-a230-d109536e85f1@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "AI & Deeptech by Sifted",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T11:03:31.000Z",
+  "subject": "Will neolabs survive the hype?",
+  "notes": "Lute Robotics appears twice (news brief: $20m; deal list: EUR 17.2m); kept as one entry in EUR with the USD figure in facts. The brief names Naval Ravikant among investors; the deal list names four leads.",
+  "stories": [
+    {
+      "headline": "Riverlane raises $140m Series D at $1.2bn valuation, backed by Nvidia and AMD",
+      "quote": "Nvidia and AMD have backed quantum chip startup Riverlane in a $140m Series D at a $1.2bn valuation.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Riverlane", "aliases": [], "description": "Quantum chip startup", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series D", "is_combined_round": false,
+      "equity_amount": 140000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1200000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "quantum", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Described as a unicorn valuation", "quote": "Quantum startup Riverlane raises $140m Series D at unicorn valuation"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "ElevenLabs in early talks for a round that could value it at $33bn, according to reports",
+      "quote": "AI voice startup ElevenLabs is in early talks for a new funding round that could value the company at $33bn , according to reports.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "ElevenLabs", "aliases": [], "description": "AI voice startup", "hq": [],
+      "stage": "unstated", "stage_as_written": "new funding round", "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 33000000000, "currency": "USD", "qualifier": "about"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "early talks", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Tom Blomfield leaves Anthropic less than six months after joining, according to reports",
+      "quote": "Monzo cofounder Tom Blomfield has left Anthropic less than six months after joining the AI giant, according to reports.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "leadership", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": "AI giant", "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Lute raises EUR 17.2m ($20m) in combined pre-seed and seed funding",
+      "quote": "Warsaw-based Lute, which enables robots to sense and interpret physical touch, raised €17.2m in pre-seed and seed funding. OTB Ventures, Forward.one, Credo Ventures and Seedcamp led the round and were joined by investors including Inovo VC, Borusan Ventures, and FF Venture Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Lute", "aliases": ["Lute Robotics"], "description": "Enables robots to sense and interpret physical touch",
+      "hq": [{"city": "Warsaw", "country": "PL"}],
+      "stage": "seed", "stage_as_written": "pre-seed and seed", "is_combined_round": true,
+      "equity_amount": 17200000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["OTB Ventures", "Forward.one", "Credo Ventures", "Seedcamp"], "founder_leads": [], "status_note": null,
+      "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": "cofounded by PolyAI's former machine learning chief",
+      "facts": [
+        {"date": null, "text": "Same round given as $20m in the news brief; cofounder is PolyAI's former machine learning chief; Naval Ravikant among investors", "quote": "Physical AI startup Lute Robotics, cofounded by PolyAI’s former machine learning chief, has raised $20m in combined pre-seed and seed funding from investors including OTB Ventures, Naval Ravikant, Forward.one, Seedcamp, and Credo Ventures."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "European Commission unveils first Quantum Act proposal and a new fund for sovereign technologies",
+      "quote": "The European Commission unveiled a first proposal for the Quantum Act on Wednesday , which aims to boost the region’s capabilities in the sector, and a new fund intended to make large-scale equity investments in sovereign technologies including quantum.",
+      "story_date": "2026-11-25", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "European Commission", "aliases": ["EU Commission"], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Draft includes a proposal for a new large-scale fund for sovereign tech", "quote": "EU Commission unveils Quantum Act draft with proposal for a new large-scale fund for sovereign tech"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Defence startup Agon raises $70m backed by Northzone and Lakestar",
+      "quote": "Defence startup Agon raised $70m in fresh funding backed by Northzone and Lakestar.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Agon", "aliases": [], "description": "Defence startup", "hq": [],
+      "stage": "unstated", "stage_as_written": "fresh funding", "is_combined_round": false,
+      "equity_amount": 70000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Ineffable Intelligence raised around $1bn in seed funding this year",
+      "quote": "Among the best-funded are London-based Ineffable Intelligence, led by former Google DeepMind scientist David Silver, and Paris-based AMI Labs, launched by Meta’s former chief AI scientist Yann LeCun, which each raised around $1bn in seed funding this year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Ineffable Intelligence", "aliases": ["Ineffable"], "description": "Neolab led by former Google DeepMind scientist David Silver",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": "led by former Google DeepMind scientist David Silver",
+      "facts": [
+        {"date": null, "text": "Paul Murphy backed Ineffable's seed round while at Lightspeed Venture Partners", "quote": "London-based investor Paul Murphy, who backed Ineffable’s seed round while at US firm Lightspeed Venture Partners"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AMI Labs raised around $1bn in seed funding this year",
+      "quote": "Among the best-funded are London-based Ineffable Intelligence, led by former Google DeepMind scientist David Silver, and Paris-based AMI Labs, launched by Meta’s former chief AI scientist Yann LeCun, which each raised around $1bn in seed funding this year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "AMI Labs", "aliases": [], "description": "Neolab launched by Meta's former chief AI scientist Yann LeCun",
+      "hq": [{"city": "Paris", "country": "FR"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": "launched by Meta's former chief AI scientist Yann LeCun",
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic listed on the public markets a few weeks ago at a $1.4tn valuation",
+      "quote": "Just a few weeks ago Anthropic hit the public markets at a momentous $1.4tn valuation, showing what can be achieved by a company focused on pushing the capabilities of AI.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "passing",
+      "company": "Anthropic", "aliases": [], "description": "Company focused on pushing the capabilities of AI", "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Valuation of $1.4tn at listing", "quote": "Just a few weeks ago Anthropic hit the public markets at a momentous $1.4tn valuation"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Plural raises EUR 1bn fund, double the size of its 2024 vehicle",
+      "quote": "Plural has just raised €1bn, one of the largest funds in Europe and double the size of its 2024 vehicle.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Plural", "aliases": [], "description": "Operator-led firm backing frontier tech", "hq": [],
+      "fund_name": null,
+      "fund_size": {"amount": 1000000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": null, "fund_geography": "Europe", "fund_focus": "frontier tech",
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Portfolio includes Helsing, Proxima Fusion and The Exploration Company", "quote": "The operator-led firm has backed some of the continent’s biggest frontier tech bets, from Helsing to Proxima Fusion and The Exploration Company."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sequoia Capital shuts its London office this month",
+      "quote": "But some of Plural’s peers in the US are pulling back from London, with Sequoia Capital shutting its office this month.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "passing",
+      "company": "Sequoia Capital", "aliases": ["Sequoia"], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Teleport, cofounded by Sten Tamkivi, was acquired in 2017",
+      "quote": "Before that, he cofounded relocation software company Teleport, which was acquired in 2017, and was an early executive at Skype.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "Teleport", "aliases": [], "description": "Relocation software company", "hq": [],
+      "stake": null, "acquirer": null, "acquirer_type": null, "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Korben raises EUR 10.2m seed led by Tiresias Angels",
+      "quote": "Paris-based Korben, which develops AI software for service industry robots, raised €10.2m in seed funding. Tiresias Angels led the round and was joined by investors including Bpifrance.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Korben", "aliases": [], "description": "Develops AI software for service industry robots",
+      "hq": [{"city": "Paris", "country": "FR"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 10200000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Tiresias Angels"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Starforge raises EUR 6.6m pre-seed led by AENU and First Momentum Ventures",
+      "quote": "Munich, Germany-based Starforge, which aims to build small nuclear fusion reactors, raised €6.6m in pre-seed funding. AENU and First Momentum Ventures led the round.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Starforge", "aliases": [], "description": "Aims to build small nuclear fusion reactors",
+      "hq": [{"city": "Munich", "country": "DE"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed funding", "is_combined_round": false,
+      "equity_amount": 6600000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["AENU", "First Momentum Ventures"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Spctr raises EUR 2.8m in funding",
+      "quote": "Utrecht, Netherlands-based Spctr, which develops real-time technology to show surgeons whether a tumour has been fully removed during cancer surgery, raised €2.8m in funding. Investors include Vgz Voorop in Zorg fund, Future Tech Ventures and the European Just Transition Fund.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Spctr", "aliases": [], "description": "Real-time technology showing surgeons whether a tumour has been fully removed",
+      "hq": [{"city": "Utrecht", "country": "NL"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 2800000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Lampsy Health raises EUR 1.1m led by Fundação Ageas and Portugal Ventures",
+      "quote": "Lisbon-based Lampsy Health, which develops a lamp to detect and monitor undiagnosed night-time seizures, raised €1.1m in funding. Fundação Ageas and Portugal Ventures led the round and was joined by Angels Way and Phira Ventures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Lampsy Health", "aliases": [], "description": "Develops a lamp to detect and monitor undiagnosed night-time seizures",
+      "hq": [{"city": "Lisbon", "country": "PT"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 1100000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Fundação Ageas", "Portugal Ventures"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261204135921.3.197dab90f6d5fb36@mg-d1.substack.com>",
+  "family": "Not Boring",
+  "letter": "Not Boring",
+  "issue_date": "2026-12-04",
+  "sent_at": "2026-12-04T13:59:21.000Z",
+  "subject": "Weekly Dose of Optimism #222",
+  "notes": "Free-preview issue: the Extra Doses section is only visible as a headline list. TerraFirma's $2.9B figure appears there without saying whether it is a raise or a valuation, so it is recorded as a deal_mention with no amount.",
+  "stories": [
+    {
+      "headline": "Ocean Atomics announced a $75M seed; US Navy signed an agreement with it to study floating nuclear power plants",
+      "quote": "the U.S. Navy has signed an agreement with startup Ocean Atomics, which just announced a $75M seed, “to study floating nuclear power plants, advancing plans to develop shipyard-built reactors capable of supplying electricity to coastal and offshore customers.”",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "passing",
+      "company": "Ocean Atomics",
+      "aliases": [],
+      "description": "Startup studying floating nuclear power plants and shipyard-built reactors",
+      "hq": [],
+      "stage": "seed",
+      "stage_as_written": "seed",
+      "is_combined_round": false,
+      "equity_amount": 75000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "energy_climate_hardware",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model, priced at $1 input / $3 output per million tokens on Bedrock",
+      "quote": "It’s #1 among U.S. open-weights models across seven coding benchmarks (74.2% on DeepSWE) and costs $1 per million input tokens and $3 per million output tokens on Amazon’s Bedrock.",
+      "story_date": "2026-12-01",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": "Released Ergo, a 1.1-trillion-parameter open-weights model",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-01",
+          "text": "Ergo, a 1.1-trillion-parameter open-weights model, was released at re:Invent; Jeff Bezos tweeted about it on Tuesday.",
+          "quote": "On Tuesday, Jeff Bezos tweeted about his old company’s re:Invent release of Ergo , a 1.1-trillion-parameter open-weights model."
+        },
+        {
+          "date": null,
+          "text": "Ergo costs $1 per million input tokens and $3 per million output tokens on Amazon Bedrock.",
+          "quote": "costs $1 per million input tokens and $3 per million output tokens on Amazon’s Bedrock"
+        },
+        {
+          "date": null,
+          "text": "Weights can be downloaded from Hugging Face and modified or self-hosted commercially.",
+          "quote": "If you’re feeling adventurous, you can download the weights off Hugging Face and modify or self-host it commercially."
+        },
+        {
+          "date": null,
+          "text": "Amazon's custom silicon business passed a $25 billion annual revenue run rate earlier this year.",
+          "quote": "Amazon’s custom silicon business (Trainium, Graviton, Nitro) already passed a $25 billion annual revenue run rate earlier this year and is still growing triple digits."
+        },
+        {
+          "date": null,
+          "text": "Trainium4 is on track for 2027.",
+          "quote": "Bezos noted that the next gen chip, Trainium4, is on track for 2027 with 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma, an Apache-licensed early virtual cell model built on Gemma 4",
+      "quote": "On Tuesday, Google DeepMind released CellGemma , an Apache-licensed biological foundation model built on Gemma 4 that’s basically an early virtual cell.",
+      "story_date": "2026-12-01",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google DeepMind",
+      "aliases": ["GoogleDeepMind", "DeepMind"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "CellGemma was trained on more than 564 million cell states.",
+          "quote": "It was trained on more than 564 million cell states"
+        },
+        {
+          "date": null,
+          "text": "Only broad-coverage model in DeepMind's study to beat the population-average baseline across all 32 held-out evals.",
+          "quote": "it was the only broad-coverage model in DeepMind’s study to beat the population-average baseline across all 32 held-out evals (recovering 49% of the achievable biological signal vs. 33% for the mean baseline)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "BAAJA permitting reform bill passes the House 249-176 and is signed into law by President Trump",
+      "quote": "the House passed BAAJA 249–176 . Yesterday, President Trump signed the Bill into law.",
+      "story_date": "2026-12-03",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Bipartisan American Affordability and Jobs Act of 2026",
+      "aliases": ["BAAJA"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-01",
+          "text": "The House passed BAAJA 249-176 on Tuesday after a 213-210 procedural vote.",
+          "quote": "on Tuesday, after squeaking through a 213–210 procedural vote that Alec Stapp called the toughest hurdle of the whole thing, the House passed BAAJA 249–176"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "President Trump signed the bill into law.",
+          "quote": "Yesterday, President Trump signed the Bill into law."
+        },
+        {
+          "date": null,
+          "text": "The Senate had earlier passed BAAJA 62-33.",
+          "quote": "we wrote about the Senate passing the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) 62–33"
+        },
+        {
+          "date": null,
+          "text": "The law sets time limits on environmental reviews and lawsuits.",
+          "quote": "180 days for environmental assessments, one to two years for impact statements, and a 150-day limit on lawsuits trying to tie projects up in court"
+        },
+        {
+          "date": null,
+          "text": "Data centers must pay for the incremental grid upgrades they require.",
+          "quote": "makes data centers pay for the incremental grid upgrades they require"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia announces Space Computing platform and Kyber Galaxy, a space-qualified Vera Rubin system co-designed with SpaceX",
+      "quote": "Nvidia, held its GTC down the street and announced its Space Computing platform and Kyber Galaxy , a space-qualified version of its Vera Rubin NVL72 supercomputer that it co-designed with SpaceX for the Starmind constellation.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Kyber Galaxy fits a Vera Rubin rack into one-third the mass and volume.",
+          "quote": "Kyber Galaxy takes everything in a ground-based Vera Rubin rack (72 Rubin GPUs and 36 Vera CPUs tied together with NVLink) and shrinks them down to one-third the mass and volume on a cableless midplane."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Samsung Heavy Industries and Mousterian plan a 50 MW floating data center on a Texas river by 2028",
+      "quote": "South Korean shipbuilding giant Samsung Heavy Industries is partnering with Dallas-based developer Mousterian to build a 50 MW floating data center (with room to double to 100 MW) moored on a Texas river, aiming to be up and running by 2028.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Samsung Heavy Industries",
+      "aliases": ["Samsung"],
+      "description": "South Korean shipbuilding giant",
+      "hq": [{"city": null, "country": "KR"}],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Euler Biologics comes out of stealth with EB-001, a bispecific antibody for muscle and bone",
+      "quote": "On Wednesday, not boring capital portfolio company Euler Biologics came out of stealth and shared its progress in its mission to keep us stronger, a decade longer.",
+      "story_date": "2026-12-02",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Euler Biologics",
+      "aliases": ["Euler"],
+      "description": "Developing a bispecific antibody designed to build both muscle and bone",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Euler was started by Egan and Nobel laureate Carolyn Bertozzi.",
+          "quote": "Egan and Nobel laureate Carolyn Bertozzi (in whose lab he did his PhD at Stanford) started Euler to go after conditions that catch up to us as we age"
+        },
+        {
+          "date": null,
+          "text": "First drug EB-001 is a bispecific antibody designed to build both muscle and bone.",
+          "quote": "Euler’s first drug, EB-001, is a bispecific antibody designed to build both muscle and bone through a new mechanism."
+        },
+        {
+          "date": null,
+          "text": "On track to enter the clinic in 12 to 18 months.",
+          "quote": "they’re on track to enter the clinic in 12 to 18 months"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "TerraFirma named in the Extra Doses headline list with a $2.9B figure; no deal detail in the visible text",
+      "quote": "EXTRA DOSES: Xbox, Science Breakthroughs, Collison on Civic Humanism, K2 Space to Mars, Truffle¹, TerraFirma’s $2.9B Robotic Bulldozers, Colossal’s Artificial Eggs, Rangeview’s Automated Foundries",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "deal_mention",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "deal_list",
+      "company": "TerraFirma",
+      "aliases": [],
+      "description": "Robotic bulldozers",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "low"
+    }
+  ]
+}

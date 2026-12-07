@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a22c968c5f-4b36565d-7416-406b-8b44-aea34dd32819-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-11-30",
+  "sent_at": "2026-11-30T13:13:13.000Z",
+  "subject": "Network gear’s 18-month wait 🌐, Cloudflare adds agent search 🔎, IT rescues PCs with vodka 🍸",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or AI model pricing in this issue; only general IT news items.",
+  "stories": [
+    {
+      "headline": "RETN says AI demand has pushed optical equipment delivery times to as long as 18 months; prices up around 50% this year",
+      "quote": "Network operator RETN says AI infrastructure demand has pushed\noptical equipment delivery times to as long as 18 months. Prices have\nrisen around 50% this year as telecom operators compete with data\ncentres for components.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "RETN",
+      "aliases": [],
+      "description": "Network operator",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Optical equipment delivery times as long as 18 months, per RETN",
+          "quote": "Network operator RETN says AI infrastructure demand has pushed\noptical equipment delivery times to as long as 18 months."
+        },
+        {
+          "date": null,
+          "text": "Prices have risen around 50% this year",
+          "quote": "Prices have\nrisen around 50% this year as telecom operators compete with data\ncentres for components."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Services supporting the UK social security system taken offline after a cyber incident",
+      "quote": "A cyber incident prompted IT teams to take services supporting\nBritain's social security system offline. Pensioners have been assured\nthat payments will continue as normal despite the disruption.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": "Britain's social security system",
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Analysis: HPE and Dell AI growth figures also reflect higher prices and richer server configurations",
+      "quote": "Both vendors say AI has transformed their businesses, but their\nresults also reflect higher prices and richer server configurations.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "HPE",
+      "aliases": ["Dell"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Analysis says memory inflation can drive sales growth even when unit shipments fall",
+          "quote": "This analysis separates AI server demand from broader infrastructure\nrevenue, examining how memory inflation can drive sales growth even\nwhen unit shipments fall."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Cloudflare launches Search for Agents, making websites searchable by AI agents",
+      "quote": "Cloudflare's Search for Agents indexes a website and exposes a search\nendpoint through a dashboard toggle.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Available across all plans, subject to usage pricing and limits",
+          "quote": "The feature is available across all\nplans, subject to usage pricing and limits."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Elastic 9.6 introduces AlertZero in technical preview and direct S3 querying via ES|QL Data Federation",
+      "quote": "Elastic 9.6 introduces AlertZero in technical preview, with agents\nfor triage, hunting, detection, and forensics that teams can configure\nand review.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Elastic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "S3 querying through ES|QL Data Federation arrives on serverless first; hosted and self-managed deployments expected in early December",
+          "quote": "The release also adds direct querying of S3 data through\nES|QL Data Federation, with capabilities arriving serverless ahead of\nhosted and self-managed deployments expected in early December."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Birmingham City Council's SAP-to-Oracle replacement bill reaches £128.1 million, more than six times the original estimate",
+      "quote": "Birmingham City Council's troubled replacement of SAP with Oracle now\ncarries a £128.1 million bill, more than six times the original\nestimate.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Birmingham City Council",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Project contributed to the council's financial collapse; costs span original implementation and reimplementation",
+          "quote": "The project contributed to the council's financial collapse,\nwith costs spanning the original implementation and subsequent\nreimplementation."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}
