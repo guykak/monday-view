@@ -52,7 +52,7 @@ v3 changes since v2:
 6. **Fact-check.** One fact-check agent, in a fresh context, receives only `blocks.json`, `events.json` and the message IDs.
    - It first runs a number-in-quote filter.
    - It then re-opens the sources for blocks 1, 3 and 4 and every dot count.
-   - It writes `factcheck.json`. Python withholds failing items in any block (the footer counts them as withheld), fixes a block 1 line whose fix is only a new date inside the report week, withholds any other failed block 1 line, rebuilds, and the agent re-checks once; an item the re-check passes is kept, an item it fails is withheld. A finding never holds the run (README §2, Guy, 14 Dec 2026).
+   - It writes `factcheck.json`. Python withholds failing items in any block (the footer counts them as withheld), fixes a block 1 line whose fix is only a new date inside the report week, withholds any other failed block 1 line, rebuilds, and the agent re-checks once on `factcheck_plan_recheck.json` (the first plan is kept alongside); an item the re-check passes is kept, an item it fails is withheld. A finding never holds the run (README §2, Guy, 14 Dec 2026).
 7. **Send** (scheduled and test modes only).
    - `guards.py` checks: the recipient equals `settings.recipient`, the subject and labels match the mode, HTML is under 40 KB, and the text part exists.
    - Claude calls `send_message` with `html`, `text` and `labels`.

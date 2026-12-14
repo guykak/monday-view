@@ -31,6 +31,27 @@ def _is_line_check(c):
     return str(c.get("block")) == "1" and c.get("kind") == "number" and bool(c.get("claim"))
 
 
+def with_claims(report, plan):
+    """The fact-check report does not echo each claim; the plan the agent was given does. Copy of the report with each
+    check's `claim` filled in from the plan by check id (nothing is invented when there is no plan or no such id)."""
+    claims = {c.get("id"): c.get("claim") for c in (plan or {}).get("checks", [])}
+    rep = copy.deepcopy(report or {})
+    for c in rep.get("checks", []):
+        if not c.get("claim") and claims.get(c.get("id")):
+            c["claim"] = claims[c["id"]]
+    return rep
+
+
+def plan_path_for(out_dir, has_report, has_recheck):
+    """Which plan file a build writes, so check ids from different passes never collide:
+    no fact-check yet -> factcheck_plan.json (what the first check opens); after it -> factcheck_plan_recheck.json
+    (what the one re-check opens); after the re-check -> none (the final build)."""
+    out_dir = Path(out_dir)
+    if has_recheck:
+        return None
+    return out_dir / ("factcheck_plan_recheck.json" if has_report else "factcheck_plan.json")
+
+
 def drops_from(report, recheck=None):
     """Send policy (14 Dec 2026): a fact-check finding never holds the run. An item the fact-check failed, in any block,
     is withheld, unless the single re-check passed it. An item the re-check failed is withheld too, whatever the first
@@ -152,6 +173,9 @@ def guard_editorial(editorial, all_events, kept_events):
         ed["headline"] = ""
         log["headline_regenerated"] = True
     b1 = ed.get("block1")
+    if b1 and (b1.get("company") or "").casefold() in names:
+        ed.pop("block1")                                 # its quotes belong to a withheld event
+        b1 = None
     if b1:
         b1["facts"] = [f for f in b1.get("facts", []) if not hits(f.get("text"))]
         for k in ("title", "for_us"):
@@ -253,9 +277,13 @@ def main(argv=None):
     y, w = a.week.split("-W")
     monday = week.week_bounds(int(y), int(w))[0]
     run_date = date.fromisoformat(a.run_date) if a.run_date else None
-    if a.drop and Path(a.drop).exists():
-        report = json.loads(Path(a.drop).read_text())
-        recheck = json.loads(Path(a.recheck).read_text()) if a.recheck and Path(a.recheck).exists() else None
+    out_dir = Path(a.out)
+    has_report = bool(a.drop and Path(a.drop).exists())
+    has_recheck = bool(a.recheck and Path(a.recheck).exists())
+    load = lambda pth: json.loads(Path(pth).read_text()) if Path(pth).exists() else None
+    if has_report:
+        report = with_claims(json.loads(Path(a.drop).read_text()), load(out_dir / "factcheck_plan.json"))
+        recheck = with_claims(json.loads(Path(a.recheck).read_text()), load(out_dir / "factcheck_plan_recheck.json")) if has_recheck else None
         drop = sorted(drops_from(report, recheck))
         retag = tag_overrides_from(report)
         acts = block1_actions(report, recheck, editorial, monday, run_date)
@@ -274,7 +302,9 @@ def main(argv=None):
     send_plan = guards.make_send_plan(mode, label, html, text, a.stamp)
     (out / "send_plan.json").write_text(json.dumps(send_plan, indent=1), encoding="utf-8")
     plan = factcheck_plan.make(b, res["events"], editorial)
-    (out / "factcheck_plan.json").write_text(json.dumps(jsonable(plan), indent=1, ensure_ascii=False), encoding="utf-8")
+    plan_file = plan_path_for(out, has_report, has_recheck)
+    if plan_file:
+        plan_file.write_text(json.dumps(jsonable(plan), indent=1, ensure_ascii=False), encoding="utf-8")
     problems = guards.check_editorial(editorial, res["events"], computed_numbers=[
         b["block2"]["count_world"], b["block2"]["count_europe"], b["block3"]["mega_count_world"]]) if editorial else ["no editorial.json"]
     words = guards.word_count(md)

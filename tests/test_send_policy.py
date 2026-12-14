@@ -145,3 +145,33 @@ def test_p14_no_document_still_says_a_fact_check_failure_holds_the_run():
         t = (root / p).read_text(encoding="utf-8")
         assert "Hold if the fact-check failed block 1" not in t, p
         assert "fact-check fails block 1, or" not in t, p
+
+
+# ---------------------------------------------------------------- the report does not echo claims: they come from the plan, by id
+
+def test_p15_claims_missing_from_the_report_are_resolved_from_the_plan_by_check_id():
+    """W49: factcheck.json has no `claim`; the plan does. The failed block 1 line must still be recognised as a line."""
+    report = {"checks": [{"id": "c004", "block": 1, "kind": "number", "item": "Tesla", "verdict": "fail", "event_ref": "acquisition:tesla",
+                          "fix": "2026-12-04 (the issue date; the issue gives no date)"}]}
+    plan = {"checks": [{"id": "c004", "block": 1, "kind": "number", "claim": "2026-12-03: Denholm said no deal is certain."}]}
+    rep = build.with_claims(report, plan)
+    assert rep["checks"][0]["claim"] == "2026-12-03: Denholm said no deal is certain."
+    assert build.drops_from(rep) == set()
+    acts = build.block1_actions(rep, None, ED, date(2026, 11, 30), date(2026, 12, 7))
+    assert acts["dates"] == {"2026-12-03: Denholm said no deal is certain.": "2026-12-04"}
+    assert build.with_claims(report, None)["checks"][0].get("claim") is None            # no plan, no claim: nothing is invented
+
+
+def test_p16_when_the_block_1_story_itself_is_withheld_its_editor_block_is_removed_whole():
+    """Otherwise the editor's quotes belong to a withheld event and the editorial guard reports them as missing."""
+    evs, _ = build_blocks([issue("TLDR", "2026-11-24", [story("Decart", event_type="acquisition", status="signed", acquirer="Amazon")])])
+    ed = {"block1": {"company": "Decart", "event_type": "acquisition", "title": "x", "for_us": "y",
+                     "facts": [{"date": "2026-11-24", "text": "Amazon agrees", "sources": [{"file": "f.json", "quote": "q"}]}]}}
+    ed2, _ = build.guard_editorial(ed, evs, [])
+    assert "block1" not in ed2
+
+
+def test_p17_the_plan_files_are_kept_apart_so_check_ids_never_collide(tmp_path):
+    assert build.plan_path_for(tmp_path, has_report=False, has_recheck=False).name == "factcheck_plan.json"
+    assert build.plan_path_for(tmp_path, has_report=True, has_recheck=False).name == "factcheck_plan_recheck.json"
+    assert build.plan_path_for(tmp_path, has_report=True, has_recheck=True) is None
