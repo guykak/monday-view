@@ -12,9 +12,62 @@ import json
 import re
 import sys
 import textwrap
+from html.parser import HTMLParser
 from pathlib import Path
 
 MAX_LINE = 1000
+STUB_MAX = 3000          # a text part shorter than this, next to an HTML part more than STUB_RATIO times longer, is a stub
+STUB_RATIO = 3
+
+
+class _Text(HTMLParser):
+    """HTML -> plain text: no scripts, styles or head; line breaks at block tags; link targets are never kept."""
+    BLOCK = {"p", "div", "br", "li", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6", "section", "article", "ul", "ol", "blockquote"}
+    SKIP = {"script", "style", "head", "title"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.skip = [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+        elif tag in self.BLOCK:
+            self.out.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP:
+            self.skip = max(0, self.skip - 1)
+        elif tag in self.BLOCK or tag in ("td", "th"):
+            self.out.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.out.append(data)
+
+
+def html_to_text(markup):
+    p = _Text()
+    try:
+        p.feed(markup or "")
+        p.close()
+    except Exception:
+        pass
+    text = "".join(p.out).replace("\u00a0", " ").replace("\u200c", "").replace("\u034f", "")
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"\n[ \t]+", "\n", text)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def best_body(msg):
+    """The plain-text part, unless it is a stub (short next to a much longer HTML part, or missing): then text from the HTML part."""
+    text = msg.get("text") or msg.get("extractedText") or ""
+    markup = msg.get("html") or msg.get("extractedHtml") or ""
+    if markup and (not text.strip() or (len(text.strip()) < STUB_MAX and len(markup) > STUB_RATIO * len(text))):
+        alt = html_to_text(markup)
+        if len(alt) > STUB_RATIO * len(text.strip()):
+            return alt
+    return text
 
 
 def find_message(obj):
@@ -40,7 +93,7 @@ def find_message(obj):
 
 
 def to_text(msg):
-    body = msg.get("text") or msg.get("extractedText") or ""
+    body = best_body(msg)
     # Decode HTML entities and drop URLs: links are never opened, and tracking URLs split sentences.
     body = html.unescape(body).replace("\u00a0", " ")
     body = re.sub(r"[(<\[]\s*https?://[^\s)>\]]+\s*[)>\]]", " ", body)
@@ -76,8 +129,8 @@ def main(argv):
     if not msg:
         print("failed: no message found in the saved result")
         return 1
-    if not (msg.get("text") or msg.get("extractedText")):
-        print("failed: message has no plain-text part")
+    if not best_body(msg).strip():
+        print("failed: message has no readable text or HTML part")
         return 1
     dst.parent.mkdir(parents=True, exist_ok=True)
     out = to_text(msg)
