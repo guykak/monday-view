@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796958773408.51fe8c22-2482-4f74-8da6-c3f096c0e063@bf54x.hubspotemail.net>",
+  "family": "DeepLearning.AI",
+  "letter": "DeepLearning.AI",
+  "issue_date": "2026-12-11",
+  "sent_at": "2026-12-11T03:12:57.000Z",
+  "subject": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. The fourth article (WikiTrace agent memory research) is a research paper summary and has no entry.",
+  "stories": [
+    {
+      "headline": "Amazon releases open-weights LLM Ergo with Bedrock API price list",
+      "quote": "Price: For global processing via Bedrock API, $1.00/$0.03/$3.00 per million input/cached/output tokens, $1.10/$0.033/$3.30 for U.S. processing; cache writes $1.25 per million tokens",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": "Released Ergo, an open-weights LLM built for coding agents",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Amazon released weights for Ergo, an LLM built for coding agents; it trails only Kimi K3.1 Pro among open-weights models on independent tests.",
+          "quote": "Amazon released weights for Ergo , an LLM built for coding agents. On independent tests, it trails only Kimi K3.1 Pro among open weights models, and it finishes tasks faster."
+        },
+        {
+          "date": null,
+          "text": "Bedrock API price per million tokens: global processing $1.00 input / $0.03 cached / $3.00 output; U.S. processing $1.10 / $0.033 / $3.30; cache writes $1.25.",
+          "quote": "Price: For global processing via Bedrock API, $1.00/$0.03/$3.00 per million input/cached/output tokens, $1.10/$0.033/$3.30 for U.S. processing; cache writes $1.25 per million tokens"
+        },
+        {
+          "date": null,
+          "text": "Model size: 1.1 trillion parameters total, 55 billion active per token.",
+          "quote": "Architecture: Mixture-of-experts transformer, 1.1 trillion parameters total, 55 billion active per token"
+        },
+        {
+          "date": null,
+          "text": "Scores 38 on Artificial Analysis's Intelligence Index v5.0.2, second among open-weight models (measured by Artificial Analysis).",
+          "quote": "Performance: Weighted average of 38 on Artificial Analysis’s Intelligence Index v5.0.2, second among open-weight models"
+        },
+        {
+          "date": null,
+          "text": "Per Artificial Analysis's index, Ergo finishes tasks in about a fifth of Kimi K3.1 Pro's time at less than half the cost per task.",
+          "quote": "Ergo finishes the index’s tasks in about a fifth of Kimi K3.1 Pro’s time at less than half the cost per task."
+        },
+        {
+          "date": null,
+          "text": "Weights are free under a custom licence; companies with revenue above $20 million in 12 months that sell access to the model need a separate agreement.",
+          "quote": "Only companies whose revenue tops $20 million in a 12-month period and that sell others access to the model need a separate agreement with Amazon."
+        },
+        {
+          "date": null,
+          "text": "Turbo mode pricing is not disclosed.",
+          "quote": "Undisclosed: Specific training data and methods, architecture details, Turbo mode pricing"
+        },
+        {
+          "date": null,
+          "text": "Amazon says Turbo mode hardware generates 2,200 output tokens per second.",
+          "quote": "Amazon says the pair of chips generates 2,200 output tokens per second, substantially faster than comparable model-hardware combinations on the market."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NSA urges faster migration to post-quantum cryptography after OpenAI and Anthropic disclose weaknesses found with unreleased models",
+      "quote": "In early December, the National Security Agency called on operators of secure systems to accelerate their migration to post-quantum cryptography (PQC).",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "NSA",
+      "aliases": ["National Security Agency"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI and Anthropic said in a joint statement they independently discovered risks while testing unreleased models and disclosed them to the NSA.",
+          "quote": "In a joint statement , OpenAI and Anthropic identified themselves as companies that had independently discovered risks while testing unreleased models and disclosed them to the NSA."
+        },
+        {
+          "date": null,
+          "text": "Both companies said they would migrate their own systems in the first half of 2027.",
+          "quote": "Both companies stated they would migrate their own systems in the first half of 2027 rather than several years out."
+        },
+        {
+          "date": null,
+          "text": "The New York Times reports the NSA directed OpenAI and Anthropic to pause their AI research in cryptography.",
+          "quote": "According to The New York Times , the NSA directed OpenAI and Anthropic to pause their AI research in cryptography."
+        },
+        {
+          "date": null,
+          "text": "Concerns centre on elliptic curve cryptography, per The New York Times.",
+          "quote": "Concerns about cryptographic security are concentrated around elliptic curve cryptography (ECC), reports The New York Times ."
+        },
+        {
+          "date": null,
+          "text": "Amazon, Apple, Cloudflare, Google, Meta, Microsoft and Oracle joined a statement confirming the risk in the NSA advisory.",
+          "quote": "Days before Anthropic and OpenAI issued their joint statement, they joined Amazon, Apple, Cloudflare, Google, Meta, Microsoft, and Oracle in a statement that confirms the risk outlined in the NSA cybersecurity advisory."
+        },
+        {
+          "date": null,
+          "text": "Cloudflare is moving its post-quantum migration to the end of next year from 2029.",
+          "quote": "Cloudflare reported that they are migrating to post-quantum encryption by the end of next year rather than 2029."
+        },
+        {
+          "date": null,
+          "text": "Bitcoin and other cryptocurrency prices fell sharply on speculation about broken cryptography.",
+          "quote": "The price of Bitcoin and other cryptocurrencies plummeted due to speculation about whether AI or quantum computing could break codes to wallets or undermine the fundamentals of the blockchain."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Anthropic released papers identifying theoretical weaknesses in types of lattice cryptography; unrelated to the NSA's immediate concerns.",
+          "quote": "On November 30, Anthropic released a series of papers that identifies theoretical mathematical weaknesses in types of lattice cryptography, a form of post-quantum cryptography."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Meta launches Muse Charm, a $299 pocket device for its Muse AI agent",
+      "quote": "Meta debuted a small hardware device powered by its Muse AI agent that resembles a Tamagotchi. It’s on sale for $299 now in the U.S., both online and in Meta Lab stores.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Meta",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Muse Charm sells for $299 in the U.S., online and in Meta Lab stores.",
+          "quote": "It’s on sale for $299 now in the U.S., both online and in Meta Lab stores."
+        },
+        {
+          "date": null,
+          "text": "Includes 24 hours of battery life and a year of free Verizon 5G service.",
+          "quote": "It includes a simple interface, 24 hours of battery life, and a year of free Verizon 5G service."
+        },
+        {
+          "date": null,
+          "text": "The Muse agent was released in September and has 5.2 million daily active users as of late November.",
+          "quote": "It has 5.2 million daily active users as of late November and is the top app for productivity in Apple’s App Store."
+        },
+        {
+          "date": null,
+          "text": "The Muse agent is powered by the Muse Spark 1.3 model.",
+          "quote": "The Muse agent is powered by the Muse Spark 1.3 model."
+        },
+        {
+          "date": null,
+          "text": "OpenAI is expected to launch a home-based AI companion sometime in 2027.",
+          "quote": "OpenAI is expected to launch a home-based AI companion powered by its popular GPT models sometime in 2027."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

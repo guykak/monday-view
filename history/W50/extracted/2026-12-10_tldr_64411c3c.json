@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a260172751-8e925702-c7a0-42bb-8acd-5bd611a92668-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-10",
+  "sent_at": "2026-12-10T13:14:19.000Z",
+  "subject": "Big Tech’s IPv4 takeover 🌐, Gemini agents join Workspace 🤖, Cloudflare hikes storage prices 💸",
+  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. The Cloudflare R2 storage price rise is recorded as 'other' because it is a cloud storage price, not an AI model or API price.",
+  "stories": [
+    {
+      "headline": "Amazon, Microsoft and Google together pass the US military in registered IPv4 addresses",
+      "quote": "Internet infrastructure became increasingly concentrated in 2026, with Amazon, Microsoft, and Google collectively surpassing the US military in registered IPv4 addresses and Starlink becoming the largest provider by web requests in six countries.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google expands access to its Gemini agent across Workspace and adds specialised agents called minis",
+      "quote": "Google is expanding access to its Gemini agent, which runs tasks in the cloud and shares context across Workspace and connected tools.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "New specialised agents called minis handle recurring personal or team workflows, with unique identities, scoped permissions and approval checkpoints.",
+          "quote": "New specialized agents called minis can handle recurring personal or team workflows, with unique identities, scoped permissions, and approval checkpoints for sensitive actions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloudflare raises R2 Standard storage from $0.015 to $0.0185 per GB per month; egress stays free",
+      "quote": "Cloudflare is raising R2 Standard storage rates from $0.015 to $0.0185 per GB per month while keeping egress free.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The headline gives the increase as 23%.",
+          "quote": "CLOUDFLARE RAISES R2 STORAGE PRICES 23%"
+        },
+        {
+          "date": null,
+          "text": "Takes effect in January for new subscriptions and March for existing customers; other storage tiers and operation charges are unchanged.",
+          "quote": "The increase takes effect in January for new subscriptions and March for existing customers, with other storage tiers and operation charges unchanged."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloudflare CLI (cf) 1.0 is generally available and recommended as the default CLI",
+      "quote": "Cloudflare has made its Cloudflare CLI (cf) 1.0 generally available and recommends it as the default CLI for new and existing Cloudflare projects.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The CLI exposes more than 2,900 API-generated commands; a one-command migration from Wrangler is offered.",
+          "quote": "The CLI exposes more than 2,900 API-generated commands, supports TypeScript-based project configuration, and provides build-once deployment workflows."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "JetBrains opens an Early Access Program for Kite, a Slack-based AI agent for software teams",
+      "quote": "JetBrains has opened an Early Access Program for Kite, a Slack-based AI agent designed to take on software-team tasks using context from repositories, Slack, tickets, and connected sources.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "JetBrains",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Kodak returns to microfilm manufacturing, with products arriving in 2027",
+      "quote": "Kodak is returning to microfilm manufacturing, with products arriving in 2027 for organizations seeking an analog backup to digital archives.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Kodak",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Kodak says the film can last 500 years under archival conditions.",
+          "quote": "The company says the film can last 500 years under archival conditions and remains readable without specific software or file formats."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft issues an emergency update after December's hotpatch failed on some Windows Server 2025 systems",
+      "quote": "Microsoft issued an emergency update after an earlier certificate update prevented December's hotpatch from applying a security fix to some Windows Server 2025 systems.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

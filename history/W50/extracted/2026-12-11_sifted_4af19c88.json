@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "message_id": "<1796986637818.5ba1cd90-f111-485d-8c6f-70fdb15c0577@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Up Round by Sifted",
+  "issue_date": "2026-12-11",
+  "sent_at": "2026-12-11T10:57:44.000Z",
+  "subject": "State of US investing in Europe",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Dawn Capital scrapped plans to raise a new fund; some investors expected to leave",
+      "quote": "late last week my colleagues and I broke the news that London-based VC firm Dawn Capital scrapped plans to raise a new fund , with some investors expected to leave the firm.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Dawn Capital",
+      "aliases": ["Dawn"],
+      "description": "VC firm backing B2B software startups at Series A and B",
+      "hq": [{"city": "London", "country": "GB"}],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Dawn launched in 2007 and has raised over $2bn.",
+          "quote": "Launched in 2007, Dawn has raised over $2bn to back B2B software startups in the Series A and B stages."
+        },
+        {
+          "date": null,
+          "text": "A team remains to support the portfolio and deploy the rest of the fifth fund.",
+          "quote": "a team will remain in place to support the existing portfolio and to deploy the rest of Dawn’s fifth fund, which still has the funds to lead new investments and provide follow-on capital."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Dawn Capital's last fund was a $620m vehicle in 2023",
+      "quote": "Launched in 2007, Dawn has raised over $2bn to back B2B software startups in the Series A and B stages. Its last fund was a $620m vehicle in 2023.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Dawn Capital",
+      "aliases": ["Dawn"],
+      "description": "VC firm backing B2B software startups at Series A and B",
+      "hq": [{"city": "London", "country": "GB"}],
+      "fund_name": null,
+      "fund_size": {"amount": 620000000, "currency": "USD", "qualifier": "exact"},
+      "fund_strategy": "early_stage",
+      "fund_geography": null,
+      "fund_focus": "B2B software",
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Bessemer's lead London partner Alex Ferrara to move to an operational role at year end",
+      "quote": "US titan Bessemer Venture Partners. Earlier this week, Alex Ferrara, its lead London-based partner, announced he’s shifting to an operational role at the end of this year.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Bessemer Venture Partners",
+      "aliases": ["Bessemer"],
+      "description": "US VC firm with an investing team in London",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Ferrara keeps his board seats, will make no new investments for Bessemer and plans to start something new in London next year.",
+          "quote": "He says he’ll keep his board seats but will not be making new investments for Bessemer; he teased he will “start something new” next year in London."
+        },
+        {
+          "date": null,
+          "text": "Bessemer's investing team remains active in London; no replacement announced.",
+          "quote": "Ferrara said in his announcement that Bessemer’s investing team “remains active in London”, but that he couldn’t share any news of a replacement yet."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sequoia Capital closed its London office last month and ended its scout programme",
+      "quote": "Last month, it was Silicon Valley stalwart Sequoia, which announced it was closing its London outpost, with several team members also leaving. It also sunset its scout programme.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Sequoia Capital",
+      "aliases": ["Sequoia"],
+      "description": "Silicon Valley VC firm",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Andreessen Horowitz closed its UK office last year.",
+          "quote": "Last year, the firm’s Sand Hill Road neighbour, Andreessen Horowitz (a16z), also closed its office in the UK capital."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "QuantumLight reported to target $1bn for a new growth fund",
+      "quote": "Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "planned",
+      "mention_type": "deal_list",
+      "company": "QuantumLight",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "fund_name": null,
+      "fund_size": {"amount": 1000000000, "currency": "USD", "qualifier": "exact"},
+      "fund_strategy": "growth",
+      "fund_geography": null,
+      "fund_focus": null,
+      "status_note": "reported target",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Bullhound Capital raises €320m in first close of its seventh fund, target €400m",
+      "quote": "Luxembourg-based growth investor Bullhound Capital has raised €320m in a first close of its seventh fund, with a target of €400m.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "first_close",
+      "mention_type": "story",
+      "company": "Bullhound Capital",
+      "aliases": [],
+      "description": "Growth investor",
+      "hq": [{"city": null, "country": "LU"}],
+      "fund_name": "seventh fund",
+      "fund_size": {"amount": 320000000, "currency": "EUR", "qualifier": "exact"},
+      "fund_strategy": "growth",
+      "fund_geography": null,
+      "fund_focus": null,
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The fund's target is €400m.",
+          "quote": "Bullhound Capital has raised €320m in a first close of its seventh fund, with a target of €400m."
+        },
+        {
+          "date": null,
+          "text": "LPs include the British Business Bank, the European Investment Fund, EDBI and BGK.",
+          "quote": "LPs in the new fund include the British Business Bank (BBB), the European Investment Fund, Singapore’s EDBI, and Polish state bank BGK."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Black Forest Labs acquires ETH spinout Mimic Robotics",
+      "quote": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "deal_list",
+      "company": "Mimic Robotics",
+      "aliases": [],
+      "description": "ETH spinout",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Black Forest Labs",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Rounds with a US investor account for €49.1bn invested in Europe so far in 2026",
+      "quote": "rounds with at least one US-headquartered investor have accounted for €49.1bn of the capital invested in Europe so far this year — 63% more than the equivalent metric for the whole of 2025, and almost double 2024.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "US investors in Europe",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "US investors are writing fewer cheques into bigger rounds and increasingly setting terms.",
+          "quote": "US investors are writing fewer cheques into bigger rounds, and are increasingly setting the terms at the top of the market, Oshin writes."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Early-stage European deeptech valuations up more than 50% in 2026, First Momentum Ventures report says",
+      "quote": "Early-stage deeptech valuations soared more than 50% this year, according to a new report by early-stage deeptech firm First Momentum Ventures.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "First Momentum Ventures",
+      "aliases": [],
+      "description": "Early-stage deeptech firm",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Median European deeptech hardware valuations: pre-seed €14m (+63%), seed €28.5m (+54%), Series A €72.5m (+51%).",
+          "quote": "The research found median deeptech hardware valuations in Europe rose 63% at pre-seed to €14m, 54% at seed to €28.5m, and 51% at Series A to €72.5m this year, compared with the firm’s 2025 annual report."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

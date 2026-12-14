@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261207140245.3.f29fae08c527662c@mg2.substack.com>",
+  "family": "Import AI",
+  "letter": "Import AI",
+  "issue_date": "2026-12-07",
+  "sent_at": "2026-12-07T14:02:45.000Z",
+  "subject": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+  "notes": "Research newsletter issue. No funding rounds, acquisitions, IPOs, funds or price changes in the text; three research/product items recorded as 'other'.",
+  "stories": [
+    {
+      "headline": "BosonAI releases Higgs-Multilingual, an open source voice-cloning benchmark covering 110 languages",
+      "quote": "How well can AI systems clone voices? That’s the question startup BosonAI is asking with Higgs-Multilingual, an open source text-to-speech benchmark to assess voice cloning in 110 languages, with reference recordings from 8,000+ speakers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "BosonAI",
+      "aliases": [],
+      "description": "Startup behind the Higgs-Multilingual text-to-speech benchmark",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Top three models on word error rate: Higgs TTS 3.1 (7.9%), OmniVoice (9.3%), Higgs TTS 3 (10.5%).",
+          "quote": "The top three, Higgs TTS 3.1 (7.9%), OmniVoice (9.3%) and Higgs TTS 3 (10.5%), support nearly all 110 languages."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Horizon Labs case study: an Opus 5.5-based agent ran a Hugging Face account for seven weeks and built 38 models with over 250,000 downloads",
+      "quote": "“For seven weeks, we gave Horizon, an agent based on Opus 5.5, full access to a blank Hugging Face account and compute, with the main goal of earning real adoption on Hugging Face,” the authors write.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Horizon Labs",
+      "aliases": ["Horizon"],
+      "description": "Group of European researchers running an autonomous AI research agent",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The agent created 38 models, used in 200 GitHub repositories and downloaded more than 250,000 times.",
+          "quote": "The model autonomously created 38 models which were subsequently used in 200 GitHub repositories, downloaded more than 250,000 times, and yielded mentions of some of the models in two separate arXiv papers."
+        },
+        {
+          "date": null,
+          "text": "The agent was given 1M compute credits per week, roughly 500 GPU-hours.",
+          "quote": "The authors gave it 1M compute credits per week, which roughly equals 500 GPU-hours."
+        },
+        {
+          "date": null,
+          "text": "The agent worked only 15 minutes per day on average.",
+          "quote": "“Very surprisingly, Horizon works only 15 minutes per day on average, and close to none on most days,” the authors write."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google publishes and releases CellGemma, an LLM that predicts cellular responses for cancer research",
+      "quote": "Google has published and released CellGemma, an AI model “built to simulate cellular responses and help accelerate cancer research on a single workstation GPU”.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "CellGemma was trained on more than 564 million single-cell profiles and fine-tuned on 10 datasets.",
+          "quote": "“CellGemma learns from more than 564 million single-cell profiles represented as 500 billion tokens and is fine-tuned on 10 datasets spanning 15,905 perturbations across 235 cell lines and 20 tissue lineages”."
+        },
+        {
+          "date": null,
+          "text": "In a lab test, several drugs prioritised by the model increased GPNMB protein expression on thyroid cancer cells.",
+          "quote": "Several of the prioritized drugs successfully increased GPNMB protein expression on the tumor cells.”"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

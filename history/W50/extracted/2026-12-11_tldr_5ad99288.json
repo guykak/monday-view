@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2657106c9-da74664a-c68e-4f86-9b9f-d892ff7dd888-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-11",
+  "sent_at": "2026-12-11T14:10:35.000Z",
+  "subject": "Huang's anti-diversion plan 🇨🇳, Relativity roars back 🚀, Rivian ships LiDAR R2s 🚙",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Black Forest Labs buys robot hand startup Mimic",
+      "quote": "IMAGE MODEL MAKER BLACK FOREST LABS BUYS ROBOT HAND STARTUP MIMIC",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "announced",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Mimic",
+      "aliases": [],
+      "description": "Builds dexterous robot hands, wearable data-collection rigs, and video-action models",
+      "hq": [{"city": "Zurich", "country": "CH"}],
+      "stake": null,
+      "acquirer": "Black Forest Labs",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Mimic is a Zurich-based ETH spinout.",
+          "quote": "Mimic is a Zurich-based ETH spinout that builds dexterous robot hands, wearable data-collection rigs, and video-action models."
+        },
+        {
+          "date": null,
+          "text": "The two companies' FLUX-mimic model is reportedly already running on robots tested and deployed at Audi.",
+          "quote": "The two companies' FLUX-mimic model is reportedly already running on robots tested and deployed at Audi."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Eric Schmidt bought control of Relativity Space in March 2025",
+      "quote": "In late 2024, Relativity was missing payroll. Eric Schmidt then bought control in March 2025, and the company now claims a backlog of more than $7 billion in launches.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": "bought control",
+      "mention_type": "passing",
+      "company": "Relativity Space",
+      "aliases": ["Relativity"],
+      "description": "Launch company building the Terran R rocket",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Eric Schmidt",
+      "acquirer_type": null,
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Relativity Space claims launch backlog above $7 billion; Amazon signs for 70-plus Terran R launches",
+      "quote": "Amazon has signed for 70-plus Terran R launches for its Leo constellation, 28 of them firm, starting as early as 2028.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Relativity Space",
+      "aliases": ["Relativity"],
+      "description": "Launch company building the Terran R rocket",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Relativity claims a backlog of more than $7 billion in launches.",
+          "quote": "the company now claims a backlog of more than $7 billion in launches."
+        },
+        {
+          "date": null,
+          "text": "Terran R's first stage ships from Long Beach to Stennis for testing this month; debut targeted for 2027.",
+          "quote": "Terran R's first stage ships from Long Beach to Stennis for testing this month, with a debut targeted for 2027."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang sets out plan to stop Nvidia chip diversion through neoclouds",
+      "quote": "Under Huang's plan, Nvidia stops selling parts to neoclouds and sells them complete systems that Nvidia still owns, so they can't be resold.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Cloud providers must disclose every end user, get Commerce licenses where required, and allow physical inspections.",
+          "quote": "Cloud providers must disclose every end user, get Commerce licenses where required, and allow physical inspections."
+        },
+        {
+          "date": null,
+          "text": "All non-US neoclouds must run Fleet Intelligence, Nvidia's open-source GPU monitoring tool.",
+          "quote": "All non-US neoclouds must also run Fleet Intelligence, Nvidia's open-source tool that monitors GPU activity after deployment."
+        },
+        {
+          "date": null,
+          "text": "Huang says the steps would have stopped diversion through Megaspeed.",
+          "quote": "Huang says these steps would have stopped diversion through Megaspeed."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Rivian puts LiDAR and its RAP1 chip into R2 production and adds Point to Point driving",
+      "quote": "Rivian's in-house RAP1 computer delivers at least 4x the previous generation's compute, and Point to Point uses only about a quarter of it.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Rivian",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Point to Point reaches early-access users next week.",
+          "quote": "Point to Point, which drives hands-free from an entered address with no geofence, reaches early-access users next week."
+        },
+        {
+          "date": null,
+          "text": "R2s with LiDAR deliver in H1 2027; the R2-based D2 robotaxi launches with Uber in 2028.",
+          "quote": "R2s with LiDAR deliver in H1 2027, and the R2-based D2 robotaxi launches with Uber in 2028."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia-tenanted 96 MW Aurora data center in Virginia can cut load by about 20% when the grid is strained",
+      "quote": "Aurora is a 96 MW facility in Manassas, Virginia, with Nvidia as the tenant.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "The facility cuts demand by about 20% by slowing, pausing or delaying AI jobs and capping GPU power, without backup generators.",
+          "quote": "When the grid is strained, it cuts demand by about 20% by slowing, pausing, or delaying AI jobs and capping power on some GPUs, without switching to backup generators."
+        },
+        {
+          "date": null,
+          "text": "Emerald AI's Conductor software decides which workloads to throttle.",
+          "quote": "Emerald AI's Conductor software decides which workloads to throttle, using signals from Dominion or PJM."
+        },
+        {
+          "date": null,
+          "text": "Compute comes online 8 MW at a time; first results due in March.",
+          "quote": "Compute comes online 8 MW at a time, and first results are due in March."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SpaceX clears county zoning for its $50B, 6 GW Colossus 3 data center in Arizona",
+      "quote": "SPACEX CLEARS ZONING FOR ITS $50B, 6 GW COLOSSUS 3 DATA CENTER IN ARIZONA",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Cochise County's zoning commission voted 7-2 to approve the 6 GW campus; county supervisors and state utility regulators still have to sign off.",
+          "quote": "Cochise County's zoning commission voted 7–2 after a nine-hour hearing to approve the 6 GW campus, which SpaceX says will be dry-cooled with no new wells, though county supervisors and state utility regulators still have to sign off."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "IBM targets nearly $5 billion annual quantum book of business by 2030, sees up to $30 billion yearly potential within ten years",
+      "quote": "At its Quantum Day investor event, IBM set a target of nearly $5 billion in annual quantum book of business by 2030 and said it sees up to $30 billion in yearly quantum revenue potential within ten years.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "IBM",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Power Integrations, Semtech and Altera raise chip prices",
+      "quote": "POWER INTEGRATIONS, SEMTECH, AND ALTERA RAISE CHIP PRICES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Power Integrations",
+      "aliases": ["Semtech", "Altera"],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "All three sent customers price-increase notices citing higher energy, raw-material and component costs; Semtech said supply is constrained across every product line.",
+          "quote": "All three sent customers new price-increase notices, citing higher energy, raw-material, and component costs, and Semtech said supply is constrained across every product line."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Neuralink study participant uses his implant to control a robotic arm",
+      "quote": "NEURALINK PATIENT USES HIS IMPLANT TO DRIVE A ROBOTIC ARM",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Neuralink",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Participant Billy controls a robotic arm for daily tasks; the work is studied separately from the main US LINK trial.",
+          "quote": "uses his implant to control a robotic arm for daily tasks like lifting a drink to his mouth and opening the fridge, work studied separately from the main US LINK trial."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

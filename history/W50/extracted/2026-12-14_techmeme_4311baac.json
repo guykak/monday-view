@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261214011521.b8c8716d4d.ebe28eef@mail66.suw131.mcsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-14",
+  "sent_at": "2026-12-14T01:15:45.000Z",
+  "subject": "Xi warns of an AI bubble, Google drops Mercor",
+  "notes": "Headline-only digest dated Sun, Dec 13; headlines are in capitals in the source text and quotes keep that form.",
+  "stories": [
+    {
+      "headline": "Setpoint raised about $330M from Hg for European expansion",
+      "quote": "SETPOINT, WHOSE AI-POWERED TOOLS HELP LENDERS AND BORROWERS NAVIGATE ASSET-BACKED FINANCING TRANSACTIONS, RAISED ~$330M FROM HG TO DRIVE ITS EUROPEAN EXPANSION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Setpoint", "aliases": [], "description": "AI-powered tools for lenders and borrowers in asset-backed financing transactions", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 330000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Kaon raised $265M led by Andreessen Horowitz and UC Investments",
+      "quote": "BRAIN MAPPING STARTUP KAON, WHICH AIMS TO DEVELOP AI MODELS THAT DECODE HUMAN BRAIN ACTIVITY, RAISED $265M LED BY ANDREESSEN HOROWITZ AND UC INVESTMENTS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Kaon", "aliases": [], "description": "Brain mapping startup developing AI models that decode human brain activity", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 265000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Andreessen Horowitz", "UC Investments"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Samsung is considering investing about $226M in Rebellions, lifting its valuation to about $3.8B",
+      "quote": "SOURCES: SAMSUNG IS CONSIDERING A ~$226M INVESTMENT IN SOUTH KOREAN AI CHIP STARTUP REBELLIONS VIA ITS US SUBSIDIARY, EXPECTED TO LIFT ITS VALUATION TO ~$3.8B",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "rumour", "mention_type": "deal_list",
+      "company": "Rebellions", "aliases": [], "description": "South Korean AI chip startup", "hq": [{"city": null, "country": "KR"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 226000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 3800000000, "currency": "USD", "qualifier": "about"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "considering", "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Sonera raised $126M from Silversmith",
+      "quote": "SONERA, WHICH DEVELOPS COMPLIANCE TECHNOLOGY FOR BUSINESSES TO MANAGE OUTBOUND CUSTOMER COMMUNICATIONS, RAISED $126M FROM SILVERSMITH",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sonera", "aliases": [], "description": "Compliance technology for businesses to manage outbound customer communications", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 126000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Kairos Materials raised a pre-Series A of about $100M",
+      "quote": "CHINA-BASED KAIROS MATERIALS, WHICH DEVELOPS AI TOOLS THAT COMBINE WITH LAB EXPERIMENTS AND ENGINEERING FOR MATERIALS DISCOVERY, RAISED A ~$100M PRE-SERIES A",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Kairos Materials", "aliases": [], "description": "AI tools combined with lab experiments and engineering for materials discovery", "hq": [{"city": null, "country": "CN"}],
+      "stage": "unstated", "stage_as_written": "pre-Series A", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "about",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nord Quantique raised a $34M Series A extension at a $1.4B valuation",
+      "quote": "NORD QUANTIQUE, WHICH IS BUILDING QUBIT-LEVEL ERROR CORRECTION TECH, RAISED A $34M SERIES A EXTENSION, BRINGING ITS TOTAL SERIES A TO $64M AT A $1.4B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Nord Quantique", "aliases": [], "description": "Building qubit-level error correction tech", "hq": [],
+      "stage": "extension", "stage_as_written": "Series A extension", "is_combined_round": false,
+      "equity_amount": 34000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1400000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "quantum", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "The extension brings Nord Quantique's total Series A to $64M.", "quote": "RAISED A $34M SERIES A EXTENSION, BRINGING ITS TOTAL SERIES A TO $64M AT A $1.4B VALUATION"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Zoomlogi raised a $23M Series A led by Flare Capital Partners",
+      "quote": "ZOOMLOGI, WHICH DEVELOPS AI AGENTS FOR MANAGING BIOPHARMA LOGISTICS, RAISED A $23M SERIES A LED BY FLARE CAPITAL PARTNERS AND A $5M SEED LED BY GENERAL CATALYST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Zoomlogi", "aliases": [], "description": "Develops AI agents for managing biopharma logistics", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 23000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Flare Capital Partners"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Zoomlogi raised a $5M seed led by General Catalyst",
+      "quote": "ZOOMLOGI, WHICH DEVELOPS AI AGENTS FOR MANAGING BIOPHARMA LOGISTICS, RAISED A $23M SERIES A LED BY FLARE CAPITAL PARTNERS AND A $5M SEED LED BY GENERAL CATALYST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Zoomlogi", "aliases": [], "description": "Develops AI agents for managing biopharma logistics", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 5000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["General Catalyst"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Rematiq raised a $23M Series A",
+      "quote": "BERLIN- AND NY-BASED REMATIQ, WHICH OFFERS AI-POWERED REGULATORY AUTOMATION SOFTWARE FOR MEDICAL DEVICE AND LIFE SCIENCES COMPANIES, RAISED A $23M SERIES A",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Rematiq", "aliases": [], "description": "AI-powered regulatory automation software for medical device and life sciences companies",
+      "hq": [{"city": "Berlin", "country": "DE"}, {"city": "New York", "country": "US"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 23000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Zeta Global closes its $525M acquisition of Tealium",
+      "quote": "ZETA GLOBAL CLOSES ITS $525M ACQUISITION OF ENTERPRISE CUSTOMER DATA PLATFORM TEALIUM, WITH ~$200M MORE TIED TO TEALIUM'S FINANCIAL PERFORMANCE IN 2027-2029",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "deal_list",
+      "company": "Tealium", "aliases": [], "description": "Enterprise customer data platform", "hq": [],
+      "stake": "full", "acquirer": "Zeta Global", "acquirer_type": "company",
+      "price": {"amount": 525000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": null, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "About $200M more is tied to Tealium's financial performance in 2027-2029.", "quote": "WITH ~$200M MORE TIED TO TEALIUM'S FINANCIAL PERFORMANCE IN 2027-2029"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Chainalysis acquires Gen Labs, sources say for about $100M in stock",
+      "quote": "CHAINALYSIS ACQUIRES ISRAEL-BASED, A16Z-BACKED GEN LABS, A BLOCKCHAIN INFRASTRUCTURE STARTUP FOCUSED ON AI AGENT PAYMENTS, SOURCES SAY FOR ~$100M IN STOCK",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Gen Labs", "aliases": [], "description": "Blockchain infrastructure startup focused on AI agent payments", "hq": [{"city": null, "country": "IL"}],
+      "stake": "full", "acquirer": "Chainalysis", "acquirer_type": "company",
+      "price": {"amount": 100000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "stock", "confirmed_by_company": null, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Qualcomm's roughly $78M acquisition of Ganzin Technology (deal now approved by Taiwan)",
+      "quote": "TAIWAN APPROVES QUALCOMM'S ~$78M ACQUISITION OF NEW TAIPEI-BASED GANZIN TECHNOLOGY, WHICH DEVELOPS EYE-TRACKING MODULES AND SOFTWARE FOR WEARABLE DEVICES",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Ganzin Technology", "aliases": ["Ganzin"], "description": "Develops eye-tracking modules and software for wearable devices", "hq": [{"city": "New Taipei", "country": "TW"}],
+      "stake": null, "acquirer": "Qualcomm", "acquirer_type": "company",
+      "price": {"amount": 78000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": null, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Taiwan approves Qualcomm's acquisition of Ganzin Technology",
+      "quote": "TAIWAN APPROVES QUALCOMM'S ~$78M ACQUISITION OF NEW TAIPEI-BASED GANZIN TECHNOLOGY, WHICH DEVELOPS EYE-TRACKING MODULES AND SOFTWARE FOR WEARABLE DEVICES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "deal_list",
+      "company": "Ganzin Technology", "aliases": ["Ganzin"], "description": "Develops eye-tracking modules and software for wearable devices", "hq": [{"city": "New Taipei", "country": "TW"}],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SoftBank sold data center startup Skyvault, sources say over possible Megaspeed ties",
+      "quote": "A LOOK AT SKYVAULT, WHICH SOURCES SAY SOFTBANK SOLD OVER CONCERNS ABOUT POSSIBLE MEGASPEED TIES; JENSEN HUANG HAD TALKED UP THE DATA CENTER STARTUP TO SOFTBANK",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "story",
+      "company": "Skyvault", "aliases": [], "description": "Data center startup", "hq": [],
+      "stake": null, "acquirer": null, "acquirer_type": null, "price": null,
+      "consideration": "unstated", "confirmed_by_company": null, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "low"
+    },
+    {
+      "headline": "Filings: ICONIQ has secured $5.66B for its next flagship fund; amount not final",
+      "quote": "FILINGS: ICONIQ HAS SECURED $5.66B IN NEW FUNDING FOR ITS NEXT FLAGSHIP FUND; THE AMOUNT ISN'T FINALIZED; ICONIQ CLOSED A $5.75B FUND IN 2024, ITS LARGEST EVER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "ICONIQ", "aliases": [], "description": null, "hq": [],
+      "fund_name": null, "fund_size": {"amount": 5660000000, "currency": "USD", "qualifier": "at_least"},
+      "fund_strategy": null, "fund_geography": null, "fund_focus": null,
+      "status_note": "not finalised", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "ICONIQ closed a $5.75B fund in 2024, its largest ever",
+      "quote": "FILINGS: ICONIQ HAS SECURED $5.66B IN NEW FUNDING FOR ITS NEXT FLAGSHIP FUND; THE AMOUNT ISN'T FINALIZED; ICONIQ CLOSED A $5.75B FUND IN 2024, ITS LARGEST EVER",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "ICONIQ", "aliases": [], "description": null, "hq": [],
+      "fund_name": null, "fund_size": {"amount": 5750000000, "currency": "USD", "qualifier": "exact"},
+      "fund_strategy": null, "fund_geography": null, "fund_focus": null,
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Xi Jinping and other Chinese leaders warn of AI bubble risks",
+      "quote": "XI JINPING AND OTHER CHINESE LEADERS WARN OF AI BUBBLE RISKS, FROM A US BUST HITTING CHINA'S EXPORTS TO LOCAL GOVERNMENT-BACKED DATA CENTERS SITTING IDLE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Sources say Xi's dissatisfaction with Shanghai's AI industry progress played a role in the ouster of former party chief Chen Jining.", "quote": "SOURCES: XI JINPING WAS UNSATISFIED WITH SHANGHAI'S AI INDUSTRY PROGRESS, WHICH PLAYED A ROLE IN THE OUSTER OF THE CITY'S FORMER PARTY CHIEF CHEN JINING"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: Google has suspended work with Mercor",
+      "quote": "SOURCES: GOOGLE, ONE OF MERCOR'S LARGEST CUSTOMERS, HAS SUSPENDED WORK WITH THE COMPANY; A SOURCE ADDS THE DECISION WAS NOT RELATED TO MERCOR'S CHINA BUSINESS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Mercor", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Mercor denies selling reasoning traces of frontier US models to Chinese labs and says it is winding down its China business, under 1% of revenue.", "quote": "Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Huawei expects 2026 business scale above a record of about $150B; Ascend AI chip shipments top 1M",
+      "quote": "HUAWEI EXPECTS ITS 2026 BUSINESS SCALE TO EXCEED A RECORD ~$150B, AND SAYS ITS ASCEND AI CHIP SHIPMENTS HAVE TOPPED 1M THIS YEAR, BEATING EXPECTATIONS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Huawei", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "Huawei's HiSilicon doubled its global smartphone chipset share year on year to 6% in Q3.", "quote": "COUNTERPOINT: HUAWEI'S HISILICON DOUBLED ITS GLOBAL SMARTPHONE CHIPSET SHARE YOY TO 6% IN Q3, DRIVEN BY FLAGSHIP MODELS LIKE THE KIRIN 9050 PRO-POWERED MATE 90"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: US-China AI talks planned for the G20 in Miami stall",
+      "quote": "SOURCES: US-CHINA AI TALKS PLANNED FOR THE G20 IN MIAMI STALL, AS BEIJING QUESTIONS THEIR VALUE AFTER THE US GAVE IT NO NOTICE OF NEW REMOTE CHIP ACCESS RULES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sources: Commerce Department slowed China export control probes because of Jensen Huang's clout with Trump",
+      "quote": "SOURCES: TOP COMMERCE DEPARTMENT OFFICIALS SAY JENSEN HUANG'S CLOUT WITH TRUMP LED THE AGENCY TO SLOW EXPORT CONTROL PROBES INVOLVING CHINA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Texas grid operator: 286 of 429 data center projects seeking connections have no customer; 18 projects delayed",
+      "quote": "TEXAS' GRID OPERATOR: 286 OF 429 DATA CENTER PROJECTS SEEKING GRID CONNECTIONS DON'T YET HAVE A CUSTOMER; IT IS DELAYING 18 PROJECTS TOTALING 11GW OF DEMAND",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nasdaq cybersecurity stock index up 50% year to date",
+      "quote": "A NASDAQ INDEX OF CYBERSECURITY STOCKS IS UP 50% YTD AS AI THREAT FEARS MOUNT; PANW, CRWD, AND FTNT RANK AMONG THE S&P 500'S TOP 10 GAINERS, EACH UP OVER 100%",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Seagate says 2027 production volume is sold out and gross margins have risen to 60%",
+      "quote": "SEAGATE SAYS IT HAS SOLD OUT 2027'S PRODUCTION VOLUME; GROSS MARGINS, ONCE AT 20%, HAVE RISEN TO 60%; AND IT KEEPS UPPING HDD PRICES BUT FAILING TO FIND A PEAK",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Seagate", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

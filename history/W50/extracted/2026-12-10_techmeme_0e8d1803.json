@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261210010317.549f13da85.c854bde6@mail212.suw101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-10",
+  "sent_at": "2026-12-10T01:03:38.000Z",
+  "subject": "Nvidia files delayed 10-Q, Google Quantum AI going to MIT",
+  "notes": "Headline-only issue dated Wed, Dec 9. Giga Energy: $465M Series B total of which $155M is equity; the rest is not described. Tencent/Ubisoft: the EUR 448M goes 'mostly' into Vantage Studios and the EUR 3.8B pre-money valuation is Vantage Studios', not Ubisoft's. 'Other' stories capped at 8; Broadcom and Adobe earnings and further items left out.",
+  "stories": [
+    {
+      "headline": "Polymarket's $1B raise at a $20B+ valuation is held up, sources say",
+      "quote": "SOURCES: POLYMARKET'S $1B RAISE AT A $20B+ VALUATION HAS BEEN HELD UP AMID INVESTOR CONCERNS OVER KALSHI COMPETITION AND POLITICAL BACKLASH AGAINST THE SECTOR",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Polymarket", "aliases": [], "description": "Prediction markets", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 20000000000, "currency": "USD", "qualifier": "at_least"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "held up", "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation",
+      "quote": "AI AGENT SEARCH ENGINE EXA RAISED A $500M SERIES D LED BY MENLO VENTURES AT A $7B VALUATION, AFTER RAISING A $250M SERIES C AT A $2.2B VALUATION IN MAY 2026",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Exa", "aliases": [], "description": "AI agent search engine", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series D", "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 7000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["Menlo Ventures"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Exa raised a $250M Series C at a $2.2B valuation in May 2026 (context)",
+      "quote": "AI AGENT SEARCH ENGINE EXA RAISED A $500M SERIES D LED BY MENLO VENTURES AT A $7B VALUATION, AFTER RAISING A $250M SERIES C AT A $2.2B VALUATION IN MAY 2026",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Exa", "aliases": [], "description": "AI agent search engine", "hq": [],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 250000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 2200000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Giga Energy raised a $465M Series B, with $155M in equity led by CIV, at a $1.93B valuation per a source",
+      "quote": "MODULAR DATA CENTER STARTUP GIGA ENERGY, A FORMER BITCOIN MINER, RAISED A $465M SERIES B, WITH $155M IN EQUITY LED BY CIV, A SOURCE SAYS AT A $1.93B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Giga Energy", "aliases": [], "description": "Modular data center startup, a former bitcoin miner", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 155000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [{"type": "other", "amount": null, "currency": "USD", "note": "Series B total stated as $465M, of which $155M is equity; the non-equity part is not described"}],
+      "valuation": {"amount": 1930000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["CIV"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Valkai raised $250M from Sequoia, a16z and Index at a $1.5B valuation",
+      "quote": "NYC-BASED VALKAI, WHICH USES AI AGENTS TO SPEED UP CLINICAL TRIALS AND REGULATORY APPROVAL, RAISED $250M FROM SEQUOIA, A16Z, AND INDEX AT A $1.5B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Valkai", "aliases": [], "description": "Uses AI agents to speed up clinical trials and regulatory approval",
+      "hq": [{"city": "New York", "country": "US"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 250000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1500000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Brain Co. raised a $150M Series B led by Kleiner Perkins at a $1B valuation",
+      "quote": "BRAIN CO., WHICH HELPS INSURERS, REAL ESTATE FIRMS, GOVERNMENTS, AND OTHERS INCORPORATE AI, RAISED A $150M SERIES B LED BY KLEINER PERKINS AT A $1B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Brain Co.", "aliases": [], "description": "Helps insurers, real estate firms, governments and others incorporate AI", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 150000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["Kleiner Perkins"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Astrocade raised a $60M Series B-1, taking total funding to $128M",
+      "quote": "ASTROCADE, WHICH LETS USERS CREATE VIDEO GAMES USING NATURAL LANGUAGE PROMPTS, RAISED A $60M SERIES B-1, FOR A TOTAL FUNDING OF $128M, AND SAYS IT HAS 15M+ MAUS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Astrocade", "aliases": [], "description": "Lets users create video games using natural language prompts", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B-1", "is_combined_round": false,
+      "equity_amount": 60000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [
+        {"kind": "other", "text": "total funding of $128M"},
+        {"kind": "users", "text": "15M+ MAUs"}
+      ],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Hercules raised a $41M Series A led by General Catalyst",
+      "quote": "HERCULES, WHICH LETS BUSINESSES VIBE CODE BUSINESS APPS FOR CRM, ERP, AND SUPPLY CHAIN MANAGEMENT SYSTEMS, RAISED A $41M SERIES A LED BY GENERAL CATALYST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Hercules", "aliases": [], "description": "Lets businesses vibe code business apps for CRM, ERP, supply chain", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 41000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["General Catalyst"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Karta raised a $50M Series B led by Norwest",
+      "quote": "MIAMI-BASED KARTA, WHICH OFFERS US-ISSUED CREDIT CARDS TO FOREIGNERS WITH ASSETS IN THE US, RAISED A $50M SERIES B LED BY NORWEST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Karta", "aliases": [], "description": "Offers US-issued credit cards to foreigners with assets in the US",
+      "hq": [{"city": "Miami", "country": "US"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 50000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Norwest"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Navi raised a $100M Series B led by Elevation and Prosus",
+      "quote": "FLIPKART FOUNDER SACHIN BANSAL'S BENGALURU-BASED FINTECH NAVI RAISED A $100M SERIES B LED BY ELEVATION AND PROSUS, AFTER RAISING $100M FROM PROSUS IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Navi", "aliases": [], "description": "Fintech of Flipkart founder Sachin Bansal",
+      "hq": [{"city": "Bengaluru", "country": "IN"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Elevation", "Prosus"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Navi raised $100M from Prosus in August (context)",
+      "quote": "FLIPKART FOUNDER SACHIN BANSAL'S BENGALURU-BASED FINTECH NAVI RAISED A $100M SERIES B LED BY ELEVATION AND PROSUS, AFTER RAISING $100M FROM PROSUS IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Navi", "aliases": [], "description": "Fintech of Flipkart founder Sachin Bansal",
+      "hq": [{"city": "Bengaluru", "country": "IN"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Tencent to invest €448M in Ubisoft, mostly in Vantage Studios at a €3.8B pre-money valuation",
+      "quote": "TENCENT WILL INVEST €448M IN UBISOFT, MOSTLY IN VANTAGE STUDIOS AT A €3.8B PRE-MONEY VALUATION, AS UBISOFT MUST REPAY €675M TO ITS CREDITORS IN NOVEMBER 2027",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Ubisoft", "aliases": ["Vantage Studios"], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 448000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 3800000000, "currency": "EUR", "qualifier": "exact"},
+      "valuation_basis": "pre_money", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "will invest", "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "The €448M goes mostly into Vantage Studios; the €3.8B pre-money valuation is Vantage Studios'.", "quote": "TENCENT WILL INVEST €448M IN UBISOFT, MOSTLY IN VANTAGE STUDIOS AT A €3.8B PRE-MONEY VALUATION"},
+        {"date": null, "text": "Ubisoft must repay €675M to its creditors in November 2027.", "quote": "AS UBISOFT MUST REPAY €675M TO ITS CREDITORS IN NOVEMBER 2027"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch",
+      "quote": "LONDON-BASED NSCALE TERMINATES ITS $1.65B ALL-STOCK ACQUISITION OF ANYSCALE TO MANAGE A CASH CRUNCH; SOURCES SAY BACKSTOP DISCUSSIONS WITH NVIDIA HAVE STALLED",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "abandoned", "mention_type": "story",
+      "company": "Anyscale", "aliases": [], "description": null, "hq": [],
+      "stake": "full", "acquirer": "Nscale", "acquirer_type": "company",
+      "price": {"amount": 1650000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "stock", "confirmed_by_company": null, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Sources say Nscale's backstop discussions with Nvidia have stalled.", "quote": "SOURCES SAY BACKSTOP DISCUSSIONS WITH NVIDIA HAVE STALLED"},
+        {"date": null, "text": "Nscale is pausing construction of its Monarch Compute Campus in West Virginia as it addresses project financing.", "quote": "NSCALE SAYS IT IS PAUSING CONSTRUCTION OF ITS MONARCH COMPUTE CAMPUS IN WEST VIRGINIA, WHICH WILL SUPPORT ANTHROPIC, AS IT ADDRESSES PROJECT FINANCING"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Odoo hits a €10B valuation after a €300M secondary share sale",
+      "quote": "BELGIUM-BASED ODOO, WHICH DEVELOPS OPEN-SOURCE ENTERPRISE RESOURCE PLANNING SOFTWARE, HITS A €10B VALUATION AFTER A €300M SECONDARY SHARE SALE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Odoo", "aliases": [], "description": "Develops open-source enterprise resource planning software",
+      "hq": [{"city": null, "country": "BE"}],
+      "facts": [
+        {"date": null, "text": "€300M secondary share sale values Odoo at €10B.", "quote": "ODOO, WHICH DEVELOPS OPEN-SOURCE ENTERPRISE RESOURCE PLANNING SOFTWARE, HITS A €10B VALUATION AFTER A €300M SECONDARY SHARE SALE"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia files its delayed 10-Q before the SEC's final deadline, disclosing multiple probes",
+      "quote": "NVIDIA FILES ITS 10-Q BEFORE THE SEC'S FINAL DEADLINE, DAYS AFTER SAYING IT WOULD MISS THE INITIAL ONE AND CITING “MATERIAL WEAKNESSES” IN REPORTING SAFEGUARDS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": ["NVDA"], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "The 10-Q discloses SEC, DOJ, Commerce and multiple state probes.", "quote": "10-Q: NVIDIA DISCLOSES SEC, DOJ, COMMERCE, AND MULTIPLE STATE PROBES INTO MATTERS INCLUDING MEGASPEED, EXPORT CONTROLS, HUANG'S AFFAIRS, AND BOARD DECISIONS"},
+        {"date": null, "text": "8-K: Jensen Huang's salary cut to $1 through FY 2028; four executives get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint.", "quote": "NVIDIA 8-K: JENSEN HUANG'S SALARY IS CUT TO $1 THROUGH FY 2028 AND FOUR EXECS GET $15M EACH IN STOCK; COLETTE KRESS GETS $20M MORE FOR HER INTERIM CEO STINT"},
+        {"date": null, "text": "A quoted post says the stock fell 7% on a misread headline, then rebounded 11% from its low within three minutes.", "quote": "This sent $NVDA down -7%, erasing -$225 billion in market cap, before surging +11% from its low 3 minutes later, adding back +$340 billion in market cap"},
+        {"date": null, "text": "A quoted post says the 10-Q contains no restatement and Q3 numbers are unchanged.", "quote": "$NVDA 10-Q filed. No restatement, no reclassification, Q3 numbers remain unchanged."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Quantum AI signs its first commercial on-premises quantum computer deal, with MIT",
+      "quote": "GOOGLE QUANTUM AI SIGNS ITS FIRST COMMERCIAL ON-PREMISES QUANTUM COMPUTER DEAL, WITH MIT BUYING MULTIYEAR DEDICATED ACCESS; INSTALLATION WILL BEGIN IN 2027",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Google Quantum AI", "aliases": ["Google"], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Google Cloud rolls out Gemini agent globally to Workspace and launches Minis AI coworker agents",
+      "quote": "GOOGLE CLOUD ROLLS OUT GEMINI AGENT GLOBALLY TO WORKSPACE AND LAUNCHES CUSTOMIZABLE, AVATAR-EQUIPPED AI COWORKER AGENTS CALLED MINIS TO HANDLE RECURRING TASKS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Google Cloud", "aliases": ["Google"], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "House annual defense bill includes three bills restricting chip and chipmaking equipment exports",
+      "quote": "THE HOUSE'S ANNUAL DEFENSE BILL INCLUDES THREE BILLS RESTRICTING EXPORTS OF CHIPS AND CHIPMAKING EQUIPMENT: AI OVERWATCH ACT, CHIP SECURITY ACT, AND MATCH ACT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "US House of Representatives", "aliases": [], "description": null, "hq": [],
+      "facts": [
+        {"date": null, "text": "ASML warns the MATCH Act could erode its technological advantage and provoke retaliation from China.", "quote": "ASML WARNS THE US' MATCH ACT COULD ERODE ASML'S TECHNOLOGICAL ADVANTAGE AND PROVOKE RETALIATION FROM CHINA, WHICH HAS LEVERAGE WITH ITS RAW MATERIALS DOMINANCE"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Spotify lays off about 5% of its workforce, about 400 employees, and closes its Netherlands office",
+      "quote": "SPOTIFY LAYS OFF ~5% OF ITS WORKFORCE, OR ~400 EMPLOYEES, AS PART OF A REORGANIZATION THAT “MAY AFFECT” ~250 ROLES IN 2027, AND CLOSES ITS NETHERLANDS OFFICE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "layoffs", "status": "reported", "mention_type": "story",
+      "company": "Spotify", "aliases": [], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Polymarket sues Utah over its prediction market ban on First Amendment grounds",
+      "quote": "POLYMARKET SUES UTAH, ARGUING THAT BANNING PREDICTION MARKETS VIOLATES THE FIRST AMENDMENT BECAUSE IT IS A MARKETPLACE OF IDEAS AND OPERATES AS A “PUBLISHER”",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Polymarket", "aliases": [], "description": "Prediction markets", "hq": [],
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp",
+      "quote": "THE UK CMA OPENS A PROBE INTO WHETHER META ABUSED ITS DOMINANCE BY BLOCKING RIVAL AI AGENTS FROM WHATSAPP, AND PROPOSES AN INTERIM ORDER RESTORING THEIR ACCESS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Meta", "aliases": ["WhatsApp"], "description": null, "hq": [],
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

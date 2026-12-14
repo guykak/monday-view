@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2604b7286-5ea25078-0bb3-4eef-ab7c-0478d8588964-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-12-10",
+  "sent_at": "2026-12-10T14:11:26.000Z",
+  "subject": "Kalshi sports index trading 🏀, Pushback on banks shifting AI liability🫸, AI shoppers higher conversion rates 💰",
+  "notes": "No funding rounds, IPOs, funds or pricing items in this issue. The only deal is Capital One's earlier Discover acquisition, cited as background.",
+  "stories": [
+    {
+      "headline": "Kalshi and S&P Dow Jones Indices unveil indexes tracking all 30 NBA teams",
+      "quote": "Kalshi and S&P Dow Jones Indices unveiled indexes tracking all 30 NBA teams' performance relative to market expectations, laying the groundwork for potential futures and ETFs tied to sports outcomes.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Kalshi",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "CME is pursuing a similar strategy with MLB, NHL and upcoming NBA futures.",
+          "quote": "CME is pursuing a similar strategy with MLB, NHL, and upcoming NBA futures, positioning sports derivatives as risk management tools"
+        },
+        {
+          "date": null,
+          "text": "Sports contracts generated 95% of Kalshi's 2025 revenue.",
+          "quote": "The newsletter also covers Kalshi's regulatory challenges, noting that sports contracts generated 95% of its 2025 revenue"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "California consumer protection agency examines whether big US banks shift AI agent losses onto customers",
+      "quote": "California's consumer protection agency is examining whether the largest US banks are unfairly shifting losses from AI agents onto customers. Secretary Rohit Chopra told Reuters that other states will look at this too.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Wells Fargo, JPMorgan, Citi, Bank of America",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Wells Fargo, JPMorgan, Citi and Bank of America rewrote their terms in recent weeks; Citi warns agent users may lose reimbursement even for unrelated hacks.",
+          "quote": "In recent weeks Wells Fargo, JPMorgan, Citi, and Bank of America have all rewritten their terms, and Citi now warns that agent users may lose reimbursement even for unrelated hacks."
+        },
+        {
+          "date": null,
+          "text": "Regulation E usually caps consumer liability for unauthorized transfers at $500; regulators have not said whether a rogue authorized agent falls under the cap.",
+          "quote": "Regulation E usually caps consumer liability for unauthorized transfers at $500, but regulators have not said whether a rogue agent the customer authorized falls under that cap."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic and Intuit launch QuickBooks and Intuit Accountant Suite plugins for Claude",
+      "quote": "Anthropic and Intuit launched QuickBooks and Intuit Accountant Suite plugins, giving Claude read and write access to the general ledger for the first time to categorize transactions, reconcile accounts, manage bills, and support multi-client accounting workflows",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "More than 85,000 businesses have used QuickBooks in Claude, with 80% returning.",
+          "quote": "More than 85,000 businesses have already used QuickBooks in Claude, with 80% returning"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nasdaq and NYSE Arca expand stock trading to 23 hours a day, five days a week",
+      "quote": "Nasdaq and NYSE Arca have expanded trading to 23 hours a day, five days a week, responding to growing global investor demand and competitive pressure from 24/7 crypto markets and tokenized securities.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nasdaq",
+      "aliases": ["NYSE Arca"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Capital One acquired Discover for $35 billion (earlier deal, cited as context)",
+      "quote": "Capital One has already migrated its debit card portfolio to Discover following its $35 billion acquisition and is now testing credit cards on its own network, including a Quicksilver card with enhanced cashback rewards.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "mention_type": "passing",
+      "company": "Discover",
+      "aliases": [],
+      "description": "Card network",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Capital One",
+      "acquirer_type": "company",
+      "price": {"amount": 35000000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Capital One tests credit cards on its own Discover network; Mastercard fights to keep the business",
+      "quote": "Capital One has already migrated its debit card portfolio to Discover following its $35 billion acquisition and is now testing credit cards on its own network, including a Quicksilver card with enhanced cashback rewards.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Capital One",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "A migration would threaten Mastercard's transaction volume and pricing power.",
+          "quote": "The potential migration threatens Mastercard's transaction volume and pricing power, while allowing Capital One to capture more payment economics by vertically integrating card issuance and network processing."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI and Anthropic say researchers at both firms found long-standing cryptography weaknesses, no immediate threat",
+      "quote": "OpenAI and Anthropic say researchers at both firms separately found long-standing weaknesses in the math behind some internet cryptography that pose no immediate public threat, and they are withholding their methods while backing a faster move to post-quantum standards.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["Anthropic"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "HSBC paused non-essential technology changes to prioritize cybersecurity.",
+          "quote": "Simon Taylor examines how AI-driven cryptographic advances are accelerating the migration to post-quantum encryption, with HSBC pausing non-essential technology changes to prioritize cybersecurity."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Vista Equity Partners reportedly cutting Manhattan office footprint by more than half as AI reduces staffing needs",
+      "quote": "Vista Equity Partners is reportedly cutting its Manhattan office footprint by more than half as AI reduces the private equity firm's need for junior investment professionals and back-office employees.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Vista Equity Partners",
+      "aliases": ["Vista Equity"],
+      "description": "Private equity firm",
+      "hq": [],
+      "status_note": "reportedly",
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Walmart says shoppers arriving through AI agents convert at higher rates",
+      "quote": "Chief Growth Officer Seth Dallaire told a UBS conference that shoppers arriving through AI agents buy at higher rates than Walmart has historically seen, because they have done their research first.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Walmart",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

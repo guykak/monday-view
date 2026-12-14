@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-08",
+  "sent_at": "2026-12-08T01:04:35.000Z",
+  "subject": "Tesla and SpaceX talks collapse, Dario Amodei on pacing AI with China",
+  "notes": "Issue is headed 'Mon, Dec 7'; headlines appear in capitals in the text body and are quoted as read. Tesla/SpaceX: the issue calls it a merger / business combination and does not say which side is the target; SpaceX is entered as company and Tesla as the other party. Jane Street's $3B CoreWeave investment is entered as 'other' (market_move) because the issue does not describe it as a private funding round. Higgsfield: $1.5B+ is the total of the Series B after the extension, including the original $400M; the size of the extension alone is not stated.",
+  "stories": [
+    {
+      "headline": "Tesla ends merger talks with SpaceX after special committees fail to agree on terms, including valuation",
+      "quote": "TESLA TERMINATES MERGER DISCUSSIONS WITH SPACEX AFTER THE SPECIAL COMMITTEES OF BOTH COMPANIES FAILED TO AGREE ON TERMS, INCLUDING VALUATION; TSLA FALLS 10.36%",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "abandoned", "mention_type": "story",
+      "company": "SpaceX", "aliases": ["Tesla"], "description": null, "hq": [],
+      "stake": null, "acquirer": "Tesla", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": true, "is_pe_buy_and_build": false,
+      "status_note": "talks terminated", "tech_area": "space", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Tesla statement: discussions on a potential business combination terminated; Tesla Special Committee dissolved", "quote": "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated."},
+        {"date": null, "text": "TSLA fell 10.36%", "quote": "TSLA FALLS 10.36%"},
+        {"date": null, "text": "A commenter says Bloomberg, the FT and CNBC reported as recently as last week that the sides were racing to sign an all-stock deal before year-end", "quote": "As recently as last week, Bloomberg, the FT, and CNBC were reporting that the two sides were racing to sign an all-stock deal before year-end."}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Dario Amodei says the US should pause AI only if China joins a verifiable global pause",
+      "quote": "DARIO AMODEI SAYS THE US SHOULD ONLY PAUSE AI IF CHINA JOINS A VERIFIABLE GLOBAL PAUSE; A LIKELIER SLOWDOWN PAIRS REGULATION IN DEMOCRACIES WITH CURBS ON CHINA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Amodei defends Anthropic's AI policy record, citing SB 1047 and SB 53", "quote": "DARIO AMODEI DEFENDS ANTHROPIC'S AI POLICY RECORD, SAYING IT PUSHED FOR “THE STRONGEST AI SAFETY LEGISLATION WE THINK IS POSSIBLE”, INCLUDING SB 1047 AND SB 53"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Chinese filings detail Nvidia's 2020 'secret agreement' with Beijing to secure its Mellanox acquisition",
+      "quote": "CHINESE FILINGS DETAIL NVIDIA'S 2020 “SECRET AGREEMENT” WITH BEIJING TO SECURE NVIDIA'S MELLANOX ACQUISITION, INCLUDING TO “KEEP SUPPLYING” NVIDIA GPUS TO CHINA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "JD Vance says Jensen Huang is not under DOJ investigation and that Congress should tighten export controls", "quote": "JD VANCE SAYS JENSEN HUANG WAS TOLD HE ISN'T UNDER DOJ INVESTIGATION, “AND HE HASN'T BEEN”, AND HUANG'S TESTIMONY SHOWS CONGRESS SHOULD TIGHTEN EXPORT CONTROLS"},
+        {"date": null, "text": "Nvidia may have to reveal the dollar volume of its transactions with Megaspeed", "quote": "THE JENSEN HUANG SCANDAL COULD FORCE NVIDIA TO REVEAL THE DOLLAR VOLUME OF ITS TRANSACTIONS WITH MEGASPEED, A FIGURE THE COMPANY HAS SO FAR AVOIDED DISCLOSING"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia's acquisition of Mellanox, cited as context for the 2020 agreement with Beijing",
+      "quote": "CHINESE FILINGS DETAIL NVIDIA'S 2020 “SECRET AGREEMENT” WITH BEIJING TO SECURE NVIDIA'S MELLANOX ACQUISITION, INCLUDING TO “KEEP SUPPLYING” NVIDIA GPUS TO CHINA",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "Mellanox", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "Nvidia", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "House committees release 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview",
+      "quote": "THE HOUSE FOREIGN AFFAIRS AND CHINA COMMITTEES RELEASE A 183-PAGE TRANSCRIPT OF NVIDIA GENERAL COUNSEL TIM TETER'S CLOSED-DOOR INTERVIEW LAST WEEK",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Teter said he told Jensen Huang right away of an Oct. 2025 Megaspeed sales block, contradicting Huang", "quote": "TRANSCRIPT: TIM TETER SAID HE TOLD JENSEN HUANG “RIGHT AWAY” OF AN OCT. 2025 MEGASPEED SALES BLOCK, CONTRADICTING HUANG, WHO SAID HE LEARNED “QUITE A BIT LATER”"},
+        {"date": null, "text": "Nvidia's board asked Teter whether he would resign if it reinstated Jensen Huang as CEO", "quote": "TRANSCRIPT: NVIDIA'S BOARD ASKED TIM TETER WHETHER HE WOULD RESIGN IF IT REINSTATED JENSEN HUANG AS CEO; TETER RESPONDED HE WANTED TO STAY AND HELP THE COMPANY"},
+        {"date": null, "text": "Teter said Nvidia blocked several Super Micro deals over concerns about potential end users", "quote": "TRANSCRIPT: TIM TETER SAID NVIDIA BLOCKED SEVERAL SUPER MICRO DEALS OVER CONCERNS ABOUT POTENTIAL END USERS; NVIDIA TRACKS WHO BUYS ITS CHIPS VIA SERVER MAKERS"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Blue Origin raised $10B+ in its first external round at a $140B+ valuation",
+      "quote": "BLUE ORIGIN RAISED $10B+ FROM AMAZON, COATUE, ACCEL, OPENAI, AND NVIDIA IN ITS FIRST EXTERNAL ROUND, AT A $140B+ VALUATION; SOURCES SAY JEFF BEZOS INVESTED $2B",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Blue Origin", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": "first external round", "is_combined_round": false,
+      "equity_amount": 10000000000, "currency": "USD", "amount_qualifier": "at_least",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 140000000000, "currency": "USD", "qualifier": "at_least"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "space", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Sources say Jeff Bezos invested $2B", "quote": "SOURCES SAY JEFF BEZOS INVESTED $2B"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "The New York Times agrees to acquire Letterboxd for $330M, set to close by early 2027",
+      "quote": "THE NYT AGREES TO ACQUIRE LETTERBOXD FOR $330M, SET TO CLOSE BY EARLY 2027, ADDING 35M MONTHLY USERS TO ITS PRODUCTS; LETTERBOXD PROJECTS ~$15M IN 2026 EARNINGS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "story",
+      "company": "Letterboxd", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "The New York Times", "acquirer_type": "company",
+      "price": {"amount": 330000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "non_raise_figures": [
+        {"kind": "users", "text": "35M monthly users"},
+        {"kind": "other", "text": "Letterboxd projects ~$15M in 2026 earnings"}
+      ],
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Deal set to close by early 2027", "quote": "THE NYT AGREES TO ACQUIRE LETTERBOXD FOR $330M, SET TO CLOSE BY EARLY 2027"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Have I Been Pwned: DoorDash breach affects 273M+ customers",
+      "quote": "HAVE I BEEN PWNED: DOORDASH'S BREACH AFFECTS 273M+ CUSTOMERS; THE LEAKED DATA INCLUDES CUSTOMER NAMES, EMAIL ADDRESSES, PHONE NUMBERS, AND DROP-OFF LOCATIONS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "DoorDash", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Greg Brockman is OpenAI's de facto number two ahead of its IPO",
+      "quote": "GREG BROCKMAN HAS BECOME OPENAI'S DE FACTO NUMBER TWO, OVERSEEING MORE THAN HALF THE COMPANY, AS HE IS TASKED WITH BRINGING DISCIPLINE AND FOCUS BEFORE ITS IPO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "passing",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "California lawmakers introduce the ASSURE Act on AI company audits and emergency powers to halt training",
+      "quote": "CALIFORNIA LAWMAKERS INTRODUCE THE ASSURE ACT, WHICH WOULD EMBED AUDITORS INSIDE AI COMPANIES AND GIVE STATE OFFICIALS EMERGENCY POWERS TO HALT MODEL TRAINING",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "AI coding startup Anything says it is winding down its AI app builder by January 4",
+      "quote": "AI CODING STARTUP ANYTHING SAYS IT IS WINDING DOWN ITS AI-POWERED APP BUILDER BY JANUARY 4; ANYTHING HAD RAISED $11M AT A $100M VALUATION IN SEPTEMBER 2025",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anything", "aliases": [], "description": "AI coding startup with an AI-powered app builder", "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": "2027-01-04", "text": "App builder to be wound down by January 4", "quote": "AI CODING STARTUP ANYTHING SAYS IT IS WINDING DOWN ITS AI-POWERED APP BUILDER BY JANUARY 4"},
+        {"date": null, "text": "Anything had raised $11M at a $100M valuation in September 2025", "quote": "ANYTHING HAD RAISED $11M AT A $100M VALUATION IN SEPTEMBER 2025"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anything raised $11M at a $100M valuation in September 2025",
+      "quote": "AI CODING STARTUP ANYTHING SAYS IT IS WINDING DOWN ITS AI-POWERED APP BUILDER BY JANUARY 4; ANYTHING HAD RAISED $11M AT A $100M VALUATION IN SEPTEMBER 2025",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Anything", "aliases": [], "description": "AI coding startup with an AI-powered app builder", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 11000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 100000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jane Street invests $3B more in CoreWeave; CoreWeave also raises ~$650M",
+      "quote": "JANE STREET INVESTS $3B MORE IN COREWEAVE TO FUND ITS BACKLOG OF OPERATIONS THROUGH THE END OF 2027, AFTER INVESTING $1B IN APRIL; COREWEAVE ALSO RAISES ~$650M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "CoreWeave", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Jane Street invests $3B more in CoreWeave to fund its backlog through the end of 2027", "quote": "JANE STREET INVESTS $3B MORE IN COREWEAVE TO FUND ITS BACKLOG OF OPERATIONS THROUGH THE END OF 2027"},
+        {"date": null, "text": "Jane Street had invested $1B in April", "quote": "AFTER INVESTING $1B IN APRIL"},
+        {"date": null, "text": "CoreWeave also raises about $650M", "quote": "COREWEAVE ALSO RAISES ~$650M"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: Anthropic found a weakness in elliptic curve cryptography in October; OpenAI largely replicated it in November",
+      "quote": "SOURCES: ANTHROPIC FOUND A WEAKNESS IN ELLIPTIC CURVE CRYPTOGRAPHY IN OCTOBER, AND OPENAI LARGELY REPLICATED IT IN NOVEMBER, RAISING FEARS AT THE NSA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": ["OpenAI"], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "MiniMax is limiting access to some M4 capabilities and delaying its weights release over concerns about AI breaking encryption", "quote": "MINIMAX'S AI SAFETY HEAD SAYS MINIMAX IS LIMITING ACCESS TO SOME CAPABILITIES OF M4 AND DELAYING ITS WEIGHTS RELEASE AMID CONCERNS ABOUT AI BREAKING ENCRYPTION"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Verizon agrees to acquire PE-owned broadband operator Fidium for about $6.5B",
+      "quote": "VERIZON AGREES TO ACQUIRE PE-OWNED BROADBAND OPERATOR FIDIUM FOR ~$6.5B AND MID-BAND WIRELESS SPECTRUM LICENSES ACROSS 98 US MARKETS FROM ARRAY FOR $1.5B",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "Fidium", "aliases": [], "description": "PE-owned broadband operator", "hq": [],
+      "stake": null, "acquirer": "Verizon", "acquirer_type": "company",
+      "price": {"amount": 6500000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Verizon also agrees to buy mid-band wireless spectrum licenses across 98 US markets from Array for $1.5B", "quote": "AND MID-BAND WIRELESS SPECTRUM LICENSES ACROSS 98 US MARKETS FROM ARRAY FOR $1.5B"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Koc agrees to acquire a 75% stake in German data center cooling maker Güntner in a deal valuing it at €1.69B",
+      "quote": "TURKISH CONGLOMERATE KOC AGREES TO ACQUIRE A 75% STAKE IN GERMAN DATA CENTER COOLING SYSTEMS MAKER GÜNTNER, IN A DEAL VALUING IT AT €1.69B, CLOSING IN H1 2027",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "Güntner", "aliases": [], "description": "Data center cooling systems maker", "hq": [{"city": null, "country": "DE"}],
+      "stake": "majority", "acquirer": "Koc", "acquirer_type": "company", "price": null,
+      "valuation": {"amount": 1690000000, "currency": "EUR", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "75% stake; deal values Güntner at €1.69B; closing in H1 2027", "quote": "A 75% STAKE IN GERMAN DATA CENTER COOLING SYSTEMS MAKER GÜNTNER, IN A DEAL VALUING IT AT €1.69B, CLOSING IN H1 2027"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "WHI Holdings postpones its ~$652M Japan IPO after a data leak",
+      "quote": "FILING: JAPANESE HR SOFTWARE PROVIDER WHI HOLDINGS POSTPONES WHAT WAS SET TO BE JAPAN'S BIGGEST IPO OF 2026 AFTER A DATA LEAK DERAILED THE ~$652M LISTING PLAN",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "deal_list",
+      "company": "WHI Holdings", "aliases": [], "description": "Japanese HR software provider", "hq": [{"city": null, "country": "JP"}],
+      "status_note": "postponed",
+      "facts": [
+        {"date": null, "text": "Listing plan of about $652M, set to be Japan's biggest IPO of 2026, postponed after a data leak", "quote": "POSTPONES WHAT WAS SET TO BE JAPAN'S BIGGEST IPO OF 2026 AFTER A DATA LEAK DERAILED THE ~$652M LISTING PLAN"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SmartNews and its backers raised ~$70.3M in a Tokyo IPO valuing it at ~$270M",
+      "quote": "JAPANESE NEWS AGGREGATION APP SMARTNEWS AND ITS BACKERS RAISED ~$70.3M IN A TOKYO IPO, VALUING THE COMPANY AT ~$270M; IT WAS VALUED AT ~$2B AFTER A 2021 RAISE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "priced", "mention_type": "deal_list",
+      "company": "SmartNews", "aliases": [], "description": "Japanese news aggregation app", "hq": [{"city": null, "country": "JP"}],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "SmartNews and its backers raised about $70.3M in a Tokyo IPO, valuing the company at about $270M", "quote": "SMARTNEWS AND ITS BACKERS RAISED ~$70.3M IN A TOKYO IPO, VALUING THE COMPANY AT ~$270M"},
+        {"date": null, "text": "It was valued at about $2B after a 2021 raise", "quote": "IT WAS VALUED AT ~$2B AFTER A 2021 RAISE"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "SmartNews was valued at ~$2B after a 2021 raise",
+      "quote": "JAPANESE NEWS AGGREGATION APP SMARTNEWS AND ITS BACKERS RAISED ~$70.3M IN A TOKYO IPO, VALUING THE COMPANY AT ~$270M; IT WAS VALUED AT ~$2B AFTER A 2021 RAISE",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "SmartNews", "aliases": [], "description": "Japanese news aggregation app", "hq": [{"city": null, "country": "JP"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 2000000000, "currency": "USD", "qualifier": "about"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sources: Higgsfield nears an extension taking its $400M Series B to $1.5B+ at a ~$15B valuation",
+      "quote": "SOURCES: AI VIDEO STARTUP HIGGSFIELD NEARS AN EXTENSION TO ITS $400M SERIES B THAT TAKES THE ROUND TO $1.5B+ AND VALUES IT AT ~$15B, UP FROM $5.4B IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "deal_list",
+      "company": "Higgsfield", "aliases": [], "description": "AI video startup", "hq": [],
+      "stage": "extension", "stage_as_written": "extension to its $400M Series B", "is_combined_round": false,
+      "equity_amount": 1500000000, "currency": "USD", "amount_qualifier": "at_least",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 15000000000, "currency": "USD", "qualifier": "about"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "nearing", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "$1.5B+ is the size of the whole Series B after the extension, including the original $400M", "quote": "AN EXTENSION TO ITS $400M SERIES B THAT TAKES THE ROUND TO $1.5B+"},
+        {"date": null, "text": "Earlier valuation of $5.4B in August", "quote": "VALUES IT AT ~$15B, UP FROM $5.4B IN AUGUST"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Viktor raised a $100M Series B led by DST at a $2B valuation",
+      "quote": "POLAND-BASED VIKTOR, WHICH BUILDS AN AI AGENT THAT OPERATES LIKE A VIRTUAL COWORKER, RAISED A $100M SERIES B LED BY DST AT A $2B VALUATION, UP FROM $450M IN MAY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Viktor", "aliases": [], "description": "Builds an AI agent that operates like a virtual coworker", "hq": [{"city": null, "country": "PL"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 2000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["DST"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $450M in May", "quote": "AT A $2B VALUATION, UP FROM $450M IN MAY"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "DatologyAI raised a $100M Series B at a $1B valuation",
+      "quote": "DATOLOGYAI, WHICH CURATES AND GENERATES AI TRAINING DATA INSIDE CUSTOMERS' PRIVATE CLOUDS TO CUT COMPUTE NEEDS, RAISED A $100M SERIES B AT A $1B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "DatologyAI", "aliases": [], "description": "Curates and generates AI training data inside customers' private clouds", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Augment raised a $100M Series B led by Generation Investment Management",
+      "quote": "AUGMENT, WHICH DEVELOPS AI AGENTS FOR LOGISTICS WORKFLOWS, RAISED A $100M SERIES B LED BY GENERATION INVESTMENT MANAGEMENT, TAKING ITS TOTAL FUNDING TO $210M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Augment", "aliases": [], "description": "Develops AI agents for logistics workflows", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "other", "text": "total funding $210M"}],
+      "leads": ["Generation Investment Management"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Outset raised an $80M Series C led by Scale Venture Partners at an $800M valuation",
+      "quote": "OUTSET, WHOSE AI AGENTS HELP MICROSOFT AND OTHER COMPANIES CONDUCT CUSTOMER SURVEYS, RAISED AN $80M SERIES C LED BY SCALE VENTURE PARTNERS AT AN $800M VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Outset", "aliases": [], "description": "AI agents that help companies conduct customer surveys", "hq": [],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 80000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 800000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Scale Venture Partners"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sarwa raised a $40M Series C led by Portage; sources say at a $100M+ valuation",
+      "quote": "ABU DHABI-BASED TRADING PLATFORM SARWA RAISED A $40M SERIES C LED BY PORTAGE, WITH TENCENT AND INOVIA CAPITAL PARTICIPATING, SOURCES SAY AT A $100M+ VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sarwa", "aliases": [], "description": "Trading platform", "hq": [{"city": "Abu Dhabi", "country": "AE"}],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 100000000, "currency": "USD", "qualifier": "at_least"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Portage"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "The $100M+ valuation is attributed to sources", "quote": "SOURCES SAY AT A $100M+ VALUATION"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sunrise Robotics raised a $40M Series A led by Atomico",
+      "quote": "SLOVENIA-BASED SUNRISE ROBOTICS, WHICH BUILDS AI-POWERED ROBOTIC WORK CELLS TO HELP FACTORIES IN EUROPE AUTOMATE TASKS, RAISED A $40M SERIES A LED BY ATOMICO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sunrise Robotics", "aliases": [], "description": "Builds AI-powered robotic work cells to help factories automate tasks", "hq": [{"city": null, "country": "SI"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 40000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Atomico"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Arondite raised a $30M Series A led by HV Capital",
+      "quote": "LONDON-BASED ARONDITE, WHOSE AI TOOLS HELP MILITARIES MANAGE DRONES, ROBOTS, AND SENSORS FROM DIFFERENT MANUFACTURERS, RAISED A $30M SERIES A LED BY HV CAPITAL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Arondite", "aliases": [], "description": "AI tools helping militaries manage drones, robots and sensors", "hq": [{"city": "London", "country": "GB"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 30000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["HV Capital"], "founder_leads": [], "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Mint Security emerges from stealth with a $27M Series A led by Accel and Dell",
+      "quote": "TEL AVIV-BASED MINT SECURITY, WHICH MONITORS AND SECURES AI AGENTS ACROSS CORPORATE ENDPOINTS, EMERGES FROM STEALTH WITH A $27M SERIES A LED BY ACCEL AND DELL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Mint Security", "aliases": [], "description": "Monitors and secures AI agents across corporate endpoints", "hq": [{"city": "Tel Aviv", "country": "IL"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 27000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Accel", "Dell"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Kora Security emerges from stealth with a $20M seed led by Team8 and Striker",
+      "quote": "KORA SECURITY, WHICH BUILDS SECURITY AI AGENTS FOR CUSTOMERS USING PRE-BUILT INTEGRATIONS, EMERGES FROM STEALTH WITH A $20M SEED LED BY TEAM8 AND STRIKER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Kora Security", "aliases": [], "description": "Builds security AI agents for customers using pre-built integrations", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Team8", "Striker"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Qiz raised a $19M Series A led by Team8",
+      "quote": "TEL AVIV-BASED QIZ, WHICH HELPS COMPANIES MIGRATE THEIR SECURITY SYSTEMS TO FEDERALLY RECOMMENDED STANDARDS OF PROTECTION, RAISED A $19M SERIES A LED BY TEAM8",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Qiz", "aliases": [], "description": "Helps companies migrate security systems to federally recommended standards", "hq": [{"city": "Tel Aviv", "country": "IL"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 19000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Team8"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

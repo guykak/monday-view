@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-17968216826998210c0880889@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-09",
+  "sent_at": "2026-12-09T13:09:23.000Z",
+  "subject": "Exclusive: Exa’s $500M Series D",
+  "notes": "The extracted body text held only the subject line, the preheader and a 'your email client might not support HTML' stub (812 characters from a 193,125-character message). The issue's article and deal lists were not readable, so only the headline round is extracted. tech_area is null because the readable text does not say what Exa builds.",
+  "stories": [
+    {
+      "headline": "Exa raises $500M Series D at a $7 billion valuation",
+      "quote": "Exclusive: Exa’s $500M Series D",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "story",
+      "company": "Exa",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "series_d_plus",
+      "stage_as_written": "Series D",
+      "is_combined_round": false,
+      "equity_amount": 500000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 7000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The raise brings Exa's valuation to $7 billion.",
+          "quote": "The fresh raise brings the startup’s valuation to an eye-watering $7 billion."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

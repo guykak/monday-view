@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a25b25bbec-1ed8608a-3f3d-4829-9927-6cdabd4e0fc2-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-09",
+  "sent_at": "2026-12-09T14:12:09.000Z",
+  "subject": "Tesla & SpaceX end merger talks 🤝, Nvidia made a deal 🇨🇳, SpaceX emissions 🏭",
+  "notes": "Tesla/SpaceX merger: the issue calls it a 'combination' and does not say which company would acquire the other; entered under SpaceX with Tesla as an alias and acquirer left null.",
+  "stories": [
+    {
+      "headline": "Tesla and SpaceX end merger talks after special committees fail to agree on valuation",
+      "quote": "According to a Tesla SEC filing, the independent special committees that Tesla and SpaceX set up to negotiate a combination couldn't agree on terms, with valuation as the main sticking point.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "abandoned",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": ["Tesla"],
+      "description": null,
+      "hq": [],
+      "stake": null,
+      "acquirer": null,
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": true,
+      "is_pe_buy_and_build": false,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Both special committees have been dissolved; Musk had recused himself from the talks.",
+          "quote": "Both committees have been dissolved, and Musk had recused himself from the talks."
+        },
+        {
+          "date": null,
+          "text": "The deal would have been the largest merger ever; Bloomberg had reported it could close as soon as December.",
+          "quote": "The deal would have been the largest merger ever, and Bloomberg had reported it could close as soon as December."
+        },
+        {
+          "date": null,
+          "text": "Tesla shares fell about 12% in early trading.",
+          "quote": "Tesla shares fell about 12% in early trading."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia bought Mellanox for $6.9 billion in 2020",
+      "quote": "To win Chinese approval for its $6.9 billion Mellanox purchase in 2020, Nvidia agreed to seven conditions, two of them kept confidential, including commitments to keep supplying GPUs and Mellanox hardware to China.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": null,
+      "mention_type": "passing",
+      "company": "Mellanox",
+      "aliases": [],
+      "description": "Networking and interconnect hardware",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Nvidia",
+      "acquirer_type": "company",
+      "price": {"amount": 6900000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "chips_photonics",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia's undisclosed 2020 conditions with China's regulator kept Mellanox hardware flowing to China",
+      "quote": "To win Chinese approval for its $6.9 billion Mellanox purchase in 2020, Nvidia agreed to seven conditions, two of them kept confidential, including commitments to keep supplying GPUs and Mellanox hardware to China.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": ["NVIDIA"],
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "After US export controls in 2022, Chinese firms used Mellanox interconnects to tie weaker chips into stronger AI clusters.",
+          "quote": "Once US export controls hit in 2022, Chinese firms used Mellanox interconnects to tie weaker chips into stronger AI clusters."
+        },
+        {
+          "date": null,
+          "text": "DeepSeek and state-linked operators running H800 clusters of up to about 1,000 chips took that approach.",
+          "quote": "DeepSeek took that approach, and so did state-linked operators running H800 clusters of up to about 1,000 chips."
+        },
+        {
+          "date": null,
+          "text": "Nvidia says it has always complied with export rules.",
+          "quote": "Nvidia says it has always complied with export rules."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NASA picks Rocket Lab and Impulse Space to fly its Geospace Dynamics Constellation",
+      "quote": "Rocket Lab will carry four NASA instruments on a Photon spacecraft and launch it on Electron under a $31 million to $36 million award. Impulse Space gets about $14 million to fly a GDC spacecraft built on its Mira platform.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Rocket Lab",
+      "aliases": ["Impulse Space", "NASA"],
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Rocket Lab award of $31 million to $36 million to carry four NASA instruments on a Photon spacecraft launched on Electron.",
+          "quote": "Rocket Lab will carry four NASA instruments on a Photon spacecraft and launch it on Electron under a $31 million to $36 million award."
+        },
+        {
+          "date": null,
+          "text": "Impulse Space gets about $14 million to fly a GDC spacecraft built on its Mira platform.",
+          "quote": "Impulse Space gets about $14 million to fly a GDC spacecraft built on its Mira platform."
+        },
+        {
+          "date": null,
+          "text": "A single pathfinder spacecraft launches no earlier than late 2027.",
+          "quote": "A single pathfinder spacecraft launches no earlier than late 2027, with the full constellation after it."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "MIT uses NASA's TEMPO satellite to measure NOx emissions from the Colossus 2 data center in Memphis",
+      "quote": "The site has mostly run on temporary gas turbines without emissions controls, and it averaged about 870 kg of NOx per hour, peaking at 1,250 kg/h.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": ["xAI"],
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "MIT checked the method against seven power plants, then applied it to SpaceX's Colossus 2 data center in Memphis.",
+          "quote": "The team checked the method against reported stack data from seven power plants, then pointed it at SpaceX's Colossus 2 data center in Memphis."
+        },
+        {
+          "date": null,
+          "text": "Measured emissions are roughly 19 times what standard controls would allow.",
+          "quote": "That's roughly 19 times what standard controls would allow."
+        },
+        {
+          "date": null,
+          "text": "The team says it is the first satellite-based measurement of a data center's emissions.",
+          "quote": "The team says it's the first satellite-based measurement of a data center's emissions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Samsung raises DRAM prices by another 20% in Q4 2026",
+      "quote": "Samsung raised DRAM prices by another 20% in Q4 2026, resulting in a 274.4% cumulative increase since Q4 2025.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Samsung",
+      "aliases": [],
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "DDR5 prices rose from $8.7 in October 2025 to $48 in September 2026, with spot prices higher.",
+          "quote": "DDR5 prices soared from $8.7 in October 2025 to $48 in September 2026, with spot prices even higher."
+        },
+        {
+          "date": null,
+          "text": "2027 supply constraints persist despite long-term agreements.",
+          "quote": "Consumers find memory upgrades increasingly unaffordable, and 2027 supply constraints persist despite long-term agreements."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Blue Origin raises more than $10 billion Series A at a $140 billion-plus valuation, led by Coatue and Jeff Bezos",
+      "quote": "BLUE ORIGIN RAISES MORE THAN $10 BILLION AT A $140 BILLION-PLUS VALUATION (1 MINUTE READ) [15] \n\n This oversubscribed Series A is Blue Origin's first outside funding. Coatue and Jeff Bezos led it",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Blue Origin",
+      "aliases": [],
+      "description": "Flies New Glenn; building TeraWave and Project Sunrise satellite constellations",
+      "hq": [],
+      "stage": "series_a",
+      "stage_as_written": "Series A",
+      "is_combined_round": false,
+      "equity_amount": 10000000000,
+      "currency": "USD",
+      "amount_qualifier": "more_than",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 140000000000, "currency": "USD", "qualifier": "at_least"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Coatue", "Jeff Bezos"],
+      "founder_leads": [],
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Other participants: Accel, Fidelity, Goldman Sachs, JPMorganChase, Khosla, Amazon, NVIDIA and OpenAI.",
+          "quote": "Coatue and Jeff Bezos led it, and Accel, Fidelity, Goldman Sachs, JPMorganChase, Khosla, Amazon, NVIDIA, and OpenAI joined."
+        },
+        {
+          "date": null,
+          "text": "The same week, Amazon booked 120 New Glenn launches and New Glenn's second stage passed its first hotfire acceptance test.",
+          "quote": "The same week, Amazon booked 120 New Glenn launches and New Glenn's second stage passed its first hotfire acceptance test at Stennis."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US indictment says three men, including a Super Micro co-founder, diverted $2.5B in Nvidia GPU servers to Megaspeed",
+      "quote": "A superseding indictment in New York says Wally Liaw, Sam Shao, and Steven Chang bought about $2.5 billion in servers carrying Nvidia B200 and H200 GPUs to resell to Megaspeed.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Super Micro",
+      "aliases": ["Megaspeed", "Nvidia"],
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Motional launches fully driverless robotaxi service with Uber in Las Vegas",
+      "quote": "Motional launched a fully driverless robotaxi service with Uber in Las Vegas, offering rides in all-electric IONIQ 5s between major locations on the Strip and beyond.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Motional",
+      "aliases": ["Uber"],
+      "hq": [],
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "AMD buys robot simulation startup Robotec.ai",
+      "quote": "AMD bought Warsaw-based Robotec.ai, which makes digital-twin and hardware-in-the-loop testing software for robots and autonomous vehicles.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Robotec.ai",
+      "aliases": ["ROBOTEC.AI"],
+      "description": "Digital-twin and hardware-in-the-loop testing software for robots and autonomous vehicles",
+      "hq": [{"city": "Warsaw", "country": "PL"}],
+      "stake": null,
+      "acquirer": "AMD",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

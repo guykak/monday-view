@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261208135707.3.174aac82edf45cad@mg-d1.substack.com>",
+  "family": "Not Boring",
+  "letter": "Not Boring",
+  "issue_date": "2026-12-08",
+  "sent_at": "2026-12-08T13:57:07.000Z",
+  "subject": "The Shape of Cars to Come",
+  "notes": "Guest essay on automotive history by the CEO of TELO Trucks; no current deal news. Only two older deals are cited as historical context. TELO states it has spent less than $25M to date, but no funding round is reported.",
+  "stories": [
+    {
+      "headline": "Velodyne merged into Ouster during lidar industry consolidation (historical context)",
+      "quote": "Velodyne merged into Ouster, and many others collapsed or were absorbed.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": null,
+      "mention_type": "passing",
+      "company": "Velodyne",
+      "aliases": [],
+      "description": "LiDAR maker",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Ouster",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "chips_photonics",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The LiDAR industry went public through SPAC deals in 2020-21 and then consolidated.",
+          "quote": "The LiDAR industry, which went public through a wave of SPAC deals in 2020–21, consolidated hard."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "GM sold magnet maker Magnequench in 1995 for about $70M to a consortium including two Chinese state-linked metals companies (historical context)",
+      "quote": "In 1995, as part of shedding non-core businesses, GM sold Magnequench for about $70 million to a consortium that included two Chinese state-linked metals companies.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "status_note": null,
+      "mention_type": "passing",
+      "company": "Magnequench",
+      "aliases": [],
+      "description": "GM division making neodymium-iron-boron permanent magnets",
+      "hq": [],
+      "stake": null,
+      "acquirer": "a consortium that included two Chinese state-linked metals companies",
+      "acquirer_type": null,
+      "price": {"amount": 70000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "GM built a factory for the magnet in Anderson, Indiana, under the Magnequench division.",
+          "quote": "GM built a factory for it in Anderson, Indiana, under a division called Magnequench."
+        },
+        {
+          "date": null,
+          "text": "Within about a decade of the sale, US production had moved to China.",
+          "quote": "Within about a decade, its US production had moved to China."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

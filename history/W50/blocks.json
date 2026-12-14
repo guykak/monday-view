@@ -1,0 +1,791 @@
+{
+ "week": {
+  "monday": "2026-12-07",
+  "sunday": "2026-12-13",
+  "iso_week": 50,
+  "iso_year": 2026,
+  "label": "7–13 Dec 2026"
+ },
+ "headline": "Tesla and SpaceX ended their merger talks, and Europe's early-stage money went to AI applications, energy hardware and defence.",
+ "block1": {
+  "id": "acquisition:spacex:2026-12-07",
+  "company": "SpaceX",
+  "event_type": "acquisition",
+  "families": [
+   "TLDR",
+   "TechCrunch Mobility",
+   "Techmeme"
+  ],
+  "n_families": 3,
+  "dots": "●●●",
+  "status_history": [
+   {
+    "status": "abandoned",
+    "date": "2026-12-07",
+    "family": "Techmeme"
+   }
+  ],
+  "new_statuses": [
+   {
+    "status": "abandoned",
+    "date": "2026-12-07",
+    "family": "Techmeme"
+   }
+  ],
+  "title": "Tesla and SpaceX end merger talks",
+  "facts": [
+   {
+    "date": "2026-12-07",
+    "text": "Tesla terminated merger discussions with SpaceX after the special committees of both companies failed to agree on terms, including valuation. Tesla shares fell 10.36%.",
+    "sources": [
+     {
+      "file": "2026-12-08_techmeme_1cbb9f7e.json",
+      "quote": "TESLA TERMINATES MERGER DISCUSSIONS WITH SPACEX AFTER THE SPECIAL COMMITTEES OF BOTH COMPANIES FAILED TO AGREE ON TERMS, INCLUDING VALUATION; TSLA FALLS 10.36%"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "text": "Tesla's statement: the Tesla Special Committee has been dissolved and its advisors' engagements terminated.",
+    "sources": [
+     {
+      "file": "2026-12-08_techmeme_1cbb9f7e.json",
+      "quote": "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "text": "TLDR, citing a Tesla SEC filing: valuation was the main sticking point. Both committees have been dissolved, and Musk had recused himself from the talks.",
+    "sources": [
+     {
+      "file": "2026-12-09_tldr_4cae6de2.json",
+      "quote": "According to a Tesla SEC filing, the independent special committees that Tesla and SpaceX set up to negotiate a combination couldn't agree on terms, with valuation as the main sticking point."
+     },
+     {
+      "file": "2026-12-09_tldr_4cae6de2.json",
+      "quote": "Both committees have been dissolved, and Musk had recused himself from the talks."
+     }
+    ]
+   }
+  ],
+  "for_us": "last week's largest pending deal is off, and the stated reason is price. It concerned one founder's companies and says little about how early-stage rounds are priced.",
+  "runner_up": {
+   "company": "Mimic",
+   "n_families": 3
+  }
+ },
+ "block2": {
+  "count_world": 39,
+  "count_europe": 16,
+  "mix_world": {
+   "family": "Techmeme",
+   "carried": 20,
+   "total": 39,
+   "without": 22,
+   "dominant": true,
+   "label": "worldwide"
+  },
+  "mix_europe": {
+   "family": "Sifted",
+   "carried": 12,
+   "total": 16,
+   "without": 9,
+   "dominant": true,
+   "label": "Europe"
+  },
+  "big_early_world": 5,
+  "big_early_europe": [],
+  "big_early_rest_of_world": 5,
+  "area_table": [
+   {
+    "area": "ai_applications",
+    "label": "AI applications and agents",
+    "rounds": 7
+   },
+   {
+    "area": "energy_climate_hardware",
+    "label": "Energy and climate hardware",
+    "rounds": 2
+   },
+   {
+    "area": "health",
+    "label": "Health",
+    "rounds": 2
+   },
+   {
+    "area": "fintech",
+    "label": "Fintech",
+    "rounds": 2
+   },
+   {
+    "area": "robotics_manufacturing",
+    "label": "Robotics and manufacturing",
+    "rounds": 1
+   },
+   {
+    "area": "quantum",
+    "label": "Quantum",
+    "rounds": 1
+   },
+   {
+    "area": "other",
+    "label": "Other",
+    "rounds": 1
+   }
+  ],
+  "area_total": 16,
+  "area_note_ok": true,
+  "named": [
+   {
+    "id": "round:latentworlds:2026-12-10",
+    "company": "LatentWorlds",
+    "hq": "Delft",
+    "hq_list": [
+     {
+      "city": "Delft",
+      "country": "NL",
+      "mentions": 2
+     }
+    ],
+    "amount": "€28m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "Northzone"
+    ],
+    "status_note": null,
+    "description": "Data infrastructure for Physical AI and robotics",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "robotics_manufacturing",
+    "usd": 30240000.000000004,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:electrogenos:2026-12-08",
+    "company": "Electrogenos",
+    "hq": "Oxford",
+    "hq_list": [
+     {
+      "city": "Oxford",
+      "country": "GB",
+      "mentions": 2
+     }
+    ],
+    "amount": "€6.71m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "J&H Grantham Environmental Trust",
+     "Boisei Investments"
+    ],
+    "status_note": null,
+    "description": "Develops electrolysers and catalysts to produce green hydrogen more cheaply",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 7246800.000000001,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:beebop:2026-12-09",
+    "company": "Beebop",
+    "hq": "Antwerp",
+    "hq_list": [
+     {
+      "city": "Antwerp",
+      "country": "BE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€18.4m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [],
+    "status_note": null,
+    "description": "Orchestration infrastructure for distributed energy",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 19872000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:quobly:2026-12-09",
+    "company": "Quobly",
+    "hq": "Grenoble",
+    "hq_list": [
+     {
+      "city": "Grenoble",
+      "country": "FR",
+      "mentions": 1
+     }
+    ],
+    "amount": "€25m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [],
+    "status_note": null,
+    "description": "Builds silicon-based quantum computers",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "quantum",
+    "usd": 27000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "notable_team": [],
+  "ids_world": [
+   "round:beebop:2026-12-09",
+   "round:blue-origin:2026-12-07",
+   "round:burger-index:2026-12-09",
+   "round:cathvision:2026-12-08",
+   "round:cellbricks-therapeutics:2026-12-10",
+   "round:concept:2026-12-08",
+   "round:dealercopilot:2026-12-10",
+   "round:donna:2026-12-10",
+   "round:dotfile:2026-12-09",
+   "round:electrogenos:2026-12-08",
+   "round:epana:2026-12-08",
+   "round:formal:2026-12-08",
+   "round:fundora:2026-12-07",
+   "round:hellobill:2026-12-10",
+   "round:hercules:2026-12-09",
+   "round:inco-ai:2026-12-08",
+   "round:kora-security:2026-12-07",
+   "round:latentworlds:2026-12-10",
+   "round:lynxight:2026-12-08",
+   "round:machina-games:2026-12-07",
+   "round:minml:2026-12-09",
+   "round:mint-security:2026-12-07",
+   "round:nava-holdings:2026-12-11",
+   "round:nord-quantique:2026-12-13",
+   "round:nyon-connect:2026-12-08",
+   "round:obin:2026-12-08",
+   "round:pengefix:2026-12-07",
+   "round:perfect:2026-12-11",
+   "round:qiz:2026-12-07",
+   "round:quobly:2026-12-09",
+   "round:rematiq:2026-12-13",
+   "round:tacit-labs:2026-12-10",
+   "round:trame-labs:2026-12-09",
+   "round:veridox:2026-12-07",
+   "round:white-circle:2026-12-08",
+   "round:world-mechanics:2026-12-10",
+   "round:zainar:2026-12-10",
+   "round:zoomlogi:2026-12-13",
+   "round:zoomlogi:2026-12-13:2"
+  ],
+  "ids_europe": [
+   "round:beebop:2026-12-09",
+   "round:burger-index:2026-12-09",
+   "round:cathvision:2026-12-08",
+   "round:cellbricks-therapeutics:2026-12-10",
+   "round:donna:2026-12-10",
+   "round:dotfile:2026-12-09",
+   "round:electrogenos:2026-12-08",
+   "round:fundora:2026-12-07",
+   "round:hellobill:2026-12-10",
+   "round:latentworlds:2026-12-10",
+   "round:minml:2026-12-09",
+   "round:nava-holdings:2026-12-11",
+   "round:nyon-connect:2026-12-08",
+   "round:quobly:2026-12-09",
+   "round:rematiq:2026-12-13",
+   "round:veridox:2026-12-07"
+  ],
+  "lead_with_raw_count": false
+ },
+ "block3": {
+  "rows": [
+   {
+    "id": "round:chaincraft:2026-12-09",
+    "company": "ChainCraft",
+    "hq": "Amsterdam",
+    "hq_list": [
+     {
+      "city": "Amsterdam",
+      "country": "NL",
+      "mentions": 1
+     }
+    ],
+    "amount": "€158m",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "PGGM"
+    ],
+    "status_note": null,
+    "description": "Ferments agri-food residues into circular fatty acids",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 170640000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:viktor:2026-12-07",
+    "company": "Viktor",
+    "hq": "PL",
+    "hq_list": [
+     {
+      "city": null,
+      "country": "PL",
+      "mentions": 1
+     }
+    ],
+    "amount": "$100M",
+    "mixed": false,
+    "stage": "Series B",
+    "leads": [
+     "DST"
+    ],
+    "status_note": null,
+    "description": "AI startup",
+    "valuation": "$2B",
+    "valuation_basis": null,
+    "families": [
+     "Sifted",
+     "Techmeme"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "ai_applications",
+    "usd": 100000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:rivan-industries:2026-12-10",
+    "company": "Rivan Industries",
+    "hq": "London",
+    "hq_list": [
+     {
+      "city": "London",
+      "country": "GB",
+      "mentions": 2
+     }
+    ],
+    "amount": "€92m",
+    "mixed": false,
+    "stage": "Series B",
+    "leads": [
+     "Ribbit Capital"
+    ],
+    "status_note": null,
+    "description": "Synthetic fuels manufacturer producing solar-powered synthetic natural gas",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 99360000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "more": [],
+  "mega_count_world": 26,
+  "mega_ids": [
+   "round:amca:2026-12-10",
+   "round:atom-computing:2026-12-08",
+   "round:auterion:2026-12-10",
+   "round:blue-origin:2026-12-07",
+   "round:brain-co:2026-12-09",
+   "round:chaincraft:2026-12-09",
+   "round:conduct:2026-12-10",
+   "round:datologyai:2026-12-07",
+   "round:epana:2026-12-08",
+   "round:exa:2026-12-09",
+   "round:giga-energy:2026-12-09",
+   "round:kairos-materials:2026-12-13",
+   "round:kaon:2026-12-13",
+   "round:karman-industries:2026-12-11",
+   "round:mecka:2026-12-08",
+   "round:mottu:2026-12-08",
+   "round:navi:2026-12-09",
+   "round:overland-ai:2026-12-08",
+   "round:rogo:2026-12-10",
+   "round:setpoint:2026-12-13",
+   "round:sonera:2026-12-13",
+   "round:ubisoft:2026-12-09",
+   "round:ucsf-chair-of-neurological-surgery-raise:2026-12-10",
+   "round:valkai:2026-12-09",
+   "round:viktor:2026-12-07",
+   "round:zainar:2026-12-10"
+  ],
+  "in_talks": [
+   {
+    "id": "round:etched:2026-12-07:talks",
+    "company": "Etched",
+    "amount": null,
+    "valuation": "~$40B",
+    "families": [
+     "TLDR"
+    ],
+    "status": "rumour",
+    "status_note": null
+   },
+   {
+    "id": "round:clickhouse:2026-12-08:talks",
+    "company": "ClickHouse",
+    "amount": "~$500M",
+    "valuation": "$25B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:higgsfield:2026-12-07:talks",
+    "company": "Higgsfield",
+    "amount": "$1.5B+",
+    "valuation": "~$15B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:rebellions:2026-12-13:talks",
+    "company": "Rebellions",
+    "amount": "~$226M",
+    "valuation": "~$3.8B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "rumour",
+    "status_note": "considering"
+   }
+  ]
+ },
+ "block4": {
+  "confirmed": [
+   {
+    "id": "acquisition:mimic:2026-12-10",
+    "acquirer": "Black Forest Labs",
+    "target": "Mimic",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "announced",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Sifted",
+     "TLDR",
+     "Techmeme"
+    ],
+    "n_families": 3,
+    "dots": "●●●",
+    "description": "Builds dexterous robot hands, wearable data-collection rigs, and video-action models",
+    "note": "price described only as a \"nine-figure sum\"; Mimic becomes a new division, Black Forest Labs Robotics",
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source": [
+   {
+    "id": "acquisition:modexus:2026-12-08",
+    "acquirer": "Samsung",
+    "target": "Modexus",
+    "price": "~$14.5B",
+    "price_usd": 14500000000.0,
+    "consideration": "cash",
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "US maker of cooling systems for data centers",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:tealium:2026-12-13",
+    "acquirer": "Zeta Global",
+    "target": "Tealium",
+    "price": "$525M",
+    "price_usd": 525000000.0,
+    "consideration": null,
+    "status": "completed",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Enterprise customer data platform",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:letterboxd:2026-12-07",
+    "acquirer": "The New York Times",
+    "target": "Letterboxd",
+    "price": "$330M",
+    "price_usd": 330000000.0,
+    "consideration": null,
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": null,
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:gen-labs:2026-12-13",
+    "acquirer": "Chainalysis",
+    "target": "Gen Labs",
+    "price": "~$100M",
+    "price_usd": 100000000.0,
+    "consideration": "stock",
+    "status": "announced",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Blockchain infrastructure startup focused on AI agent payments",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:ea:2026-12-08",
+    "acquirer": "Savvy Games",
+    "target": "EA",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "in_talks",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": null,
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:guntner:2026-12-07",
+    "acquirer": "Koc",
+    "target": "Güntner",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "signed",
+    "stake": "majority",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Data center cooling systems maker",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source_more": [
+   {
+    "id": "acquisition:picadvanced:2026-12-07",
+    "acquirer": "STMicro",
+    "target": "PICadvanced",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "announced",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "TLDR"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Designs photonic and electronic ICs and does optical validation",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:robotec-ai:2026-12-09",
+    "acquirer": "AMD",
+    "target": "Robotec.ai",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "completed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "TLDR"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Digital-twin and hardware-in-the-loop testing software for robots and autonomous vehicles",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "ipos": [],
+  "funds_european_early": [],
+  "funds_other": []
+ },
+ "block5": {
+  "text": "Google's introductory discounts for Gemini 4 Carbon and Argon expired, doubling standard API rates to $4 / $20 per million input/output tokens (TLDR, 8 Dec). That is the list price per token, as TLDR reports it. TLDR also says Gemini 3.8 Flash prices will double on January 1 when its launch discount ends.",
+  "sources": [
+   {
+    "file": "2026-12-08_tldr_03c0cbbc.json",
+    "quote": "Google's introductory discounts for Gemini 4 Carbon and Argon have expired, doubling standard API rates to $4 per million input tokens and $20 per million output tokens."
+   },
+   {
+    "file": "2026-12-08_tldr_03c0cbbc.json",
+    "quote": "Gemini 3.8 Flash prices will also double on January 1 when its launch discount ends."
+   }
+  ]
+ },
+ "footer": {
+  "total": 43,
+  "per_family": {
+   "TLDR": 12,
+   "Sifted": 9,
+   "Techmeme": 6,
+   "Term Sheet": 5,
+   "Not Boring": 3,
+   "DeepLearning.AI": 2,
+   "Newcomer": 2,
+   "Benedict Evans": 1,
+   "EU-Startups": 1,
+   "Import AI": 1,
+   "TechCrunch Mobility": 1
+  },
+  "per_letter": {
+   "Sifted Daily": 5,
+   "AI & Deeptech by Sifted": 1,
+   "TLDR Data": 2,
+   "Term Sheet": 5,
+   "TLDR IT": 5,
+   "Import AI": 1,
+   "TLDR Fintech": 2,
+   "TLDR Hardware": 3,
+   "Techmeme": 6,
+   "Fintech by Sifted": 1,
+   "Not Boring": 3,
+   "Benedict Evans": 1,
+   "Newcomer": 2,
+   "Startup Life by Sifted": 1,
+   "DeepLearning.AI": 2,
+   "EU-Startups": 1,
+   "Up Round by Sifted": 1,
+   "TechCrunch Mobility": 1
+  },
+  "silent_families": [
+   "AlphaSignal",
+   "Maddyness",
+   "Sunday CET"
+  ],
+  "silent_letters": [],
+  "silent_deal_carrying": [],
+  "next_price_check": "4 Jan",
+  "withheld": 6
+ },
+ "fx_log": [
+  {
+   "currency": "EUR",
+   "usd_per_unit": 1.08,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "NOK",
+   "usd_per_unit": 0.093,
+   "as_of": "2026-11-20"
+  }
+ ],
+ "context_note": "Term Sheet's deal lists could not be read this week, so rounds that only Term Sheet carried are missing.",
+ "extraction": {
+  "issues": 43,
+  "loaded": 40,
+  "failed": {
+   "2026-12-07_term-sheet_267a884f.json": [
+    "missing"
+   ],
+   "2026-12-08_term-sheet_a33329b2.json": [
+    "missing"
+   ],
+   "2026-12-11_term-sheet_785f69e1.json": [
+    "missing"
+   ]
+  },
+  "flags": {
+   "2026-12-11_not-boring_3e6ca084.json": [
+    "3:story_date_not_in_quote"
+   ],
+   "2026-12-11_sifted_970ce04a.json": [
+    "0:story_date_not_in_quote"
+   ],
+   "2026-12-11_techmeme_8d0aa827.json": [
+    "17:story_date_not_in_quote"
+   ]
+  },
+  "prior_used": true
+ },
+ "compact_level": 0
+}

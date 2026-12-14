@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a25fa7068a-c9542aa5-f561-4300-b780-1452212308e8-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-12-10",
+  "sent_at": "2026-12-10T11:11:51.000Z",
+  "subject": "Grab’s Analytics Agent Exam 🎓, How Uber Tests Skills 🧪, How Netflix Measures Lift 👻",
+  "notes": "Issue is a digest of engineering blog posts and tool releases (Grab, Uber, Netflix, Wix, Postgres 19 REPACK, Hugging Face recall-eval, pgEdge ColdFront 1.0). No funding rounds, acquisitions, IPOs, funds, model price changes or other market news.",
+  "stories": []
+}

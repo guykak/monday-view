@@ -1,0 +1,642 @@
+{
+ "week": 50,
+ "inbox": "chief.geek@agentmail.to",
+ "checks": [
+  {
+   "id": "c001",
+   "block": 1,
+   "kind": "dots",
+   "item": "SpaceX",
+   "claim": "SpaceX is carried by exactly these families: TLDR, TechCrunch Mobility, Techmeme (3). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:spacex:2026-12-07",
+   "event_ref": "acquisition:spacex",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    },
+    {
+     "message_id": "<010001a25b25bbec-1ed8608a-3f3d-4829-9927-6cdabd4e0fc2-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-09_tldr_4cae6de2.json"
+    },
+    {
+     "message_id": "<lJTXyLoQQKyBJZKZtDnF6g@geopod-ismtpd-29>",
+     "family": "TechCrunch Mobility",
+     "file": "2026-12-11_techcrunch-mobility_49518bcb.json"
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "block": 1,
+   "kind": "number",
+   "item": "SpaceX",
+   "claim": "2026-12-07: Tesla terminated merger discussions with SpaceX after the special committees of both companies failed to agree on terms, including valuation. Tesla shares fell 10.36%.",
+   "event_id": "acquisition:spacex:2026-12-07",
+   "event_ref": "acquisition:spacex",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    }
+   ]
+  },
+  {
+   "id": "c003",
+   "block": 1,
+   "kind": "number",
+   "item": "SpaceX",
+   "claim": "2026-12-07: Tesla's statement: the Tesla Special Committee has been dissolved and its advisors' engagements terminated.",
+   "event_id": "acquisition:spacex:2026-12-07",
+   "event_ref": "acquisition:spacex",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "block": 1,
+   "kind": "number",
+   "item": "SpaceX",
+   "claim": "2026-12-09: TLDR, citing a Tesla SEC filing: valuation was the main sticking point. Both committees have been dissolved, and Musk had recused himself from the talks.",
+   "event_id": "acquisition:spacex:2026-12-07",
+   "event_ref": "acquisition:spacex",
+   "sources": [
+    {
+     "message_id": "<010001a25b25bbec-1ed8608a-3f3d-4829-9927-6cdabd4e0fc2-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-09_tldr_4cae6de2.json"
+    },
+    {
+     "message_id": "<010001a25b25bbec-1ed8608a-3f3d-4829-9927-6cdabd4e0fc2-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-09_tldr_4cae6de2.json"
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "block": 2,
+   "kind": "dots",
+   "item": "LatentWorlds",
+   "claim": "LatentWorlds is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:latentworlds:2026-12-10",
+   "event_ref": "round:latentworlds",
+   "sources": [
+    {
+     "message_id": "<1796879985225.53f1584f-8809-4f2f-938d-712d1e57727a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-10_sifted_c124a1be.json"
+    },
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "block": 2,
+   "kind": "number",
+   "item": "LatentWorlds",
+   "claim": "LatentWorlds (Delft): €28m seed; leads: Northzone",
+   "event_id": "round:latentworlds:2026-12-10",
+   "event_ref": "round:latentworlds",
+   "sources": [
+    {
+     "message_id": "<1796879985225.53f1584f-8809-4f2f-938d-712d1e57727a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-10_sifted_c124a1be.json"
+    },
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "block": 2,
+   "kind": "dots",
+   "item": "Electrogenos",
+   "claim": "Electrogenos is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:electrogenos:2026-12-08",
+   "event_ref": "round:electrogenos",
+   "sources": [
+    {
+     "message_id": "<1796707147002.e72094e3-a9b2-46d4-bae8-7bb109d4a97a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-08_sifted_f2e097b6.json"
+    },
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "block": 2,
+   "kind": "number",
+   "item": "Electrogenos",
+   "claim": "Electrogenos (Oxford): €6.71m seed; leads: J&H Grantham Environmental Trust, Boisei Investments",
+   "event_id": "round:electrogenos:2026-12-08",
+   "event_ref": "round:electrogenos",
+   "sources": [
+    {
+     "message_id": "<1796707147002.e72094e3-a9b2-46d4-bae8-7bb109d4a97a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-08_sifted_f2e097b6.json"
+    },
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c009",
+   "block": 2,
+   "kind": "dots",
+   "item": "Beebop",
+   "claim": "Beebop is carried by exactly these families: EU-Startups (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:beebop:2026-12-09",
+   "event_ref": "round:beebop",
+   "sources": [
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c010",
+   "block": 2,
+   "kind": "number",
+   "item": "Beebop",
+   "claim": "Beebop (Antwerp): €18.4m Series A; leads: none stated",
+   "event_id": "round:beebop:2026-12-09",
+   "event_ref": "round:beebop",
+   "sources": [
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c011",
+   "block": 2,
+   "kind": "dots",
+   "item": "Quobly",
+   "claim": "Quobly is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:quobly:2026-12-09",
+   "event_ref": "round:quobly",
+   "sources": [
+    {
+     "message_id": "<1796793709521.d27e0329-44f1-4333-bf67-7adc73df5fad@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-09_sifted_abe380d4.json"
+    }
+   ]
+  },
+  {
+   "id": "c012",
+   "block": 2,
+   "kind": "number",
+   "item": "Quobly",
+   "claim": "Quobly (Grenoble): €25m Series A; leads: none stated",
+   "event_id": "round:quobly:2026-12-09",
+   "event_ref": "round:quobly",
+   "sources": [
+    {
+     "message_id": "<1796793709521.d27e0329-44f1-4333-bf67-7adc73df5fad@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-09_sifted_abe380d4.json"
+    }
+   ]
+  },
+  {
+   "id": "c013",
+   "block": 3,
+   "kind": "dots",
+   "item": "ChainCraft",
+   "claim": "ChainCraft is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:chaincraft:2026-12-09",
+   "event_ref": "round:chaincraft",
+   "sources": [
+    {
+     "message_id": "<1796793709521.d27e0329-44f1-4333-bf67-7adc73df5fad@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-09_sifted_abe380d4.json"
+    }
+   ]
+  },
+  {
+   "id": "c014",
+   "block": 3,
+   "kind": "number",
+   "item": "ChainCraft",
+   "claim": "ChainCraft: closed equity round of €158m, stage not stated, valuation not stated; HQ Amsterdam (every stated HQ, at least one in Europe)",
+   "event_id": "round:chaincraft:2026-12-09",
+   "event_ref": "round:chaincraft",
+   "sources": [
+    {
+     "message_id": "<1796793709521.d27e0329-44f1-4333-bf67-7adc73df5fad@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-09_sifted_abe380d4.json"
+    }
+   ]
+  },
+  {
+   "id": "c015",
+   "block": 3,
+   "kind": "dots",
+   "item": "Viktor",
+   "claim": "Viktor is carried by exactly these families: Sifted, Techmeme (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:viktor:2026-12-07",
+   "event_ref": "round:viktor",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    },
+    {
+     "message_id": "<1796707147002.e72094e3-a9b2-46d4-bae8-7bb109d4a97a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-08_sifted_f2e097b6.json"
+    }
+   ]
+  },
+  {
+   "id": "c016",
+   "block": 3,
+   "kind": "number",
+   "item": "Viktor",
+   "claim": "Viktor: closed equity round of $100M, stage Series B, valuation $2B; HQ PL (every stated HQ, at least one in Europe)",
+   "event_id": "round:viktor:2026-12-07",
+   "event_ref": "round:viktor",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    },
+    {
+     "message_id": "<1796707147002.e72094e3-a9b2-46d4-bae8-7bb109d4a97a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-08_sifted_f2e097b6.json"
+    }
+   ]
+  },
+  {
+   "id": "c017",
+   "block": 3,
+   "kind": "dots",
+   "item": "Rivan Industries",
+   "claim": "Rivan Industries is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:rivan-industries:2026-12-10",
+   "event_ref": "round:rivan industries",
+   "sources": [
+    {
+     "message_id": "<1796879985225.53f1584f-8809-4f2f-938d-712d1e57727a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-10_sifted_c124a1be.json"
+    },
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c018",
+   "block": 3,
+   "kind": "number",
+   "item": "Rivan Industries",
+   "claim": "Rivan Industries: closed equity round of €92m, stage Series B, valuation not stated; HQ London (every stated HQ, at least one in Europe)",
+   "event_id": "round:rivan-industries:2026-12-10",
+   "event_ref": "round:rivan industries",
+   "sources": [
+    {
+     "message_id": "<1796879985225.53f1584f-8809-4f2f-938d-712d1e57727a@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-10_sifted_c124a1be.json"
+    },
+    {
+     "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-10_eu-startups_38be491f.json"
+    }
+   ]
+  },
+  {
+   "id": "c019",
+   "block": 3,
+   "kind": "number",
+   "item": "Etched",
+   "claim": "Etched: in talks, not closed; amount not stated at ~$40B",
+   "event_id": "round:etched:2026-12-07:talks",
+   "event_ref": "round:etched",
+   "sources": [
+    {
+     "message_id": "<010001a250d8d323-68df26e9-9189-46d1-8ba5-17fc5a3ebe66-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-07_tldr_cf30e223.json"
+    }
+   ]
+  },
+  {
+   "id": "c020",
+   "block": 3,
+   "kind": "number",
+   "item": "ClickHouse",
+   "claim": "ClickHouse: in talks, not closed; ~$500M at $25B",
+   "event_id": "round:clickhouse:2026-12-08:talks",
+   "event_ref": "round:clickhouse",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261209010447.476f4de43f.04be4b2f@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-09_techmeme_29ba919b.json"
+    }
+   ]
+  },
+  {
+   "id": "c021",
+   "block": 3,
+   "kind": "number",
+   "item": "Higgsfield",
+   "claim": "Higgsfield: in talks, not closed; $1.5B+ at ~$15B",
+   "event_id": "round:higgsfield:2026-12-07:talks",
+   "event_ref": "round:higgsfield",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    }
+   ]
+  },
+  {
+   "id": "c022",
+   "block": 3,
+   "kind": "number",
+   "item": "Rebellions",
+   "claim": "Rebellions: considering, not closed; ~$226M at ~$3.8B",
+   "event_id": "round:rebellions:2026-12-13:talks",
+   "event_ref": "round:rebellions",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261214011521.b8c8716d4d.ebe28eef@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-14_techmeme_4311baac.json"
+    }
+   ]
+  },
+  {
+   "id": "c023",
+   "block": 4,
+   "kind": "dots",
+   "item": "Mimic",
+   "claim": "Mimic is carried by exactly these families: Sifted, TLDR, Techmeme (3). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:mimic:2026-12-10",
+   "event_ref": "acquisition:mimic",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261211011924.418c8bf158.b9d20ab8@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-11_techmeme_8d0aa827.json"
+    },
+    {
+     "message_id": "<1796966197274.30942c9d-ad06-4e8d-82d9-31bf187378a0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-11_sifted_970ce04a.json"
+    },
+    {
+     "message_id": "<1796986637818.5ba1cd90-f111-485d-8c6f-70fdb15c0577@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-11_sifted_4af19c88.json"
+    },
+    {
+     "message_id": "<010001a2657106c9-da74664a-c68e-4f86-9b9f-d892ff7dd888-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-11_tldr_5ad99288.json"
+    }
+   ]
+  },
+  {
+   "id": "c024",
+   "block": 4,
+   "kind": "number",
+   "item": "Mimic",
+   "claim": "Black Forest Labs acquires Mimic: price not stated; status announced. Note: price described only as a \"nine-figure sum\"; Mimic becomes a new division, Black Forest Labs Robotics",
+   "event_id": "acquisition:mimic:2026-12-10",
+   "event_ref": "acquisition:mimic",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261211011924.418c8bf158.b9d20ab8@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-11_techmeme_8d0aa827.json"
+    },
+    {
+     "message_id": "<1796966197274.30942c9d-ad06-4e8d-82d9-31bf187378a0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-11_sifted_970ce04a.json"
+    },
+    {
+     "message_id": "<1796986637818.5ba1cd90-f111-485d-8c6f-70fdb15c0577@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-11_sifted_4af19c88.json"
+    }
+   ]
+  },
+  {
+   "id": "c025",
+   "block": 4,
+   "kind": "number",
+   "item": "Modexus",
+   "claim": "Samsung / Modexus: ~$14.5B; status signed; reported only by Techmeme",
+   "event_id": "acquisition:modexus:2026-12-08",
+   "event_ref": "acquisition:modexus",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261209010447.476f4de43f.04be4b2f@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-09_techmeme_29ba919b.json"
+    }
+   ]
+  },
+  {
+   "id": "c026",
+   "block": 4,
+   "kind": "number",
+   "item": "Tealium",
+   "claim": "Zeta Global / Tealium: $525M; full stake; status completed; reported only by Techmeme",
+   "event_id": "acquisition:tealium:2026-12-13",
+   "event_ref": "acquisition:tealium",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261214011521.b8c8716d4d.ebe28eef@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-14_techmeme_4311baac.json"
+    }
+   ]
+  },
+  {
+   "id": "c027",
+   "block": 4,
+   "kind": "number",
+   "item": "Letterboxd",
+   "claim": "The New York Times / Letterboxd: $330M; status signed; reported only by Techmeme",
+   "event_id": "acquisition:letterboxd:2026-12-07",
+   "event_ref": "acquisition:letterboxd",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    }
+   ]
+  },
+  {
+   "id": "c028",
+   "block": 4,
+   "kind": "number",
+   "item": "Gen Labs",
+   "claim": "Chainalysis / Gen Labs: ~$100M; full stake; status announced; reported only by Techmeme",
+   "event_id": "acquisition:gen-labs:2026-12-13",
+   "event_ref": "acquisition:gen labs",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261214011521.b8c8716d4d.ebe28eef@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-14_techmeme_4311baac.json"
+    }
+   ]
+  },
+  {
+   "id": "c029",
+   "block": 4,
+   "kind": "number",
+   "item": "EA",
+   "claim": "Savvy Games / EA: no price; status in_talks; reported only by Techmeme",
+   "event_id": "acquisition:ea:2026-12-08",
+   "event_ref": "acquisition:ea",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261209010447.476f4de43f.04be4b2f@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-09_techmeme_29ba919b.json"
+    }
+   ]
+  },
+  {
+   "id": "c030",
+   "block": 4,
+   "kind": "number",
+   "item": "Güntner",
+   "claim": "Koc / Güntner: no price; majority stake; status signed; reported only by Techmeme",
+   "event_id": "acquisition:guntner:2026-12-07",
+   "event_ref": "acquisition:güntner",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261208010401.0ced5a2ade.4606c8c4@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-08_techmeme_1cbb9f7e.json"
+    }
+   ]
+  },
+  {
+   "id": "c031",
+   "block": 4,
+   "kind": "number",
+   "item": "PICadvanced",
+   "claim": "STMicro / PICadvanced: no price; status announced; reported only by TLDR",
+   "event_id": "acquisition:picadvanced:2026-12-07",
+   "event_ref": "acquisition:picadvanced",
+   "sources": [
+    {
+     "message_id": "<010001a250d8d323-68df26e9-9189-46d1-8ba5-17fc5a3ebe66-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-07_tldr_cf30e223.json"
+    }
+   ]
+  },
+  {
+   "id": "c032",
+   "block": 4,
+   "kind": "number",
+   "item": "Robotec.ai",
+   "claim": "AMD / Robotec.ai: no price; status completed; reported only by TLDR",
+   "event_id": "acquisition:robotec-ai:2026-12-09",
+   "event_ref": "acquisition:robotec.ai",
+   "sources": [
+    {
+     "message_id": "<010001a25b25bbec-1ed8608a-3f3d-4829-9927-6cdabd4e0fc2-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-09_tldr_4cae6de2.json"
+    }
+   ]
+  },
+  {
+   "id": "c033",
+   "block": 5,
+   "kind": "number",
+   "item": "market move",
+   "claim": "Google's introductory discounts for Gemini 4 Carbon and Argon expired, doubling standard API rates to $4 / $20 per million input/output tokens (TLDR, 8 Dec). That is the list price per token, as TLDR reports it. TLDR also says Gemini 3.8 Flash prices will double on January 1 when its launch discount ends.",
+   "event_id": null,
+   "event_ref": null,
+   "sources": [
+    {
+     "message_id": "<010001a255ca0346-a6239e22-6d50-49af-82f6-6d19c4109d28-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-08_tldr_03c0cbbc.json"
+    },
+    {
+     "message_id": "<010001a255ca0346-a6239e22-6d50-49af-82f6-6d19c4109d28-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-08_tldr_03c0cbbc.json"
+    }
+   ]
+  }
+ ],
+ "reopens": 15,
+ "sample_tags": [
+  {
+   "company": "LatentWorlds",
+   "tech_area": "robotics_manufacturing",
+   "description": "Data infrastructure for Physical AI and robotics"
+  },
+  {
+   "company": "Electrogenos",
+   "tech_area": "energy_climate_hardware",
+   "description": "Develops electrolysers and catalysts to produce green hydrogen more cheaply"
+  },
+  {
+   "company": "Beebop",
+   "tech_area": "energy_climate_hardware",
+   "description": "Orchestration infrastructure for distributed energy"
+  },
+  {
+   "company": "Quobly",
+   "tech_area": "quantum",
+   "description": "Builds silicon-based quantum computers"
+  }
+ ]
+}

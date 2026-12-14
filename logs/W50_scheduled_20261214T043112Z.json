@@ -1,0 +1,151 @@
+{
+ "stamp_utc": "20261214T043112Z",
+ "plan": {
+  "mode": "scheduled",
+  "iso_year": 2026,
+  "week": "W50",
+  "monday": "2026-12-07",
+  "sunday": "2026-12-13",
+  "run_started_utc": "2026-12-14T04:11:30+00:00",
+  "history_dir": "history/W50",
+  "sends": true,
+  "labels_issues": true,
+  "advances_cutoff": true,
+  "window_utc": [
+   "2026-12-07T04:00:00+00:00",
+   "2026-12-14T04:11:30+00:00"
+  ],
+  "new_cutoff_utc": "2026-12-14T04:11:30+00:00"
+ },
+ "issues": 43,
+ "skipped": [
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "35B model fits $300 GPU — the AI stack is collapsing fast",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "Fortune",
+   "sender_email": "mail@em.fortune.com",
+   "subject": "Can you guess how many missed $250?",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "Cohere beats every open ASR model; OpenAI now auto-edits your PRs",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "FORTUNE",
+   "sender_email": "msg@mkt.fortune.com",
+   "subject": "Remembering Warren Buffett, 1930–2026",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🌌 Claude finds dwarf planet in 5hrs; Google adds 8K layers",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "OpenAI + Mazda: 16 AI agents cut CX-5 drag 9% in hours",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "Fortune",
+   "sender_email": "mail@em.fortune.com",
+   "subject": "How did China catch up in AI? Kai-Fu Lee explains",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "Claude Duet launches globally in 150+ countries — no waitlist, 6,000+ tools",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "The Hustle",
+   "sender_email": "news@thehustle.co",
+   "subject": "🍫  This ad won't retire",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🔍 Inside Qwen4-35B: Four Tricks Powering Local AI Agents",
+   "reason": "unknown sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W50",
+  "mode": "scheduled",
+  "words": 636,
+  "compact_level": 0,
+  "html_bytes": 18237,
+  "checks": {
+   "words_in_range": true,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": []
+  },
+  "extraction_failed": [
+   "2026-12-07_term-sheet_267a884f.json",
+   "2026-12-08_term-sheet_a33329b2.json",
+   "2026-12-11_term-sheet_785f69e1.json"
+  ],
+  "repairs": {
+   "2026-12-11_not-boring_3e6ca084.json": [
+    "3:story_date_not_in_quote"
+   ],
+   "2026-12-11_sifted_970ce04a.json": [
+    "0:story_date_not_in_quote"
+   ],
+   "2026-12-11_techmeme_8d0aa827.json": [
+    "17:story_date_not_in_quote"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "start_collect": {
+    "start": "2026-12-14T04:11:27Z",
+    "end": "2026-12-14T04:12:50Z"
+   },
+   "extract": {
+    "start": "2026-12-14T04:12:50Z",
+    "end": "2026-12-14T04:24:13Z"
+   },
+   "build_editorial": {
+    "start": "2026-12-14T04:24:13Z",
+    "end": "2026-12-14T04:24:53Z"
+   },
+   "factcheck": {
+    "start": "2026-12-14T04:24:53Z",
+    "end": "2026-12-14T04:30:51Z"
+   },
+   "hold_close": {
+    "start": "2026-12-14T04:30:51Z",
+    "end": "2026-12-14T04:31:30Z"
+   }
+  },
+  "sub_agents": {
+   "extractor": 46,
+   "factcheck": 2
+  },
+  "get_message_calls": {
+   "extractor": 46,
+   "factcheck": 32,
+   "main_session": 1
+  },
+  "tokens": {
+   "factcheck": 156292,
+   "factcheck_recheck": 131408
+  }
+ },
+ "note": "Scheduled W50 on hold: 40 of 43 issues loaded (Term Sheet 7, 8 and 11 Dec failed after one retry each, and Term Sheet 9 and 10 Dec gave only subject and preheader, because the plain-text part is a stub); fact-check passed block 1 and failed 6 of 42 checks, which the build withheld; the one re-check failed Higgsfield in block 3, which the build cannot withhold, and the headline still names defence after both defence rounds were withheld, so the view was not sent; hold notice sent to the configured recipient and verified; threads not labelled mv-processed; prior was history/W49/summary.json."
+}

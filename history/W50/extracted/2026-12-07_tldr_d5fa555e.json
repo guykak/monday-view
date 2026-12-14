@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a250a30fe5-27cf974b-0513-4c28-bc2c-3552db3a59f0-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-07",
+  "sent_at": "2026-12-07T13:13:13.000Z",
+  "subject": "OpenAI’s $50B Revenue Plateau 💰, AWS Goes All-In on AI 🤖, The $100M Vibe Coding Shutdown 💥",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue; only 'other' top stories.",
+  "stories": [
+    {
+      "headline": "OpenAI's annualized revenue reportedly flat at about $50B for two months, missing quarterly growth projections",
+      "quote": "OPENAI'S ANNUALIZED REVENUE REPORTEDLY HOVERS AT $50B",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [
+        {"kind": "run_rate", "text": "annualized revenue reportedly hovers at $50B"}
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "Annualized revenue stayed flat for two months despite new flagship models, missing quarterly growth projections",
+          "quote": "OpenAI's annualized revenue stayed flat for two months despite new flagship models, missing quarterly growth projections."
+        }
+      ],
+      "is_press_release_reprint": false,
+      "confidence": "high"
+    },
+    {
+      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching a $100M valuation",
+      "quote": "VIBE-CODING STARTUP ANYTHING SHUTS DOWN ITS AI APP BUILDER A YEAR AFTER REACHING $100M VALUATION",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anything",
+      "aliases": [],
+      "description": "Vibe-coding startup with an AI application development platform",
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Anything reached a $100M valuation about a year before the shutdown",
+          "quote": "VIBE-CODING STARTUP ANYTHING SHUTS DOWN ITS AI APP BUILDER A YEAR AFTER REACHING $100M VALUATION"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Editing on the platform ends December 11",
+          "quote": "Anything is discontinuing its AI application development platform, with editing ending December 11 and hosting ending January 4."
+        },
+        {
+          "date": "2027-01-04",
+          "text": "Hosting on the platform ends January 4",
+          "quote": "Anything is discontinuing its AI application development platform, with editing ending December 11 and hosting ending January 4."
+        }
+      ],
+      "is_press_release_reprint": false,
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS wraps up re:Invent 2026 with Bedrock Gateway, Greenlight and the open-weights model Amazon Ergo",
+      "quote": "AWS wrapped up re:Invent with announcements spanning AI infrastructure, agent governance, cloud operations, and cost optimization.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Amazon"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Amazon Bedrock Gateway is in gated preview with spending limits; AWS Greenlight enforces deterministic rules on autonomous agents",
+          "quote": "Amazon Bedrock Gateway, currently in gated preview, introduces spending limits at the user, group, and IAM role levels, while AWS Greenlight aims to enforce deterministic rules on autonomous agents."
+        },
+        {
+          "date": null,
+          "text": "Amazon Ergo, an open-weights AI model, was among the announcements",
+          "quote": "Other announcements include Amazon Ergo, an open-weights AI model, expanded backup capabilities for on-premises workloads, and new storage capabilities."
+        }
+      ],
+      "is_press_release_reprint": false,
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Chrome to stop trusting ECDSA P-256 certificate authority keys from March 15",
+      "quote": "Google plans to stop trusting certificate authority keys using ECDSA P-256 beginning March 15, accelerating its transition toward post-quantum cryptography.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Google Chrome"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": "2027-03-15",
+          "text": "Chrome stops trusting CA keys using ECDSA P-256 beginning March 15",
+          "quote": "Google plans to stop trusting certificate authority keys using ECDSA P-256 beginning March 15, accelerating its transition toward post-quantum cryptography."
+        }
+      ],
+      "is_press_release_reprint": false,
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC commits an additional $100 billion to its Arizona manufacturing expansion",
+      "quote": "TSMC is committing an additional $100 billion to its Arizona manufacturing expansion amid growing semiconductor demand.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TSMC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [],
+      "is_press_release_reprint": false,
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS launches the AWS European Sovereign Cloud, isolated infrastructure located and operated within the EU",
+      "quote": "AWS has launched the AWS European Sovereign Cloud, a fully isolated infrastructure located and operated entirely within the EU.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [],
+      "is_press_release_reprint": false,
+      "confidence": "high"
+    }
+  ]
+}

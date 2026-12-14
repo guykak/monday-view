@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "message_id": "<202610121349.hw7909p47zaefj@shared-p100-i14.d.sp1-brevo.net>",
+  "family": "EU-Startups",
+  "letter": "EU-Startups",
+  "issue_date": "2026-12-10",
+  "sent_at": "2026-12-10T13:49:12.000Z",
+  "subject": "Europe’s biggest startup bets this week",
+  "notes": "Weekly overview list. IQM's EUR 82.5M share placement on Nasdaq Helsinki is entered as other/market_move (placement on a public exchange, not a private round). The Parkwalk fund item says 'has today launched'; resolved against the issue date, though the weekly may be quoting an earlier article. The '£1 million - £4 million' figure in that item is kept in facts, not as fund size, because the issue does not say clearly what it measures. ZeroDay Technologies (product feature) and the podcast item were skipped.",
+  "stories": [
+    {
+      "headline": "LatentWorlds raises €28M seed led by Northzone",
+      "quote": "Delft-based LatentWorlds raised €28 million in Seed funding led by Northzone to scale its data infrastructure for Physical AI and robotics, with plans to open a San Francisco office in 2027.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "LatentWorlds", "aliases": [], "description": "Data infrastructure for Physical AI and robotics",
+      "hq": [{"city": "Delft", "country": "NL"}],
+      "stage": "seed", "stage_as_written": "Seed", "is_combined_round": false,
+      "equity_amount": 28000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Northzone"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "helloBill emerges from stealth with €4.1M in funding",
+      "quote": "London-based AI startup helloBill emerged from stealth with €4.1 million in funding to launch a personal AI agent that manages household bills, compares tariffs and handles supplier interactions on behalf of consumers.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "helloBill", "aliases": [], "description": "Personal AI agent that manages household bills and compares tariffs",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 4100000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Burger Index secures €3.6M seed",
+      "quote": "Madrid-based Burger Index secured €3.6 million in Seed funding to build an AI-powered data infrastructure platform unifying online food and grocery information, with plans to expand into 53 countries.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Burger Index", "aliases": [], "description": "AI-powered data infrastructure platform unifying online food and grocery information",
+      "hq": [{"city": "Madrid", "country": "ES"}],
+      "stage": "seed", "stage_as_written": "Seed", "is_combined_round": false,
+      "equity_amount": 3600000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Nyon Connect raises €1.3M",
+      "quote": "British AI procurement startup Nyon Connect raised €1.3 million to help NHS buyers discover suppliers, improve public procurement efficiency and make government contracts more accessible to smaller businesses.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Nyon Connect", "aliases": [], "description": "AI procurement startup helping NHS buyers discover suppliers",
+      "hq": [{"city": null, "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 1300000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nscale stops its planned acquisition of Anyscale",
+      "quote": "Nvidia-backed British AI infrastructure company Nscale has stopped its planned acquisition of Anyscale, delayed its IPO and paused construction of its West Virginia data centre.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "abandoned", "mention_type": "deal_list",
+      "company": "Anyscale", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "Nscale", "acquirer_type": "company", "price": null, "consideration": "unstated",
+      "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nscale delays its IPO and pauses West Virginia data centre construction",
+      "quote": "Nvidia-backed British AI infrastructure company Nscale has stopped its planned acquisition of Anyscale, delayed its IPO and paused construction of its West Virginia data centre.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "deal_list",
+      "company": "Nscale", "aliases": [], "description": "Nvidia-backed British AI infrastructure company",
+      "hq": [{"city": null, "country": "GB"}],
+      "status_note": "delayed", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Nscale paused construction of its West Virginia data centre.", "quote": "Nscale has stopped its planned acquisition of Anyscale, delayed its IPO and paused construction of its West Virginia data centre."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "IQM raises €82.5M through a share placement on Nasdaq Helsinki",
+      "quote": "Espoo-based quantum computing company IQM raised €82.5 million through a share placement on Nasdaq Helsinki to accelerate its development of fault-tolerant quantum computers and broaden institutional investor participation.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "deal_list",
+      "company": "IQM", "aliases": [], "description": "Quantum computing company developing fault-tolerant quantum computers",
+      "hq": [{"city": "Espoo", "country": "FI"}],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "IQM raised €82.5 million through a share placement on Nasdaq Helsinki.", "quote": "IQM raised €82.5 million through a share placement on Nasdaq Helsinki"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "UK government awards €175.5M in contracts to three British DeepTech startups for AI computing hardware",
+      "quote": "The UK government has awarded €175.5 million in contracts to three British DeepTech startups to accelerate the commercialisation of next-generation AI computing hardware and reduce reliance on conventional GPU architectures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "deal_list",
+      "company": "UK government", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "€175.5 million in contracts awarded to three British DeepTech startups (not named in the issue).", "quote": "The UK government has awarded €175.5 million in contracts to three British DeepTech startups"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Arondite raises €27.64M Series A led by HV",
+      "quote": "London-based DefenceTech startup Arondite raised €27.64 million in Series A funding led by HV to develop AI-powered command-and-control software integrating hardware and data for defence operations.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Arondite", "aliases": [], "description": "AI-powered command-and-control software for defence operations",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 27640000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["HV"], "founder_leads": [], "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sky Spy secures €6.18M seed",
+      "quote": "American-Estonian DefenceTech company Sky Spy secured €6.18 million in Seed funding to expand production of its compact signals intelligence systems and grow its commercial and technical teams across Europe and the US.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sky Spy", "aliases": [], "description": "DefenceTech company making compact signals intelligence systems",
+      "hq": [{"city": null, "country": "US"}, {"city": null, "country": "EE"}],
+      "stage": "seed", "stage_as_written": "Seed", "is_combined_round": false,
+      "equity_amount": 6180000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "defence_aerospace", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Dotfile raises €11.04M Series A",
+      "quote": "Paris-based compliance technology startup Dotfile raised €11.04 million in Series A funding to expand its AI-powered customer verification and anti-money laundering platform, including plans to open a New York office in early 2027.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Dotfile", "aliases": [], "description": "AI-powered customer verification and anti-money laundering platform",
+      "hq": [{"city": "Paris", "country": "FR"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 11040000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Trame Labs secures €3.6M",
+      "quote": "Trame Labs , a Paris-founded FinTech developing autonomous AI infrastructure for finance teams, secured €3.6 million to expand its engineering and sales teams, develop its platform and grow internationally.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Trame Labs", "aliases": [], "description": "FinTech developing autonomous AI infrastructure for finance teams",
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 3600000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Rivan Industries raises €92M Series B led by Ribbit Capital",
+      "quote": "London-based synthetic fuels manufacturer Rivan Industries raised €92 million in Series B funding led by Ribbit Capital to scale its solar-powered synthetic natural gas production, expand manufacturing and hire more than 100 employees.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Rivan Industries", "aliases": [], "description": "Synthetic fuels manufacturer producing solar-powered synthetic natural gas",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 92000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Ribbit Capital"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Electrogenos secures €6.71M seed",
+      "quote": "Oxford-based DeepTech startup Electrogenos secured €6.71 million in Seed funding to build and deploy its first megawatt-class green hydrogen electrolyser, advancing more efficient and affordable hydrogen production.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Electrogenos", "aliases": [], "description": "DeepTech startup building megawatt-class green hydrogen electrolyser",
+      "hq": [{"city": "Oxford", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "Seed", "is_combined_round": false,
+      "equity_amount": 6710000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "MINML raises €8.27M",
+      "quote": "London-based mineral exploration startup MINML raised €8.27 million to acquire and develop its own mineral projects, leveraging AI and geological data to identify promising deposits and improve exploration efficiency.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "MINML", "aliases": [], "description": "Mineral exploration startup leveraging AI and geological data",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 8270000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Beebop raises €18.4M Series A",
+      "quote": "Beebop , an Antwerp-based orchestration infrastructure for distributed energy, has raised €18.4 million in Series A funding to accelerate growth across Europe, the US, and Australia.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Beebop", "aliases": [], "description": "Orchestration infrastructure for distributed energy",
+      "hq": [{"city": "Antwerp", "country": "BE"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 18400000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Parkwalk and Northern Gritstone launch Northern Universities Venture Fund II",
+      "quote": "Parkwalk, in collaboration with Northern Gritstone, has today launched the Northern Universities Venture Fund II, an Enterprise Investment Scheme (EIS) fund targeting between “£1 million - £4 million” to invest in early-stage spinouts",
+      "story_date": "2026-12-10", "date_basis": "stated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "launched", "mention_type": "deal_list",
+      "company": "Parkwalk", "aliases": [], "description": "EIS fund investing in early-stage university spinouts",
+      "hq": [],
+      "fund_name": "Northern Universities Venture Fund II", "fund_size": null, "fund_strategy": "early_stage",
+      "fund_geography": "UK (universities of Leeds, Liverpool, Manchester and Sheffield)", "fund_focus": "university spinouts",
+      "status_note": null, "is_press_release_reprint": true,
+      "facts": [
+        {"date": null, "text": "The fund is described as targeting between £1 million and £4 million; the issue does not say clearly what this figure measures.", "quote": "an Enterprise Investment Scheme (EIS) fund targeting between “£1 million - £4 million” to invest in early-stage spinouts primarily from the universities of Leeds, Liverpool, Manchester and Sheffield."},
+        {"date": null, "text": "Launched in collaboration with Northern Gritstone.", "quote": "Parkwalk, in collaboration with Northern Gritstone, has today launched the Northern Universities Venture Fund II"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Polish investment firm Nava secures over €35M to invest in property management businesses",
+      "quote": "Polish investment firm Nava secured over €35 million to invest in local property management businesses across Poland and Central and Eastern Europe, supporting the consolidation of the sector and its regional expansion.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Nava", "aliases": [], "description": "Polish investment firm investing in local property management businesses",
+      "hq": [{"city": null, "country": "PL"}],
+      "fund_name": null, "fund_size": {"amount": 35000000, "currency": "EUR", "qualifier": "more_than"}, "fund_strategy": "other",
+      "fund_geography": "Poland and Central and Eastern Europe", "fund_focus": "property management businesses",
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    }
+  ]
+}

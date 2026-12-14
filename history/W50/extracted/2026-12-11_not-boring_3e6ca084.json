@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261211132141.3.e3b26d5732654060@mg-d1.substack.com>",
+  "family": "Not Boring",
+  "letter": "Not Boring",
+  "issue_date": "2026-12-11",
+  "sent_at": "2026-12-11T13:21:41.000Z",
+  "subject": "Weekly Dose of Optimism #223",
+  "notes": "The $265M brain-computer interface raise is reported without a company name (only 'the Chair of Neurological Surgery at UCSF'), so company is null. The Amca section title says 'Raises $960' but the body gives $960 million. Amca's earlier purchases of five legacy component suppliers are named without dates or prices and were not given separate entries. The 'Extra Doses' list is a teaser with no detail and was not extracted.",
+  "stories": [
+    {
+      "headline": "Amca closes $960M Series C: $660M equity led by Andreessen Horowitz plus $300M debt",
+      "quote": "Amca is a very cool company. They’re building a modern engineering company focused on re-building America’s fragile, aging sub-tier supply chain behind critical hardware.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Amca",
+      "aliases": [],
+      "description": "Modern engineering company re-building America's sub-tier supply chain behind critical hardware",
+      "hq": [],
+      "stage": "series_c",
+      "stage_as_written": "Series C",
+      "is_combined_round": false,
+      "equity_amount": 660000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [
+        {
+          "type": "debt",
+          "amount": 300000000,
+          "currency": "USD",
+          "note": "arranged by J.P. Morgan and Erebor Bank"
+        }
+      ],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": ["Andreessen Horowitz"],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "defence_aerospace",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Series C totals $960M: $660M equity led by Andreessen Horowitz and $300M debt arranged by J.P. Morgan and Erebor Bank.",
+          "quote": "closing a massive $960 million Series C: $660 million in equity led by Andreessen Horowitz (with Lightspeed, Caffeinated Capital, Altimeter, Lux Capital, and Construct Capital) plus $300 million in debt arranged by J.P. Morgan and Erebor Bank."
+        },
+        {
+          "date": null,
+          "text": "Amca has acquired legacy component suppliers Electro-Mech Components, Cal-Draulics, Electrocube, Payne Magnetics and Aerospace Control Products.",
+          "quote": "they’ve acquired legacy component suppliers including Electro-Mech Components, Cal-Draulics, Electrocube, Payne Magnetics, and Aerospace Control Products"
+        },
+        {
+          "date": null,
+          "text": "Amca has supplied redesigned parts for the F-35, Ohio-class submarines and priority missile systems.",
+          "quote": "They’ve already supplied redesigned, hard-to-source parts for the F-35, Ohio-class submarines, and priority missile systems"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "UCSF Chair of Neurological Surgery raises $265M for an implantable wireless brain-computer interface (company not named)",
+      "quote": "And the Chair of Neurological Surgery at UCSF raised $265M to take his team’s decade’s worth of experience mapping brain activity in patients and turn “that work into a fully implantable, wireless brain-computer interface",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": null,
+      "aliases": [],
+      "description": "Fully implantable, wireless brain-computer interface to restore speech communication",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 265000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "health",
+      "is_press_release_reprint": false,
+      "founder_background": "Chair of Neurological Surgery at UCSF",
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "Eli Lilly's retatrutide beats Zepbound in Phase III TRIUMPH-5 trial",
+      "quote": "In its Phase III TRIUMPH-5 trial, Eli Lilly just beat its own blockbuster, Zepbound, with its new three-headed angel, retatrutide (“reta” to friends).",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Eli Lilly",
+      "aliases": ["Lilly"],
+      "description": "Maker of Zepbound and retatrutide weight-loss drugs",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Average weight loss of 25.7% over 80 weeks on retatrutide versus 20.3% on Zepbound.",
+          "quote": "Reta helped patients lose an average of 25.7% of their body weight (~68 pounds) over 80 weeks, compared to 20.3% (~53 pounds) on Zepbound."
+        },
+        {
+          "date": null,
+          "text": "7.9% stopped due to adverse events on retatrutide versus 3.9% on Zepbound.",
+          "quote": "The trade-off is higher rates of gastrointestinal side effects (7.9% stopped due to adverse events vs. 3.9% on Zepbound)"
+        },
+        {
+          "date": null,
+          "text": "Lilly is on track to submit to the FDA by Q1 next year.",
+          "quote": "it means that Lilly is on track to submit to the FDA for approval by Q1 next year."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic mathematician Levent Alpöge claims, using Claude, proofs of several major open number theory problems; not yet verified",
+      "quote": "he and an anonymous colleague, “heavily heavily using Claude,” knocked down a whole Murderers’ Row of the hardest open problems in number theory at the same time: the abc conjecture, effective Roth, effective Mordell, Vojta’s conjecture, Zilber-Pink",
+      "story_date": "2026-12-07",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-07",
+          "text": "Alpöge posted the claims on Monday night.",
+          "quote": "On Monday night, Anthropic mathematician Levent Alpöge (who we just covered in Dose #221 after he and Claude dropped a Lean-verified proof of the Riemann Hypothesis - casually posted that a couple days after GRH"
+        },
+        {
+          "date": null,
+          "text": "The proofs are not verified; only Lean statements with placeholders have been posted.",
+          "quote": "none of this is verified yet. Right now Alpöge has only posted Lean statements with “sorry” placeholders where the proofs go."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Neuralink shows an early patient controlling a robotic arm with his brain to play Jenga",
+      "quote": "Just this week, for example, Neuralink showed an early patient controlling a robotic arm with his brain to play Jenga .",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Neuralink",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "NASA unveils first images from the Nancy Grace Roman Telescope",
+      "quote": "NASA Unveils First Images from Nancy Grace Roman Telescope",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "NASA",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

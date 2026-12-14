@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-1796908185013b532c8bc0128@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-10",
+  "sent_at": "2026-12-10T13:10:03.000Z",
+  "subject": "Exclusive: Tacit Labs lands $48M Series A",
+  "notes": "Incomplete extraction: the text body produced by body.py (849 chars) held only the subject line, the preheader and a 'your email client might not support HTML' stub. The issue's essay and deal lists (the raw message was about 161,000 characters, presumably HTML) were not readable, so only the headline story is extracted, from subject and preheader alone.",
+  "stories": [
+    {
+      "headline": "Tacit Labs raises $48M Series A",
+      "quote": "Exclusive: Tacit Labs lands $48M Series A",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Tacit Labs",
+      "aliases": [],
+      "description": "Research lab that thinks AI can change drug development",
+      "hq": [],
+      "stage": "series_a",
+      "stage_as_written": "Series A",
+      "is_combined_round": false,
+      "equity_amount": 48000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "health",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Preheader describes the company as a research lab applying AI to drug development.",
+          "quote": "Drug development is slow, costly and often fails. This research lab thinks AI can change that."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

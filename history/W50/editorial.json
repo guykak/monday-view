@@ -1,0 +1,77 @@
+{
+ "_note": "The editor's words for W50. Every figure is tied to a quote held in the extraction; guards.check_editorial verifies it.",
+ "headline": "Tesla and SpaceX ended their merger talks, and Europe's early-stage money went to AI applications, energy hardware and defence.",
+ "context_note": "Term Sheet's deal lists could not be read this week, so rounds that only Term Sheet carried are missing.",
+ "block1": {
+  "company": "SpaceX",
+  "event_type": "acquisition",
+  "title": "Tesla and SpaceX end merger talks",
+  "facts": [
+   {
+    "date": "2026-12-07",
+    "text": "Tesla terminated merger discussions with SpaceX after the special committees of both companies failed to agree on terms, including valuation. Tesla shares fell 10.36%.",
+    "sources": [
+     {
+      "file": "2026-12-08_techmeme_1cbb9f7e.json",
+      "quote": "TESLA TERMINATES MERGER DISCUSSIONS WITH SPACEX AFTER THE SPECIAL COMMITTEES OF BOTH COMPANIES FAILED TO AGREE ON TERMS, INCLUDING VALUATION; TSLA FALLS 10.36%"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "text": "Tesla's statement: the Tesla Special Committee has been dissolved and its advisors' engagements terminated.",
+    "sources": [
+     {
+      "file": "2026-12-08_techmeme_1cbb9f7e.json",
+      "quote": "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "text": "TLDR, citing a Tesla SEC filing: valuation was the main sticking point. Both committees have been dissolved, and Musk had recused himself from the talks.",
+    "sources": [
+     {
+      "file": "2026-12-09_tldr_4cae6de2.json",
+      "quote": "According to a Tesla SEC filing, the independent special committees that Tesla and SpaceX set up to negotiate a combination couldn't agree on terms, with valuation as the main sticking point."
+     },
+     {
+      "file": "2026-12-09_tldr_4cae6de2.json",
+      "quote": "Both committees have been dissolved, and Musk had recused himself from the talks."
+     }
+    ]
+   }
+  ],
+  "for_us": "last week's largest pending deal is off, and the stated reason is price. It concerned one founder's companies and says little about how early-stage rounds are priced."
+ },
+ "block5": {
+  "text": "Google's introductory discounts for Gemini 4 Carbon and Argon expired, doubling standard API rates to $4 / $20 per million input/output tokens (TLDR, 8 Dec). That is the list price per token, as TLDR reports it. TLDR also says Gemini 3.8 Flash prices will double on January 1 when its launch discount ends.",
+  "sources": [
+   {
+    "file": "2026-12-08_tldr_03c0cbbc.json",
+    "quote": "Google's introductory discounts for Gemini 4 Carbon and Argon have expired, doubling standard API rates to $4 per million input tokens and $20 per million output tokens."
+   },
+   {
+    "file": "2026-12-08_tldr_03c0cbbc.json",
+    "quote": "Gemini 3.8 Flash prices will also double on January 1 when its launch discount ends."
+   }
+  ]
+ },
+ "block4_notes": {
+  "Mimic": {
+   "text": "price described only as a \"nine-figure sum\"; Mimic becomes a new division, Black Forest Labs Robotics",
+   "sources": [
+    {
+     "file": "2026-12-11_techmeme_8d0aa827.json",
+     "quote": "ACQUIRES SWISS ROBOTICS STARTUP MIMIC FOR A “NINE-FIGURE SUM”"
+    },
+    {
+     "file": "2026-12-11_techmeme_8d0aa827.json",
+     "quote": "TO FORM NEW DIVISION BLACK FOREST LABS ROBOTICS"
+    }
+   ]
+  }
+ },
+ "fund_notes": {},
+ "descriptions": {}
+}

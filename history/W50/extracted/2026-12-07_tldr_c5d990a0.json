@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a25033ec5c-b182687c-e123-4e67-9c11-6b998b39294d-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-12-07",
+  "sent_at": "2026-12-07T11:11:49.000Z",
+  "subject": "SQLite’s Last Human Release 🖋️, CommBank’s Evolving Evals 🏦, The State of Analytics Agents 🤖",
+  "notes": "Data-engineering issue of linked articles and tools. No funding rounds, acquisitions, IPOs, funds or model price changes in the text. One entry kept for the lead item (SQLite); the rest are engineering write-ups and opinion pieces.",
+  "stories": [
+    {
+      "headline": "SQLite 3.54.1 to be the last entirely human-written SQLite release, says creator Richard Hipp",
+      "quote": "SQLite 3.54.1 will be the last entirely human-written release of the world's most widely deployed database, according to its creator, Richard Hipp.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SQLite",
+      "aliases": [],
+      "description": "the world's most widely deployed database",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "SQLite's team faces up to 40 AI-generated bug reports a day.",
+          "quote": "Facing up to 40 daily AI-generated bug reports, SQLite's small team relies on decades of disciplined engineering, minimal dependencies, and aviation-grade test coverage to maintain reliability."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

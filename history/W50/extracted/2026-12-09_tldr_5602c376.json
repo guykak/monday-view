@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a25af1ec7a-1cc8f56c-1821-485a-bd43-092514f5b2bf-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-09",
+  "sent_at": "2026-12-09T13:15:33.000Z",
+  "subject": "Gemini 4 enterprise adoption 🚀, EU targets cloud giants ☁️, Cisco’s AI decision model 🤖",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue; only general IT news items. Sponsor block (Atlassian and AWS playbook) ignored.",
+  "stories": [
+    {
+      "headline": "Google Cloud says enterprise adoption of Gemini 4 Hydrogen and Neon has more than doubled the initial volumes of Gemini 3 Pro",
+      "quote": "Google Cloud reports that enterprise adoption of its Gemini 4 Hydrogen and Neon models has more than doubled initial volumes seen with Gemini 3 Pro.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google Cloud",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Customers use the models for multi-step agents, code generation, cybersecurity defenses and multimodal knowledge work.",
+          "quote": "Customers are utilizing the models for multi-step agents, code generation, cybersecurity defenses, and multimodal knowledge work, achieving notable cost and performance improvements over previous generations."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "European Commission gives AWS and Microsoft Azure six months to comply with the Digital Markets Act",
+      "quote": "The European Commission has given AWS and Microsoft Azure six months to comply with the Digital Markets Act in an effort to reduce cloud vendor lock-in.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": ["Amazon", "Microsoft Azure", "Azure", "Microsoft"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Amazon plans to appeal; Microsoft criticized regulators for excluding Google Cloud.",
+          "quote": "Amazon plans to appeal the decision, while Microsoft has criticized regulators for excluding Google Cloud."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Fortra invalidates all Cobalt Strike license keys after a suspected AI-powered cyberattack",
+      "quote": "Fortra has invalidated all existing Cobalt Strike license keys following a suspected AI-powered cyberattack.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Fortra",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Several other security services remain disrupted; no evidence of compromised customer data found.",
+          "quote": "Several other security services remain disrupted, although the company has not found evidence of compromised customer data."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cisco introduces Decision Model 1, a decision plane for AI-powered network operations, in developer preview",
+      "quote": "Cisco introduced Decision Model 1, a specialized decision plane for AI-powered network operations that evaluates options and returns structured decisions with probabilities rather than free-form text.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cisco",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Available in developer preview through Cisco Cloud Control; supports choice, score and yes/no decisions.",
+          "quote": "Available in developer preview through Cisco Cloud Control, it supports choice, score, and yes/no decisions for model routing, guardrails, and incident triage."
+        },
+        {
+          "date": null,
+          "text": "Matched or exceeded Jev 1.14.0 on four of five benchmarks, with sub-250 ms decision latency.",
+          "quote": "The model matched or exceeded Jev 1.14.0 on four of five benchmarks, demonstrating strengths in evidence validation and intrusion detection with sub-250 ms decision latency."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS expands built-in web search to OpenAI frontier models on the Bedrock runtime endpoint",
+      "quote": "AWS has expanded its built-in web search capabilities to OpenAI frontier models using the Bedrock runtime endpoint.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Redis 8.12 released with memory optimizations and application workflow improvements",
+      "quote": "Redis 8.12 delivers memory optimizations and application workflow improvements, including compressed bitmaps, compact sorted sets, and SQ8 vector compression that significantly reduce memory usage across data structures.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Redis",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

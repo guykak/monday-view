@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a250d8192b-4d260e42-582f-43cc-91a8-36144b33e27d-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-12-07",
+  "sent_at": "2026-12-07T14:11:09.000Z",
+  "subject": "California Sues Kalshi ⚖️, Bitcoin Crashes 50% on AI Encryption Fears 📉, Coinbase CEO declares Code Red 🚨",
+  "notes": "No equity rounds, acquisitions or funds in this issue. AlphaSense item is a revolving credit facility (debt only), recorded as other. Airwallex chief AI officer appointment is a hire, no entry.",
+  "stories": [
+    {
+      "headline": "California sues Kalshi over alleged illegal sports gambling",
+      "quote": "California sued Kalshi for allegedly operating an illegal sports gambling platform and aggressively marketing to users as young as 18, seeking civil penalties, disgorgement of profits and consumer restitution.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Kalshi",
+      "aliases": [],
+      "description": "prediction market company",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Kalshi is described as a $40 billion prediction market company",
+          "quote": "mounting legal challenges and New York's recent ban on sports contracts for users under 21 increase regulatory uncertainty for the $40 billion prediction market company."
+        },
+        {
+          "date": null,
+          "text": "Kalshi says it is a federally regulated derivatives exchange outside state gambling jurisdiction",
+          "quote": "Kalshi maintains that it is a federally regulated derivatives exchange outside state gambling jurisdiction"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Bitcoin falls below $41,000, down roughly 50% in one month on post-quantum cryptography fears",
+      "quote": "Bitcoin has lost roughly 50% of its value in one month after the NSA and major technology companies urged an accelerated transition to post-quantum cryptography amid advances in AI.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Bitcoin",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Bitcoin fell below $41,000",
+          "quote": "BITCOIN FALLS BELOW $41,000 AS AI ENCRYPTION FEARS INTENSIFY"
+        },
+        {
+          "date": null,
+          "text": "Standard Chartered halved its 2027 Bitcoin price target to $100,000",
+          "quote": "prompting Standard Chartered to halve its 2027 price target to $100,000."
+        },
+        {
+          "date": null,
+          "text": "Strategy has lost roughly 50% of its market value over the past month",
+          "quote": "Michael Saylor's Strategy has also lost roughly 50% of its market value over the past month."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Coinbase CEO Brian Armstrong calls companywide 'Code Red' on post-quantum protections",
+      "quote": "Coinbase CEO Brian Armstrong called a companywide \"Code Red\" to speed up post-quantum protections after the NSA warning, while saying there is no immediate threat",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Coinbase",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Stripe launches managed stablecoin card programme for neobanks and fintechs",
+      "quote": "Stripe has launched a managed programme that lets neobanks and fintechs issue branded virtual cards linked to customers' stablecoin balances.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Stripe",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Stripe says stablecoin payments doubled to around $400 billion last year",
+          "quote": "Stripe says stablecoin payments doubled to around $400 billion last year."
+        },
+        {
+          "date": null,
+          "text": "Cards work in more than 30 markets; issuers keep 100% of interchange on eligible purchases",
+          "quote": "The cards work in more than 30 markets, including through Apple Pay and Google Pay, and issuers keep 100% of interchange on eligible purchases."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Federal Reserve finalizes rule letting FedNow carry the US leg of cross-border transfers",
+      "quote": "The Federal Reserve finalized a rule letting FedNow participants route payments through intermediaries such as correspondent banks, so the instant-payment system can carry the US leg of cross-border transfers from early next year.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "FedNow",
+      "aliases": ["Federal Reserve"],
+      "description": "instant-payment system",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Stripe, Visa and Wise backed the proposal",
+          "quote": "Stripe, Visa, and Wise backed the proposal."
+        },
+        {
+          "date": null,
+          "text": "FedNow participation is about 2,000 institutions, a quarter of US banks and credit unions",
+          "quote": "The Fed hopes the change lifts participation, which stands at about 2,000 institutions, a quarter of US banks and credit unions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AlphaSense secures $700M revolving credit facility, including a $200M IPO accordion",
+      "quote": "AlphaSense secured a $700 million revolving credit facility led by JPMorgan, Goldman Sachs, and Morgan Stanley, including a $200 million IPO accordion.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AlphaSense",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "other_finance": [
+        {
+          "type": "debt",
+          "amount": 700000000,
+          "currency": "USD",
+          "note": "revolving credit facility led by JPMorgan, Goldman Sachs and Morgan Stanley, including a $200 million IPO accordion"
+        }
+      ],
+      "non_raise_figures": [
+        {
+          "kind": "arr",
+          "text": "over $700 million in ARR"
+        },
+        {
+          "kind": "other",
+          "text": "40%+ annual revenue growth and net revenue retention above 125%"
+        },
+        {
+          "kind": "users",
+          "text": "more than 10,000 banking users across nine leading banks last quarter"
+        }
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "AlphaSense reports over $700 million in ARR, 40%+ annual revenue growth and net revenue retention above 125%",
+          "quote": "The company reports over $700 million in ARR, 40%+ annual revenue growth and net revenue retention above 125%, while AI agent queries now outnumber human queries 100 to 1."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI told staff to prioritize near-term revenue over user growth ahead of an expected 2027 IPO",
+      "quote": "OpenAI President Greg Brockman reportedly told employees to prioritize near-term revenue growth over user acquisition ahead of an expected 2027 IPO.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "planned",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "expected",
+      "facts": [
+        {
+          "date": null,
+          "text": "IPO expected in 2027",
+          "quote": "ahead of an expected 2027 IPO."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

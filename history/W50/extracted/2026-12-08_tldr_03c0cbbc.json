@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a255ca0346-a6239e22-6d50-49af-82f6-6d19c4109d28-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-08",
+  "sent_at": "2026-12-08T13:13:52.000Z",
+  "subject": "Gemini prices double 💸, LG factories hit by cyberattack 🏭, Cursor connects with Jira 🔗",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Google's Gemini 4 Carbon and Argon API prices double as introductory discounts expire",
+      "quote": "Google's introductory discounts for Gemini 4 Carbon and Argon have expired, doubling standard API rates to $4 per million input tokens and $20 per million output tokens.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Gemini 4 Carbon and Argon standard API rates doubled to $4 per million input tokens and $20 per million output tokens after introductory discounts expired.",
+          "quote": "doubling standard API rates to $4 per million input tokens and $20 per million output tokens"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Gemini 3.8 Flash prices will also double on January 1 when its launch discount ends.",
+          "quote": "Gemini 3.8 Flash prices will also double on January 1 when its launch discount ends."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "VMware sues third-party support provider Rimini Street",
+      "quote": "VMware alleges that Rimini Street copied and distributed its software outside licensed territories and obstructed a compliance audit.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "VMware",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Rimini Street described the lawsuit as a contract dispute over its own VMware licenses; vSphere 8 support deadline is October 2027.",
+          "quote": "Rimini described the lawsuit as a contract dispute over its own VMware licenses, as customers weigh third-party support ahead of vSphere 8's October 2027 support deadline."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cyberattack halts production at all 15 LG Energy Solution battery factories",
+      "quote": "LG Energy Solution disconnected its networks after a cyberattack, stopping production at all 15 factories worldwide.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "LG Energy Solution",
+      "aliases": ["LG"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-07",
+          "text": "Seven facilities had resumed production by Monday afternoon in South Korea; the remaining sites awaited safety checks.",
+          "quote": "Seven facilities had resumed production by Monday afternoon in South Korea, while the remaining sites awaited safety checks."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Atlassian and Cursor introduce bidirectional integrations linking Jira and Confluence with the Cursor IDE",
+      "quote": "Atlassian and Cursor have introduced bidirectional integrations that connect Jira and Confluence directly with the Cursor IDE and terminal.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Atlassian",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Atlassian integrated Grok Transcribe 2.0 to power Loom's speech-to-text transcription.",
+          "quote": "Additionally, Atlassian integrated Grok Transcribe 2.0 to power Loom's speech-to-text transcription."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Hugging Face introduces Container Repos, an OCI image registry on the Hub powered by Xet",
+      "quote": "Hugging Face has introduced Container Repos, a new repository type on the Hub for Docker and other OCI images served by its container registry and powered by the Xet storage backend.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Hugging Face",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI, Microsoft, Nvidia and Notion back initiative for portable agent skills, plugins and instructions",
+      "quote": "OpenAI, Microsoft, Nvidia, and Notion are backing an initiative to make agent skills, plugins, and instructions portable across platforms.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft discloses actively exploited Exchange Outlook on the web flaw CVE-2026-145693",
+      "quote": "An actively exploited Microsoft Exchange flaw lets unauthenticated attackers read and send victims' email when they view a malicious message in Outlook on the web.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "TeamViewer patches maximum-severity remote code execution vulnerability chain",
+      "quote": "TeamViewer released fixes for a maximum-severity vulnerability chain affecting Remote, Tensor, and ONE, with no exploitation reported at disclosure.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TeamViewer",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cognition launches Devin Security, an automated vulnerability detection and remediation platform",
+      "quote": "Cognition's Devin Security is a new automated platform designed to find, validate, and fix vulnerabilities across complex codebases by coordinating parallel AI agents.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cognition",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2653c3847-d8ecded2-21af-48e2-9fcb-0a0388976271-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-11",
+  "sent_at": "2026-12-11T13:12:55.000Z",
+  "subject": "Cloudflare exits Belgian DNS 🌐, Broadcom bets on custom chips 🧠, Gemini agents go global 🚀",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or AI model price changes in this issue. The Cloudflare R2 storage price rise is recorded as 'other' because it is not an AI model or API price.",
+  "stories": [
+    {
+      "headline": "Cloudflare plans to suspend its 1.1.1.1 public DNS in Belgium rather than comply with a copyright-blocking order",
+      "quote": "Cloudflare plans to suspend its 1.1.1.1 public DNS service in Belgium\non January 2 rather than comply with a copyright-blocking order while\nits appeal is pending.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": "Operator of the 1.1.1.1 public DNS service",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2027-01-02",
+          "text": "Planned suspension date of the 1.1.1.1 service in Belgium; the appeal against the order is pending.",
+          "quote": "Cloudflare plans to suspend its 1.1.1.1 public DNS service in Belgium\non January 2 rather than comply with a copyright-blocking order while\nits appeal is pending."
+        },
+        {
+          "date": null,
+          "text": "Users of the resolver could lose access to websites unless they change DNS settings.",
+          "quote": "Organizations and individuals using the\nresolver could lose access to websites unless they change their DNS\nsettings."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Broadcom AI semiconductor revenue up 245% year over year; CEO Hock Tan argues custom accelerators justify their cost",
+      "quote": "The company's AI semiconductor revenue rose 245% year over\nyear, although its custom-chip business remains concentrated among a\nhandful of large customers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Broadcom",
+      "aliases": [],
+      "description": "Maker of custom AI accelerators and semiconductors",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "CEO Hock Tan argues custom accelerators cut wasted computation and energy enough to justify development costs.",
+          "quote": "Broadcom CEO Hock Tan argues that custom accelerators can reduce\nwasted computation and energy enough to justify their development\ncosts."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google expands its Gemini agent for businesses globally and adds it to Workspace",
+      "quote": "Google is expanding access globally to its Gemini agent for\nbusinesses, adding it directly to Workspace, and enabling it to work\nacross company data and connected enterprise apps.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": "Provider of the Gemini agent for businesses",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Google says the agent handles multi-step knowledge work and is previewing reusable 'minis' for recurring team tasks.",
+          "quote": "The company says\nthe agent can handle multi-step knowledge work and is previewing\nreusable “minis” for recurring team tasks."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "IBM and AWS form dedicated engineering teams to connect AI agents with enterprise applications and data",
+      "quote": "IBM and AWS are forming dedicated engineering teams to connect AI\nagents with enterprises' core applications and data.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "IBM",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Scope includes IBM-certified agents planned for AWS Marketplace, mainframe and SAP modernization, and post-quantum cryptography migration services.",
+          "quote": "The collaboration\nincludes IBM-certified agents planned for AWS Marketplace,\nmodernization of mainframe and SAP systems, and services for migrating\nto post-quantum cryptography."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft renames and expands its MCP server for IT administrators",
+      "quote": "Microsoft renamed and expanded its MCP server for IT administrators,\nadding Entra write actions, read-only Intune access, and standard\nMicrosoft Graph permissions.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Write actions require human approval; CIMD client onboarding and task-scoped dynamic permissions are in preview.",
+          "quote": "The server requires human approval for\nwrite actions and supports in-chat access requests. Microsoft also\nintroduced CIMD client onboarding and task-scoped dynamic permissions\nin preview."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloudflare to raise R2 Standard storage prices by roughly 23%",
+      "quote": "Cloudflare will raise R2 Standard storage prices by roughly 23%,\nstarting on January 1 for new subscriptions and March 15 for existing\npay-as-you-go customers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": "Provider of R2 object storage",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2027-01-01",
+          "text": "Roughly 23% price rise on R2 Standard storage takes effect for new subscriptions.",
+          "quote": "Cloudflare will raise R2 Standard storage prices by roughly 23%,\nstarting on January 1 for new subscriptions and March 15 for existing\npay-as-you-go customers."
+        },
+        {
+          "date": "2027-03-15",
+          "text": "Price rise takes effect for existing pay-as-you-go customers.",
+          "quote": "starting on January 1 for new subscriptions and March 15 for existing\npay-as-you-go customers."
+        },
+        {
+          "date": null,
+          "text": "Egress stays free; Infrequent Access pricing and operation charges are unchanged.",
+          "quote": "Data egress remains free, while Infrequent\nAccess pricing and operation charges stay unchanged."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

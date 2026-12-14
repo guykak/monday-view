@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "message_id": "<b98e2de85f03865f1d38de74f.529cc53ee0.20261208151427.bd85b2feb3.ac12cca3@mail34.suw15.mcsv.net>",
+  "family": "Benedict Evans",
+  "letter": "Benedict Evans",
+  "issue_date": "2026-12-08",
+  "sent_at": "2026-12-08T15:15:01.000Z",
+  "subject": "Benedict's Newsletter: No. 672",
+  "notes": "Free edition dated Sunday 6 Dec 2026, sent 8 Dec. No funding rounds, acquisitions of tech companies, IPOs, funds or model pricing in the issue; only 'other' top stories.",
+  "stories": [
+    {
+      "headline": "Nvidia CEO Jensen Huang testified to Congress for two days on chip exports to China; Nvidia postponed its quarterly results",
+      "quote": "This week, he spent two days in Washington DC testifying to Congress, and when he was asked about all of this, he said, “I don’t know” or “I don’t remember” over 250 times",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Nvidia's general counsel testified after Huang and contradicted a lot of what he said.",
+          "quote": "He was followed by Nvidia’s general counsel, who contradicted a lot of what he said."
+        },
+        {
+          "date": null,
+          "text": "New regulations last month closed the loophole allowing Nvidia servers located in Malaysia to be rented to Chinese companies.",
+          "quote": "This loophole was closed by new regulations last month, which prompts the question of what happens to those servers and that demand."
+        },
+        {
+          "date": null,
+          "text": "The Information claims the secondary market is softening.",
+          "quote": "The Information claims that the secondary market is softening, though that might be temporary."
+        },
+        {
+          "date": null,
+          "text": "Nvidia postponed its quarterly results while the auditor reviews internal process around export controls.",
+          "quote": "the company postponed its quarterly results while the auditor gets comfortable with internal process around export controls (and asks whether Megaspeed should have been disclosed as a"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic said it found a theoretical threat to one post-quantum encryption system",
+      "quote": "First, Anthropic said that it had found a theoretical threat to one PQE system, but only if it was used in a way that no one will actually do.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI is now restricting mathematics research that might affect cryptography.",
+          "quote": "Reflecting this, OpenAI is now restricting mathematics research that might affect cryptography."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Big tech companies and US and UK intelligence agencies urged a faster move to post-quantum encryption, citing an unspecified threat",
+      "quote": "Then, at the end of the week, most of the big tech companies, together with the US and UK intelligence agencies said that there a possible threat to the current encryption technologies, and that everyone should accelerate a transition to PQE as soon as possible",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "big tech companies",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "BCG last year suggested a cost of $25bn for banks to move to PQE.",
+          "quote": "All of this is expensive - last year BCG suggested $25bn for banks to move to PQE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Meta started taking orders for its Muse Charm device for the Muse consumer AI agent",
+      "quote": "This week Meta started taking orders for its ‘Muse Charm’, the part watch, part tamagotchi device (with built-in cellular) that gives an endpoint to the Muse consumer AI agent.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Meta",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Meta announced a partnership with Mercedes and said it is exploring other devices, perhaps including a phone.",
+          "quote": "it’s announced a partnership with Mercedes and in an interview said that it’s exploring a wide range of other devices, including perhaps a phone."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon announced its own open source frontier model",
+      "quote": "Amazon hasn’t figured on the leaderboards for AI, but this week it announced its own open source frontier model, which leads all the other open source models, though remains quite a long way behind the closed source models from Google, Meta, OpenAI, and Anthropic.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "China announced export restrictions on humanoid robot technologies",
+      "quote": "China announced export restrictions on humanoid robot technologies that it is trying to dominate.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "China",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "WSJ says Apple is working on an ad network to drive app installs",
+      "quote": "Now the WSJ says that it’s working on building an ad network, to drive app installs using the tracking data that it collects on its devices (while blocking third parties).",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Apple",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Apple is extending its blocking of adtech identity vendors using a secret blacklist.",
+          "quote": "To that point, Apple is also extending its blocking of adtech identity vendors using a secret blacklist."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Netflix bought a Hollywood movie production lot for $380 million",
+      "quote": "Netflix bought a movie production lot in Hollywood for $380 million, knocked down from the $1.85bn that was paid for it in 2021, a sign of how far the streaming content production bubble has now shrunk.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Netflix",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The lot was bought for $1.85bn in 2021.",
+          "quote": "knocked down from the $1.85bn that was paid for it in 2021"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}
