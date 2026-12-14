@@ -24,6 +24,8 @@ The plan has `checks[]`. Each has `id`, `block`, `kind`, `item`, `claim` and `so
   - talks, bids or rumours shown as closed or agreed;
   - an HQ the issue does not state, or a founder's origin shown as HQ;
   - an older event shown as this week's.
+- Two figures in one claim, written `A (Family1) / B (Family2)`, are a disagreement the email states on purpose. Check that each figure is in a source of the family named beside it. If it is, pass: do not fail a claim for the disagreement itself.
+- If the sources disagree on a figure and the claim shows only one of them, report the check with `kind: "conflict"`, `verdict: "fail"` and both figures and their families in `problem`. A `conflict` is never dropped or held by the build; it only goes to the log. Use it only for two sources giving different figures for the same thing, never for a misread number, a wrong date or a mislabelled figure: those stay `fail` under their own `kind`.
 - `kind: "dots"`: for each listed family's message, the issue must itself report or refer to this same event of this same company (a named line in a deal list counts; the company's name inside an unrelated story, an address or a look-alike word does not). Fail the check if any listed family does not carry it, and name that family.
 - For block 5, the price measure (per token, per task) and who measured it must be as the source says.
 - `sample_tags[]`: say whether each area tag fits the description the issue gives of the company.
@@ -36,7 +38,7 @@ Write `report_path` as JSON:
 {
   "checks": [
     {"id": "c001", "block": 1, "kind": "dots", "item": "...", "event_id": "...", "event_ref": "<copied from the plan>",
-     "verdict": "pass | fail | not_checked",
+     "verdict": "pass | fail | not_checked",     (`kind` may be "conflict", see above)
      "evidence": "a verbatim quote of at most 300 characters from the source that settles it",
      "problem": "what is wrong, in one sentence; null when it passes",
      "action": "drop | fix | none",

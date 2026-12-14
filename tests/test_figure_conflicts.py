@@ -132,3 +132,32 @@ def test_fc5_a_valuation_in_two_currencies_with_a_rounded_figure_is_not_a_confli
     ev, _ = build_blocks([issue("Techmeme", "2026-11-17", [_round("Model ML", 250_000_000, "USD", valuation=v(1_500_000_000, "USD"))]),
                           issue("EU-Startups", "2026-11-18", [_round("Model ML", 250_000_000, "USD", valuation=v(1_300_000_000, "EUR"))])])
     assert "valuation" not in (_ev(ev, "Model ML").get("figure_alts") or {})
+
+
+def test_fc5_the_build_prints_and_records_conflicts_noted(tmp_path, capsys):
+    """The run log gets the conflicts the fact-check noted (runbook step 6.5)."""
+    import json
+    import shutil
+    from pathlib import Path
+    from mondayview import build
+    root = Path(__file__).resolve().parents[1]
+    out = tmp_path / "out"
+    out.mkdir()
+    rep = out / "factcheck.json"
+    rep.write_text(json.dumps({"checks": [{"id": "c001", "block": 3, "kind": "conflict", "item": "Plexus", "verdict": "fail",
+                                           "event_ref": "round:plexus", "problem": "Sifted says $62M, TLDR says $60M"}], "tags": []}))
+    build.main(["--week", "2026-W47", "--extracted", str(root / "tests/fixtures/w47_extracted") if (root / "tests/fixtures/w47_extracted").exists() else str(root / "history/W47/extracted"),
+                "--issues", str(root / "tests/fixtures/w47_issues.json"), "--out", str(out), "--drop", str(rep), "--mode", "dry-run"])
+    assert "conflicts noted: Plexus (block 3): Sifted says $62M, TLDR says $60M" in capsys.readouterr().out
+    assert json.loads((out / "summary.json").read_text())["factcheck_policy"]["conflicts_noted"][0]["item"] == "Plexus"
+
+
+def test_fc5_the_editor_brief_carries_the_figure_disagreement_of_the_story_of_the_week():
+    """Block 1 lines are the editor's words; the brief gives the editor both figures with their families to mention."""
+    from mondayview import editor_brief
+    s = lambda p: story("Decart", event_type="acquisition", status="signed", acquirer="Amazon", price={"amount": p, "currency": "USD", "qualifier": "about"})
+    ev, b = build_blocks([issue("Techmeme", "2026-11-17", [s(7_500_000_000)]), issue("TLDR", "2026-11-17", [s(7_500_000_000)]),
+                          issue("Newcomer", "2026-11-18", [s(7_000_000_000)])])
+    brief = editor_brief.make(b, ev)
+    alts = brief["block1"]["figure_alts"]["price"]
+    assert [sorted(a["families"]) for a in alts] == [sorted(["Techmeme", "TLDR"]), ["Newcomer"]]
