@@ -188,3 +188,10 @@ def test_p17_the_plan_files_are_kept_apart_so_check_ids_never_collide(tmp_path):
     assert build.plan_path_for(tmp_path, has_report=False, has_recheck=False).name == "factcheck_plan.json"
     assert build.plan_path_for(tmp_path, has_report=True, has_recheck=False).name == "factcheck_plan_recheck.json"
     assert build.plan_path_for(tmp_path, has_report=True, has_recheck=True) is None
+
+
+def test_p18_the_fallback_headline_uses_the_block_1_title_when_there_is_one():
+    evs, b = _events()
+    b = dict(b, block1=dict(b["block1"], title="Tesla and SpaceX end merger talks"))
+    h = build.fallback_headline(b)
+    assert h.startswith("Tesla and SpaceX end merger talks, and ") and "early-stage rounds were reported" in h

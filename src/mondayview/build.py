@@ -204,6 +204,8 @@ def fallback_headline(blocks):
     b2 = blocks["block2"]
     tail = f"{b2['count_world']} early-stage rounds were reported, {b2['count_europe']} in Europe."
     b1 = blocks.get("block1")
+    if b1 and b1.get("title"):
+        return f"{b1['title'].rstrip('.')}, and {tail}"
     if b1 and b1.get("company"):
         return f"{b1['company']} was the most widely covered story of the week, and {tail}"
     return tail[0].upper() + tail[1:]
