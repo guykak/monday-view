@@ -192,6 +192,6 @@ def test_p17_the_plan_files_are_kept_apart_so_check_ids_never_collide(tmp_path):
 
 def test_p18_the_fallback_headline_uses_the_block_1_title_when_there_is_one():
     evs, b = _events()
-    b = dict(b, block1=dict(b["block1"], title="Tesla and SpaceX end merger talks"))
+    b = dict(b, block1={"company": "SpaceX", "title": "Tesla and SpaceX end merger talks"})
     h = build.fallback_headline(b)
     assert h.startswith("Tesla and SpaceX end merger talks, and ") and "early-stage rounds were reported" in h
