@@ -52,7 +52,7 @@ v3 changes since v2:
 6. **Fact-check.** One fact-check agent, in a fresh context, receives only `blocks.json`, `events.json` and the message IDs.
    - It first runs a number-in-quote filter.
    - It then re-opens the sources for blocks 1, 3 and 4 and every dot count.
-   - It writes `factcheck.json`. Python drops failing items (the footer counts them as withheld), rebuilds, and the agent re-checks once; an item the re-check passes is kept.
+   - It writes `factcheck.json`. Python withholds failing items in any block (the footer counts them as withheld), fixes a block 1 line whose fix is only a new date inside the report week, withholds any other failed block 1 line, rebuilds, and the agent re-checks once on `factcheck_plan_recheck.json` (the first plan is kept alongside); an item the re-check passes is kept, an item it fails is withheld. A finding never holds the run (README §2, Guy, 14 Dec 2026).
 7. **Send** (scheduled and test modes only).
    - `guards.py` checks: the recipient equals `settings.recipient`, the subject and labels match the mode, HTML is under 40 KB, and the text part exists.
    - Claude calls `send_message` with `html`, `text` and `labels`.
@@ -90,8 +90,8 @@ All values live in `config/settings.yaml`.
 | Issues < 50% of the usual count (median of recent weeks, seeded at 55), or the inbox is unreachable | Hold; notify |
 | Issues > `max_issues` (default 90) | Hold; notify (something unusual is in the inbox) |
 | Extraction fails on > 10% of issues | Hold; notify |
-| The fact-check fails some items | Drop them, rebuild, send; the footer says "N items withheld" |
-| The fact-check fails block 1, or > 20% of the numbers in blocks 1–4 | Hold; the notice lists the failures (Guy may choose warn-and-send instead) |
+| The fact-check fails some items or lines, in any block (block 1 included), or the re-check fails one | Withhold them (a block 1 date-only fix is applied), rebuild, send; the footer says "N items withheld"; the headline and editor lines never name a withheld item (Python clears a headline that does) |
+| The fact-check agent produces no report | Hold; notify |
 | Wall time > 45 min, a self-imposed guard checked at each stage (the platform limit is unknown) | Stop, hold, notify |
 | Sub-agent calls > `max_agents` (default: issues + 15) or fact-check re-opens > 80 | Stop, hold, notify |
 | A guard fails | Do not send; notify |

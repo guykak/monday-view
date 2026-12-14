@@ -84,9 +84,9 @@ Style: `CLAUDE.md` rule 8. No totals, no trend claims, no exclamation marks. The
 ## 6. Fact-check
 
 1. Start one `factcheck` sub-agent with `plan_path: <history_dir>/factcheck_plan.json`, `report_path: <history_dir>/factcheck.json`, `body_dir: <repo>/run/factcheck_bodies`. Give it nothing else.
-2. Rebuild with `--drop <history_dir>/factcheck.json` (failed items are left out and counted in the footer).
-3. If anything was dropped or you changed the editor's lines, run the `factcheck` agent once more on the new plan, writing `factcheck_recheck.json`, and rebuild with `--drop … --recheck <history_dir>/factcheck_recheck.json`. One re-check only.
-4. Hold if the fact-check failed block 1, or more than 20% of the numbers in blocks 1–4.
+2. Rebuild with `--drop <history_dir>/factcheck.json`. The build withholds every failed item in any block, applies a block 1 date-only fix, withholds any other failed block 1 line, clears a headline or note that names a withheld item, counts what it withheld in the footer and prints a `send policy:` line; put that line in the log note.
+3. If anything was withheld or fixed, or you changed the editor's lines, run the `factcheck` agent once more with `plan_path: <history_dir>/factcheck_plan_recheck.json` (the build wrote it in step 2; the first plan `factcheck_plan.json` is kept, so check ids never collide), writing `factcheck_recheck.json`, and rebuild with `--drop … --recheck <history_dir>/factcheck_recheck.json`. An item the re-check fails is withheld too. One re-check only.
+4. A fact-check finding never holds the run, in any block. Hold only if the `factcheck` agent produced no report (after one retry).
 5. A tech-area tag the fact-check disputes is not a failure: the build moves that company to "other" (from the first report's `tags`), and nothing is dropped or held for it.
 
 ## 7. Send (test and scheduled modes only)
