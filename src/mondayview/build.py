@@ -31,6 +31,17 @@ def _is_line_check(c):
     return str(c.get("block")) == "1" and c.get("kind") == "number" and bool(c.get("claim"))
 
 
+def _is_conflict(c):
+    """Guy, 15 Dec 2026: a check the fact-check marks `kind: conflict` is two sources giving different figures. It is not a
+    failure: nothing is withheld for it and nothing is held. The email shows both figures (blocks.with_alts)."""
+    return c.get("kind") == "conflict"
+
+
+def conflicts_from(report):
+    """The checks the fact-check marked as conflicts, for the run log."""
+    return [c for c in (report or {}).get("checks", []) if _is_conflict(c)]
+
+
 def with_claims(report, plan):
     """The fact-check report does not echo each claim; the plan the agent was given does. Copy of the report with each
     check's `claim` filled in from the plan by check id (nothing is invented when there is no plan or no such id)."""
@@ -60,7 +71,7 @@ def drops_from(report, recheck=None):
     passes, fails = set(), set()
     for c in (recheck or {}).get("checks", []):
         ref = c.get("event_ref") or c.get("event_id")
-        if ref and not _is_line_check(c):
+        if ref and not _is_line_check(c) and not _is_conflict(c):
             if c.get("verdict") == "pass":
                 passes.add(ref)
             elif c.get("verdict") == "fail":
@@ -68,7 +79,7 @@ def drops_from(report, recheck=None):
     passed_again = passes - fails
     out = set(fails)
     for c in (report or {}).get("checks", []):
-        if c.get("verdict") == "fail" and not _is_line_check(c):
+        if c.get("verdict") == "fail" and not _is_line_check(c) and not _is_conflict(c):
             ref = c.get("event_ref") or c.get("event_id")
             if ref and ref not in passed_again:
                 out.add(ref)
