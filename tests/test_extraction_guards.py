@@ -206,3 +206,20 @@ def test_w48_5_a_text_fund_size_is_still_rejected_not_guessed(tmp_path):
     s = story("Plural", event_type="fund", status="closed", fund_name="Plural III", fund_size="€1bn", quote="Plural closed a €1bn fund")
     _, errs, _ = _load(tmp_path, [s])
     assert any("fund_size" in e for e in errs)
+
+
+# ---------------------------------------------------------------- W49: an HQ city with no country
+
+def test_w49_a_city_with_no_country_is_dropped_not_a_failed_issue(tmp_path):
+    """W49: EU-Startups 3 Dec and Techmeme 4 Dec failed validation on an hq entry with a null country. The schema and the
+    Europe logic need a country, so the unplaceable entry is dropped (the company then has no stated HQ) and flagged."""
+    s = story("Sky Spy", hq=[{"city": "Tallinn", "country": None}, {"city": "Austin", "country": "US"}])
+    issue_, errs, flags = _load(tmp_path, [s])
+    assert errs == []
+    assert issue_["stories"][0]["hq"] == [{"city": "Austin", "country": "US"}]
+    assert "0:hq_without_country" in flags
+
+
+def test_w49_a_story_whose_only_hq_has_no_country_ends_with_no_hq(tmp_path):
+    issue_, errs, flags = _load(tmp_path, [story("Sky Spy", hq=[{"city": "Tallinn", "country": None}])])
+    assert errs == [] and issue_["stories"][0]["hq"] == []

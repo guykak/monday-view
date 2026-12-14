@@ -148,7 +148,8 @@ def repair(issue):
     """Mechanical repairs of small format slips, each one flagged. Nothing here changes a figure.
     - a quote over 300 characters is cut to its first 300 (still verbatim);
     - mixed_total.includes given as words ("grants and equity") becomes a list;
-    - `valuation_basis` (or `basis`) written inside `valuation` moves to the story's own `valuation_basis`."""
+    - `valuation_basis` (or `basis`) written inside `valuation` moves to the story's own `valuation_basis`;
+    - an `hq` entry with no country (a city the issue does not place) is dropped, as if no HQ were stated."""
     flags = []
     for n, st in enumerate(issue.get("stories") or []):
         if not isinstance(st, dict):
@@ -169,6 +170,9 @@ def repair(issue):
             if isinstance(f, dict) and isinstance(f.get("text"), str) and len(f["text"]) > 240:
                 f["text"] = f["text"][:240]
                 flags.append(f"{n}:fact_text_cut")
+        if isinstance(st.get("hq"), list) and any(isinstance(h, dict) and not h.get("country") for h in st["hq"]):
+            st["hq"] = [h for h in st["hq"] if not (isinstance(h, dict) and not h.get("country"))]
+            flags.append(f"{n}:hq_without_country")
         val = st.get("valuation")
         if isinstance(val, dict):
             for key in ("valuation_basis", "basis"):
