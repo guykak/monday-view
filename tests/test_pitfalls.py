@@ -476,8 +476,8 @@ def test_fc2_failed_fact_check_items_are_dropped_unless_the_recheck_passes():
                          {"id": "c001", "block": 1, "verdict": "fail", "event_ref": "ipo:anthropic"},
                          {"id": "c002", "block": 3, "verdict": "pass", "event_ref": "round:payhawk"}]}
     recheck = {"checks": [{"id": "c034", "verdict": "pass", "event_ref": "round:stark future"}]}
-    assert build.drops_from(report) == {"acquisition:instacart", "round:stark future"}
-    assert build.drops_from(report, recheck) == {"acquisition:instacart"}        # block 1 failures hold the run instead
+    assert build.drops_from(report) == {"acquisition:instacart", "round:stark future", "ipo:anthropic"}
+    assert build.drops_from(report, recheck) == {"acquisition:instacart", "ipo:anthropic"}   # a block 1 failure withholds too; it never holds the run (14 Dec)
     assert build.event_ref({"event_type": "acquisition", "company": "Instacart"}) == "acquisition:instacart"
 
 

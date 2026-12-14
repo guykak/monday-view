@@ -34,6 +34,8 @@ Every Monday morning (Europe/Athens), Guy, a partner at Big Pi Ventures (an earl
 
 **Block 1: the week's story.** The single event carried by the most families this week. It must have been first reported, or reached a new status (priced, signed, closed, refused), this week. It shows 3–4 dated facts and one "for us" line.
 
+**Fact-check findings never stop the email** (Guy, 14 Dec 2026). A line the fact-check fails is fixed where the fix is only a new date inside the report week (the words unchanged), and otherwise left out; a failed item in any block is left out; an item the one re-check fails is left out too. The footer counts what was left out ("N items withheld after the fact-check"). If block 1's story is left out, the next most widely covered story takes its place with no editor lines; if only some of its lines are left out, the rest stay. The headline and the editor's lines never name a left-out item: Python clears a headline that does, or that names an area whose rounds were all left out, and writes one from computed facts. Only real breakage holds a run: a guard refusing (recipient, labels, size), an extraction failure share over the limit, the volume check, the wall-clock limit, or the fact-check agent producing no report.
+
 **Block 2: early-stage rounds.** Covers pre-seed to Series A, closed equity, any size.
 - A round whose stage no source states counts as early-stage only if it is under $25M (`unstated_stage_early_max_usd`).
 - Where the source's wording is softer than "raised" (a round "being finalised"), the line says so.
@@ -201,7 +203,7 @@ Done when: 8 consecutive sends with no hold caused by the job, and 8+ weeks of h
 5. **Turn on auto-approve** for the task.
 6. **GitHub:** allow scheduled-run pushes to `main` (no branch protection that blocks them).
 7. **Send time:** run at 06:11 Athens, arriving by 08:00, and check at 09:40, or other times.
-8. **Hold or warn** when the fact-check fails. The default is in spec §5.
+8. **Hold or warn** when the fact-check fails. Decided by Guy on 14 Dec 2026: a fact-check finding never holds the email (spec §5, runbook §6).
 9. **Cost:** accept the usage measured in Phase 1.
 
 ## 8. First task for Claude Code: Phase 0a, step 1

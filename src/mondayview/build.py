@@ -5,12 +5,14 @@ Usage: python -m mondayview.build --week 2026-W47 --extracted history/W47/extrac
           [--prior history/W46/summary.json] [--drop history/W47/factcheck.json]
 """
 import argparse
+import copy
 import json
-from datetime import date
+import re
+from datetime import date, timedelta
 from pathlib import Path
 
 from . import blocks as blocks_mod
-from . import merge, validate, week
+from . import config, merge, validate, week
 from .merge import jsonable
 
 
@@ -24,17 +26,157 @@ def event_ref(e):
     return f"{e['event_type']}:{(e.get('company') or '').lower()}"
 
 
+def _is_line_check(c):
+    """A block 1 check on one of the editor's dated lines (its claim is "<date>: <text>")."""
+    return str(c.get("block")) == "1" and c.get("kind") == "number" and bool(c.get("claim"))
+
+
 def drops_from(report, recheck=None):
-    """Spec §3 step 6: an item the fact-check failed is dropped, unless the single re-check passed it.
-    Returns the event refs to leave out. Block 1 failures are not dropped here: they hold the run."""
-    passed_again = {c.get("event_ref") or c.get("event_id") for c in (recheck or {}).get("checks", []) if c.get("verdict") == "pass"}
-    out = set()
+    """Send policy (14 Dec 2026): a fact-check finding never holds the run. An item the fact-check failed, in any block,
+    is withheld, unless the single re-check passed it. An item the re-check failed is withheld too, whatever the first
+    pass said. A failed block 1 line is not an event drop: it is fixed or withheld line by line (block1_actions).
+    Returns the event refs to leave out."""
+    passes, fails = set(), set()
+    for c in (recheck or {}).get("checks", []):
+        ref = c.get("event_ref") or c.get("event_id")
+        if ref and not _is_line_check(c):
+            if c.get("verdict") == "pass":
+                passes.add(ref)
+            elif c.get("verdict") == "fail":
+                fails.add(ref)
+    passed_again = passes - fails
+    out = set(fails)
     for c in (report or {}).get("checks", []):
-        if c.get("verdict") == "fail" and str(c.get("block")) != "1":
+        if c.get("verdict") == "fail" and not _is_line_check(c):
             ref = c.get("event_ref") or c.get("event_id")
             if ref and ref not in passed_again:
                 out.add(ref)
     return out
+
+
+def _claim(f):
+    return f"{f.get('date')}: {f.get('text')}"
+
+
+def _norm(t):
+    return re.sub(r"\s+", " ", (t or "")).strip().casefold()
+
+
+_FIX = re.compile(r"^\s*(\d{4}-\d{2}-\d{2})\s*(?:\([^)]*\))?\s*(?::\s*(.*))?$", re.S)
+
+
+def block1_actions(report, recheck, editorial, monday, run_date=None):
+    """Per-line handling of the fact-check on block 1. A failed line whose fix is only a new date inside the report
+    window (the words unchanged) gets that date. Any other failed line, and any line the re-check fails, is withheld.
+    -> {"dates": {claim: new_date}, "drop": [claim, ...]}"""
+    facts = ((editorial or {}).get("block1") or {}).get("facts", [])
+    by_claim = {_claim(f): f for f in facts}
+    passed = {c.get("claim") for c in (recheck or {}).get("checks", []) if _is_line_check(c) and c.get("verdict") == "pass"}
+    lo, hi = monday - timedelta(days=7), (run_date or monday + timedelta(days=7))
+    dates, drop = {}, set()
+    for c in (report or {}).get("checks", []):
+        if not (_is_line_check(c) and c.get("verdict") == "fail") or c["claim"] in passed:
+            continue
+        f = by_claim.get(c["claim"])
+        m = _FIX.match(c.get("fix") or "")
+        if f and m and (m.group(2) is None or _norm(m.group(2)) == _norm(f.get("text"))):
+            try:
+                d = date.fromisoformat(m.group(1))
+            except ValueError:
+                d = None
+            if d and lo <= d <= hi and m.group(1) != f.get("date"):
+                dates[c["claim"]] = m.group(1)
+                continue
+        drop.add(c["claim"])
+    for c in (recheck or {}).get("checks", []):
+        if _is_line_check(c) and c.get("verdict") == "fail":
+            drop.add(c["claim"])
+    return {"dates": dates, "drop": sorted(drop)}
+
+
+def apply_block1_actions(editorial, actions):
+    """Copy of the editorial with the date fixes applied and the withheld block 1 lines removed.
+    -> (editorial, {"fixed": [...], "dropped": [...]}); the input is not changed."""
+    ed = copy.deepcopy(editorial or {})
+    log = {"fixed": [], "dropped": []}
+    b1 = ed.get("block1")
+    if not b1 or not actions:
+        return ed, log
+    keep = []
+    for f in b1.get("facts", []):
+        c = _claim(f)
+        if c in actions["drop"]:
+            log["dropped"].append(c)
+            continue
+        if c in actions["dates"]:
+            f["date"] = actions["dates"][c]
+            log["fixed"].append({"claim": c, "date": f["date"]})
+            if _claim(f) in actions["drop"]:
+                log["dropped"].append(_claim(f))
+                continue
+        keep.append(f)
+    b1["facts"] = keep
+    return ed, log
+
+
+def _word(text, name):
+    return bool(name) and len(name) >= 3 and re.search(r"(?<![\w])" + re.escape(name.casefold()) + r"(?![\w])", (text or "").casefold())
+
+
+def _area_chunks(area):
+    label = (config.taxonomy().get(area) or {}).get("label") or ""
+    label = re.sub(r"\([^)]*\)", "", label)
+    return [c.strip().casefold() for c in re.split(r"\band\b|,", label) if len(c.strip()) >= 4]
+
+
+def guard_editorial(editorial, all_events, kept_events):
+    """The headline and the editor's lines never name a withheld item. A headline that names a withheld company, or an
+    area whose rounds were all withheld, is cleared (the build then writes a safe one from computed facts); notes,
+    descriptions and block 1 lines that name a withheld company are dropped. -> (editorial, log)"""
+    ed = copy.deepcopy(editorial or {})
+    log = {"headline_regenerated": False, "dropped_notes": []}
+    kept_ids = {e["id"] for e in kept_events}
+    withheld = [e for e in all_events if e["id"] not in kept_ids]
+    if not withheld:
+        return ed, log
+    names = set()
+    for e in withheld:
+        names.add((e.get("company") or "").casefold())
+        names.update(a.casefold() for a in (e.get("aliases") or []))
+    names.discard("")
+    kept_areas = {e.get("tech_area") for e in kept_events}
+    areas = {e.get("tech_area") for e in withheld if e.get("tech_area") and e.get("tech_area") not in kept_areas}
+    chunks = {c for a in areas for c in _area_chunks(a)}
+    hits = lambda text: any(_word(text, n) for n in names)
+    if ed.get("headline") and (hits(ed["headline"]) or any(_word(ed["headline"], c) for c in chunks)):
+        ed["headline"] = ""
+        log["headline_regenerated"] = True
+    b1 = ed.get("block1")
+    if b1:
+        b1["facts"] = [f for f in b1.get("facts", []) if not hits(f.get("text"))]
+        for k in ("title", "for_us"):
+            if hits(b1.get(k)):
+                b1[k] = None
+    for key in ("block4_notes", "fund_notes"):
+        for name in list((ed.get(key) or {})):
+            if name.casefold() in names or hits((ed[key][name] or {}).get("text")):
+                ed[key].pop(name)
+                log["dropped_notes"].append(f"{key}:{name}")
+    for name in list((ed.get("descriptions") or {})):
+        if name.casefold() in names or hits(ed["descriptions"][name]):
+            ed["descriptions"].pop(name)
+            log["dropped_notes"].append(f"descriptions:{name}")
+    return ed, log
+
+
+def fallback_headline(blocks):
+    """A headline written by Python from computed facts only: the block 1 story and the early-stage counts."""
+    b2 = blocks["block2"]
+    tail = f"{b2['count_world']} early-stage rounds were reported, {b2['count_europe']} in Europe."
+    b1 = blocks.get("block1")
+    if b1 and b1.get("company"):
+        return f"{b1['company']} was the most widely covered story of the week, and {tail}"
+    return tail[0].upper() + tail[1:]
 
 
 def prior_warning(prior):
@@ -59,19 +201,28 @@ def apply_retag(events, names):
     return [dict(e, tech_area="other") if (e.get("company") or "").strip().lower() in names else e for e in events]
 
 
-def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, drop_ids=(), run_date=None, weeks_of_history=0, retag=()):
+def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, drop_ids=(), run_date=None, weeks_of_history=0, retag=(),
+        block1_acts=None):
     y, w = week_id.split("-W")
     monday, sunday = week.week_bounds(int(y), int(w))
     issues, failed, flags = validate.load_dir(extracted, issue_list)
     all_events = merge.merge(issues)
     events = [e for e in all_events if e["id"] not in set(drop_ids) and event_ref(e) not in set(drop_ids)]
     events = apply_retag(events, retag)
-    blocks = blocks_mod.build(events, issue_list, monday, sunday, prior=prior, editorial=editorial or {},
+    editorial, log1 = apply_block1_actions(editorial or {}, block1_acts)
+    editorial, log2 = guard_editorial(editorial, all_events, events)
+    blocks = blocks_mod.build(events, issue_list, monday, sunday, prior=prior, editorial=editorial,
                               run_date=run_date, weeks_of_history=weeks_of_history)
-    blocks["footer"]["withheld"] = len(all_events) - len(events)
+    if log2["headline_regenerated"]:
+        editorial["headline"] = blocks["headline"] = fallback_headline(blocks)
+    kept_ids = {e["id"] for e in events}
+    policy = {"withheld_events": sorted(f"{e['event_type']}:{e.get('company')}" for e in all_events if e["id"] not in kept_ids),
+              "block1_lines_fixed": log1["fixed"], "block1_lines_withheld": log1["dropped"],
+              "headline_regenerated": log2["headline_regenerated"], "editor_notes_dropped": log2["dropped_notes"]}
+    blocks["footer"]["withheld"] = len(all_events) - len(events) + len(log1["dropped"])
     blocks["extraction"] = {"issues": len(issue_list), "loaded": len(issues), "failed": failed, "flags": flags,
                             "prior_used": prior is not None}
-    result = {"events": events, "blocks": blocks, "issues": issues, "failed": failed}
+    result = {"events": events, "blocks": blocks, "issues": issues, "failed": failed, "editorial": editorial, "policy": policy}
     if out:
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
@@ -98,16 +249,21 @@ def main(argv=None):
     a = ap.parse_args(argv)
     editorial = json.loads(Path(a.editorial).read_text(encoding="utf-8")) if a.editorial and Path(a.editorial).exists() else {}
     prior = json.loads(Path(a.prior).read_text()).get("status_history") if a.prior and Path(a.prior).exists() else None
-    drop, retag = [], set()
+    drop, retag, acts = [], set(), None
+    y, w = a.week.split("-W")
+    monday = week.week_bounds(int(y), int(w))[0]
+    run_date = date.fromisoformat(a.run_date) if a.run_date else None
     if a.drop and Path(a.drop).exists():
+        report = json.loads(Path(a.drop).read_text())
         recheck = json.loads(Path(a.recheck).read_text()) if a.recheck and Path(a.recheck).exists() else None
-        drop = sorted(drops_from(json.loads(Path(a.drop).read_text()), recheck))
-        retag = tag_overrides_from(json.loads(Path(a.drop).read_text()))
+        drop = sorted(drops_from(report, recheck))
+        retag = tag_overrides_from(report)
+        acts = block1_actions(report, recheck, editorial, monday, run_date)
     if prior_warning(prior):
         print(prior_warning(prior))
-    res = run(a.week, a.extracted, load_issue_list(a.issues), a.out, editorial, prior, drop,
-              date.fromisoformat(a.run_date) if a.run_date else None, retag=retag)
-    from . import config, factcheck_plan, guards, render_email
+    res = run(a.week, a.extracted, load_issue_list(a.issues), a.out, editorial, prior, drop, run_date, retag=retag, block1_acts=acts)
+    editorial = res["editorial"]                       # the editor's words after the send policy: fixed lines, withheld lines, safe headline
+    from . import factcheck_plan, guards, render_email
     render_email.write_all(res["blocks"], a.out)
     b = res["blocks"]
     out = Path(a.out)
@@ -131,12 +287,17 @@ def main(argv=None):
         "html_bytes": send_plan["html_bytes"],
         "checks": {"words_in_range": th["words_min"] <= words <= th["words_max"], "html_under_limit": send_plan["html_bytes"] < th["html_max_bytes"],
                    "editorial_problems": problems, "dollar_totals": guards.find_totals(md), "trend_claims": guards.find_trend_claims(md, 0)},
+        "factcheck_policy": res["policy"],
         "status_history": blocks_mod.status_snapshot(res["events"], prior),
         "usage": json.loads(Path(a.usage).read_text()) if a.usage and Path(a.usage).exists() else None,
     }
     (out / "summary.json").write_text(json.dumps(jsonable(summary), indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"words {words} (trim level {b.get('compact_level')})  html {send_plan['html_bytes']} bytes  send={send_plan['send']}  "
           f"fact-check: {len(plan['checks'])} checks over {plan['reopens']} messages  editorial problems: {problems or 'none'}")
+    pol = res["policy"]
+    if any(pol.values()):
+        print(f"send policy: withheld {pol['withheld_events'] or 'none'}; block 1 lines fixed {len(pol['block1_lines_fixed'])}, withheld "
+              f"{len(pol['block1_lines_withheld'])}; headline regenerated {pol['headline_regenerated']}; editor notes dropped {pol['editor_notes_dropped'] or 'none'}")
     print(f"issues {b['extraction']['loaded']}/{b['extraction']['issues']}  events {len(res['events'])}  "
           f"early {b['block2']['count_world']} (Europe {b['block2']['count_europe']})  failed {list(res['failed'])}")
 
