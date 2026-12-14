@@ -165,11 +165,8 @@ def guard_editorial(editorial, all_events, kept_events):
         names.add((e.get("company") or "").casefold())
         names.update(a.casefold() for a in (e.get("aliases") or []))
     names.discard("")
-    kept_areas = {e.get("tech_area") for e in kept_events}
-    areas = {e.get("tech_area") for e in withheld if e.get("tech_area") and e.get("tech_area") not in kept_areas}
-    chunks = {c for a in areas for c in _area_chunks(a)}
     hits = lambda text: any(_word(text, n) for n in names)
-    if ed.get("headline") and (hits(ed["headline"]) or any(_word(ed["headline"], c) for c in chunks)):
+    if ed.get("headline") and hits(ed["headline"]):
         ed["headline"] = ""
         log["headline_regenerated"] = True
     b1 = ed.get("block1")
@@ -191,6 +188,15 @@ def guard_editorial(editorial, all_events, kept_events):
             ed["descriptions"].pop(name)
             log["dropped_notes"].append(f"descriptions:{name}")
     return ed, log
+
+
+def headline_names_stale_area(headline, all_events, kept_events, blocks):
+    """True if the headline names an area that had a withheld event and no longer appears in Europe's early-stage
+    area table (the headline's area claim reads from that table)."""
+    kept_ids = {e["id"] for e in kept_events}
+    withheld_areas = {e.get("tech_area") for e in all_events if e["id"] not in kept_ids and e.get("tech_area")}
+    in_table = {r["area"] for r in blocks["block2"]["area_table"] if r["rounds"]}
+    return any(_word(headline, c) for a in withheld_areas - in_table for c in _area_chunks(a))
 
 
 def fallback_headline(blocks):
@@ -237,6 +243,8 @@ def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, dr
     editorial, log2 = guard_editorial(editorial, all_events, events)
     blocks = blocks_mod.build(events, issue_list, monday, sunday, prior=prior, editorial=editorial,
                               run_date=run_date, weeks_of_history=weeks_of_history)
+    if editorial.get("headline") and headline_names_stale_area(editorial["headline"], all_events, events, blocks):
+        log2["headline_regenerated"] = True
     if log2["headline_regenerated"]:
         editorial["headline"] = blocks["headline"] = fallback_headline(blocks)
     kept_ids = {e["id"] for e in events}

@@ -88,12 +88,25 @@ def test_p8_a_headline_naming_a_withheld_company_is_regenerated_from_computed_fa
     assert "Arondite" not in ed2["headline"] and log["headline_regenerated"]
 
 
-def test_p9_a_headline_naming_an_area_whose_round_was_withheld_is_regenerated():
-    """W50: the headline named defence after both defence rounds were withheld."""
-    evs, b = _events()
+def test_p9_a_headline_naming_an_area_that_lost_all_its_europe_early_rounds_is_regenerated():
+    """W50: the headline named defence, but the withheld rounds were the only defence rounds in Europe's early-stage table
+    (other defence events stayed in the view, outside that table)."""
+    from mondayview import blocks as blocks_mod, week as wk
+    evs, _ = _events()
     kept = [e for e in evs if e["company"] != "Arondite"]
-    ed2, log = build.guard_editorial({"headline": "Europe's early money went to AI applications and defence."}, evs, kept)
-    assert "defence" not in ed2["headline"].lower() and log["headline_regenerated"]
+    mon, sun = wk.week_bounds(2026, 48)
+    b = blocks_mod.build(kept, [{"family": "Sifted", "letter": "Sifted"}], mon, sun)
+    assert build.headline_names_stale_area("Europe's early money went to AI applications and defence.", evs, kept, b)
+    assert not build.headline_names_stale_area("Europe's early money went to AI applications.", evs, kept, b)
+
+
+def test_p9b_an_area_still_in_the_table_keeps_the_headline():
+    from mondayview import blocks as blocks_mod, week as wk
+    evs, _ = _events()
+    kept = list(evs)                                                  # nothing withheld
+    mon, sun = wk.week_bounds(2026, 48)
+    b = blocks_mod.build(kept, [{"family": "Sifted", "letter": "Sifted"}], mon, sun)
+    assert not build.headline_names_stale_area("Europe's early money went to AI applications and defence.", evs, kept, b)
 
 
 def test_p10_an_unaffected_headline_is_kept():
