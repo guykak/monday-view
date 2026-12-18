@@ -25,7 +25,9 @@ def make(blocks, events):
                  for m in ev["mentions"] if m["mention_type"] == "story" and mon <= m["story_date"] <= sun]
         out["block1"] = {"company": b1["company"], "event_type": b1["event_type"], "n_families": b1["n_families"],
                          "status_history": b1["status_history"], "runner_up": b1["runner_up"],
-                         "candidate_facts": (heads + facts)[:MAX_FACTS]}
+                         "candidate_facts": (heads + facts)[:MAX_FACTS],
+                         # sources that disagree on a figure: mention both, each with its families (README, Guy 15 Dec 2026)
+                         "figure_alts": ev.get("figure_alts") or {}}
         related = [e for e in events if e["event_type"] == "other" and e.get("subtype") == "market_move" and mon <= e["event_date"] <= sun]
         out["block1"]["related_market_moves"] = [{"text": m["headline"], "quote": m["quote"], "file": m["file"], "date": m["story_date"]}
                                                  for e in related for m in e["mentions"]][:12]

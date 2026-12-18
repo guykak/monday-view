@@ -94,10 +94,22 @@ def hq_label(e, europe_only_city=False):
     return " / ".join(parts)
 
 
+def with_alts(label, e, field):
+    """Guy, 15 Dec 2026: sources that disagree on a figure are both shown, each with its families:
+    '$62M (Sifted) / $60M (TLDR)'. The first is the figure the event shows. At most three figures; Python never says which is right."""
+    alts = (e.get("figure_alts") or {}).get(field)
+    if not label or not alts or len(alts) < 2:
+        return label
+    parts = [f"{label} ({', '.join(alts[0]['families'])})"]
+    for a in alts[1:3]:
+        parts.append(f"{fmt(a['amount'], a['currency'], a['qualifier'])} ({', '.join(a['families'])})")
+    return " / ".join(parts)
+
+
 def amount_label(e):
     """What was raised, in the source's currency, with mixed money labelled (pitfall 8)."""
     if e.get("equity_amount") is not None:
-        s = fmt(e["equity_amount"], e["currency"], e.get("amount_qualifier"))
+        s = with_alts(fmt(e["equity_amount"], e["currency"], e.get("amount_qualifier")), e, "equity")
         return s, False
     mt = e.get("mixed_total")
     if mt:
@@ -130,8 +142,8 @@ def _round_row(e, fx_log, editorial):
             "status_note": e.get("status_note"),
             "description": (editorial.get("descriptions") or {}).get(e["company"]) or e.get("description"),
             # a pre-money valuation is said to be one (fact-check, W47: Stark Future)
-            "valuation": (fmt(**{k: e["valuation"][k] for k in ("amount", "currency", "qualifier")})
-                          + (" pre-money" if e.get("valuation_basis") == "pre_money" else "")) if e.get("valuation") else None,
+            "valuation": with_alts(fmt(**{k: e["valuation"][k] for k in ("amount", "currency", "qualifier")})
+                                   + (" pre-money" if e.get("valuation_basis") == "pre_money" else ""), e, "valuation") if e.get("valuation") else None,
             "valuation_basis": e.get("valuation_basis"),
             "families": e["families"], "n_families": e["n_families"], "dots": dots(e["n_families"]),
             "tech_area": e["tech_area"], "usd": round_usd(e, fx_log), "founder_background": e.get("founder_background"),
@@ -190,7 +202,7 @@ def build(events, issues, monday, sunday, prior=None, editorial=None, run_date=N
         "rows": rows[:th["block3_max_rows"]], "more": [r["company"] for r in rows[th["block3_max_rows"]:]] + [e["company"] + " (top-up)" for e in topups],
         "mega_count_world": len(mega), "mega_ids": sorted(e["id"] for e in mega),
         "in_talks": [{"id": e["id"], "company": e["company"], "amount": amount_label(e)[0],
-                      "valuation": fmt(e["valuation"]["amount"], e["valuation"]["currency"], e["valuation"].get("qualifier")) if e.get("valuation") else None,
+                      "valuation": with_alts(fmt(e["valuation"]["amount"], e["valuation"]["currency"], e["valuation"].get("qualifier")), e, "valuation") if e.get("valuation") else None,
                       "families": e["families"], "status": e["status"], "status_note": e.get("status_note")} for e in talks[:th["block3_talks_max"]]],
     }
 
@@ -216,7 +228,7 @@ def build(events, issues, monday, sunday, prior=None, editorial=None, run_date=N
 
     def acq_row(e):
         return {"id": e["id"], "acquirer": e.get("acquirer"), "target": e["company"],
-                "price": fmt(e["price"]["amount"], e["price"]["currency"], e["price"].get("qualifier")) if e.get("price") else None,
+                "price": with_alts(fmt(e["price"]["amount"], e["price"]["currency"], e["price"].get("qualifier")), e, "price") if e.get("price") else None,
                 "price_usd": to_usd(e["price"]["amount"], e["price"]["currency"], fx_log) if e.get("price") else None,
                 "consideration": e.get("consideration"), "status": e["status"], "stake": e.get("stake"), "status_note": e.get("status_note"),
                 "families": e["families"], "n_families": e["n_families"], "dots": dots(e["n_families"]),
@@ -241,7 +253,7 @@ def build(events, issues, monday, sunday, prior=None, editorial=None, run_date=N
     def fund_row(e):
         geo = (e.get("fund_geography") or "")
         return {"id": e["id"], "firm": e["company"], "fund_name": e.get("fund_name"),
-                "size": fmt(e["fund_size"]["amount"], e["fund_size"]["currency"], e["fund_size"].get("qualifier")),
+                "size": with_alts(fmt(e["fund_size"]["amount"], e["fund_size"]["currency"], e["fund_size"].get("qualifier")), e, "fund_size"),
                 "strategy": e.get("fund_strategy"), "geography": e.get("fund_geography"), "focus": e.get("fund_focus"), "description": (editorial.get("descriptions") or {}).get(e["company"]),
                 "european_early": e.get("fund_strategy") == "early_stage" and (bool(re.search(r"europ", geo, re.I)) or is_europe(e)),
                 "families": e["families"], "n_families": e["n_families"], "dots": dots(e["n_families"]),

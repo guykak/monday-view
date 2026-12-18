@@ -31,6 +31,17 @@ def _is_line_check(c):
     return str(c.get("block")) == "1" and c.get("kind") == "number" and bool(c.get("claim"))
 
 
+def _is_conflict(c):
+    """Guy, 15 Dec 2026: a check the fact-check marks `kind: conflict` is two sources giving different figures. It is not a
+    failure: nothing is withheld for it and nothing is held. The email shows both figures (blocks.with_alts)."""
+    return c.get("kind") == "conflict"
+
+
+def conflicts_from(report):
+    """The checks the fact-check marked as conflicts, for the run log."""
+    return [c for c in (report or {}).get("checks", []) if _is_conflict(c)]
+
+
 def with_claims(report, plan):
     """The fact-check report does not echo each claim; the plan the agent was given does. Copy of the report with each
     check's `claim` filled in from the plan by check id (nothing is invented when there is no plan or no such id)."""
@@ -60,7 +71,7 @@ def drops_from(report, recheck=None):
     passes, fails = set(), set()
     for c in (recheck or {}).get("checks", []):
         ref = c.get("event_ref") or c.get("event_id")
-        if ref and not _is_line_check(c):
+        if ref and not _is_line_check(c) and not _is_conflict(c):
             if c.get("verdict") == "pass":
                 passes.add(ref)
             elif c.get("verdict") == "fail":
@@ -68,7 +79,7 @@ def drops_from(report, recheck=None):
     passed_again = passes - fails
     out = set(fails)
     for c in (report or {}).get("checks", []):
-        if c.get("verdict") == "fail" and not _is_line_check(c):
+        if c.get("verdict") == "fail" and not _is_line_check(c) and not _is_conflict(c):
             ref = c.get("event_ref") or c.get("event_id")
             if ref and ref not in passed_again:
                 out.add(ref)
@@ -283,7 +294,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     editorial = json.loads(Path(a.editorial).read_text(encoding="utf-8")) if a.editorial and Path(a.editorial).exists() else {}
     prior = json.loads(Path(a.prior).read_text()).get("status_history") if a.prior and Path(a.prior).exists() else None
-    drop, retag, acts = [], set(), None
+    drop, retag, acts, conflicts = [], set(), None, []
     y, w = a.week.split("-W")
     monday = week.week_bounds(int(y), int(w))[0]
     run_date = date.fromisoformat(a.run_date) if a.run_date else None
@@ -297,6 +308,8 @@ def main(argv=None):
         drop = sorted(drops_from(report, recheck))
         retag = tag_overrides_from(report)
         acts = block1_actions(report, recheck, editorial, monday, run_date)
+        conflicts = [{"id": c.get("id"), "block": c.get("block"), "item": c.get("item"), "problem": c.get("problem")}
+                     for c in conflicts_from(report) + conflicts_from(recheck)]
     if prior_warning(prior):
         print(prior_warning(prior))
     res = run(a.week, a.extracted, load_issue_list(a.issues), a.out, editorial, prior, drop, run_date, retag=retag, block1_acts=acts)
@@ -327,7 +340,7 @@ def main(argv=None):
         "html_bytes": send_plan["html_bytes"],
         "checks": {"words_in_range": th["words_min"] <= words <= th["words_max"], "html_under_limit": send_plan["html_bytes"] < th["html_max_bytes"],
                    "editorial_problems": problems, "dollar_totals": guards.find_totals(md), "trend_claims": guards.find_trend_claims(md, 0)},
-        "factcheck_policy": res["policy"],
+        "factcheck_policy": {**res["policy"], "conflicts_noted": conflicts},
         "status_history": blocks_mod.status_snapshot(res["events"], prior),
         "usage": json.loads(Path(a.usage).read_text()) if a.usage and Path(a.usage).exists() else None,
     }
@@ -338,6 +351,8 @@ def main(argv=None):
     if any(pol.values()):
         print(f"send policy: withheld {pol['withheld_events'] or 'none'}; block 1 lines fixed {len(pol['block1_lines_fixed'])}, withheld "
               f"{len(pol['block1_lines_withheld'])}; headline regenerated {pol['headline_regenerated']}; editor notes dropped {pol['editor_notes_dropped'] or 'none'}")
+    if conflicts:
+        print("conflicts noted: " + "; ".join(f"{c['item']} (block {c['block']}): {c['problem']}" for c in conflicts))
     print(f"issues {b['extraction']['loaded']}/{b['extraction']['issues']}  events {len(res['events'])}  "
           f"early {b['block2']['count_world']} (Europe {b['block2']['count_europe']})  failed {list(res['failed'])}")
 

@@ -234,6 +234,64 @@ def _pick_money(ms, field):
     return {"amount": amt, "currency": cur, "qualifier": q}
 
 
+CONFLICT_TOLERANCE = 0.03     # two figures for one data point in the same currency that differ by more than this are a conflict
+CROSS_CURRENCY_TOLERANCE = 0.08   # in two currencies the gap is wider: each source converts at its own rate and rounds (W47 Model ML: $1.5B vs EUR 1.3bn)
+FIGURE_FIELDS = ("equity", "valuation", "price", "fund_size")
+
+
+def _figure(m, field):
+    """(amount, currency, qualifier) one story gives for a data point, or None."""
+    if field == "equity":
+        if m.get("equity_amount") is not None and m.get("currency"):
+            return m["equity_amount"], m["currency"], m.get("amount_qualifier") or "exact"
+        return None
+    v = m.get(field)
+    if v and v.get("amount"):
+        return v["amount"], v["currency"], v.get("qualifier") or "exact"
+    return None
+
+
+def _same_figure(rep, m, field):
+    """The same figure, once converted: a rounding, the same amount in another currency, or (equity) equity alone
+    against equity plus other finance. Never decides which figure is right."""
+    a, b = _figure(rep, field), _figure(m, field)
+    tol = CONFLICT_TOLERANCE if a[1] == b[1] else CROSS_CURRENCY_TOLERANCE
+    if field == "equity":
+        return _amounts_compatible(rep, m, "equity", tol)
+    x, y = to_usd(a[0], a[1]), to_usd(b[0], b[1])
+    if x is None or y is None:
+        return (a[0], a[1]) == (b[0], b[1])
+    return abs(x - y) <= tol * max(x, y)
+
+
+def figure_alts(ms, picked):
+    """Guy, 15 Dec 2026: when sources give different figures for one data point, keep each with the families that gave it.
+    -> {field: [{"amount", "currency", "qualifier", "families"}, ...]} for the fields with two or more figures; the figure the
+    event shows comes first, then the others by families (most first), then by the earlier source. Background and passing
+    mentions are not counted."""
+    out = {}
+    for field in FIGURE_FIELDS:
+        groups = []                                    # each: {"rep": story, "fig": tuple, "families": set, "first": sent_at}
+        for m in ms:                                   # ms is in send order
+            if m["mention_type"] == "passing" or m.get("timing") == "background" or _figure(m, field) is None:
+                continue
+            for g in groups:
+                if _same_figure(g["rep"], m, field):
+                    g["families"].add(m["_family"])
+                    break
+            else:
+                groups.append({"rep": m, "fig": _figure(m, field), "families": {m["_family"]}, "first": m["_sent_at"]})
+        if len(groups) < 2:
+            continue
+        pk = picked.get(field)
+        def rank(g):
+            is_picked = pk is not None and (g["fig"][0], g["fig"][1]) == (pk[0], pk[1])
+            return (not is_picked, -len(g["families"]), g["first"])
+        groups.sort(key=rank)
+        out[field] = [{"amount": g["fig"][0], "currency": g["fig"][1], "qualifier": g["fig"][2], "families": sorted(g["families"])} for g in groups]
+    return out
+
+
 def build_event(ms):
     """One event from its mentions. Dates and first-seen come from each story, never the cluster."""
     ms = sorted(ms, key=lambda m: (m["_sent_at"], m["_file"] or "", m.get("_idx", 0)))
@@ -334,6 +392,10 @@ def build_event(ms):
         "non_raise_figures": [f for m in ms for f in (m.get("non_raise_figures") or [])],
         "n_reprints": sum(1 for m in ms if m.get("is_press_release_reprint")),
         "facts": facts,
+        "figure_alts": figure_alts(ms, {"equity": (amt, cur, qual) if amt is not None else None,
+                                        "valuation": _figure({"valuation": _pick_money(ms, "valuation")}, "valuation"),
+                                        "price": _figure({"price": _pick_money(ms, "price")}, "price"),
+                                        "fund_size": _figure({"fund_size": _pick_money(ms, "fund_size")}, "fund_size")}),
         "mentions": [{"family": m["_family"], "letter": m["_letter"], "file": m["_file"], "message_id": m["_message_id"],
                       "sent_at": m["_sent_at"], "issue_date": m["_issue_date"], "story_date": m["_date"],
                       "date_basis": m["_date_basis"], "status": m["status"], "mention_type": m["mention_type"],
