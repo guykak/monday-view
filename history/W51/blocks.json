@@ -1,0 +1,1063 @@
+{
+ "week": {
+  "monday": "2026-12-14",
+  "sunday": "2026-12-20",
+  "iso_week": 51,
+  "iso_year": 2026,
+  "label": "14–20 Dec 2026"
+ },
+ "headline": "Monzo raised a large round to expand in Europe, and Europe's early-stage money went to AI applications and energy hardware.",
+ "block1": {
+  "id": "round:monzo:2026-12-14",
+  "company": "Monzo",
+  "event_type": "round",
+  "families": [
+   "EU-Startups",
+   "Newcomer",
+   "Sifted",
+   "TLDR",
+   "Techmeme"
+  ],
+  "n_families": 5,
+  "dots": "●●●●●",
+  "status_history": [
+   {
+    "status": "announced",
+    "date": "2026-12-14",
+    "family": "Sifted"
+   },
+   {
+    "status": "closed",
+    "date": "2026-12-14",
+    "family": "Techmeme"
+   }
+  ],
+  "new_statuses": [
+   {
+    "status": "announced",
+    "date": "2026-12-14",
+    "family": "Sifted"
+   },
+   {
+    "status": "closed",
+    "date": "2026-12-14",
+    "family": "Techmeme"
+   }
+  ],
+  "title": "Monzo raises $500m at a $9.4bn valuation",
+  "facts": [
+   {
+    "date": "2026-12-14",
+    "text": "Monzo announced a $500m funding round at a $9.4bn valuation, which Sifted calls a more than 60% jump on its previous price.",
+    "sources": [
+     {
+      "file": "2026-12-15_sifted_e14b432c.json",
+      "quote": "Yesterday, British neobank Monzo announced a $500m funding round at a $9.4bn valuation — a more than 60% jump on its previous price tag."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Techmeme gives the earlier valuation as $5.9B in October 2024.",
+    "sources": [
+     {
+      "file": "2026-12-15_techmeme_070cdd32.json",
+      "quote": "AT A $9.4B VALUATION, UP FROM $5.9B IN OCTOBER 2024"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Sifted: having dropped its US plans, Monzo is concentrating on Europe and has already launched in Ireland and Spain.",
+    "sources": [
+     {
+      "file": "2026-12-15_sifted_e14b432c.json",
+      "quote": "Having previously pulled the plug on its US ambitions, Monzo is doubling down on Europe. It’s already launched in Ireland and Spain"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "text": "TLDR: the round was led by D. E. Shaw Ventures and Amex Ventures, to expand beyond Ireland and Spain into more European markets.",
+    "sources": [
+     {
+      "file": "2026-12-17_tldr_7ff5a08e.json",
+      "quote": "UK digital bank's round was led by D. E. Shaw Ventures and Amex Ventures to expand beyond Ireland and Spain into more European markets."
+     }
+    ]
+   }
+  ],
+  "for_us": "a late-stage European fintech raised at a higher price than its last round, with the money aimed at European markets. The sources do not report revenue or profit figures alongside the round.",
+  "runner_up": {
+   "company": "Ramp",
+   "n_families": 4
+  }
+ },
+ "block2": {
+  "count_world": 59,
+  "count_europe": 22,
+  "mix_world": {
+   "family": "Term Sheet",
+   "carried": 27,
+   "total": 59,
+   "without": 37,
+   "dominant": true,
+   "label": "worldwide"
+  },
+  "mix_europe": {
+   "family": "Sifted",
+   "carried": 13,
+   "total": 22,
+   "without": 16,
+   "dominant": true,
+   "label": "Europe"
+  },
+  "big_early_world": 4,
+  "big_early_europe": [],
+  "big_early_rest_of_world": 4,
+  "area_table": [
+   {
+    "area": "ai_applications",
+    "label": "AI applications and agents",
+    "rounds": 6
+   },
+   {
+    "area": "energy_climate_hardware",
+    "label": "Energy and climate hardware",
+    "rounds": 5
+   },
+   {
+    "area": "robotics_manufacturing",
+    "label": "Robotics and manufacturing",
+    "rounds": 2
+   },
+   {
+    "area": "quantum",
+    "label": "Quantum",
+    "rounds": 2
+   },
+   {
+    "area": "health",
+    "label": "Health",
+    "rounds": 2
+   },
+   {
+    "area": "other",
+    "label": "Other",
+    "rounds": 2
+   },
+   {
+    "area": "ai_infrastructure",
+    "label": "AI infrastructure (compilers, edge, model training)",
+    "rounds": 1
+   },
+   {
+    "area": "chips_photonics",
+    "label": "Chips and photonics",
+    "rounds": 1
+   },
+   {
+    "area": "fintech",
+    "label": "Fintech",
+    "rounds": 1
+   }
+  ],
+  "area_total": 22,
+  "area_note_ok": true,
+  "named": [
+   {
+    "id": "round:calcore:2026-12-16",
+    "company": "Calcore",
+    "hq": "Paris",
+    "hq_list": [
+     {
+      "city": "Paris",
+      "country": "FR",
+      "mentions": 2
+     }
+    ],
+    "amount": "€31m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "Serena",
+     "Impala"
+    ],
+    "status_note": null,
+    "description": "Develops and operates AI data centres on existing industrial and power-plant sites",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "ai_infrastructure",
+    "usd": 33480000.000000004,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:pulposemi:2026-12-15",
+    "company": "PulpoSemi",
+    "hq": "Cork",
+    "hq_list": [
+     {
+      "city": "Cork",
+      "country": "IE",
+      "mentions": 2
+     }
+    ],
+    "amount": "€9.74m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "ArcTern Ventures"
+    ],
+    "status_note": null,
+    "description": "Semiconductor startup developing chips that improve energy efficiency of AI processors",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "chips_photonics",
+    "usd": 10519200.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:assemblean:2026-12-16",
+    "company": "Assemblean",
+    "hq": "Paderborn",
+    "hq_list": [
+     {
+      "city": "Paderborn",
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€17.5m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [
+     "BMW I Ventures",
+     "Move Capital"
+    ],
+    "status_note": null,
+    "description": "Runs an AI-powered manufacturing-as-a-service platform",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "robotics_manufacturing",
+    "usd": 18900000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:manugy:2026-12-14",
+    "company": "Manugy",
+    "hq": "Cologne",
+    "hq_list": [
+     {
+      "city": "Cologne",
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€2.5m",
+    "mixed": false,
+    "stage": "seed",
+    "leads": [
+     "Neoteq Ventures"
+    ],
+    "status_note": null,
+    "description": "Builds modular production equipment for battery cell manufacturing",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "robotics_manufacturing",
+    "usd": 2700000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": [
+     {
+      "type": "grant",
+      "amount": 3500000,
+      "currency": "EUR",
+      "note": "up to €3.5m in grant funding from the State of North Rhine-Westphalia and the European Union"
+     }
+    ]
+   },
+   {
+    "id": "round:algodin:2026-12-18",
+    "company": "Algodin",
+    "hq": "Lyngby",
+    "hq_list": [
+     {
+      "city": "Lyngby",
+      "country": "DK",
+      "mentions": 1
+     }
+    ],
+    "amount": "€1.68m",
+    "mixed": false,
+    "stage": null,
+    "leads": [],
+    "status_note": null,
+    "description": "Builds a battery management system protecting battery packs from unauthorised access",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 1814400.0000000002,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:beo:2026-12-17",
+    "company": "BEO",
+    "hq": "Munich",
+    "hq_list": [
+     {
+      "city": "Munich",
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€44m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [],
+    "status_note": null,
+    "description": "Reduces industrial electricity costs through AI-optimised battery storage",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 47520000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:byohm:2026-12-17",
+    "company": "BYOHM",
+    "hq": "Coventry",
+    "hq_list": [
+     {
+      "city": "Coventry",
+      "country": "GB",
+      "mentions": 1
+     }
+    ],
+    "amount": "€5.98m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [],
+    "status_note": null,
+    "description": "Bioelectrochemical technology for energy-positive wastewater treatment and biomethane enhancement",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 6458400.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:ionkraft:2026-12-17",
+    "company": "IonKraft",
+    "hq": "Aachen",
+    "hq_list": [
+     {
+      "city": "Aachen",
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€9m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [],
+    "status_note": null,
+    "description": "Sustainable packaging startup with recyclable plastic coating technology",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 9720000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:metari-technologies:2026-12-17",
+    "company": "Metari Technologies",
+    "hq": "London",
+    "hq_list": [
+     {
+      "city": "London",
+      "country": "GB",
+      "mentions": 1
+     }
+    ],
+    "amount": "€1.9m",
+    "mixed": false,
+    "stage": "pre-seed",
+    "leads": [],
+    "status_note": null,
+    "description": "Electronic waste recycling startup with metal recovery technology",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "energy_climate_hardware",
+    "usd": 2052000.0000000002,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:qphox:2026-12-18",
+    "company": "Qphox",
+    "hq": "Delft",
+    "hq_list": [
+     {
+      "city": "Delft",
+      "country": "NL",
+      "mentions": 2
+     }
+    ],
+    "amount": "€25m",
+    "mixed": false,
+    "stage": "Series A",
+    "leads": [
+     "Wind Capital",
+     "Santander Climate Fund"
+    ],
+    "status_note": null,
+    "description": "Quantum computing startup connecting quantum processors through optical fibre",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Sifted"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "tech_area": "quantum",
+    "usd": 27000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:quantum-logic:2026-12-18",
+    "company": "Quantum Logic",
+    "hq": "Delft",
+    "hq_list": [
+     {
+      "city": "Delft",
+      "country": "NL",
+      "mentions": 1
+     }
+    ],
+    "amount": "€1.1m",
+    "mixed": false,
+    "stage": "pre-seed",
+    "leads": [],
+    "status_note": null,
+    "description": "Develops cryogenic radio-frequency electronics for quantum computing",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "quantum",
+    "usd": 1188000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "notable_team": [],
+  "ids_world": [
+   "round:acclaim:2026-12-17",
+   "round:algodin:2026-12-18",
+   "round:all-purpose:2026-12-15",
+   "round:arul-health:2026-12-17",
+   "round:ascertain:2026-12-14",
+   "round:assemblean:2026-12-16",
+   "round:beacon-photonics:2026-12-14",
+   "round:beo:2026-12-17",
+   "round:breathment:2026-12-15",
+   "round:byohm:2026-12-17",
+   "round:calcore:2026-12-16",
+   "round:copley:2026-12-17",
+   "round:curium:2026-12-14",
+   "round:delightful-ai:2026-12-14",
+   "round:doctario:2026-12-17",
+   "round:dynolt:2026-12-17",
+   "round:facesign:2026-12-15",
+   "round:flexxbotics:2026-12-17",
+   "round:freight-company:2026-12-17",
+   "round:godutch:2026-12-17",
+   "round:gojiberry:2026-12-14",
+   "round:hubber:2026-12-14",
+   "round:ionkraft:2026-12-17",
+   "round:kara:2026-12-15",
+   "round:launchpoint:2026-12-16",
+   "round:ledger-veterans-raise-a-round-for-a-new:2026-12-15",
+   "round:litellm:2026-12-14",
+   "round:lore-space:2026-12-18",
+   "round:manifest:2026-12-16",
+   "round:manugy:2026-12-14",
+   "round:meadowport:2026-12-18",
+   "round:melso:2026-12-14",
+   "round:mentiora:2026-12-16",
+   "round:metari-technologies:2026-12-17",
+   "round:neuralwatt:2026-12-17",
+   "round:nocla:2026-12-17",
+   "round:perimeter-compute:2026-12-14",
+   "round:permut:2026-12-16",
+   "round:polyphron:2026-12-17",
+   "round:prelint:2026-12-15",
+   "round:pulposemi:2026-12-15",
+   "round:qphox:2026-12-18",
+   "round:quantum-logic:2026-12-18",
+   "round:reliever:2026-12-15",
+   "round:revyl:2026-12-18",
+   "round:scaledown:2026-12-15",
+   "round:skaiy:2026-12-17",
+   "round:smirk-health:2026-12-17",
+   "round:solid:2026-12-18",
+   "round:sooner:2026-12-16",
+   "round:stag:2026-12-15",
+   "round:sterling:2026-12-20",
+   "round:tapstitch:2026-12-14",
+   "round:tera-ai:2026-12-18",
+   "round:unnamed-startup-of-a-spacex-alum-raised:2026-12-17",
+   "round:vertical:2026-12-17",
+   "round:westmag:2026-12-14",
+   "round:xebo-ai:2026-12-16",
+   "round:zinco:2026-12-16"
+  ],
+  "ids_europe": [
+   "round:algodin:2026-12-18",
+   "round:assemblean:2026-12-16",
+   "round:beo:2026-12-17",
+   "round:breathment:2026-12-15",
+   "round:byohm:2026-12-17",
+   "round:calcore:2026-12-16",
+   "round:doctario:2026-12-17",
+   "round:godutch:2026-12-17",
+   "round:hubber:2026-12-14",
+   "round:ionkraft:2026-12-17",
+   "round:manugy:2026-12-14",
+   "round:melso:2026-12-14",
+   "round:mentiora:2026-12-16",
+   "round:metari-technologies:2026-12-17",
+   "round:nocla:2026-12-17",
+   "round:permut:2026-12-16",
+   "round:prelint:2026-12-15",
+   "round:pulposemi:2026-12-15",
+   "round:qphox:2026-12-18",
+   "round:quantum-logic:2026-12-18",
+   "round:skaiy:2026-12-17",
+   "round:zinco:2026-12-16"
+  ],
+  "lead_with_raw_count": false
+ },
+ "block3": {
+  "rows": [
+   {
+    "id": "round:monzo:2026-12-14",
+    "company": "Monzo",
+    "hq": "London",
+    "hq_list": [
+     {
+      "city": "London",
+      "country": "GB",
+      "mentions": 1
+     }
+    ],
+    "amount": "$500M",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "DE Shaw",
+     "D. E. Shaw Ventures"
+    ],
+    "status_note": null,
+    "description": "Bank aiming to expand in Europe and grow UK banking share",
+    "valuation": "$9.4B",
+    "valuation_basis": null,
+    "families": [
+     "EU-Startups",
+     "Newcomer",
+     "Sifted",
+     "TLDR",
+     "Techmeme"
+    ],
+    "n_families": 5,
+    "dots": "●●●●●",
+    "tech_area": "fintech",
+    "usd": 500000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:gain:2026-12-15",
+    "company": "Gain",
+    "hq": "Amsterdam",
+    "hq_list": [
+     {
+      "city": "Amsterdam",
+      "country": "NL",
+      "mentions": 2
+     }
+    ],
+    "amount": "$150M",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "Great Hill Partners"
+    ],
+    "status_note": null,
+    "description": "AI-powered private-markets intelligence platform for investors and advisors",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Sifted"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "ai_applications",
+    "usd": 150000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   },
+   {
+    "id": "round:enmacc:2026-12-20",
+    "company": "Enmacc",
+    "hq": "DE",
+    "hq_list": [
+     {
+      "city": null,
+      "country": "DE",
+      "mentions": 1
+     }
+    ],
+    "amount": "€75m",
+    "mixed": false,
+    "stage": null,
+    "leads": [
+     "Sixth Street"
+    ],
+    "status_note": null,
+    "description": "Energy and environmental commodities marketplace; users deploy AI agents to arrange trades",
+    "valuation": null,
+    "valuation_basis": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "tech_area": "fintech",
+    "usd": 81000000.0,
+    "founder_background": null,
+    "n_reprints": 0,
+    "other_finance": []
+   }
+  ],
+  "more": [],
+  "mega_count_world": 19,
+  "mega_ids": [
+   "round:all-purpose:2026-12-15",
+   "round:antares:2026-12-14",
+   "round:antidote-health:2026-12-14",
+   "round:atom-computing:2026-12-14",
+   "round:clickhouse:2026-12-14",
+   "round:crux:2026-12-17",
+   "round:cyera:2026-12-16",
+   "round:databricks:2026-12-16",
+   "round:doppel:2026-12-15",
+   "round:gain:2026-12-15",
+   "round:goodfire:2026-12-15",
+   "round:halter:2026-12-15",
+   "round:irregular:2026-12-15",
+   "round:monzo:2026-12-14",
+   "round:physical-intelligence:2026-12-16",
+   "round:ramp:2026-12-16",
+   "round:shine-fusion:2026-12-16",
+   "round:teamworks:2026-12-17",
+   "round:terray-therapeutics:2026-12-20"
+  ],
+  "in_talks": [
+   {
+    "id": "round:discovery-loop:2026-12-16:talks",
+    "company": "Discovery Loop",
+    "amount": null,
+    "valuation": "~$22B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   },
+   {
+    "id": "round:current-research-labs:2026-12-18:talks",
+    "company": "Current Research Labs",
+    "amount": "$200M+",
+    "valuation": "$2.5B",
+    "families": [
+     "Techmeme"
+    ],
+    "status": "in_talks",
+    "status_note": null
+   }
+  ]
+ },
+ "block4": {
+  "confirmed": [
+   {
+    "id": "acquisition:tecsys:2026-12-17",
+    "acquirer": "Haveli Investments",
+    "target": "Tecsys",
+    "price": "CAD 897m",
+    "price_usd": 645840000.0,
+    "consideration": "cash",
+    "status": "signed",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme",
+     "Term Sheet"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "description": "Cloud-based supply chain management software for healthcare and distribution companies",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source": [
+   {
+    "id": "acquisition:organon:2026-12-14",
+    "acquirer": "Sun Pharma",
+    "target": "Organon",
+    "price": "$11.75B",
+    "price_usd": 11750000000.0,
+    "consideration": null,
+    "status": "completed",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Term Sheet"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": null,
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:aras-corp:2026-12-18",
+    "acquirer": "Renesas",
+    "target": "Aras Corp.",
+    "price": "$2.25B",
+    "price_usd": 2250000000.0,
+    "consideration": "cash",
+    "status": "signed",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "US software company",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:criteo:2026-12-16",
+    "acquirer": "AppLovin",
+    "target": "Criteo",
+    "price": "~$1.5B",
+    "price_usd": 1500000000.0,
+    "consideration": null,
+    "status": "bid",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Paris-based adtech company",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:clutch-security:2026-12-20",
+    "acquirer": "Palo Alto Networks",
+    "target": "Clutch Security",
+    "price": "~$500M",
+    "price_usd": 500000000.0,
+    "consideration": null,
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Develops tech for mapping and securing AI agents' credentials",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:tip:2026-12-20",
+    "acquirer": "Kioxia",
+    "target": "TIP",
+    "price": "$186M+",
+    "price_usd": 186000000.0,
+    "consideration": null,
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Toshiba's Philippine SSD assembly plant",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:yatra-india:2026-12-17",
+    "acquirer": "ixigo",
+    "target": "Yatra India",
+    "price": "~$117.27M",
+    "price_usd": 117270000.0,
+    "consideration": null,
+    "status": "signed",
+    "stake": "majority",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": null,
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source_more": [
+   {
+    "id": "acquisition:lightship:2026-12-15",
+    "acquirer": "Highlander Health",
+    "target": "Lightship",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "announced",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Term Sheet"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Clinical trial site network",
+    "note": null,
+    "confirmed_by_company": true
+   },
+   {
+    "id": "acquisition:synergy-sports:2026-12-17",
+    "acquirer": "Teamworks",
+    "target": "Synergy Sports",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "completed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": null,
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:zellic:2026-12-18",
+    "acquirer": "Cognition",
+    "target": "Zellic",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "completed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Term Sheet"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Security research firm",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "ipos": [],
+  "funds_european_early": [],
+  "funds_other": [
+   {
+    "id": "fund:long-journey-ventures:2026-12-17",
+    "firm": "Long Journey Ventures",
+    "fund_name": "fifth fund",
+    "size": "$236.36M",
+    "strategy": "early_stage",
+    "geography": null,
+    "focus": null,
+    "description": null,
+    "european_early": false,
+    "families": [
+     "Term Sheet"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "note": null,
+    "status": "closed",
+    "size_usd": 236363636.36
+   }
+  ]
+ },
+ "block5": null,
+ "footer": {
+  "total": 44,
+  "per_family": {
+   "TLDR": 12,
+   "Sifted": 9,
+   "Newcomer": 6,
+   "Techmeme": 6,
+   "Term Sheet": 5,
+   "DeepLearning.AI": 2,
+   "Benedict Evans": 1,
+   "EU-Startups": 1,
+   "Not Boring": 1,
+   "TechCrunch Mobility": 1
+  },
+  "per_letter": {
+   "Sifted Daily": 5,
+   "AI & Deeptech by Sifted": 1,
+   "TLDR Data": 2,
+   "TLDR IT": 5,
+   "Term Sheet": 5,
+   "TLDR Fintech": 2,
+   "TLDR Hardware": 3,
+   "Newcomer": 6,
+   "Techmeme": 6,
+   "Fintech by Sifted": 1,
+   "Benedict Evans": 1,
+   "Sifted": 1,
+   "DeepLearning.AI": 2,
+   "EU-Startups": 1,
+   "Up Round by Sifted": 1,
+   "Not Boring": 1,
+   "TechCrunch Mobility": 1
+  },
+  "silent_families": [
+   "AlphaSignal",
+   "Maddyness",
+   "Sunday CET",
+   "Import AI"
+  ],
+  "silent_letters": [],
+  "silent_deal_carrying": [],
+  "next_price_check": "4 Jan",
+  "withheld": 4
+ },
+ "fx_log": [
+  {
+   "currency": "EUR",
+   "usd_per_unit": 1.08,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "GBP",
+   "usd_per_unit": 1.27,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "CAD",
+   "usd_per_unit": 0.72,
+   "as_of": "2026-11-20"
+  }
+ ],
+ "context_note": null,
+ "extraction": {
+  "issues": 44,
+  "loaded": 44,
+  "failed": {},
+  "flags": {
+   "2026-12-15_techmeme_070cdd32.json": [
+    "2:amount_was_non_raise"
+   ],
+   "2026-12-18_not-boring_ba5a1166.json": [
+    "0:story_date_not_in_quote",
+    "1:story_date_not_in_quote"
+   ]
+  },
+  "prior_used": true
+ },
+ "compact_level": 0
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a27efc3de5-c35b8e61-2c1e-4fb8-b738-89cf507b3850-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-16",
+  "sent_at": "2026-12-16T13:13:09.000Z",
+  "subject": "Apple Builds Macs in Texas 🤠, Gemini Gets Proactive 🤖, Microsoft 365 Flaw 🚨",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model pricing in this issue; only top news stories recorded as 'other'. Sponsor blocks (Guru, TLDR advertising) ignored.",
+  "stories": [
+    {
+      "headline": "Oracle says its AI infrastructure expansion is fully funded through fiscal 2030; quarterly revenue up 38% to $22.1 billion",
+      "quote": "Oracle says it has fully funded its AI infrastructure expansion through fiscal 2030, excluding existing debt refinancing, while quarterly revenue grew 38% to $22.1 billion.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Oracle",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Oracle defers $110 billion in upfront spending through customer prepayments, customer-provided hardware and vendor financing.",
+          "quote": "The company relies on customer prepayments, customer-provided hardware, and vendor financing to defer $110 billion in upfront spending."
+        },
+        {
+          "date": null,
+          "text": "Oracle has $638 billion in contracted future revenue and negative free cash flow of $24.4 billion.",
+          "quote": "Despite strong revenue growth and $638 billion in contracted future revenue, negative free cash flow of $24.4 billion continues to fuel concerns about the sustainability of its AI investments."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Apple begins manufacturing Mac minis at its Houston facility; first units to reach US customers next week",
+      "quote": "Apple has begun manufacturing Mac minis at its Houston facility, with the first units expected to reach US customers next week.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Apple",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft 365 flaw let phishers impersonate brands with emails passing SPF and DMARC; Microsoft addressed it on December 6",
+      "quote": "A Microsoft 365 vulnerability allowed attackers to impersonate legitimate brands while passing SPF and DMARC authentication checks.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": ["Microsoft 365"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-06",
+          "text": "Researchers estimate the campaign may have reached more than 10 million users before Microsoft addressed the issue on December 6.",
+          "quote": "Researchers estimate the campaign may have reached more than 10 million users before Microsoft addressed the issue on December 6."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google rolls out a free Gemini agent with proactive updates across apps, initially in four countries",
+      "quote": "Google is rolling out a free Gemini agent that can handle tasks and offer proactive updates across apps, initially in four countries.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Gemini"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Gemini Live is being upgraded globally so users can delegate tasks by voice or video.",
+          "quote": "It is also upgrading Gemini Live globally so users can delegate tasks by voice or video and have them continue in the background."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloudflare Everywhere lets select enterprises run Cloudflare's serverless platform in their own data centers",
+      "quote": "Cloudflare Everywhere allows select enterprises and sovereign organizations to run Cloudflare's serverless computing platform within their own data centers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Salesforce makes Builder Central and Quick Pages generally available in its AI building suite",
+      "quote": "Salesforce says Builder Central and Quick Pages are now generally available, joining Agentforce Vibes in its AI building suite.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Salesforce",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "US technology industry added 4,900 jobs in November while the overall economy lost 6,000",
+      "quote": "The US technology industry added 4,900 jobs in November despite an overall decline of 6,000 jobs across the economy.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "US technology industry",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Semiconductor, computer and component manufacturing added 3,300 positions.",
+          "quote": "Semiconductor, computer, and component manufacturing accounted for 3,300 additional positions."
+        },
+        {
+          "date": null,
+          "text": "Cloud infrastructure, data processing and hosting services added 1,600 jobs.",
+          "quote": "Cloud infrastructure, data processing, and hosting services added another 1,600 jobs as investment in data centers continued."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

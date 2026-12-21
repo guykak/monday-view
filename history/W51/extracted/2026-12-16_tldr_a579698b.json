@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a27f3144bc-7aeb7ee0-9c2e-4962-8a52-f05d50f7ee81-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-16",
+  "sent_at": "2026-12-16T14:11:05.000Z",
+  "subject": "Jalapeño benchmarks 🌶️, data center taxes 💸, mass-market chiplets 🧩",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Shine Fusion raises over $300M",
+      "quote": "SHINE FUSION RAISES OVER $300M TO FUND FUSION POWER BY MAKING MEDICAL ISOTOPES FIRST",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Shine Fusion",
+      "aliases": ["Shine"],
+      "description": "Uses fusion neutrons to produce molybdenum-99 for medical imaging",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 300000000,
+      "currency": "USD",
+      "amount_qualifier": "more_than",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "energy_climate_hardware",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Shine says its process produces molybdenum-99 at 80% less cost.",
+          "quote": "Shine uses fusion neutrons to set off fission in liquid low-enriched uranium, which produces molybdenum-99 for medical imaging at what the company says is 80% less cost."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Rocket Lab's roughly $8B purchase of Iridium's 66-satellite LEO network (earlier deal, now cleared by FCC)",
+      "quote": "The FCC approved the license transfers for Rocket Lab's roughly $8 billion purchase of Iridium's 66-satellite LEO network",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "passing",
+      "company": "Iridium",
+      "aliases": [],
+      "description": "66-satellite LEO network",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Rocket Lab",
+      "acquirer_type": "company",
+      "price": {"amount": 8000000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "FCC approves license transfers for Rocket Lab's Iridium purchase, rejects requests for delay or conditions",
+      "quote": "The FCC approved the license transfers for Rocket Lab's roughly $8 billion purchase of Iridium's 66-satellite LEO network and turned down SpaceX, Ligado, and Globalstar's requests to delay it or add conditions.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Iridium",
+      "aliases": [],
+      "description": "66-satellite LEO network",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "FCC turned down requests from SpaceX, Ligado and Globalstar to delay the deal or add conditions.",
+          "quote": "turned down SpaceX, Ligado, and Globalstar's requests to delay it or add conditions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI's Jalapeño chip serves 22.1M tokens per second per MW on SemiAnalysis's AgentX benchmark, against 1.29M for Nvidia's Vera Rubin NVL72",
+      "quote": "Jalapeño is OpenAI's first in-house AI chip, built with Broadcom. On SemiAnalysis's AgentX benchmark, which replays 393 real Claude Code sessions with their branching subagents and heavy prompt caching, it served 22.1M tokens per second per megawatt of facility power.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Nvidia's Vera Rubin NVL72 served 1.29M tokens per second per MW at the same ~4.4 s P90 latency.",
+          "quote": "Nvidia's Vera Rubin NVL72 served 1.29M at the same ~4.4 s P90 latency."
+        },
+        {
+          "date": null,
+          "text": "The ratio comes from a single test point: one model, FP4, one latency target.",
+          "quote": "That ratio comes from a single point: one model, FP4, one latency target."
+        },
+        {
+          "date": null,
+          "text": "SemiAnalysis had previously found the two roughly even on performance per dollar.",
+          "quote": "SemiAnalysis had previously found the two roughly even on performance per dollar."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Warren bill would tax data centers of 20 MW or more 10 cents per kWh, and those over 500 MW 20 cents",
+      "quote": "Senator Elizabeth Warren's bill would tax data centers with at least 20 MW of peak demand 10 cents per kWh of electricity they use, and facilities over 500 MW 20 cents.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Yale's Budget Lab estimates the tax would raise more than $440 billion over a decade.",
+          "quote": "Yale's Budget Lab estimates more than $440 billion over a decade."
+        },
+        {
+          "date": null,
+          "text": "Data centers used 4.7% of US electricity in 2024; a DOE report projects nearly 12% by 2030.",
+          "quote": "Data centers used 4.7% of US electricity in 2024, and a DOE report projects they could reach nearly 12% by 2030."
+        },
+        {
+          "date": null,
+          "text": "All co-sponsors are Democrats.",
+          "quote": "The bill's co-sponsors are all Democrats."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Hermeus wins $929M DIU contract expansion ($1.15B ceiling) to configure Quarterhorse for long-range strike",
+      "quote": "Under a $929 million DIU expansion with a $1.15 billion ceiling, Hermeus will configure and test it for long-range strike, with Anduril on autonomy, Pratt & Whitney on propulsion, and Northrop Grumman on mission systems.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Hermeus",
+      "aliases": [],
+      "description": "Maker of Quarterhorse, an uncrewed, F-16-sized jet",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Described as DIU's largest-ever contract.",
+          "quote": "HERMEUS LANDS DIU'S LARGEST-EVER CONTRACT TO TURN QUARTERHORSE INTO A STRIKE DRONE"
+        },
+        {
+          "date": null,
+          "text": "Quarterhorse has flown at nearly Mach 1.8 and released weapons at supersonic speed.",
+          "quote": "It has flown at nearly Mach 1.8 and already released weapons at supersonic speed."
+        },
+        {
+          "date": null,
+          "text": "The buying military service is not yet known.",
+          "quote": "It's still unclear which military service will end up buying it."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloudflare signs seven-year $8.6B deal to run CPU infrastructure for an unnamed AI company's agents",
+      "quote": "CLOUDFLARE SIGNS $8.6B DEAL TO RUN CPUS FOR AN UNNAMED AI COMPANY'S AGENTS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "$7.9 billion is for dedicated CPU infrastructure, plus more than $750 million in cloud services.",
+          "quote": "The seven-year deal is mostly CPU compute, not GPUs: $7.9 billion of it is for dedicated CPU infrastructure, aimed at running AI agents, plus a commitment of more than $750 million in cloud services."
+        },
+        {
+          "date": null,
+          "text": "First time Cloudflare has dedicated hardware to a single customer.",
+          "quote": "It's the first time Cloudflare has dedicated hardware to a single customer."
+        },
+        {
+          "date": null,
+          "text": "About 45% of capacity by end of Q2 2027, all by end of 2027; about $2.3 billion of cash on new equipment.",
+          "quote": "Cloudflare plans to deliver about 45% of the capacity by the end of Q2 2027 and all of it by the end of 2027, and it will spend about $2.3 billion of cash on new equipment."
+        },
+        {
+          "date": null,
+          "text": "Cloudflare raised its full-year revenue forecast to about $2.99 billion.",
+          "quote": "It raised its full-year revenue forecast to about $2.99 billion."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SpaceX schedules Starship Flight 16 for Sunday, aiming to catch both booster and ship",
+      "quote": "SPACEX SETS STARSHIP FLIGHT 16 FOR SUNDAY WITH FIXES TO CATCH THE BOOSTER",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-20",
+          "text": "Starship Flight 16 is set for Sunday.",
+          "quote": "SPACEX SETS STARSHIP FLIGHT 16 FOR SUNDAY WITH FIXES TO CATCH THE BOOSTER"
+        },
+        {
+          "date": null,
+          "text": "On Flight 15 SpaceX caught a Starship upper stage for the first time; Super Heavy diverted offshore.",
+          "quote": "On Flight 15, SpaceX caught a Starship upper stage for the first time, but Super Heavy cut its boostback burn short on low propellant and had to divert offshore."
+        },
+        {
+          "date": null,
+          "text": "Flight 16 carries 24 Starlink V3 satellites and holds more propellant in reserve for the booster.",
+          "quote": "For Flight 16, SpaceX is holding more propellant in reserve for the booster's return and landing burns and carrying 24 Starlink V3 satellites, two fewer than last time."
+        },
+        {
+          "date": null,
+          "text": "Last Starship flight from Texas before launches move to Florida.",
+          "quote": "It's also the last Starship flight from Texas before launches move to Florida."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

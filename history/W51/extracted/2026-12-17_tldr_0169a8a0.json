@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a283b37662-9a286a28-529f-4747-a654-b9bc2cea1b45-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-12-17",
+  "sent_at": "2026-12-17T11:11:46.000Z",
+  "subject": "How Meta Anonymises Data 👤, Online Experimentation Challenges 🧪, Weather Forecasting 🌪️",
+  "notes": "Issue contains only data-engineering articles, tutorials and sponsor blocks; no funding rounds, acquisitions, IPOs, funds, model pricing or main news stories.",
+  "stories": []
+}

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261218010507.11dc6e4b66.3359ea36@mail180.sea22.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-18",
+  "sent_at": "2026-12-18T01:05:40.000Z",
+  "subject": "Howard Lutnick testifies, EU fines TikTok €1.91B",
+  "notes": "Issue is headed 'Thu, Dec 17'. Headlines appear in capitals in the text; quotes are copied as read. Sponsor blocks ignored.",
+  "stories": [
+    {
+      "headline": "Teamworks raised $390M at a $2.1B valuation",
+      "quote": "TEAMWORKS, A SPORTS INDUSTRY OPERATIONS SOFTWARE MAKER, RAISED $390M AT A $2.1B VALUATION AND CLOSED ITS ACQUISITION OF SYNERGY SPORTS FROM SPORTRADAR",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Teamworks", "aliases": [], "description": "sports industry operations software maker", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 390000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 2100000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Teamworks closed its acquisition of Synergy Sports from Sportradar",
+      "quote": "TEAMWORKS, A SPORTS INDUSTRY OPERATIONS SOFTWARE MAKER, RAISED $390M AT A $2.1B VALUATION AND CLOSED ITS ACQUISITION OF SYNERGY SPORTS FROM SPORTRADAR",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "deal_list",
+      "company": "Synergy Sports", "aliases": [], "description": null, "hq": [],
+      "stake": null, "acquirer": "Teamworks", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Crux raised a $100M Series C",
+      "quote": "CRUX, AN ENERGY FINANCING PLATFORM THAT SAYS ITS AI AGENTS ARE 3X MORE ACCURATE THAN FRONTIER MODELS AT FINANCIAL MODELING, RAISED A $100M SERIES C",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Crux", "aliases": [], "description": "energy financing platform with AI agents for financial modeling", "hq": [],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 100000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Ellipsis Health raised a $70M Series B led by CVS Health Ventures and Salesforce",
+      "quote": "ELLIPSIS HEALTH, WHOSE AI VOICE AGENT SAGE CHECKS IN ON PATIENTS BETWEEN DOCTOR VISITS, RAISED A $70M SERIES B LED BY CVS HEALTH VENTURES AND SALESFORCE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Ellipsis Health", "aliases": [], "description": "AI voice agent Sage checks in on patients between doctor visits", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 70000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["CVS Health Ventures", "Salesforce"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Coinflow raised $42M led by HSG in July at a $500M+ valuation",
+      "quote": "CHICAGO-BASED COINFLOW, WHICH LETS MERCHANTS ACCEPT TRADITIONAL PAYMENTS AND SETTLE THEM VIA STABLECOINS, RAISED $42M LED BY HSG IN JULY AT A $500M+ VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "recap",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Coinflow", "aliases": [], "description": "lets merchants accept traditional payments and settle them via stablecoins",
+      "hq": [{"city": "Chicago", "country": "US"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 42000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 500000000, "currency": "USD", "qualifier": "at_least"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["HSG"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Vertical raised a $15M seed led by Founders Fund and Creandum",
+      "quote": "VERTICAL, WHICH IS DEVELOPING AN “AI TEAMMATE” FOR ENGINEERS IN AEROSPACE, DEFENSE, ENERGY, AND ROBOTICS, RAISED A $15M SEED LED BY FOUNDERS FUND AND CREANDUM",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Vertical", "aliases": [], "description": "developing an AI teammate for engineers in aerospace, defense, energy, robotics", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 15000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Founders Fund", "Creandum"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "CXMT agrees to acquire a ~3% stake in ZTE for ~$340M",
+      "quote": "FILING: CXMT AGREES TO ACQUIRE A ~3% STAKE IN ZTE FOR ~$340M, A SIGN THAT COMPANIES ACROSS CHINA'S CHIP SUPPLY CHAIN ARE FORGING CLOSER TIES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "story",
+      "company": "ZTE", "aliases": [], "description": null, "hq": [],
+      "stake": "minority", "acquirer": "CXMT", "acquirer_type": "company",
+      "price": {"amount": 340000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": true, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Yatra Online agrees to sell up to 62.66% of Yatra India to ixigo for ~$117.27M",
+      "quote": "NASDAQ-LISTED YATRA ONLINE AGREES TO SELL UP TO 62.66% STAKE IN YATRA INDIA TO INDIAN TRAVEL PLATFORM IXIGO FOR ~$117.27M; IXIGO WILL ACQUIRE 55.59% INITIALLY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "story",
+      "company": "Yatra India", "aliases": [], "description": null, "hq": [],
+      "stake": "majority", "acquirer": "ixigo", "acquirer_type": "company",
+      "price": {"amount": 117270000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "ixigo will acquire 55.59% initially, up to 62.66% in total", "quote": "AGREES TO SELL UP TO 62.66% STAKE IN YATRA INDIA TO INDIAN TRAVEL PLATFORM IXIGO FOR ~$117.27M; IXIGO WILL ACQUIRE 55.59% INITIALLY"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "MiniMax shares trade 30% above its January Hong Kong IPO price",
+      "quote": "MINIMAX'S SHARES ARE UP NEARLY 150% SINCE NOVEMBER, TRADING 30% ABOVE ITS JANUARY HONG KONG IPO PRICE, AFTER IT RELEASED ITS TOP-RANKED M4 MODEL ON DECEMBER 3",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "ipo", "subtype": null, "status": "listed", "mention_type": "passing",
+      "company": "MiniMax", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Shares up nearly 150% since November, 30% above the January Hong Kong IPO price", "quote": "MINIMAX'S SHARES ARE UP NEARLY 150% SINCE NOVEMBER, TRADING 30% ABOVE ITS JANUARY HONG KONG IPO PRICE"},
+        {"date": "2026-12-03", "text": "MiniMax released its M4 model", "quote": "AFTER IT RELEASED ITS TOP-RANKED M4 MODEL ON DECEMBER 3"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Howard Lutnick testifies before the Senate Banking Committee on chip export controls",
+      "quote": "HOWARD LUTNICK MOUNTED A COMBATIVE DEFENSE OF HIS RECORD IN TESTIMONY BEFORE THE SENATE BANKING, HOUSING, AND URBAN AFFAIRS COMMITTEE ON CHIP EXPORT CONTROLS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Lutnick blames Bessent, Greer and agencies such as DOD for the flow of Nvidia chips to China", "quote": "HOWARD LUTNICK DEFLECTS RESPONSIBILITY FOR THE FLOW OF NVIDIA CHIPS TO CHINA, INSTEAD BLAMING SCOTT BESSENT, US TRADE REP JAMIESON GREER, AND AGENCIES LIKE DOD"},
+        {"date": null, "text": "Lutnick expects ex-Megaspeed executive Alice Huang and Kang Wei to be indicted very soon", "quote": "US COMMERCE SECRETARY HOWARD LUTNICK SAYS HE EXPECTS EX-MEGASPEED EXECUTIVE ALICE HUANG AND ASSOCIATE KANG WEI TO BE INDICTED “VERY SOON”, BUT GIVES FEW DETAILS"},
+        {"date": null, "text": "Lutnick expects a rule within weeks requiring location verification software on chips", "quote": "HOWARD LUTNICK SAYS HE EXPECTS A RULE WITHIN WEEKS REQUIRING CHIPMAKERS TO ADD “LOCATION VERIFICATION SOFTWARE” TO CHIPS AND “SHUT DOWN” CHIPS THAT REACH CHINA"},
+        {"date": null, "text": "Banking Committee asks Nvidia board chair and others to testify in public", "quote": "US SENATE AIDE: THE BANKING COMMITTEE ASKS NVIDIA BOARD CHAIR HARVEY JONES, THREE DIRECTORS, TIM TETER, AND US OFFICIAL JEFFREY KESSLER TO TESTIFY IN PUBLIC"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "European Commission fines TikTok a record €1.91B under the DSA",
+      "quote": "THE EUROPEAN COMMISSION FINES TIKTOK A RECORD €1.91B UNDER THE DSA FOR ITS “ADDICTIVE” ALGORITHMS THAT EQUATE TO A “SLOT MACHINE” FOR KIDS, AND ORDERS CHANGES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "TikTok", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "NYT investigation: Nvidia and Jensen Huang ran a yearslong campaign to dilute US chip controls",
+      "quote": "INVESTIGATION: NVIDIA AND JENSEN HUANG'S YEARSLONG CAMPAIGN TO DILUTE US CHIP CONTROLS WENT FAR BEYOND THE STANDARD PLAYBOOK, INCLUDING TARGETING THINK TANKS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "A June State Department memo warned of AI chip diversion to China worth $1.2B+", "quote": "A STATE DEPARTMENT MEMO IN JUNE WARNED OF “INDUSTRIAL SCALE” AI CHIP DIVERSION TO CHINA WORTH $1.2B+; SOURCE: “COMMERCE TOOK NO ACTION” ON 12 FLAGGED COMPANIES"},
+        {"date": null, "text": "Sources say Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China", "quote": "SOURCES: HOWARD LUTNICK REPEATEDLY SLOWED ACTIONS THAT COULD STYMIE NVIDIA CHIP SALES TO CHINA; OFFICIALS WERE BARRED FROM CONTACTING NVIDIA WITHOUT APPROVAL"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia stock closes up 11.75% after Lutnick's testimony",
+      "quote": "NVIDIA STOCK CLOSES UP 11.75%, ITS BEST DAY SINCE JENSEN HUANG WAS REINSTATED AS CEO, AS TRADERS CONCLUDE LUTNICK'S TESTIMONY DID NOT INTENSIFY THE SCANDAL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Micron reports Q1 revenue up 366% YoY to $63.61B",
+      "quote": "MICRON REPORTS Q1 REVENUE UP 366% YOY TO $63.61B, ABOVE $62.12B EST., NET INCOME UP 801% YOY TO $47.2B, AND PROJECTS Q2 REVENUE ABOVE ESTIMATES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Micron", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Micron plans to invest $25B in a US advanced packaging facility in New York",
+      "quote": "MICRON PLANS TO INVEST $25B TO BUILD ITS FIRST US ADVANCED PACKAGING FACILITY FOR HIGH-BANDWIDTH MEMORY CHIPS IN NEW YORK, EXPECTED TO BEGIN PRODUCTION IN 2031",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Micron", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic launches Claude Conjectures and offers up to $100M in grants",
+      "quote": "ANTHROPIC LAUNCHES CLAUDE CONJECTURES, AN OPEN CATALOG OF HUNDREDS OF CANDIDATE BIOLOGY DISCOVERIES MADE USING CLAUDE AGENTS, AND OFFERS UP TO $100M IN GRANTS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Block agrees to pay $964M to settle a DOJ anti-money-laundering probe over Cash App",
+      "quote": "BLOCK AGREES TO PAY $964M TO SETTLE A DOJ PROBE OVER CLAIMS IT VIOLATED ANTI-MONEY LAUNDERING LAWS BY FAILING TO EFFECTIVELY POLICE TRANSACTIONS ON ITS CASH APP",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Block", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Former OpenAI and Anthropic researchers accuse both companies of compromising safety in state AG lawsuit",
+      "quote": "IN SWORN STATEMENTS IN A LAWSUIT BY FOUR US STATE AGS, FORMER OPENAI AND ANTHROPIC RESEARCHERS ACCUSE BOTH COMPANIES OF COMPROMISING SAFETY TO STAY COMPETITIVE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Anthropic"], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

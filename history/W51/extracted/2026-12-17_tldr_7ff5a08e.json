@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a284579b72-407a41f2-b187-4fa0-b175-58c7d078049c-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-12-17",
+  "sent_at": "2026-12-17T14:11:03.000Z",
+  "subject": "Ramp’s $78B AI playbook 🚀, Sequoia doubles down on Stripe 💰, Klarna’s $16M refund settlement 🤑",
+  "notes": "Body text has hard line breaks; quotes are copied with line breaks replaced by spaces. Item headlines appear in capitals in the plain text. The Acclaim item's 'today' comes from text that reads like a press release, so its date may be the release date rather than the issue date.",
+  "stories": [
+    {
+      "headline": "Acclaim announces $7.4M total funding in seed round led by 645 Ventures",
+      "quote": "Acclaim, the company building the operating system for insurance payments, today announced $7.4 million in total funding in its seed round led by 645 Ventures, with participation from Anthemis, Active Capital, and Veridical Ventures.",
+      "story_date": "2026-12-17",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "story",
+      "company": "Acclaim",
+      "aliases": [],
+      "description": "Building the operating system for insurance payments",
+      "hq": [],
+      "stage": "seed",
+      "stage_as_written": "seed round",
+      "is_combined_round": false,
+      "equity_amount": 7400000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": ["645 Ventures"],
+      "founder_leads": [],
+      "status_note": "total funding",
+      "tech_area": "fintech",
+      "is_press_release_reprint": true,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Monzo raises $500M at a $9.4B valuation, led by D. E. Shaw Ventures and Amex Ventures",
+      "quote": "MONZO'S VALUATION JUMPS TO $9.4B AS IT RAISES $500M (2 MINUTE READ)",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Monzo",
+      "aliases": [],
+      "description": "UK digital bank",
+      "hq": [{"city": null, "country": "GB"}],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 500000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 9400000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["D. E. Shaw Ventures", "Amex Ventures"],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Round led by D. E. Shaw Ventures and Amex Ventures; purpose is to expand beyond Ireland and Spain into more European markets.",
+          "quote": "UK digital bank's round was led by D. E. Shaw Ventures and Amex Ventures to expand beyond Ireland and Spain into more European markets."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sequoia Capital reportedly raising billions for a single-asset continuation fund focused on Stripe",
+      "quote": "Sequoia Capital is reportedly raising billions for a single-asset continuation fund that would allow investors to increase or reduce their exposure to Stripe at a $159 billion valuation, while increasing Sequoia's overall stake in the payments giant.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "planned",
+      "mention_type": "story",
+      "company": "Sequoia Capital",
+      "aliases": ["Sequoia"],
+      "description": null,
+      "hq": [],
+      "fund_name": null,
+      "fund_size": null,
+      "fund_strategy": "secondaries",
+      "fund_geography": null,
+      "fund_focus": "Stripe (single-asset continuation fund)",
+      "status_note": "reportedly raising",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The continuation fund would price Stripe exposure at a $159 billion valuation; fund size given only as 'billions'.",
+          "quote": "raising billions for a single-asset continuation fund that would allow investors to increase or reduce their exposure to Stripe at a $159 billion valuation"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Stripe's upcoming employee tender offer expected to value it at more than $200B in early 2027",
+      "quote": "The transaction is separate from Stripe's upcoming employee tender offer, which is expected to value the company at more than $200 billion in early 2027.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Stripe",
+      "aliases": [],
+      "description": "Payments giant",
+      "hq": [],
+      "status_note": "expected",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Employee tender offer expected to value Stripe at more than $200 billion, in early 2027.",
+          "quote": "Stripe's upcoming employee tender offer, which is expected to value the company at more than $200 billion in early 2027."
+        },
+        {
+          "date": null,
+          "text": "Sequoia's continuation fund transaction prices Stripe at a $159 billion valuation.",
+          "quote": "increase or reduce their exposure to Stripe at a $159 billion valuation"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ramp CEO Eric Glyman on AI-native companies; Ramp plans to bundle its tools in early 2027",
+      "quote": "Ramp plans to bundle its coding, accounting, collaboration, and AI spending tools in early 2027, with the long-term goal of doubling customer savings from 7.5% to 15%.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Ramp",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The item headline puts Ramp at $78B; the text does not say what the figure is or tie it to a round.",
+          "quote": "RAMP AT $78B AND THE FUTURE OF AI-NATIVE COMPANIES (6 MINUTE READ)"
+        },
+        {
+          "date": null,
+          "text": "Ramp's internal AI tools cut model costs by 30% and generate 74% of its merged pull requests.",
+          "quote": "Ramp's internal AI tools have reduced model costs by 30% and now generate 74% of its merged pull requests, while its finance team tracks AI spending against business outcomes."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Klarna to pay $16M after FTC says its buyer protection and refunds were misleading",
+      "quote": "KLARNA TO PAY $16M AFTER FTC SAYS BUYER PROTECTION AND REFUNDS WERE MISLEADING (2 MINUTE READ)",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Klarna",
+      "aliases": [],
+      "description": "Buy now, pay later services",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "FTC says thousands of customers struggled to get money back after returns or disputes.",
+          "quote": "Thousands of customers struggled to get their money back after returning merchandise or disputing purchases, with many losing hundreds or even thousands of dollars, according to the FTC."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Private software loan write-downs at a six-year high as AI threatens software business models",
+      "quote": "According to MSCI, 14% of private software loans have been marked down by at least 20%, while 9% have lost half their value or more.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Steepest write-downs on private software loans since the pandemic.",
+          "quote": "Private software loans are facing their steepest write-downs since the pandemic as AI threatens traditional software business models."
+        },
+        {
+          "date": null,
+          "text": "Declines could mean over $20 billion in paper losses across private credit.",
+          "quote": "The declines could translate into over $20 billion in paper losses across private credit, affecting pension funds, insurers, and university endowments."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SEC staff no-action letter lets WisdomTree pursue tokenized ETF share structure",
+      "quote": "SEC staff issued a no-action letter allowing WisdomTree to pursue an ETF structure where traditional and blockchain-based shares belong to the same share class with equal economic rights.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "WisdomTree",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Tokenized shares could trade on eligible digital securities platforms without a national exchange listing.",
+          "quote": "Tokenized shares could trade on eligible digital securities platforms without being listed on a national securities exchange."
+        },
+        {
+          "date": null,
+          "text": "The guidance is nonbinding and specific to the proposed structure.",
+          "quote": "The decision could accelerate ETF tokenization across asset managers, although the guidance is nonbinding and specific to the proposed structure."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nubank launches Nubank for AI, letting customers in Brazil connect accounts to AI assistants",
+      "quote": "Nubank now lets customers in Brazil connect outside assistants such as ChatGPT to their accounts, granting access to balances, transactions, and card limits, permission to prepare Pix payments at participating merchants, or both.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nubank",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Every payment still needs approval in the Nubank app; customers can set limits and revoke access.",
+          "quote": "Every payment still requires approval in the Nubank app, and customers can set limits, track agent activity, and revoke access."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google enables direct checkout from YouTube ads with Google Pay and its Universal Commerce Protocol",
+      "quote": "Google is enabling consumers to purchase products directly from YouTube ads using Google Pay and its Universal Commerce Protocol, which already powers checkout across Google Search and Gemini.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "American Express retained 99% of Platinum cardholders after raising the annual fee to $895",
+      "quote": "American Express retained 99% of Platinum cardholders and their spending in the month it raised its annual fee to $895, exceeding internal expectations.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "American Express",
+      "aliases": ["Amex"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

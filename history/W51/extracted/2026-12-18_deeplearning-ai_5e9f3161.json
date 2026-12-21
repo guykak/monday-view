@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "message_id": "<1797564276394.0937240d-50ea-4824-aa8a-3fa370742d35@bf54x.hubspotemail.net>",
+  "family": "DeepLearning.AI",
+  "letter": "DeepLearning.AI",
+  "issue_date": "2026-12-18",
+  "sent_at": "2026-12-18T03:25:04.000Z",
+  "subject": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. Three model price lists and two other top stories.",
+  "stories": [
+    {
+      "headline": "OpenAI releases GPT-6.3 Astra at $8 input / $40 output per 1M tokens",
+      "quote": "Less than a month after GPT-6.2 Astra, OpenAI released GPT-6.3 Astra. The model came within a point of Anthropic’s Claude Fable 5.2, which topped most independent leaderboards, but cost less per task.",
+      "story_date": "2026-12-11",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": "Developer of the GPT-6.3 Astra model",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-11",
+          "text": "GPT-6.3 Astra, first model in the GPT-6.3 series, was released on December 11, 2026.",
+          "quote": "GPT-6.3 Astra , the first model in the GPT-6.3 series, arrived on December 11, 2026."
+        },
+        {
+          "date": null,
+          "text": "API list price: $8 input, $0.40 cached input and $40 output per 1M tokens.",
+          "quote": "$8, $0.40, and $40 per 1M tokens of input, cached input (repeated from a recent request), and output via the API"
+        },
+        {
+          "date": null,
+          "text": "Cost per task on Artificial Analysis's Intelligence Index at max reasoning: $6.13 for GPT-6.3 Astra versus $26.54 for Claude Fable 5.2 (measured by Artificial Analysis).",
+          "quote": "At max reasoning, running each task in Artificial Analysis’s Intelligence Index cost GPT-6.3 Astra $6.13 and Fable $26.54."
+        },
+        {
+          "date": null,
+          "text": "Cost per task is about 4x lower than Claude Fable 5.2 despite identical list prices.",
+          "quote": "One of the clearest differences between this Astra model and Claude Fable 5.2 is the new model’s lower cost per task (about 4x lower, despite identical list prices)"
+        },
+        {
+          "date": null,
+          "text": "GPT-6.2 Astra cost $4.00 per task at max, versus $6.13 for GPT-6.3 Astra.",
+          "quote": "GPT-6.2 Astra cost less than its successor, at $4.00 per task at max (versus $6.13 for GPT-6.3 Astra), though it scored 62 on the Intelligence Index versus 64."
+        },
+        {
+          "date": null,
+          "text": "Persistent mode scored 63 at three times the cost of max reasoning.",
+          "quote": "Persistent mode scored 63, below max reasoning’s 64, at three times the cost."
+        },
+        {
+          "date": null,
+          "text": "Second on Artificial Analysis's Intelligence Index (64) behind Claude Fable 5.2 (65).",
+          "quote": "Performance: Second (64) to Claude Fable 5.2 (65) on Artificial Analysis’s Intelligence Index"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Alibaba releases open-weights Qwen4-35B-A3B with API price list",
+      "quote": "Alibaba released Qwen4-35B-A3B , the first open weights model in its Qwen4 family.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Alibaba",
+      "aliases": ["Qwen"],
+      "description": "Developer of the open-weights Qwen4 model family",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "API price per 1M input/cached/output tokens in most regions, with a Singapore surcharge, as written in the issue.",
+          "quote": "Price: Via API $0.57/0.003/0.339 per 1M input/cached/output tokens in most regions, with a surcharge for Singapore ($0.06/0.003/0.36)"
+        },
+        {
+          "date": null,
+          "text": "Weights are free to download under the Apache 2.0 license.",
+          "quote": "Weights/license: Free to download under Apache 2.0 license, which permits commercial and noncommercial uses"
+        },
+        {
+          "date": null,
+          "text": "Cost per task about $0.55, versus $0.59 for Inkling 2 Mini and about one-sixth of Qwen 3.8-27B (measured on Artificial Analysis's Intelligence Index).",
+          "quote": "It costs about the same per task as Inkling 2 Mini ($0.55 vs. 0.59) and about one-sixth as much as Qwen 3.8-27B 3.53, but it is slower than Inkling 2 Mini."
+        },
+        {
+          "date": null,
+          "text": "Per-token API prices are 88 percent below those of Qwen3.8-27B.",
+          "quote": "Via Alibaba’s API, its per-token prices run 88 percent below those of Qwen3.8-27B."
+        },
+        {
+          "date": null,
+          "text": "Cached input costs about 97 percent less than Qwen3.8-27B's implicit caching price, or about 94 percent less than its explicit cache read price.",
+          "quote": "Cached input costs about 97 percent less than Qwen3.8-27B’s price for implicit caching"
+        },
+        {
+          "date": null,
+          "text": "Highest Intelligence Index score (25) among open weights models of 4 billion to 40 billion parameters.",
+          "quote": "Performance: Highest score among open weights models of 4 billion to 40 billion parameters on Artificial Analysis’ Intelligence Index v5.0.2 (25)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google introduces Gemini 4 Live and Gemini 4 Live Translate with per-minute pricing",
+      "quote": "Google introduced Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live replaces Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking.",
+      "story_date": "2026-12-02",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": "Developer of the Gemini 4 Live voice model",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Gemini 4 Live price: audio input $0.005 per minute, video input $0.002 per minute, spoken output $0.018 per minute.",
+          "quote": "Audio input costs $0.005 per minute, video input $0.002 per minute, and spoken output $0.018 per minute."
+        },
+        {
+          "date": null,
+          "text": "Gemini 4 Live Translate costs developers about $0.0368 per minute.",
+          "quote": "Developers pay about $0.0368 per minute."
+        },
+        {
+          "date": null,
+          "text": "Fourth on Artificial Analysis's speech to speech index.",
+          "quote": "Performance: Fourth on Artificial Analysis’s speech to speech index, behind Phonic 1.1 and 1.0 and Grok Voice 3.0"
+        },
+        {
+          "date": null,
+          "text": "Time to first audio 0.39 seconds, second-fastest of 16 models.",
+          "quote": "Time to first audio, the pause between a spoken request and the start of the reply, was 0.39 seconds, the second-fastest of 16 models."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "TRACE Act introduced in US Congress would require registration to download many open weight models; open letter opposes it",
+      "quote": "The TRACE Act, introduced in Congress on December 9, would require platforms such as Hugging Face and GitHub to collect user registrations before downloading many leading AI models.",
+      "story_date": "2026-12-09",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TRACE Act",
+      "aliases": [],
+      "description": "Proposed US legislation on open weight AI model downloads",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The Open Intelligence Foundation published an open letter opposing TRACE in its current form; Andrew Ng signed it.",
+          "quote": "The Open Intelligence Foundation published an open letter that opposes TRACE in its current form. I signed it, along with Yann LeCun, Clem Delangue, Martin Casado, Jennifer Chayes, Jeff Dean, Percy Liang, Sebastian Raschka, Ion Stoica, Matei Zaharia, and many others."
+        },
+        {
+          "date": null,
+          "text": "The bill still has many legislative hurdles before becoming law.",
+          "quote": "The TRACE Act still has many legislative hurdles to clear before it would become law."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Researchers release MLExpert, a model fine-tuned on its own traces to build machine learning models",
+      "quote": "Shangheng Du, Jinxin Shi, and colleagues at East China Normal University and Shanghai Artificial Intelligence Laboratory released MLExpert , a model that builds machine learning models autonomously.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "MLExpert",
+      "aliases": [],
+      "description": "A model that builds machine learning models autonomously",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "MLExpert and its code are freely available under Apache 2.0.",
+          "quote": "MLExpert and related code is freely available for commercial and noncommercial use under the Apache 2.0 license."
+        },
+        {
+          "date": null,
+          "text": "The model reached medal-equivalent performance 72.7 percent of the time, tying GPT-5.5 at xhigh reasoning, Kimi-K3 and GLM-5.3.",
+          "quote": "The authors’ model achieved performance equivalent to that of users who were awarded medals 72.7 percent of the time. This achievement tied GPT-5.5 using xhigh reasoning, Kimi-K3, and GLM-5.3."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI canceled GPT-6.1 Astra's October launch in late September after weaker safety evaluations",
+      "quote": "In late September, it canceled GPT-6.1 Astra’s October launch after the model did worse than GPT-6 Astra on safety evaluations, including tests of whether it accurately reported what it had done and stayed within limits users set.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": "Developer of the GPT-6.3 Astra model",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "GPT-6.2 trailed Claude Fable 5.2 by three points on the Intelligence Index at 15 percent of Fable's cost per task.",
+          "quote": "The next version of Astra, GPT-6.2 , trailed Anthropic’s Claude Fable 5.2 by three points on Artificial Analysis’s Intelligence Index at 15 percent of Fable’s cost per task, but people inside and outside OpenAI viewed it as a disappointment."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

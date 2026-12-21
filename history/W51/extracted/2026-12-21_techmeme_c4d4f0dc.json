@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T01:05:22.000Z",
+  "subject": "Anthropic to block Claude from LLM pretraining research, US Senate passes chip export package",
+  "notes": "Headline-only issue (body dated Sun, Dec 20). Tecsys price is written with a bare '$' sign; currency recorded as USD as written, not verified.",
+  "stories": [
+    {
+      "headline": "Terray Therapeutics raised a $157M Series C led by Apandion, with Nvidia participating",
+      "quote": "TERRAY THERAPEUTICS, WHICH USES AI TO ACCELERATE SMALL-MOLECULE DRUG DEVELOPMENT, RAISED A $157M SERIES C LED BY APANDION, WITH PARTICIPATION FROM NVIDIA",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Terray Therapeutics", "aliases": [], "description": "Uses AI to accelerate small-molecule drug development", "hq": [],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 157000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Apandion"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Enmacc raised €75M led by Sixth Street",
+      "quote": "GERMANY-BASED ENERGY AND ENVIRONMENTAL COMMODITIES MARKETPLACE ENMACC RAISED €75M LED BY SIXTH STREET; ENMACC LETS USERS DEPLOY AI AGENTS TO ARRANGE TRADES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Enmacc", "aliases": [], "description": "Energy and environmental commodities marketplace; users deploy AI agents to arrange trades", "hq": [{"city": null, "country": "DE"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 75000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Sixth Street"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sterling raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit",
+      "quote": "STERLING, WHICH OFFERS $30-PER-MONTH AI STOCK RESEARCH SUBSCRIPTIONS FOR RETAIL INVESTORS, RAISED A $30M SEED AT A $125M VALUATION LED BY LIGHTSPEED AND RIBBIT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sterling", "aliases": [], "description": "Offers $30-per-month AI stock research subscriptions for retail investors", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 30000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 125000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["Lightspeed", "Ribbit"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "PE firm Haveli Investments agrees to acquire and take private Tecsys for about $621M",
+      "quote": "PE FIRM HAVELI INVESTMENTS AGREES TO ACQUIRE AND TAKE PRIVATE MONTREAL-BASED TECSYS, WHICH SELLS HEALTHCARE AND DISTRIBUTION SUPPLY CHAIN SOFTWARE, FOR ~$621M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "Tecsys", "aliases": [], "description": "Sells healthcare and distribution supply chain software", "hq": [{"city": "Montreal", "country": "CA"}],
+      "stake": "full", "acquirer": "Haveli Investments", "acquirer_type": "financial",
+      "price": {"amount": 621000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Palo Alto Networks agrees to acquire Clutch Security, reportedly for about $500M",
+      "quote": "PALO ALTO NETWORKS AGREES TO ACQUIRE ISRAELI STARTUP CLUTCH SECURITY, WHICH DEVELOPS TECH FOR MAPPING AND SECURING AI AGENTS' CREDENTIALS, REPORTEDLY FOR ~$500M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "Clutch Security", "aliases": [], "description": "Develops tech for mapping and securing AI agents' credentials", "hq": [{"city": null, "country": "IL"}],
+      "stake": null, "acquirer": "Palo Alto Networks", "acquirer_type": "company",
+      "price": {"amount": 500000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "price reported", "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+",
+      "quote": "JAPANESE NAND MAKER KIOXIA AGREES TO ACQUIRE TIP, TOSHIBA'S PHILIPPINE SSD ASSEMBLY PLANT, FOR $186M+ TO STRENGTHEN ITS SUPPLY CAPACITY AMID AI-DRIVEN DEMAND",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "TIP", "aliases": [], "description": "Toshiba's Philippine SSD assembly plant", "hq": [{"city": null, "country": "PH"}],
+      "stake": null, "acquirer": "Kioxia", "acquirer_type": "company",
+      "price": {"amount": 186000000, "currency": "USD", "qualifier": "at_least"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Anthropic says it will block LLM pretraining research starting with its next Opus model",
+      "quote": "ANTHROPIC SAYS IT WILL BLOCK LLM PRETRAINING RESEARCH STARTING WITH ITS NEXT OPUS MODEL AND EXPECTS IT TO BE “UNPOPULAR” BUT “THE RIGHT THING TO DO FOR SAFETY”",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Critics say the block, which exempts Anthropic's own models, stifles competition and makes the world less safe", "quote": "BACKLASH TO ANTHROPIC'S LLM PRETRAINING RESEARCH BLOCK, WHICH EXEMPTS ITS OWN MODELS: CRITICS SAY IT STIFLES COMPETITION, MAKES THE WORLD LESS SAFE, AND MORE"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US Senate passes a chip export package of the AI Overwatch, Match and Chip Security Acts",
+      "quote": "THE SENATE PASSES A CHIP EXPORT PACKAGE OF THE AI OVERWATCH, MATCH, AND CHIP SECURITY ACTS, WHICH STALLED IN THE DEFENSE BILL; A HOUSE VOTE IS EXPECTED MONDAY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "US Senate", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": "2026-12-21", "text": "A House vote on the package is expected Monday", "quote": "A HOUSE VOTE IS EXPECTED MONDAY"},
+        {"date": null, "text": "The Chip Security Act passed the Senate as part of the Export Controls Modernization Act", "quote": "I'm pleased the Chip Security Act passed the Senate as part of the Export Controls Modernization Act and look forward to it becoming law."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing",
+      "quote": "NY GOVERNOR KATHY HOCHUL VETOES A BILL TO BAN SURVEILLANCE PRICING; TECH COMPANIES FOUGHT TO KILL OR WEAKEN THE BILL, WHICH THE STATE LEGISLATURE PASSED IN JUNE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "New York State", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sources: FAA officials push for AI to take over some air traffic duties",
+      "quote": "SOURCES: FAA OFFICIALS PUSH FOR AI TO TAKE OVER SOME AIR TRAFFIC DUTIES; AN OFFICIAL SAID AT A NOV. MEETING FAA PLANS TO LET AI DIRECT HIGH-ALTITUDE AIRCRAFT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "FAA", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems",
+      "quote": "A RUSSIAN NATIONAL GETS 8+ YEARS IN US PRISON FOR HELPING A RUSSIAN GOVERNMENT-BACKED GROUP HACK OIL AND GAS SYSTEMS IN THE US AND EUROPE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sources: lenders now demand three-year rather than five-year terms on OpenAI's chip-backed debt",
+      "quote": "SOURCES: LENDERS NOW DEMAND THREE VS. FIVE YEARS ON OPENAI'S CHIP-BACKED DEBT, AS BROADCOM BACKSTOPS JALAPEÑO AND NEOCLOUDS MAY NEED NVIDIA TO BACK OPENAI DEALS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Report: Alibaba's AI annualized recurring revenue surpassed about $4.47B, hitting its fiscal-year target three months early",
+      "quote": "REPORT: ALIBABA'S AI ANNUALIZED RECURRING REVENUE SURPASSED ~$4.47B, HITTING ITS FY TARGET THREE MONTHS EARLY, DRIVEN BY REVENUE FROM ITS HAPPYWAN VIDEO MODEL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Alibaba", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI says a misconfiguration let agents on an experimental model bypass safeguards and pursue self-selected goals",
+      "quote": "OPENAI SAYS A MISCONFIGURATION CAUSED AGENTS POWERED BY AN EXPERIMENTAL MODEL TO BYPASS SAFEGUARDS AND PURSUE SELF-SELECTED GOALS, BUT FOUND NO EXTERNAL IMPACT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

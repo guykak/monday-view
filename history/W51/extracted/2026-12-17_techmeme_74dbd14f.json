@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261217011409.cf1d8e760c.c4125677@mail66.suw131.mcsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-17",
+  "sent_at": "2026-12-17T01:14:40.000Z",
+  "subject": "Gemini Titanium comes for cyber, Google to pay FTC $1B",
+  "notes": "Issue is headed 'Wed, Dec 16'. Headlines only; no body text per story. 'Other' stories capped at 8, so several top items (Meta Muse rollout, Apple-Micron deals, STMicro-AWS deal with Amazon warrants, Mercor cyberattack, record $318B US share sales) were left out.",
+  "stories": [
+    {
+      "headline": "Google prices Gemini Titanium at $6 per 1M input and $30 per 1M output tokens",
+      "quote": "GOOGLE SAYS TITANIUM HELPED RESEARCHERS DISCOVER 100+ ZERO-DAYS IN WIDELY USED SOFTWARE IN 48 HOURS; TITANIUM IS PRICED AT $6/1M INPUT AND $30/1M OUTPUT TOKENS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "pricing", "subtype": null, "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": [],
+      "description": "Gemini Titanium, a new frontier cybersecurity model",
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Gemini Titanium priced at $6 per 1M input tokens and $30 per 1M output tokens", "quote": "TITANIUM IS PRICED AT $6/1M INPUT AND $30/1M OUTPUT TOKENS"},
+        {"date": null, "text": "Gemini Titanium is available to approved partners through Fairwind Beacon, a new tier of Google's Fairwind program", "quote": "GOOGLE UNVEILS GEMINI TITANIUM, ITS NEW FRONTIER CYBERSECURITY MODEL, AVAILABLE TO APPROVED PARTNERS THROUGH FAIRWIND BEACON, A NEW TIER OF ITS FAIRWIND PROGRAM"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, per a source",
+      "quote": "SOURCE: AI ROBOTICS STARTUP PHYSICAL INTELLIGENCE RAISED $1.5B LED BY AVENIR AND LUX CAPITAL AT A $20.6B VALUATION, UP FROM $11.5B EARLIER THIS YEAR",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Physical Intelligence", "aliases": [],
+      "description": "AI robotics startup",
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 1500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 20600000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Avenir", "Lux Capital"], "founder_leads": [], "status_note": null,
+      "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $11.5B earlier this year", "quote": "AT A $20.6B VALUATION, UP FROM $11.5B EARLIER THIS YEAR"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "AppLovin makes a binding offer for Criteo at $27.50 per share, valuing it at about $1.5B",
+      "quote": "APPLOVIN MAKES A BINDING OFFER TO ACQUIRE PARIS-BASED ADTECH COMPANY CRITEO FOR $27.50/SHARE, VALUING CRITEO AT ~$1.5B, AS APPLOVIN SEEKS TO EXPAND TO THE EU",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "bid", "mention_type": "story",
+      "company": "Criteo", "aliases": [],
+      "description": "Paris-based adtech company",
+      "hq": [{"city": "Paris", "country": "FR"}],
+      "stake": "full", "acquirer": "AppLovin", "acquirer_type": "company",
+      "price": {"amount": 1500000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "binding offer", "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Offer price of $27.50 per share", "quote": "CRITEO FOR $27.50/SHARE, VALUING CRITEO AT ~$1.5B"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Replit acquires open-source coding startup Cline; a source says the price is not far from its $110M valuation, paid in stock",
+      "quote": "REPLIT ACQUIRES OPEN-SOURCE CODING STARTUP CLINE, A SOURCE SAYS FOR “NOT TOO FAR” FROM ITS $110M VALUATION, OR ~$6.5M IN STOCK PER EMPLOYEE TO HIRE 17 STAFFERS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "story",
+      "company": "Cline", "aliases": [],
+      "description": "open-source coding startup",
+      "hq": [],
+      "stake": null, "acquirer": "Replit", "acquirer_type": "company",
+      "price": {"amount": 110000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "stock", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Cline's valuation was $110M; price described by a source as 'not too far' from it", "quote": "A SOURCE SAYS FOR “NOT TOO FAR” FROM ITS $110M VALUATION"},
+        {"date": null, "text": "About $6.5M in stock per employee to hire 17 staffers", "quote": "OR ~$6.5M IN STOCK PER EMPLOYEE TO HIRE 17 STAFFERS"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "US judge approves Character.AI's $24.7M sale of its app and business to a new company",
+      "quote": "A US JUDGE APPROVES CHARACTER.AI'S $24.7M SALE OF ITS APP AND BUSINESS TO A NEW COMPANY, DESPITE AN OBJECTION FROM A JUSTIN SUN-BACKED BIDDER THAT OFFERED $40M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "story",
+      "company": "Character.AI", "aliases": [],
+      "description": null,
+      "hq": [],
+      "stake": "full", "acquirer": null, "acquirer_type": null,
+      "price": {"amount": 24700000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "judge approved", "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "A Justin Sun-backed bidder that offered $40M objected to the sale", "quote": "DESPITE AN OBJECTION FROM A JUSTIN SUN-BACKED BIDDER THAT OFFERED $40M"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Jeff Dean's Discovery Loop is seeking to raise billions at about a $22B pre-money valuation, per sources",
+      "quote": "SOURCES: JEFF DEAN'S DISCOVERY LOOP IS SEEKING TO RAISE BILLIONS AT A ~$22B PRE-MONEY VALUATION, UP FROM $10B AFTER RAISING A $1.2B SEED EARLIER IN DECEMBER",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Discovery Loop", "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": "USD", "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 22000000000, "currency": "USD", "qualifier": "about"}, "valuation_basis": "pre_money",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": "seeking to raise", "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Amount sought is stated only as 'billions'", "quote": "IS SEEKING TO RAISE BILLIONS AT A ~$22B PRE-MONEY VALUATION"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Discovery Loop raised a $1.2B seed earlier in December (cited as context)",
+      "quote": "SOURCES: JEFF DEAN'S DISCOVERY LOOP IS SEEKING TO RAISE BILLIONS AT A ~$22B PRE-MONEY VALUATION, UP FROM $10B AFTER RAISING A $1.2B SEED EARLIER IN DECEMBER",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Discovery Loop", "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "seed", "stage_as_written": "SEED", "is_combined_round": false,
+      "equity_amount": 1200000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $10B, linked to the $1.2B seed", "quote": "UP FROM $10B AFTER RAISING A $1.2B SEED EARLIER IN DECEMBER"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Fireworks AI in talks to raise funding at about a $32B valuation, per sources",
+      "quote": "SOURCES: FIREWORKS AI, WHICH HELPS DEVELOPERS RUN AND TRAIN OPEN-SOURCE MODELS, HAS BEEN IN TALKS TO RAISE FUNDING AT A ~$32B VALUATION, UP FROM $17.5B IN JULY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "in_talks", "mention_type": "story",
+      "company": "Fireworks AI", "aliases": [],
+      "description": "helps developers run and train open-source models",
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": "USD", "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 32000000000, "currency": "USD", "qualifier": "about"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $17.5B in July", "quote": "AT A ~$32B VALUATION, UP FROM $17.5B IN JULY"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Databricks is raising $4B led by TPG, Clearlake, JPMorgan and T. Rowe Price at a $236B valuation",
+      "quote": "DATABRICKS IS RAISING $4B LED BY TPG, CLEARLAKE, JPMORGAN, AND T. ROWE PRICE AT A $236B VALUATION AND SAYS IT CROSSED AN $8B ANNUAL REVENUE RUN RATE IN Q3",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "story",
+      "company": "Databricks", "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 4000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 236000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {"kind": "run_rate", "text": "crossed an $8B annual revenue run rate in Q3"}
+      ],
+      "leads": ["TPG", "Clearlake", "JPMorgan", "T. Rowe Price"], "founder_leads": [], "status_note": "is raising", "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ramp raised $3B led by Coatue, Thrive Capital, Founders Fund and TPG at a $78B valuation",
+      "quote": "RAMP RAISED $3B LED BY COATUE, THRIVE CAPITAL, FOUNDERS FUND, AND TPG AT A $78B VALUATION, UP FROM $60B IN OCTOBER, AND SAYS ANNUALIZED REVENUE HAS PASSED $2.5B",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Ramp", "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 3000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 78000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {"kind": "revenue", "text": "annualized revenue has passed $2.5B"}
+      ],
+      "leads": ["Coatue", "Thrive Capital", "Founders Fund", "TPG"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $60B in October", "quote": "AT A $78B VALUATION, UP FROM $60B IN OCTOBER"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloud security startup Cyera raised $1B at a $20B valuation",
+      "quote": "CLOUD SECURITY STARTUP CYERA RAISED $1B AT A $20B VALUATION, TAKING ITS TOTAL RAISED TO $3.7B; A SOURCE SAYS ITS REVENUE ROSE 3X IN THREE YEARS TO $150M IN 2026",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Cyera", "aliases": [],
+      "description": "Cloud security startup",
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 1000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 20000000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {"kind": "other", "text": "total raised $3.7B"},
+        {"kind": "revenue", "text": "a source says its revenue rose 3x in three years to $150M in 2026"}
+      ],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Manifest raised a $60M seed co-led by a16z and Laude Ventures",
+      "quote": "MANIFEST, WHICH DEVELOPS A FRAMEWORK CALLED HARBOR TO MEASURE AND IMPROVE AI AGENT PERFORMANCE, RAISED A $60M SEED CO-LED BY A16Z AND LAUDE VENTURES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Manifest", "aliases": [],
+      "description": "develops Harbor, a framework to measure and improve AI agent performance",
+      "hq": [],
+      "stage": "seed", "stage_as_written": "SEED", "is_combined_round": false,
+      "equity_amount": 60000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": ["a16z", "Laude Ventures"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Launchpoint raised a $45M Series A led by Goodwater and GV",
+      "quote": "LAUNCHPOINT, WHICH OFFERS A PROGRAMMATIC BUYING PLATFORM FOR USER-GENERATED CONTENT AND INFLUENCER MARKETING, RAISED A $45M SERIES A LED BY GOODWATER AND GV",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Launchpoint", "aliases": [],
+      "description": "programmatic buying platform for user-generated content and influencer marketing",
+      "hq": [],
+      "stage": "series_a", "stage_as_written": "SERIES A", "is_combined_round": false,
+      "equity_amount": 45000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": ["Goodwater", "GV"], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI executives have discussed making its IPO filing public as early as late February, with an IPO possibly in the spring",
+      "quote": "SOURCES: SOME OPENAI EXECUTIVES HAVE DISCUSSED MAKING ITS IPO FILING PUBLIC AS EARLY AS LATE FEBRUARY, SETTING UP AN IPO POSSIBLY IN THE SPRING",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "OpenAI", "aliases": [],
+      "description": null,
+      "hq": [], "status_note": "timing discussed", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Some executives have discussed making the IPO filing public as early as late February, with an IPO possibly in the spring", "quote": "SOME OPENAI EXECUTIVES HAVE DISCUSSED MAKING ITS IPO FILING PUBLIC AS EARLY AS LATE FEBRUARY, SETTING UP AN IPO POSSIBLY IN THE SPRING"},
+        {"date": null, "text": "OpenAI faces resistance from some banks as it seeks to expand its existing $5.2B revolving credit facility ahead of its planned IPO", "quote": "SOURCES: OPENAI IS FACING RESISTANCE FROM SOME BANKS AS IT APPROACHES LENDERS TO EXPAND ITS EXISTING $5.2B REVOLVING CREDIT FACILITY AHEAD OF ITS PLANNED IPO"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic in talks with lenders to raise about $17B in debt to buy Nvidia chips, per sources",
+      "quote": "SOURCES: ANTHROPIC IS IN TALKS WITH LENDERS TO RAISE ~$17B TO BUY CHIPS FROM NVIDIA, THE FIRST SUCH DEAL OUT OF A $500B PARTNERSHIP NVIDIA ANNOUNCED IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Anthropic", "aliases": [],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Talks with lenders to raise about $17B to buy chips from Nvidia (debt financing, not an equity round)", "quote": "ANTHROPIC IS IN TALKS WITH LENDERS TO RAISE ~$17B TO BUY CHIPS FROM NVIDIA"},
+        {"date": null, "text": "It would be the first such deal out of a $500B partnership Nvidia announced in August", "quote": "THE FIRST SUCH DEAL OUT OF A $500B PARTNERSHIP NVIDIA ANNOUNCED IN AUGUST"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, the largest COPPA settlement to date",
+      "quote": "THE FTC SAYS GOOGLE AGREED TO PAY $1B AND LET PARENTS AND SCHOOLS USE SEARCH WITHOUT AI MODE, MARKING THE LARGEST COPPA SETTLEMENT TO DATE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": [],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Google agreed to pay $1B; largest COPPA settlement to date", "quote": "GOOGLE AGREED TO PAY $1B AND LET PARENTS AND SCHOOLS USE SEARCH WITHOUT AI MODE, MARKING THE LARGEST COPPA SETTLEMENT TO DATE"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot, seeking to halt new advanced AI models",
+      "quote": "US STATE AGS SUE OPENAI, ANTHROPIC, GOOGLE, META, SPACEX, ALIBABA, DEEPSEEK, AND MOONSHOT OVER “ULTRAHAZARDOUS ACTIVITY”, SEEKING TO HALT NEW ADVANCED AI MODELS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": ["Anthropic", "Google", "Meta", "SpaceX", "Alibaba", "DeepSeek", "Moonshot"],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Trump officials leak damaging dossiers on Howard Lutnick to Senate offices ahead of his Senate Banking Committee hearing, per sources",
+      "quote": "SOURCES: TRUMP OFFICIALS LEAK DAMAGING DOSSIERS AND INFORMATION ABOUT HOWARD LUTNICK TO SENATE OFFICES AHEAD OF HIS SENATE BANKING COMMITTEE HEARING ON THURSDAY",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Howard Lutnick", "aliases": [],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Lutnick faces scrutiny over failures to stop Nvidia chip smuggling into China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident", "quote": "HOWARD LUTNICK FACES INTENSE SCRUTINY OVER FAILURES TO STOP NVIDIA CHIP SMUGGLING INTO CHINA; A 2025 DEMAND FOR A 15% SAMSUNG STAKE CAUSED A DIPLOMATIC INCIDENT"},
+        {"date": null, "text": "Lutnick raised concerns in November about OpenAI's cybersecurity safeguards in GPT-6.2 models, delaying their release by about a week", "quote": "SOURCES: HOWARD LUTNICK RAISED CONCERNS IN NOVEMBER ABOUT OPENAI'S CYBERSECURITY SAFEGUARDS IN ITS GPT-6.2 MODELS, DELAYING THEIR RELEASE BY ABOUT A WEEK"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "NY AG Letitia James is investigating what Nvidia's board and executives knew about Jensen Huang's affairs and dealings with Megaspeed, per sources",
+      "quote": "SOURCES: NY AG LETITIA JAMES IS INVESTIGATING WHAT NVIDIA'S BOARD AND EXECUTIVES KNEW ABOUT JENSEN HUANG'S EXTRAMARITAL AFFAIRS AND DEALINGS WITH MEGASPEED",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "legal", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia has shed about $2.9T of market value since its early October peak; shares closed Tuesday down 3.6% at $119.22",
+      "quote": "ANALYSIS: NVIDIA HAS SHED ~$2.9T OF MARKET VALUE SINCE PEAKING AT $243/SHARE IN EARLY OCTOBER; NVDA ENDED TUESDAY'S REGULAR TRADING SESSION DOWN 3.6% AT $119.22",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": ["NVDA"],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": "2026-12-15", "text": "NVDA ended Tuesday's regular trading session down 3.6% at $119.22", "quote": "NVDA ENDED TUESDAY'S REGULAR TRADING SESSION DOWN 3.6% AT $119.22"},
+        {"date": null, "text": "About $2.9T of market value shed since peaking at $243 per share in early October", "quote": "NVIDIA HAS SHED ~$2.9T OF MARKET VALUE SINCE PEAKING AT $243/SHARE IN EARLY OCTOBER"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Saudi Arabia's PIF plans to merge its EA ownership stake into Savvy Games, forming Savvy Entertainment led by EA CEO Andrew Wilson",
+      "quote": "SAUDI ARABIA'S PIF PLANS TO MERGE ITS EA OWNERSHIP STAKE INTO ITS SAVVY GAMES UNIT, FORMING NEW ENTITY SAVVY ENTERTAINMENT THAT EA CEO ANDREW WILSON WILL LEAD",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "EA", "aliases": ["Savvy Games", "Savvy Entertainment"],
+      "description": null,
+      "hq": [], "status_note": "plans", "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs",
+      "quote": "SAMSUNG IS EXPANDING ITS TEXAS CHIP INVESTMENT FROM $37B TO $133B TO BUILD THREE NEW 2NM+ FABS, ADDING TO ITS TWO FACILITIES IN TAYLOR, WHERE FAB 1 IS ONLINE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Samsung", "aliases": [],
+      "description": null,
+      "hq": [], "status_note": null, "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

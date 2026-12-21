@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261216151255.3.b189bdd321370b59@mg-d0.substack.com>",
+  "family": "Newcomer",
+  "letter": "Newcomer",
+  "issue_date": "2026-12-16",
+  "sent_at": "2026-12-16T15:12:55.000Z",
+  "subject": "WestBridge Capital Bets $1 Billion on Silicon Valley’s Indian-Origin AI Founders",
+  "notes": "Only a truncated preview of the post is in the email (two paragraphs). The issue describes a capital commitment to be raised from LPs and from trimming older stakes; it does not name a fund vehicle, so it is recorded as a planned fund with no fund_name.",
+  "stories": [
+    {
+      "headline": "WestBridge Capital commits at least $1 billion to back Indian-origin founders of AI companies in the US; sum to be raised from LPs and by trimming older stakes",
+      "quote": "WestBridge Capital, a prominent Indian investment firm with offices in Silicon Valley, is committing at least $1 billion to back Indian-origin founders of AI companies in the US, its co-founder Sumir Chadha told Newcomer.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "planned",
+      "status_note": "plans to raise",
+      "mention_type": "story",
+      "company": "WestBridge Capital",
+      "aliases": [],
+      "description": "Prominent Indian investment firm with offices in Silicon Valley",
+      "hq": [
+        {"city": null, "country": "IN"}
+      ],
+      "fund_name": null,
+      "fund_size": {"amount": 1000000000, "currency": "USD", "qualifier": "at_least"},
+      "fund_strategy": "other",
+      "fund_geography": "US",
+      "fund_focus": "AI companies with Indian-origin founders",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The sum could increase to as much as $2 billion; to be raised from LPs and by trimming stakes in older investments, and deployed in coming months.",
+          "quote": "Chadha plans to raise the sum — which could increase to as much as $2 billion — from LPs as well as by trimming stakes in older investments, and aims to deploy the capital in coming months."
+        },
+        {
+          "date": null,
+          "text": "Target of an AI portfolio of 30 US companies, from about 10 currently.",
+          "quote": "He is targeting an AI portfolio of 30 companies in the US, from about 10 currently..."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

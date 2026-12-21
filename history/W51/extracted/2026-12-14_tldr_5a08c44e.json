@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a27441079c-08ba5a56-5b6e-4cec-b12a-a9df2415fc9a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-12-14",
+  "sent_at": "2026-12-14T11:12:28.000Z",
+  "subject": "Inside Pinterest’s AI Analyst 📌, DuckDB vs. Athena 🦆, Ontology Anything 🔗",
+  "notes": "Data-engineering issue: technical articles, tools and benchmarks only. No funding rounds, acquisitions, IPOs, funds, model price changes or business news stories.",
+  "stories": []
+}

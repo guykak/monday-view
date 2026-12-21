@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a279d5482b-c226b864-62b6-4b73-aa9a-53b86bcc9c27-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-15",
+  "sent_at": "2026-12-15T13:12:30.000Z",
+  "subject": "Meta and Microsoft Go Down 🔴, ChatGPT Gets Voice Control 🎙️, The CIO’s New Job in 2027 💼",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue; four top news stories recorded as other.",
+  "stories": [
+    {
+      "headline": "Meta resolves outage of several hours across Instagram, Facebook, WhatsApp and its AI services; cause not disclosed",
+      "quote": "Meta resolved a widespread outage affecting Instagram, Facebook, WhatsApp, and its AI services after several hours of disruption, without disclosing the underlying cause.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Meta",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft confirms a new Microsoft 365 disruption, hours after resolving a weekend Azure outage",
+      "quote": "Hours after resolving its weekend Azure outage, Microsoft confirmed another disruption affecting Teams, SharePoint Online, OneDrive for Business, Office for the web, and the Microsoft 365 admin center.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Microsoft identified an issue with the Azure Front Door routing layer in Western Europe.",
+          "quote": "Microsoft identified an issue with the Azure Front Door routing layer in Western Europe."
+        },
+        {
+          "date": null,
+          "text": "Microsoft has not yet established whether the two incidents are related.",
+          "quote": "The company has yet to establish whether the two incidents are related"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Oracle says it resold GPU capacity Microsoft did not renew within hours, at a 12% premium",
+      "quote": "Oracle said it secured another customer for the capacity within hours, at a 12% premium over Microsoft's previous rate.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Oracle",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Microsoft did not renew a large GPU infrastructure contract with Oracle that originally supported Bing.",
+          "quote": "Microsoft opted against renewing a large GPU infrastructure contract with Oracle that originally supported Bing."
+        },
+        {
+          "date": null,
+          "text": "Oracle disclosed the transaction on its quarterly earnings call.",
+          "quote": "The company disclosed the transaction during its quarterly earnings call amid growing scrutiny of AI infrastructure spending."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI introduces Skydive, a voice-controlled computer-use feature in the ChatGPT desktop app, for Pro subscribers",
+      "quote": "OpenAI introduced Skydive, a ChatGPT desktop feature that lets users control their computers through spoken instructions.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Skydive is available to Pro subscribers; its computing requirements can use up a $100 monthly plan's weekly allowance in about five hours.",
+          "quote": "Skydive is available to Pro subscribers, although its computing requirements can consume a $100 monthly plan's weekly allowance in approximately five hours."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

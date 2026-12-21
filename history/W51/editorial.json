@@ -1,0 +1,56 @@
+{
+ "_note": "The editor's words for W51. Every figure is tied to a quote held in the extraction; guards.check_editorial verifies it.",
+ "headline": "Monzo raised a large round to expand in Europe, and Europe's early-stage money went to AI applications and energy hardware.",
+ "block1": {
+  "company": "Monzo",
+  "event_type": "round",
+  "title": "Monzo raises $500m at a $9.4bn valuation",
+  "facts": [
+   {
+    "date": "2026-12-14",
+    "text": "Monzo announced a $500m funding round at a $9.4bn valuation, which Sifted calls a more than 60% jump on its previous price.",
+    "sources": [
+     {
+      "file": "2026-12-15_sifted_e14b432c.json",
+      "quote": "Yesterday, British neobank Monzo announced a $500m funding round at a $9.4bn valuation — a more than 60% jump on its previous price tag."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Techmeme gives the earlier valuation as $5.9B in October 2024.",
+    "sources": [
+     {
+      "file": "2026-12-15_techmeme_070cdd32.json",
+      "quote": "AT A $9.4B VALUATION, UP FROM $5.9B IN OCTOBER 2024"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Sifted: having dropped its US plans, Monzo is concentrating on Europe and has already launched in Ireland and Spain.",
+    "sources": [
+     {
+      "file": "2026-12-15_sifted_e14b432c.json",
+      "quote": "Having previously pulled the plug on its US ambitions, Monzo is doubling down on Europe. It’s already launched in Ireland and Spain"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "text": "TLDR: the round was led by D. E. Shaw Ventures and Amex Ventures, to expand beyond Ireland and Spain into more European markets.",
+    "sources": [
+     {
+      "file": "2026-12-17_tldr_7ff5a08e.json",
+      "quote": "UK digital bank's round was led by D. E. Shaw Ventures and Amex Ventures to expand beyond Ireland and Spain into more European markets."
+     }
+    ]
+   }
+  ],
+  "for_us": "a late-stage European fintech raised at a higher price than its last round, with the money aimed at European markets. The sources do not report revenue or profit figures alongside the round."
+ },
+ "block5": null,
+ "block4_notes": {},
+ "fund_notes": {},
+ "descriptions": {}
+}

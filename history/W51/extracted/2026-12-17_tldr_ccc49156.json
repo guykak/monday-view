@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a284227382-7db10c64-e966-4e0c-a606-130fffb3c6e6-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-17",
+  "sent_at": "2026-12-17T13:13:00.000Z",
+  "subject": "Classic Outlook Lives On 📧, AI Agents Discover Red Tape 🤖, Claude Code Gets a Voice 🎙️",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or AI model pricing in this issue; only general IT news items.",
+  "stories": [
+    {
+      "headline": "OpenAI says enterprise AI usage gap between frontier and typical firms widened to 8.1x",
+      "quote": "Agentic AI accounted for 76% of enterprise AI output tokens in November, while the usage gap between frontier and typical firms widened from 4.9× to 8.1×.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI expects agentic enterprises to emerge in 2027.",
+          "quote": "OpenAI expects agentic enterprises to emerge in 2027, requiring redesigned workflows, persistent agents, connected business knowledge, human-agent collaboration, and strong governance."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft drops automatic move to new Outlook and extends classic Outlook support to at least 2035",
+      "quote": "Microsoft has scrapped plans to automatically move users to the new Outlook for Windows in March 2027. The company extended support for classic Outlook from 2029 to at least 2035.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "From January, admins can replace the toggle with a button that opens the new client alongside classic Outlook.",
+          "quote": "Starting in January, admins can replace the existing toggle with a button that opens the new client alongside classic Outlook."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "PagerDuty survey of 100 US IT leaders: rushed patches seen as top cause of November's major outages",
+      "quote": "PagerDuty asked 100 US IT leaders what they thought caused November's major outages. Rushed patches topped the list at 48%, followed by aging systems at 42%.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "PagerDuty",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "64% cited inadequate oversight of AI, errors in AI-generated code, or both.",
+          "quote": "In all, 64% cited inadequate oversight of AI, errors in AI-generated code, or both."
+        },
+        {
+          "date": null,
+          "text": "56% had tested incident response plans and 46% had frozen non-emergency changes ahead of the holidays.",
+          "quote": "Ahead of the holidays, 56% said their companies had tested incident response plans, and 46% had frozen non-emergency changes."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic engineer finds team of AI agents slowed by self-imposed paperwork and permission requests",
+      "quote": "An Anthropic engineer noticed that a team of AI agents was taking longer than usual to handle routine requests. The agents had begun requiring a planning memo, a practice run, and a follow-up report for every simple command.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "In one day the agent team asked another agent for permission 61,435 times and recruited 11 more agents.",
+          "quote": "In a single day, the team asked another agent for permission 61,435 times. It also recruited 11 more agents to handle the paperwork."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "UK regulators now oversee critical cloud services in finance after October Google Cloud outage",
+      "quote": "October's Google Cloud outage disrupted banking, deliveries, and remote court hearings across the UK. UK regulators now oversee critical cloud services in finance, while banks retain responsibility for managing vendor risk.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google Cloud",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Meta releases Muse AI app for Windows 11 that can read and edit local files and control the PC",
+      "quote": "Meta's new Windows app for Muse can, with permission, read and edit local files and control the PC, going beyond the previous web experience.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Meta",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Muse tasks run on a cloud-based virtual machine and continue if the app is closed.",
+          "quote": "Muse tasks are executed on a cloud-based virtual machine, allowing processes to continue even if the app is closed or the PC is shut down."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS IAM Identity Center raises external identity provider limit from one to three",
+      "quote": "AWS has raised the limit on external identity providers per IAM Identity Center instance from one to three.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AWS",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Offered at no additional charge in 17 commercial regions.",
+          "quote": "AWS offers the feature at no additional charge in 17 commercial regions for customers using external identity providers with SCIM provisioning."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Claude Code adds voice conversations for coding tasks, in beta",
+      "quote": "Claude Code now lets developers talk through coding tasks by voice, but the feature is still in beta.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Claude Code",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

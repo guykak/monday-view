@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2897dda22-0528c9ea-c675-47e2-beb5-08bd2914d774-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-18",
+  "sent_at": "2026-12-18T14:10:56.000Z",
+  "subject": "Lutnick backs Huang 🇨🇳, Micron's $63.6B quarter 💰, near-0°C superconductor 🧊",
+  "notes": "Quotes spanning a wrapped line are joined with a single space. Lore Space: 'to seed' is used as a verb in the headline, so stage is left unstated. Anduril and Waymo are named only in passing in a robotics-investing summary, with no deal detail.",
+  "stories": [
+    {
+      "headline": "Lore Space raises $10M for a Mars relay network starting in 2028",
+      "quote": "LORE SPACE RAISES $10M TO SEED A MARS RELAY NETWORK STARTING IN 2028",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Lore Space",
+      "aliases": ["Lore"],
+      "description": "Mars spacecraft and data relay node for a commercial communications constellation",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 10000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "space",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Mars-1 spacecraft to fly to Mars in 2028 and leave a data relay node",
+          "quote": "Lore's rideshare-sized Mars-1 spacecraft will carry science and commercial instruments to Mars in 2028 and leave behind a data relay node meant to start a commercial communications constellation."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anduril named as having secured major investment in 2026 robotics funding review",
+      "quote": "Key sectors like defense and manufacturing are leading, with companies like Anduril and Waymo securing major investments.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "deal_mention",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Anduril",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "Waymo named as having secured major investment in 2026 robotics funding review",
+      "quote": "Key sectors like defense and manufacturing are leading, with companies like Anduril and Waymo securing major investments.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "deal_mention",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Waymo",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "low"
+    },
+    {
+      "headline": "Lutnick defends Nvidia's Jensen Huang at Senate Banking hearing on chip smuggling; says DOJ will indict Megaspeed figures",
+      "quote": "He said he knows of no way Nvidia CEO Jensen Huang put national security at risk and doesn't think Huang knew Megaspeed was smuggling his chips.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Lutnick testified for three hours before the Senate Banking Committee",
+          "quote": "Commerce Secretary Howard Lutnick testified for three hours before the Senate Banking Committee."
+        },
+        {
+          "date": null,
+          "text": "Lutnick said the Justice Department will soon indict Megaspeed's Alice Huang and Kang Wei",
+          "quote": "Lutnick said the Justice Department will soon indict Megaspeed's Alice Huang and an associate, Kang Wei."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Micron reports fiscal Q1 2027 revenue of $63.61B, up 366% year over year",
+      "quote": "Micron's fiscal Q1 2027 revenue hit $63.61 billion, up from $13.64 billion a year earlier and $54.23 billion last quarter.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Micron",
+      "aliases": [],
+      "description": "memory maker",
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [
+        {
+          "kind": "revenue",
+          "text": "Micron's fiscal Q1 2027 revenue hit $63.61 billion"
+        }
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "GAAP gross margin of 86.7%",
+          "quote": "Its GAAP gross margin of 86.7% looks more like a software company's than a memory maker's."
+        },
+        {
+          "date": null,
+          "text": "Cloud and core data center memory about $41.8B, roughly two-thirds of revenue",
+          "quote": "Cloud and core data center memory brought in about $41.8 billion, roughly two-thirds of revenue."
+        },
+        {
+          "date": null,
+          "text": "GAAP net income $47.2B, $41.19 per share",
+          "quote": "GAAP net income was $47.2 billion, or $41.19 per share."
+        },
+        {
+          "date": null,
+          "text": "Guidance of $68B next quarter at about 87% margin; capex $11.7B this quarter",
+          "quote": "Micron guided next quarter to $68 billion at about an 87% margin and spent $11.7 billion on capex this quarter."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Foxconn subsidiary Ingrasys fires workers over alleged theft of hundreds of Nvidia B200 GPUs",
+      "quote": "Over several months, production-line workers at Ingrasys, the Foxconn subsidiary that builds AI servers, allegedly took hundreds of Nvidia B200s, which are believed to have been smuggled into China.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Foxconn",
+      "aliases": ["Ingrasys"],
+      "description": "Ingrasys is the Foxconn subsidiary that builds AI servers",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Ingrasys fired those involved and called police",
+          "quote": "Ingrasys caught it through mismatched shipment data and suspicious employee behavior, then fired those involved and called police."
+        },
+        {
+          "date": null,
+          "text": "Taiwanese investigators have not decided on prosecutions",
+          "quote": "Taiwanese investigators haven't decided on prosecutions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Over $200M of stolen Nvidia chips recovered from two trailers in the Inland Empire",
+      "quote": "Authorities recovered over $200 million worth of stolen Nvidia chips from two trailers in the Inland Empire.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Tesla pauses Robotaxi in two Texas suburbs after a Cybercab hits a guardrail",
+      "quote": "A steering-wheel-less Cybercab in Round Rock, Texas, drove into a guardrail end cap where a 45 mph road splits onto an elevated roadway lined with concrete barriers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Tesla",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Tesla paused Robotaxi in two Texas suburbs",
+          "quote": "TESLA PAUSES ROBOTAXI IN TWO TEXAS SUBURBS AFTER A CYBERCAB HITS A GUARDRAIL"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

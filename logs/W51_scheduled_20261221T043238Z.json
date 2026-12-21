@@ -1,0 +1,145 @@
+{
+ "stamp_utc": "20261221T043238Z",
+ "plan": {
+  "mode": "scheduled",
+  "iso_year": 2026,
+  "week": "W51",
+  "monday": "2026-12-14",
+  "sunday": "2026-12-20",
+  "run_started_utc": "2026-12-21T04:11:34+00:00",
+  "history_dir": "history/W51",
+  "sends": true,
+  "labels_issues": true,
+  "advances_cutoff": true,
+  "window_utc": [
+   "2026-12-14T04:00:00+00:00",
+   "2026-12-21T04:11:34+00:00"
+  ],
+  "new_cutoff_utc": "2026-12-21T04:11:34+00:00"
+ },
+ "issues": 44,
+ "skipped": [
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🚀 OpenAI GPT-6.3 Astra: 3x usage, 24hr tasks, 10x cheaper",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "Fortune",
+   "sender_email": "mail@em.fortune.com",
+   "subject": "Can you guess what MJ's jacket sold for?",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "hello@mail.alphasignal.ai",
+   "subject": "AI agents are shipping code faster than we can secure it (Upcoming Webinar)",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "AI now watches your screen live and acts without being asked",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AI Dev",
+   "sender_email": "aidev@deeplearning.ai",
+   "subject": "Help shape our AI developer conference",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "OpenCode free model 🧑‍💻, Google hash proof 🔐, Claude voice 🎙️",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "Hermes Mobile App 📱, Gemini Titanium Model 🔐, π1 Robot 🤖",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "Anthropic funds Claude's biology finds — Mistral cuts model size 33%",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "The Hustle",
+   "sender_email": "news@thehustle.co",
+   "subject": "🪄  Harry Potter’s money machine",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": " 🚀 How Looped Transformers Are Reshaping Local AI Without Bigger GPUs",
+   "reason": "unknown sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W51",
+  "mode": "scheduled",
+  "words": 722,
+  "compact_level": 0,
+  "html_bytes": 26331,
+  "checks": {
+   "words_in_range": true,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": []
+  },
+  "extraction_failed": [],
+  "repairs": {
+   "2026-12-15_techmeme_070cdd32.json": [
+    "2:amount_was_non_raise"
+   ],
+   "2026-12-18_not-boring_ba5a1166.json": [
+    "0:story_date_not_in_quote",
+    "1:story_date_not_in_quote"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "start_collect": {
+    "start": "2026-12-21T04:11:32Z",
+    "end": "2026-12-21T04:13:30Z"
+   },
+   "extract": {
+    "start": "2026-12-21T04:13:30Z",
+    "end": "2026-12-21T04:21:57Z"
+   },
+   "build_editorial": {
+    "start": "2026-12-21T04:21:57Z",
+    "end": "2026-12-21T04:22:16Z"
+   },
+   "factcheck": {
+    "start": "2026-12-21T04:22:16Z",
+    "end": "2026-12-21T04:28:49Z"
+   },
+   "send_close": {
+    "start": "2026-12-21T04:28:49Z",
+    "end": "2026-12-21T04:32:38Z"
+   }
+  },
+  "sub_agents": {
+   "extractor": 44,
+   "factcheck": 2
+  },
+  "get_message_calls": {
+   "extractor": 44,
+   "factcheck": 35,
+   "main_session": 1
+  },
+  "tokens": {
+   "factcheck": 161865,
+   "factcheck_recheck": 151983
+  }
+ },
+ "note": "Scheduled W51 sent: 44 of 44 issues extracted with no retries; send policy: withheld ['acquisition:Cline', 'fund:HIC', 'fund:Proximity Capital', 'fund:Yield Lab Europe']; block 1 lines fixed 0, withheld 0; headline regenerated False; editor notes dropped none; first fact-check failed 4 of 55 checks, the one re-check passed 48 of 48, no conflicts noted; email sent to the configured recipient and verified (recipient, subject and labels match the plan; AgentMail stores the label as mv-w51 and normalises the HTML markup, visible text identical); 44 threads labelled mv-processed-w51; prior was history/W50/summary.json."
+}

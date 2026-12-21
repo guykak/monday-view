@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a274e5b783-d53d9eaa-5b09-495d-9ca9-734b73077d82-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-14",
+  "sent_at": "2026-12-14T14:12:21.000Z",
+  "subject": "1ms ping test vs. chip smuggling 🇨🇳, OpenAI device slips to 2027 📦, Karman's rocket-style CO2 cooling ❄️",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Karman raises $320M for CO2 heat pumps that cool data centers",
+      "quote": "KARMAN RAISES $320M FOR ROCKET-STYLE CO2 HEAT PUMPS TO COOL DATA CENTERS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Karman",
+      "aliases": [],
+      "description": "CO2 heat pumps with rocket-style turbomachinery compressors to cool data centers",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 320000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [
+        {
+          "kind": "other",
+          "text": "reports demand for more than 3 GW of units, with first deliveries in summer 2027"
+        }
+      ],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "energy_climate_hardware",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Company says one unit moves 10 MW of heat, replaces five chillers, uses 10% less power and 80% less space",
+          "quote": "The company says one unit moves 10 MW of heat,\nreplaces five chillers, and uses 10% less power and 80% less space."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "A 1ms ping test is proposed as an export-control requirement to keep Nvidia AI chips out of China",
+      "quote": "A 1ms reply puts the\nchip within about 93 miles of the server, which is enough to rule out\nmainland China if the server is in Taiwan. Congress' only physics PhD\nis pushing it as an export-control requirement, and Jensen Huang has\nresisted.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI confirms its Jony Ive device will not be revealed in 2026; sales planned for 2027",
+      "quote": "OpenAI confirmed the reveal won't happen this\nyear, with sales already planned for 2027.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Bloomberg reports the device is a hockey-puck-shaped home speaker; first design reportedly final since July",
+          "quote": "Bloomberg reports it's a\nhockey-puck-shaped home speaker, and the first design has reportedly\nbeen final since July."
+        },
+        {
+          "date": null,
+          "text": "Court filings in OpenAI's dispute with Apple claim a supplier dropped OpenAI over fear of losing Apple's business",
+          "quote": "Court filings in OpenAI's\ndispute with Apple claim one supplier dropped OpenAI over fear of\nlosing Apple's business."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US BIS requires export licenses to any destination for quantum cryogenic gear and backside power technology",
+      "quote": "A BIS Federal Register notice now requires a license to ship four\ncategories of technology to any destination, not only to named\nadversaries",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "BIS",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The four categories: large helium refrigeration systems, Cryo-ECAD software, ultra-stable resonator cavities, backside power delivery software and technology",
+          "quote": "large helium refrigeration systems, cryogenic chip-design\nsoftware (Cryo-ECAD), ultra-stable resonator cavities, and backside\npower delivery software and technology."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Samsung shows a co-packaged optics engine with a 4 nm electronic chip at IEDM",
+      "quote": "Samsung's prototype bonds a photonic chip made on a 300 mm wafer to\nan electronic chip on its 4 nm process.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Samsung",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Samsung roadmap: thermocompression-bonded optical engines in 2027, hybrid copper bonding in 2028, full CPO service in 2029",
+          "quote": "Samsung plans optical engines with thermocompression bonding in 2027,\nhybrid copper bonding in 2028, and a full CPO service in 2029,\ncompeting with TSMC's COUPE."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Embraer's E195-E2 becomes the first airliner certified for automatic takeoff, by Brazil's ANAC",
+      "quote": "Brazil's ANAC certified it, but that\napproval covers Brazil only. The FAA and other regulators still have\nto validate it before airlines elsewhere can use it.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Embraer",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Huawei says it shipped over 1 million Ascend AI products in 2026",
+      "quote": "Rotating chairman Eric Xu told Huawei's suppliers that Ascend\nshipments passed 1 million this year, ahead of plan, and predicted 10x\ngrowth in five years, naming chip supply as the main constraint.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Huawei",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC to detail its A14 process at IEDM: about 20% denser than N2, volume in 2028",
+      "quote": "TSMC's A14 paper describes second-gen nanosheets with an SRAM cell\nunder 0.017 µm², and claims 10 to 15% more speed or 25 to 30% less\npower than N2 at about 20% higher density.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TSMC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

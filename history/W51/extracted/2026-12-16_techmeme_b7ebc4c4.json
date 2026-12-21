@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261216010847.4bca3883f4.fb5392ed@mail66.suw131.mcsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-16",
+  "sent_at": "2026-12-16T01:09:25.000Z",
+  "subject": "Google releases new models, EU approves Tesla Assisted Driving",
+  "notes": "Issue is dated Tue, Dec 15 in its header. Headlines are in capitals in the source; quotes keep that form.",
+  "stories": [
+    {
+      "headline": "Halter raised a $255M Series F led by Iconiq, DST and Blackbird at a $5.3B valuation",
+      "quote": "AUCKLAND-FOUNDED HALTER, WHICH MAKES AI-ENABLED COW COLLARS FOR REMOTE HERDING, RAISED A $255M SERIES F LED BY ICONIQ, DST, AND BLACKBIRD AT A $5.3B VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Halter", "aliases": [], "description": "Makes AI-enabled cow collars for remote herding", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series F", "is_combined_round": false,
+      "equity_amount": 255000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 5300000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["Iconiq", "DST", "Blackbird"], "founder_leads": [], "status_note": null,
+      "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Goodfire raised $200M led by NEA at a $2.1B post-money valuation",
+      "quote": "AI INTERPRETABILITY STARTUP GOODFIRE RAISED $200M LED BY NEA AT A $2.1B POST-MONEY VALUATION AND SAYS IT PLANS TO SPEND $10M+ TO REVERSE-ENGINEER A QWEN MODEL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Goodfire", "aliases": [], "description": "AI interpretability startup", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 200000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 2100000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "post_money",
+      "non_raise_figures": [{"kind": "other", "text": "plans to spend $10M+ to reverse-engineer a Qwen model"}],
+      "leads": ["NEA"], "founder_leads": [], "status_note": null,
+      "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Irregular raised $200M led by Greenoaks at a $1.5B valuation",
+      "quote": "TEL AVIV-BASED AI TESTING STARTUP IRREGULAR RAISED $200M LED BY GREENOAKS AT A $1.5B VALUATION TO GROW ITS ~60-PERSON TEAM AND IMPROVE ITS TESTING ENVIRONMENTS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Irregular", "aliases": [], "description": "AI testing startup", "hq": [{"city": "Tel Aviv", "country": "IL"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 200000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1500000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [{"kind": "other", "text": "~60-person team"}],
+      "leads": ["Greenoaks"], "founder_leads": [], "status_note": null,
+      "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "All Purpose raised $180M; sources put its Series A at a $1B+ valuation",
+      "quote": "ALL PURPOSE, A MULTI-AGENT ORCHESTRATION STARTUP FOUNDED IN AUGUST BY NEA PARTNER ANDREW SCHOEN, RAISED $180M; SOURCES SAY ITS SERIES A IS AT A $1B+ VALUATION",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "All Purpose", "aliases": [], "description": "Multi-agent orchestration startup founded in August by NEA partner Andrew Schoen", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 180000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1000000000, "currency": "USD", "qualifier": "at_least"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null,
+      "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": "NEA partner Andrew Schoen", "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Doppel raised a $150M Series D led by 9Yards at a $1.25B valuation",
+      "quote": "DOPPEL, WHICH MAKES AN AI SOCIAL ENGINEERING DETECTION SERVICE, RAISED A $150M SERIES D LED BY 9YARDS AT A $1.25B VALUATION, UP FROM $600M+ IN NOVEMBER 2025",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Doppel", "aliases": [], "description": "Makes an AI social engineering detection service", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series D", "is_combined_round": false,
+      "equity_amount": 150000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 1250000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": ["9Yards"], "founder_leads": [], "status_note": null,
+      "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $600M+ in November 2025", "quote": "AT A $1.25B VALUATION, UP FROM $600M+ IN NOVEMBER 2025"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NetBox Labs raised an $85M Series C led by Lead Edge Capital",
+      "quote": "NYC-BASED NETBOX LABS, WHICH PROVIDES OPEN-SOURCE SOFTWARE FOR MANAGING DATA CENTER NETWORKS, RAISED AN $85M SERIES C LED BY LEAD EDGE CAPITAL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "NetBox Labs", "aliases": [], "description": "Provides open-source software for managing data center networks", "hq": [{"city": "New York", "country": "US"}],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 85000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Lead Edge Capital"], "founder_leads": [], "status_note": null,
+      "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Aurascape raised a $55M Series B, taking total funding to $100M+",
+      "quote": "AURASCAPE, WHICH OFFERS ENTERPRISE SECURITY TOOLS TO MITIGATE AI AGENT RISKS, RAISED A $55M SERIES B, TAKING ITS TOTAL FUNDING TO $100M+ IN UNDER TWO YEARS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Aurascape", "aliases": [], "description": "Offers enterprise security tools to mitigate AI agent risks", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 55000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "other", "text": "total funding $100M+ in under two years"}],
+      "leads": [], "founder_leads": [], "status_note": null,
+      "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "SentiLink hit a $1B valuation in a $70M secondary sale",
+      "quote": "SENTILINK, WHICH HELPS 14 OF THE 15 LARGEST US BANKS FLAG IDENTITY THEFT AND OTHER FRAUD, HIT A $1B VALUATION IN A $70M SECONDARY SALE, UP FROM $430M IN 2021",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "deal_list",
+      "company": "SentiLink", "aliases": [], "description": "Helps US banks flag identity theft and other fraud", "hq": [],
+      "other_finance": [{"type": "secondary", "amount": 70000000, "currency": "USD", "note": "secondary sale"}],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "$1B valuation in a $70M secondary sale", "quote": "HIT A $1B VALUATION IN A $70M SECONDARY SALE"},
+        {"date": null, "text": "Earlier valuation of $430M in 2021", "quote": "UP FROM $430M IN 2021"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sequoia is raising a Stripe-focused continuation fund valuing Stripe at about $159B, sources say",
+      "quote": "SOURCES: SEQUOIA IS RAISING BILLIONS OF DOLLARS FOR A STRIPE-FOCUSED CONTINUATION FUND VALUING STRIPE AT ~$159B TO LET INVESTORS INCREASE OR DECREASE EXPOSURE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "planned", "mention_type": "story",
+      "company": "Sequoia", "aliases": [], "description": null, "hq": [],
+      "fund_name": "Stripe-focused continuation fund", "fund_size": null, "fund_strategy": "secondaries",
+      "fund_geography": null, "fund_focus": "Stripe",
+      "status_note": "is raising",
+      "facts": [
+        {"date": null, "text": "The fund values Stripe at about $159B", "quote": "A STRIPE-FOCUSED CONTINUATION FUND VALUING STRIPE AT ~$159B"},
+        {"date": null, "text": "Size given only as billions of dollars", "quote": "SEQUOIA IS RAISING BILLIONS OF DOLLARS FOR A STRIPE-FOCUSED CONTINUATION FUND"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "OpenAI's 2027 IPO referred to in a story on its use of Chinese ad agencies",
+      "quote": "OPENAI TAPS CHINESE AD AGENCIES LIKE BLUEMEDIA, MEETSOCIAL, AND TEC-DO, WHICH PLACE ADS FOR CHINESE COMPANIES ABROAD, TO BOOST REVENUE AHEAD OF ITS 2027 IPO",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "planned", "mention_type": "passing",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "IPO referred to as coming in 2027", "quote": "TO BOOST REVENUE AHEAD OF ITS 2027 IPO"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google debuts Lyria 4 music generation model and releases Gemini Decision 2",
+      "quote": "GOOGLE DEBUTS LYRIA 4, A MUSIC GENERATION MODEL THAT MAPS A TIMESTAMPED SONG OUTLINE BEFORE RENDERING 48KHZ AUDIO AND LETS USERS EDIT ONE SECTION OR INSTRUMENT",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": ["Google DeepMind"], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Google also released Gemini Decision 2, tied for #1 on Artificial Analysis' Decision Index", "quote": "GOOGLE RELEASES GEMINI DECISION 2, SAYING IT IS FASTER AND IMPROVES MULTIMODAL AND LONG-CONTEXT ACCURACY; IT TIES FOR #1 ON ARTIFICIAL ANALYSIS' DECISION INDEX"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "EU member countries vote to approve Tesla's Assisted Driving rollout",
+      "quote": "EU MEMBER COUNTRIES VOTE TO APPROVE TESLA'S ASSISTED DRIVING ROLLOUT, REMOVING A REGULATORY HURDLE; A DUTCH REGULATOR GRANTED IT PROVISIONAL APPROVAL IN APRIL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Tesla", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "A Dutch regulator granted provisional approval in April", "quote": "A DUTCH REGULATOR GRANTED IT PROVISIONAL APPROVAL IN APRIL"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia tells Chinese customers it is halting shipments of four export-compliant chips, sources say",
+      "quote": "SOURCES: NVIDIA TELLS CHINESE CUSTOMERS IT IS HALTING SHIPMENTS OF L20, RTX PRO 5000, RTX PRO 5500, AND RTX PRO 6000D, FOUR CHIPS COMPLIANT WITH US EXPORT RULES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Nvidia gave Amazon 364 days and Meta 90 days to pay for chip deliveries, sources say",
+      "quote": "SOURCES: NVIDIA SIGNED A CONTRACT EARLIER IN 2026 THAT GAVE AMAZON 364 DAYS TO PAY FOR CHIP DELIVERIES; NVIDIA GAVE META 90 DAYS, BOTH WELL ABOVE STANDARD TERMS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "French regulators fine Meta €275M for abusing its dominant position in social media ads",
+      "quote": "FRENCH REGULATORS FINE META €275M FOR ABUSING ITS DOMINANT POSITION IN THE LOCAL SOCIAL MEDIA AD MARKET TO IMPOSE UNFAIR CONDITIONS, AFTER A COMPLAINT IN 2022",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Meta", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nvidia stock closed down 3.1% to $123.62 on Monday, its lowest close since May 2025",
+      "quote": "NVIDIA'S STOCK CLOSED DOWN 3.1% TO $123.62 ON MONDAY, ITS LOWEST CLOSE SINCE MAY 2025 AND ERASING ALL THE GAINS FROM JENSEN HUANG'S RETURN AS CEO ON NOVEMBER 23",
+      "story_date": "2026-12-14", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": "2026-12-14", "text": "Stock closed down 3.1% to $123.62, lowest close since May 2025", "quote": "NVIDIA'S STOCK CLOSED DOWN 3.1% TO $123.62 ON MONDAY, ITS LOWEST CLOSE SINCE MAY 2025"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC picks Brazos County, Texas for a $22.6B semiconductor campus, governor says",
+      "quote": "TEXAS GOV. GREG ABBOTT SAYS TSMC HAS PICKED BRAZOS COUNTY FOR A $22.6B SEMICONDUCTOR MANUFACTURING CAMPUS; THE STATE WILL PROVIDE GRANTS OF MORE THAN $260M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "TSMC", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

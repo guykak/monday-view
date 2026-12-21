@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261219005815.fb221ebec4.b74205cc@mail212.suw101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-19",
+  "sent_at": "2026-12-19T00:58:38.000Z",
+  "subject": "Gemini Helium debuts, OpenAI launches GPT-Live-1.2",
+  "notes": "Headline-only digest dated Fri, Dec 18. Sponsor blocks (Meta, Zobot, SubQ Snap) ignored. 'other' limited to 8 top stories; Qualcomm job cuts and OpenAI safety oversight change left out.",
+  "stories": [
+    {
+      "headline": "Current Research Labs in talks to raise $200M+ at a $2.5B valuation",
+      "quote": "SOURCES: CURRENT RESEARCH LABS, WHOSE FOUNDERS HELPED PIONEER TECH THAT COULD MAKE CHATBOTS CHEAPER TO BUILD, IS IN TALKS TO RAISE $200M+ AT A $2.5B VALUATION",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "in_talks",
+      "mention_type": "deal_list",
+      "company": "Current Research Labs",
+      "aliases": [],
+      "description": "Founders helped pioneer tech that could make chatbots cheaper to build",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 200000000,
+      "currency": "USD",
+      "amount_qualifier": "at_least",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 2500000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "LionsBot raised an $84.4M Series B2",
+      "quote": "SINGAPORE-BASED LIONSBOT, WHICH MAKES AUTONOMOUS CLEANING ROBOTS, RAISED AN $84.4M SERIES B2 AS IT EXPANDS INTO PHYSICAL AI THROUGH ITS SUBSIDIARY GRIFFIN LABS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "deal_list",
+      "company": "LionsBot",
+      "aliases": [],
+      "description": "Makes autonomous cleaning robots",
+      "hq": [{"city": "Singapore", "country": "SG"}],
+      "stage": "series_b",
+      "stage_as_written": "Series B2",
+      "is_combined_round": false,
+      "equity_amount": 84400000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Renesas agrees to buy Aras Corp. from GI Partners for $2.25B in cash",
+      "quote": "JAPANESE AUTO CHIPMAKER RENESAS AGREES TO BUY US SOFTWARE COMPANY ARAS CORP. FROM GI PARTNERS FOR $2.25B IN CASH TO ACCELERATE HARDWARE AND SOFTWARE INTEGRATION",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "signed",
+      "mention_type": "story",
+      "company": "Aras Corp.",
+      "aliases": ["Aras"],
+      "description": "US software company",
+      "hq": [{"city": null, "country": "US"}],
+      "stake": "full",
+      "acquirer": "Renesas",
+      "acquirer_type": "company",
+      "price": {"amount": 2250000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "cash",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The seller is GI Partners.",
+          "quote": "RENESAS AGREES TO BUY US SOFTWARE COMPANY ARAS CORP. FROM GI PARTNERS FOR $2.25B IN CASH"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google prices Gemini Helium at $1.50 per 1M input and $7.50 per 1M output tokens",
+      "quote": "GEMINI HELIUM COSTS $1.50/1M INPUT AND $7.50/1M OUTPUT TOKENS, THE SAME AS HYDROGEN; IT IS AVAILABLE IN THE GEMINI APP AND API, AI STUDIO, ANTIGRAVITY, AND MORE",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": "Gemini Helium model for high-volume workloads and complex tasks",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Gemini Helium: $1.50 per 1M input tokens and $7.50 per 1M output tokens, the same as Hydrogen.",
+          "quote": "GEMINI HELIUM COSTS $1.50/1M INPUT AND $7.50/1M OUTPUT TOKENS, THE SAME AS HYDROGEN"
+        },
+        {
+          "date": null,
+          "text": "Artificial Analysis: Helium matches Claude Opus 5.5 on its Intelligence Index at about 32% of Opus's cost per task, 5 points ahead of Hydrogen.",
+          "quote": "ARTIFICIAL ANALYSIS SAYS GEMINI HELIUM MATCHES CLAUDE OPUS 5.5 ON THE INTELLIGENCE INDEX AT ~32% OF OPUS'S COST PER TASK, SCORING 5 POINTS AHEAD OF HYDROGEN"
+        },
+        {
+          "date": null,
+          "text": "Google says Helium matches Hydrogen's top intelligence score with 40%+ fewer output tokens.",
+          "quote": "GOOGLE UNVEILS GEMINI HELIUM FOR HIGH-VOLUME WORKLOADS AND COMPLEX TASKS, SAYING IT MATCHES HYDROGEN'S TOP INTELLIGENCE SCORE WITH 40%+ FEWER OUTPUT TOKENS"
+        },
+        {
+          "date": null,
+          "text": "A quoted post says there is a free tier.",
+          "quote": "Almost matches Gemini 4 Neon. $1.50 in / $7.50 out per 1M tokens. And there's a free tier."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video",
+      "quote": "OPENAI LAUNCHES GPT-LIVE-1.2, A VOICE MODEL WITH NATIVE FULL-DUPLEX VIDEO, LETTING IT LISTEN, SPEAK, AND SEE AT THE SAME TIME, IN CHATGPT AND THE API",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business and Enterprise, and voice in Codex and calls with Dots.",
+          "quote": "OPENAI SAYS GPT-LIVE-1.2 POWERS LIVE VIDEO AND SCREEN SHARING IN CHATGPT PLUS, PRO, BUSINESS, AND ENTERPRISE, AS WELL AS VOICE IN CODEX AND CALLS WITH DOTS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Meta unveils Muse Glimmer 1.5, a 30B open-weight model, and the Muse-Inference local engine",
+      "quote": "META UNVEILS MUSE GLIMMER 1.5, A DENSE 30B OPEN-WEIGHT MODEL THAT IT SAYS IS COMPETITIVE WITH HAIKU 5.5, AND RELEASES MUSE-INFERENCE, A LOCAL INFERENCE ENGINE",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Meta",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Artificial Analysis scores Muse Glimmer 1.5 at 31 on its Intelligence Index v5.1, the highest of any open-weights model under 50B parameters.",
+          "quote": "Meta's Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters and ahead of some models more than 30 times its size"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US Commerce Department adds 47 entities, including Megaspeed Indonesia, to its trade blacklist",
+      "quote": "THE US COMMERCE DEPARTMENT ADDS 47 ENTITIES IN CHINA AND OTHER COUNTRIES, INCLUDING MEGASPEED INDONESIA, TO ITS TRADE BLACKLIST OVER CHIP DIVERSION CONCERNS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "US Commerce Department",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Nvidia is asking neoclouds to report known or suspected violations of new US export controls and to vet downstream users of computing power.",
+          "quote": "DOCUMENTS: NVIDIA IS ASKING NEOCLOUDS TO REPORT KNOWN OR SUSPECTED VIOLATIONS OF NEW US EXPORT CONTROLS AND VET COMPANIES THAT ACCESS COMPUTING POWER DOWNSTREAM"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia board tells Sen. Booker it reinstated Jensen Huang as it had no obvious replacement",
+      "quote": "LETTER TO SEN. BOOKER: NVIDIA BOARD SAYS IT FIRST SPOKE WITH TRUMP OFFICIALS A DAY AFTER HUANG RESIGNED, AND REINSTATED HIM AS IT HAD NO OBVIOUS REPLACEMENT",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The board said Scott Bessent and DNI Jay Clayton spoke to it about national security while it weighed Huang's return.",
+          "quote": "LETTER: NVIDIA'S BOARD TOLD SEN. BOOKER THAT SCOTT BESSENT AND DNI JAY CLAYTON SPOKE TO IT ABOUT NATIONAL SECURITY WHILE NVIDIA WEIGHED JENSEN HUANG'S RETURN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Binance names Cita Lab as the startup behind the fake job interview in its $6.3B hack",
+      "quote": "BINANCE SAYS CITA LAB WAS THE STARTUP THAT TARGETED A STAFFER WITH A FAKE JOB INTERVIEW IN ITS $6.3B HACK; FBI CALLS CITA A FRONT FOR N. KOREA'S TRADERTRAITOR",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Binance",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "The FBI calls Cita a front for North Korea's TraderTraitor.",
+          "quote": "FBI CALLS CITA A FRONT FOR N. KOREA'S TRADERTRAITOR"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic stock closes up 12.78%, market cap above $2T for the first time",
+      "quote": "ANTHROPIC STOCK CLOSES UP 12.78%, LIFTING THE COMPANY'S MARKET CAP ABOVE $2T FOR THE FIRST TIME, AS INVESTORS' CONFIDENCE IN THE AI TRADE APPEARS TO REBOUND",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Stock closed up 12.78%; market cap above $2T for the first time.",
+          "quote": "ANTHROPIC STOCK CLOSES UP 12.78%, LIFTING THE COMPANY'S MARKET CAP ABOVE $2T FOR THE FIRST TIME"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FTC and DOJ say reverse acquihire transactions are subject to mandatory antitrust review",
+      "quote": "THE FTC AND DOJ SAY “REVERSE ACQUIHIRE TRANSACTIONS” ARE SUBJECT TO MANDATORY ANTITRUST REVIEW AND COMPANIES MUST NOTIFY THE FEDERAL GOVERNMENT ABOUT THEM",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "FTC and DOJ",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "US judge approves Disney's $20M deal to license Character.AI's tech",
+      "quote": "A US JUDGE APPROVES DISNEY'S $20M DEAL TO LICENSE CHARACTER.AI'S TECH AND TO SHIELD EX-STAFF HIRED BY DISNEY FROM LAWSUITS CLAIMING ITS CHATBOTS HARMED KIDS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Character.AI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Disney's deal is a $20M technology licence; it also shields ex-staff hired by Disney from lawsuits claiming the chatbots harmed kids.",
+          "quote": "DISNEY'S $20M DEAL TO LICENSE CHARACTER.AI'S TECH AND TO SHIELD EX-STAFF HIRED BY DISNEY FROM LAWSUITS CLAIMING ITS CHATBOTS HARMED KIDS"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

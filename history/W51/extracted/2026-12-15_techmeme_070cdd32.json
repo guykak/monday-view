@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261215010620.03622e4237.5fd5de78@mail212.suw101.mcdlv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-15",
+  "sent_at": "2026-12-15T01:06:54.000Z",
+  "subject": "OpenAI Skydive debuts, new DeepSeek model drops with huge benchmark gains",
+  "notes": "Issue is dated Mon, Dec 14 in its header. Quotes are copied in the issue's upper-case headline form. Other top stories capped at 8; Meta Project Vellum court documents, the Cloudflare $8.6B+ AI lab contract and the Dario Amodei interview were left out.",
+  "stories": [
+    {
+      "headline": "Perplexity closed a round backed by Nvidia at a $35B valuation",
+      "quote": "PERPLEXITY CEO ARAVIND SRINIVAS SAYS THE AI SEARCH STARTUP CLOSED A ROUND “WITH SUBSTANTIAL BACKING” FROM NVIDIA AT A $35B VALUATION, UP FROM $20B IN AUGUST",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "story",
+      "company": "Perplexity", "aliases": [], "description": "AI search startup", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 35000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $20B in August", "quote": "AT A $35B VALUATION, UP FROM $20B IN AUGUST"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Monzo raised $500M led by DE Shaw at a $9.4B valuation",
+      "quote": "UK NEOBANK MONZO RAISED $500M LED BY DE SHAW AT A $9.4B VALUATION, UP FROM $5.9B IN OCTOBER 2024, TO EXPAND IN EUROPE, AND SAYS IT NOW HAS 17M CUSTOMERS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Monzo", "aliases": [], "description": "UK neobank", "hq": [{"city": null, "country": "GB"}],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 9400000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [{"kind": "users", "text": "17M customers"}],
+      "leads": ["DE Shaw"], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Earlier valuation of $5.9B in October 2024", "quote": "AT A $9.4B VALUATION, UP FROM $5.9B IN OCTOBER 2024"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "ClickHouse raised a $500M Series E at a $25.5B valuation",
+      "quote": "DATABASE MANAGEMENT STARTUP CLICKHOUSE RAISED A $500M SERIES E AT A $25.5B VALUATION AND SAYS IT EXPECTS TO PASS $500M IN ANNUALIZED REVENUE BY THE END OF 2026",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "ClickHouse", "aliases": [], "description": "Database management startup", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series E", "is_combined_round": false,
+      "equity_amount": 500000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 25500000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [{"kind": "run_rate", "text": "expects to pass $500M in annualized revenue by the end of 2026"}],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Slip Robotics raised a $60M Series C led by Event Horizon",
+      "quote": "ATLANTA-BASED SLIP ROBOTICS, WHICH MAKES ROBOTS THAT LOAD AND UNLOAD TRAILERS, RAISED A $60M SERIES C LED BY EVENT HORIZON, BRINGING ITS TOTAL FUNDING TO ~$105M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Slip Robotics", "aliases": [], "description": "Makes robots that load and unload trailers", "hq": [{"city": "Atlanta", "country": "US"}],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 60000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "other", "text": "total funding ~$105M"}],
+      "leads": ["Event Horizon"], "founder_leads": [], "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Tapstitch raised a $42M Series A",
+      "quote": "TAPSTITCH, WHICH IS BUILDING AN AI-POWERED FASHION-ON-DEMAND PLATFORM, RAISED A $42M SERIES A, AND SAYS IT HAS SURPASSED $150M IN ANNUALIZED REVENUE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Tapstitch", "aliases": [], "description": "Building an AI-powered fashion-on-demand platform", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 42000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "run_rate", "text": "surpassed $150M in annualized revenue"}],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Perimeter Compute raised a $41M seed led by Prelude Ventures",
+      "quote": "PERIMETER COMPUTE, WHICH BUILDS GPU INFERENCE HUBS IN METRO-AREA BUILDINGS FOR LOW-LATENCY ACCESS TO FRONTIER MODELS, RAISED A $41M SEED LED BY PRELUDE VENTURES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Perimeter Compute", "aliases": [], "description": "Builds GPU inference hubs in metro-area buildings", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 41000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Prelude Ventures"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "LatentWorlds raised a $31M seed led by Northzone",
+      "quote": "ZURICH-BASED LATENTWORLDS, WHOSE PLATFORM HELPS PHYSICAL AI COMPANIES COLLECT, ANNOTATE, STORE, AND QUERY TRAINING DATA, RAISED A $31M SEED LED BY NORTHZONE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "LatentWorlds", "aliases": [], "description": "Platform helping physical AI companies collect, annotate, store, query training data", "hq": [{"city": "Zurich", "country": "CH"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 31000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Northzone"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Opmed raised a $30M Series B led by Viola Growth",
+      "quote": "OPMED, WHICH BUILT AN AGENTIC PLATFORM THAT HELPS HEALTH SYSTEMS FORECAST DEMAND, RAISED A $30M SERIES B LED BY VIOLA GROWTH, BRINGING ITS TOTAL FUNDING TO $45M",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Opmed", "aliases": [], "description": "Agentic platform that helps health systems forecast demand", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 30000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "other", "text": "total funding $45M"}],
+      "leads": ["Viola Growth"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "LiteLLM raised $24.7M across a seed and a Series A led by Kleiner Perkins",
+      "quote": "OPEN-SOURCE AI MODEL ROUTING SERVICE LITELLM RAISED $24.7M ACROSS A SEED AND A SERIES A LED BY KLEINER PERKINS, AND SAYS IT HIT $25M IN ANNUAL RECURRING REVENUE",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "LiteLLM", "aliases": [], "description": "Open-source AI model routing service", "hq": [],
+      "stage": "series_a", "stage_as_written": "a seed and a Series A", "is_combined_round": true,
+      "equity_amount": 24700000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null,
+      "non_raise_figures": [{"kind": "arr", "text": "hit $25M in annual recurring revenue"}],
+      "leads": ["Kleiner Perkins"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Ascertain raised $24M co-led by Deerfield and Alive VC",
+      "quote": "ASCERTAIN, WHOSE AGENTIC AI HELPS HEALTHCARE PROVIDERS WITH ADMIN TASKS LIKE ELIGIBILITY CHECKS AND REFERRALS, RAISED $24M CO-LED BY DEERFIELD AND ALIVE VC",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Ascertain", "aliases": [], "description": "Agentic AI that helps healthcare providers with admin tasks", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 24000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Deerfield", "Alive VC"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Beacon Photonics emerges from stealth with a $20M seed led by Playground Global",
+      "quote": "BEACON PHOTONICS, WHICH BUILDS CHIP-SCALE HIGH-PERFORMANCE LASERS FOR AI AND QUANTUM COMPUTERS, EMERGES FROM STEALTH WITH A $20M SEED LED BY PLAYGROUND GLOBAL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Beacon Photonics", "aliases": [], "description": "Builds chip-scale high-performance lasers for AI and quantum computers", "hq": [],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Playground Global"], "founder_leads": [], "status_note": null, "tech_area": "chips_photonics", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nscale explored a merger with Ionic for a backdoor public listing; talks ended",
+      "quote": "SOURCES: NSCALE EXPLORED A MERGER WITH DATA CENTER PARTNER IONIC TO GAIN A BACKDOOR PUBLIC LISTING AND TAP IONIC'S $561M CASH, BUT THE TALKS RECENTLY ENDED",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "abandoned", "mention_type": "story",
+      "company": "Nscale", "aliases": [], "description": "Building a data center to serve Anthropic", "hq": [],
+      "stake": null, "acquirer": "Ionic", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": "talks ended", "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Ionic holds $561M in cash; the merger would have given Nscale a backdoor public listing", "quote": "TO GAIN A BACKDOOR PUBLIC LISTING AND TAP IONIC'S $561M CASH"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Trump Media merger with TAE Technologies (deal agreed earlier)",
+      "quote": "TRUMP MEDIA'S SHAREHOLDERS APPROVE THE COMPANY'S MERGER WITH PRIVATELY HELD NUCLEAR FUSION COMPANY TAE TECHNOLOGIES, EXPECTED TO FORMALLY CLOSE BY WEEK'S END",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "passing",
+      "company": "TAE Technologies", "aliases": [], "description": "Privately held nuclear fusion company", "hq": [],
+      "stake": null, "acquirer": "Trump Media", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Trump Media shareholders approve the TAE Technologies merger; close expected by week's end",
+      "quote": "TRUMP MEDIA'S SHAREHOLDERS APPROVE THE COMPANY'S MERGER WITH PRIVATELY HELD NUCLEAR FUSION COMPANY TAE TECHNOLOGIES, EXPECTED TO FORMALLY CLOSE BY WEEK'S END",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "TAE Technologies", "aliases": [], "description": "Privately held nuclear fusion company", "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "OpenAI acquired the Sky team last year",
+      "quote": "Who built it? The Sky team, the people who made Apple's Shortcuts app. OpenAI acquired them last year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "Sky", "aliases": ["The Sky team"], "description": "The people who made Apple's Shortcuts app", "hq": [],
+      "stake": null, "acquirer": "OpenAI", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "OpenAI launches Skydive, a ChatGPT computer use tool for macOS",
+      "quote": "OPENAI LAUNCHES SKYDIVE, A CHATGPT COMPUTER USE TOOL DRIVEN BY VOICE OR TEXT THAT IT SAYS RESPONDS 17X FASTER THAN BEFORE, FOR PRO AND BUSINESS PREMIUM ON MACOS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "OpenAI", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Skydive uses a live video feed and is built on GPT-6.1 Terra", "quote": "OPENAI SAYS SKYDIVE USES A LIVE VIDEO FEED TO INFORM ITS ACTIONS AND IS BUILT ON TOP OF GPT-6.1 TERRA"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "DeepSeek releases DeepSeek-V4.1-Flash-1214, trained on Nvidia and Huawei Ascend chips",
+      "quote": "DEEPSEEK RELEASES DEEPSEEK-V4.1-FLASH-1214, AN UPDATE THAT NARROWS THE GAP WITH TOP CLOSED MODELS IN CODING AND SHOWS STEADY PROGRESS ON INTERNAL RSI TASKS",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "DeepSeek", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Trained using unnamed Nvidia chips and Huawei Ascend 950DT GPUs", "quote": "DEEPSEEK SAYS IT TRAINED V4.1-FLASH-1214 USING UNNAMED NVIDIA CHIPS AND HUAWEI ASCEND 950DT GPUS, AS THE US WORKS TO LIMIT CHINA'S ACCESS TO ITS TOP AI CHIPS"},
+        {"date": null, "text": "October vs. December benchmark scores as quoted from an X post; pricing unchanged", "quote": "October vs. December benchmark scores: • Terminal-Bench 4.1: 38.5 -> 61.1 • Terminal-Bench Science: 12.9 -> 46.5 • SWE-sweep: 1.67 -> 13.1 • OSWorld V2.1: 69.3 -> 83.3"},
+        {"date": null, "text": "Pricing is unchanged, per an X post", "quote": "DeepSeek trained the model on both NVIDIA and Huawei Ascend 950DT hardware. Pricing is unchanged."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "China removes German ASML supplier Sindlhauser from its export control list",
+      "quote": "CHINA LIFTS SANCTIONS ON GERMANY-BASED ASML SUPPLIER SINDLHAUSER, WHOSE ADDITION TO CHINA'S EXPORT CONTROL LIST IN JULY RESTRICTED ITS ACCESS TO RARE EARTHS",
+      "story_date": "2026-12-14", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Sindlhauser", "aliases": ["Sindlhauser Materials GmbH"], "description": "Germany-based ASML supplier", "hq": [{"city": null, "country": "DE"}],
+      "status_note": null,
+      "facts": [
+        {"date": "2026-12-14", "text": "China's commerce ministry announced the removal on Monday, effective immediately", "quote": "China's commerce ministry said Monday that it has decided to remove Germany's Sindlhauser Materials GmbH from its export control list, effective immediately."},
+        {"date": null, "text": "JPMorgan estimate of ASML revenue at risk under the MATCH Act; ASML China sales in 2025", "quote": "JPMORGAN: ASML COULD LOSE ~$8.5B IN REVENUE, OR ~10% OF ITS PROJECTED 2028 TOTAL, UNDER A WORST-CASE MATCH ACT SCENARIO; ASML'S CHINA SALES WERE €9.52B IN 2025"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google announces the Gemini Agent, a free proactive assistant",
+      "quote": "GOOGLE ANNOUNCES THE GEMINI AGENT, A FREE AND PROACTIVE ASSISTANT WITH A CONTINUOUS CONVERSATION THREAD, AVAILABLE VIA GEMINI APPS, RCS, IMESSAGE, AND EMAIL",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": [], "description": null, "hq": [],
+      "status_note": null,
+      "facts": [
+        {"date": null, "text": "Capabilities and rollout countries", "quote": "GEMINI AGENT CAN PULL INFO FROM GOOGLE APPS, MAKE PHONE CALLS IN THE US, AND MAKE PURCHASES WITH GOOGLE PAY, ROLLING OUT IN THE US, AUSTRALIA, CANADA, S. KOREA"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Apple delays the public release of Siri Recap and Live Rewind after privacy concerns",
+      "quote": "APPLE DELAYS THE PUBLIC RELEASE OF SIRI RECAP AND LIVE REWIND TO “REFINE THEM AND ADDRESS FEEDBACK” FOLLOWING PRIVACY CONCERNS ABOUT THE FEATURES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "product", "status": "reported", "mention_type": "story",
+      "company": "Apple", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Nscale in discussions with Nvidia about a financial guarantee to help secure data center loans",
+      "quote": "SOURCE: NSCALE HAS BEEN IN DISCUSSIONS WITH NVIDIA ABOUT A FINANCIAL GUARANTEE THAT WOULD HELP IT SECURE LOANS TO KEEP BUILDING A DATA CENTER TO SERVE ANTHROPIC",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nscale", "aliases": [], "description": "Building a data center to serve Anthropic", "hq": [],
+      "status_note": "in discussions", "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Oracle reports Q2 revenue up 38% YoY to $22.1B, cloud revenue up 80% to $14.3B",
+      "quote": "ORACLE REPORTS Q2 REVENUE UP 38% YOY TO $22.1B AND CLOUD REVENUE UP 80% TO $14.3B, BOTH ABOVE EST., AND FORECASTS Q3 REVENUE ABOVE ESTIMATES",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "earnings", "status": "reported", "mention_type": "story",
+      "company": "Oracle", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "facts": [], "confidence": "high"
+    }
+  ]
+}

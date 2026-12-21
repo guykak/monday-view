@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-17972550976773cead77014d3@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-14",
+  "sent_at": "2026-12-14T13:31:47.000Z",
+  "subject": "Going Bananas",
+  "notes": "Lead essay is about the Savannah Bananas and the MLB lockout (not tech). The Sun Pharma/Organon deal is a pharma acquisition listed under OTHERS; kept as an acquisition entry although Organon is not described as tech or venture-backed. Several deal-list companies have very thin descriptions, so tech_area is tagged with lower confidence there.",
+  "stories": [
+    {
+      "headline": "Beebop raises $20M Series A led by Left Lane Capital",
+      "quote": "Beebop, a climate tech startup, raised a $20 million Series A led by Left Lane Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Beebop", "aliases": [], "description": "Climate tech startup", "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Left Lane Capital"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Karman Industries raises $320M Series B led by Riot and Interlagos",
+      "quote": "Karman Industries, a Los Angeles-based startup that develops infrastructure for data centers, raised a $320 million Series B round, led by Riot and Interlagos.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Karman Industries", "aliases": [], "description": "Develops infrastructure for data centers", "hq": [{"city": "Los Angeles", "country": "US"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 320000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Riot", "Interlagos"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Amca raises $660M Series C led by Andreessen Horowitz",
+      "quote": "Amca, an El Segundo, Calif.-based engineering startup, raised $660 million in a Series C round led by Andreessen Horowitz, with participation from Construct Capital, Lightspeed Venture Partners, Caffeinated Capital, Altimeter, and Lux Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Amca", "aliases": [], "description": "Engineering startup", "hq": [{"city": "El Segundo", "country": "US"}],
+      "stage": "series_c", "stage_as_written": "Series C", "is_combined_round": false,
+      "equity_amount": 660000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Andreessen Horowitz"], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Runlayer raises $90M Series B at $850M valuation, led by ICONIQ",
+      "quote": "Runlayer, the control layer for enterprise AI, raised a $90 million Series B at an $850 million valuation. ICONIQ led the round, with participation from Headline,Felicis, and Khosla.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Runlayer", "aliases": [], "description": "The control layer for enterprise AI", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 90000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 850000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["ICONIQ"], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Atom Computing announces $355M Series D led by USIT at $5.9B valuation",
+      "quote": "Atom Computing, a startup focused on quantum computing, announced a $355 million Series D raise, led by USIT. Other investors include Liquid 2 Ventures, Third Point Ventures, and DCVC. The round brought Atom Computing to a $5.9 billion valuation.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Atom Computing", "aliases": [], "description": "Startup focused on quantum computing", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series D", "is_combined_round": false,
+      "equity_amount": 355000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 5900000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["USIT"], "founder_leads": [], "status_note": null, "tech_area": "quantum", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Gojiberry raises $4M seed",
+      "quote": "Gojiberry raised $4 million in seed funding. Backers included Y Combinator and Rebel Fund.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Gojiberry", "aliases": [], "description": null, "hq": [],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 4000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Rogo raises $400M Series E at $3.75B valuation, co-led by Bessemer and General Catalyst",
+      "quote": "Rogo, an AI operating system for finance, raised a $400 million Series E at a $3.75 billion valuation. The round was co-led by Bessemer Venture Partners and General Catalyst.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Rogo", "aliases": [], "description": "An AI operating system for finance", "hq": [],
+      "stage": "series_d_plus", "stage_as_written": "Series E", "is_combined_round": false,
+      "equity_amount": 400000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [],
+      "valuation": {"amount": 3750000000, "currency": "USD", "qualifier": "exact"}, "valuation_basis": "unstated", "non_raise_figures": [],
+      "leads": ["Bessemer Venture Partners", "General Catalyst"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Hubber secures $20M seed co-led by Energy Impact Partners, Extantia and Zero Infinity Partners",
+      "quote": "Hubber, a London-based infrastructure startup, secured $20 million in seed funding. The round was co-led by Energy Impact Partners, Extantia, and Zero Infinity Partners.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Hubber", "aliases": [], "description": "Infrastructure startup", "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 20000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Energy Impact Partners", "Extantia", "Zero Infinity Partners"], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Antidote Health announces $200M Series B led by Flint Capital",
+      "quote": "Antidote Health, an AI health insurer, announced a $200 million Series B. The funding round was led by Flint Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "announced", "mention_type": "deal_list",
+      "company": "Antidote Health", "aliases": [], "description": "An AI health insurer", "hq": [],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 200000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Flint Capital"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Delightful AI secures $12.5M seed",
+      "quote": "Delightful AI, a startup building simulated research labs to train AI models, secured $12.5 million in seed funding. Nava Ventures, a16z speedrun, Monta Vista Capital, Juniper Ventures, and Innospark Ventures each invested.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Delightful AI", "aliases": [], "description": "Building simulated research labs to train AI models", "hq": [],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 12500000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Curium raises $9M seed led by General Catalyst",
+      "quote": "Curium, a San Francisco-based AI startup, raised $9 million in seed funding. General Catalyst led the raise, with participation from Nexus Venture Partners and Vicus Ventures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Curium", "aliases": [], "description": "AI startup", "hq": [{"city": "San Francisco", "country": "US"}],
+      "stage": "seed", "stage_as_written": "seed funding", "is_combined_round": false,
+      "equity_amount": 9000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["General Catalyst"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Sun Pharma completes $11.75B acquisition of Organon",
+      "quote": "Sun Pharma, a Mumbai-based specialty generic pharmaceutical company, completed its $11.75 billion acquisition of U.S.-based Organon.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "deal_list",
+      "company": "Organon", "aliases": [], "description": null, "hq": [{"city": null, "country": "US"}],
+      "stake": "full", "acquirer": "Sun Pharma", "acquirer_type": "company",
+      "price": {"amount": 11750000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Savannah Bananas founder says he turned down 10-figure buyout offers; company took no investor money",
+      "quote": "Cole has claimed he’s received 10-figure buyout offers, putting Banana Ball close to a $1 billion valuation, but he’s turned them down, arguing he would rather build long-term relationships with the league’s audience.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Savannah Bananas", "aliases": ["Banana Ball", "Fans First Entertainment"], "description": "Banana Ball, a fast-paced version of baseball", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Third-party estimates put Banana Ball revenue at $200 million in 2026", "quote": "By some third-party estimations, Banana Ball brought in $200 million in revenue in 2026."},
+        {"date": null, "text": "Banana Ball teams played in front of 4.3 million fans this year, up from 3.4 million in 2025", "quote": "Banana Ball teams played ball in front of 4.3 million fans this year, an increase from 3.4 million in 2025, and 2.2 million the year before, according to founder Jesse Cole"},
+        {"date": null, "text": "Founder took no investment when building the company in 2014 and took out $1.8 million in loans", "quote": "The founder of Fans First Entertainment behind Banana Ball didn’t take any investment dollars when he built the private company in 2014. In fact, Cole took out $1.8 million in loans"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "MLB owners lock out players over salary cap dispute; 2027 season at risk",
+      "quote": "MLB owners locked out players on Dec. 1 after the expiration of the collective bargaining agreement, and players rejected owners’ proposal during a Thursday bargaining session.",
+      "story_date": "2026-12-01", "date_basis": "stated", "timing": "recap",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "MLB", "aliases": ["Major League Baseball"], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": "2026-12-10", "text": "Players rejected the owners' proposal at a Thursday bargaining session", "quote": "players rejected owners’ proposal during a Thursday bargaining session"},
+        {"date": null, "text": "MLB Players Association has a $415 million war chest", "quote": "The MLB Players Association has a $415 million war chest that would reportedly pay players a $225,000 salary each year for both 2027 and 2028, if those seasons are missed."},
+        {"date": null, "text": "The league has an estimated $2.25 billion in cash prepared for the lockout", "quote": "The league has an estimated $2.25 billion in cash prepared for the lockout."}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a274e3caab-c582b736-af78-46da-9679-6754dd2b393c-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-12-14",
+  "sent_at": "2026-12-14T14:10:15.000Z",
+  "subject": "Plaid long-awaited IPO 🔔, Affirm FDIC bank approval 🏦, PayPal brings BNPL to Apple Pay 🍎",
+  "notes": "The Rocket Money item is truncated in the issue text; its quote is taken from the item's headline. Two quick links (Adyen/Samsung partnership, Visa data centre in France) were left out under the cap of 8 'other' stories.",
+  "stories": [
+    {
+      "headline": "Plaid reportedly preparing an IPO as soon as early 2027, potentially at a valuation of $15B or more",
+      "quote": "Plaid is reportedly preparing for an IPO as soon as early 2027, with the financial data connectivity platform potentially seeking a valuation of $15 billion or more.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "planned",
+      "status_note": "reportedly preparing",
+      "mention_type": "story",
+      "company": "Plaid",
+      "aliases": [],
+      "description": "Financial data connectivity platform",
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "IPO could come as soon as early 2027; potential valuation of $15 billion or more",
+          "quote": "Plaid is reportedly preparing for an IPO as soon as early 2027, with the financial data connectivity platform potentially seeking a valuation of $15 billion or more."
+        },
+        {
+          "date": null,
+          "text": "Timing and valuation have not been finalized",
+          "quote": "though the timing and valuation have not been finalized."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "DeepSeek reportedly targets a $250B valuation for a potential IPO on Shanghai's STAR Market in mid-2027",
+      "quote": "DeepSeek is reportedly targeting a $250 billion valuation for a potential IPO on Shanghai's STAR Market in mid-2027, nearly triple its $90 billion valuation following a $15 billion private funding round in October.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "planned",
+      "status_note": "reportedly targeting",
+      "mention_type": "story",
+      "company": "DeepSeek",
+      "aliases": [],
+      "description": "Chinese AI developer",
+      "hq": [
+        {
+          "city": null,
+          "country": "CN"
+        }
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "Targeting a $250 billion valuation for a potential IPO on Shanghai's STAR Market in mid-2027",
+          "quote": "DeepSeek is reportedly targeting a $250 billion valuation for a potential IPO on Shanghai's STAR Market in mid-2027"
+        },
+        {
+          "date": null,
+          "text": "Valued at $90 billion after a $15 billion private funding round in October",
+          "quote": "nearly triple its $90 billion valuation following a $15 billion private funding round in October."
+        },
+        {
+          "date": null,
+          "text": "Betting on higher model pricing and broader institutional adoption to accelerate revenue growth",
+          "quote": "The Chinese AI developer is betting that higher model pricing and broader institutional adoption will accelerate revenue growth"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "DeepSeek raised a $15B private funding round in October at a $90B valuation (cited as context)",
+      "quote": "DeepSeek is reportedly targeting a $250 billion valuation for a potential IPO on Shanghai's STAR Market in mid-2027, nearly triple its $90 billion valuation following a $15 billion private funding round in October.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "status_note": null,
+      "mention_type": "passing",
+      "company": "DeepSeek",
+      "aliases": [],
+      "description": "Chinese AI developer",
+      "hq": [
+        {
+          "city": null,
+          "country": "CN"
+        }
+      ],
+      "stage": "unstated",
+      "stage_as_written": "private funding round",
+      "is_combined_round": false,
+      "equity_amount": 15000000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {
+        "amount": 90000000000,
+        "currency": "USD",
+        "qualifier": "exact"
+      },
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Rogo raises $400M Series E co-led by Bessemer Venture Partners and General Catalyst at a $3.75B valuation",
+      "quote": "Rogo raised $400 million in a Series E co-led by Bessemer Venture Partners and General Catalyst at a $3.75 billion valuation, nearly doubling its valuation from eight months ago.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Rogo",
+      "aliases": [],
+      "description": "AI-native financial analysis platform",
+      "hq": [],
+      "stage": "series_d_plus",
+      "stage_as_written": "Series E",
+      "is_combined_round": false,
+      "equity_amount": 400000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {
+        "amount": 3750000000,
+        "currency": "USD",
+        "qualifier": "exact"
+      },
+      "valuation_basis": "unstated",
+      "non_raise_figures": [
+        {
+          "kind": "arr",
+          "text": "surpassed $100 million in contracted ARR, growing nearly 6x since January"
+        },
+        {
+          "kind": "other",
+          "text": "serves more than 500 financial institutions, including 29 of the world's top 30 banks"
+        }
+      ],
+      "leads": [
+        "Bessemer Venture Partners",
+        "General Catalyst"
+      ],
+      "founder_leads": [],
+      "tech_area": "ai_applications",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Valuation nearly doubled from eight months ago",
+          "quote": "at a $3.75 billion valuation, nearly doubling its valuation from eight months ago."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "American Express CEO says a 10% credit card interest cap would cut off at least half of US credit availability",
+      "quote": "American Express CEO Steve Squeri said a 10% credit card interest cap would cut off at least half the credit available to US consumers and small businesses, echoing Visa CEO Ryan McInerney's warning the same day.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "American Express",
+      "aliases": [
+        "Amex"
+      ],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Americans for Financial Reform expects a major fight over the cap in 2027",
+          "quote": "Americans for Financial Reform expects a major fight in 2027 as a Democratic-led Congress arrives and the Fed's latest rate hike sharpens affordability concerns."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "SEC proposes amendments to investment adviser recordkeeping and off-channel communication rules",
+      "quote": "The SEC proposed amendments to modernize investment adviser recordkeeping requirements by narrowing mandatory communication records, streamlining electronic storage, and explicitly permitting outsourcing to third-party providers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "SEC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Proposal includes a targeted safe harbor for off-channel communications",
+          "quote": "The proposal also introduces a targeted safe harbor for off-channel communications for financial institutions that implement reasonable detection and prevention controls"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Kalshi asks the US Supreme Court to pause proceedings in its sports contract litigation",
+      "quote": "Prediction market platform Kalshi has petitioned the US Supreme Court to pause proceedings on its sports contract litigation, despite previously securing a favorable ruling.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Kalshi",
+      "aliases": [],
+      "description": "Prediction market platform",
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Affirm secures FDIC approval for deposit insurance to establish Affirm Bank, targeting a summer 2027 launch",
+      "quote": "Affirm secured FDIC approval for deposit insurance to establish Affirm Bank, a wholly owned subsidiary that will accept deposits and originate loans, with a targeted launch in summer 2027 pending Nevada regulatory approval.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Affirm",
+      "aliases": [
+        "Affirm Bank"
+      ],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "PayPal rolls out Pay in 4 and Pay Monthly inside Apple Pay for eligible US customers",
+      "quote": "PayPal is rolling out Pay in 4 and Pay Monthly inside Apple Pay for eligible US customers, who can apply from Apple Wallet or at checkout without opening the PayPal app and receive a single-use virtual card for stores, websites and apps.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "PayPal",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Pay in 4 covers $10 to $2,000 purchases; Pay Monthly runs three to 24 months at 0% to 35.99% APR through WebBank",
+          "quote": "Pay in 4 covers $10 to $2,000 purchases, while Pay Monthly runs three to 24 months at 0% to 35.99% APR through lender WebBank."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia's delayed quarterly SEC filing expands risk disclosures, with $118B in guarantees and $1.8B in quarterly investment losses",
+      "quote": "Particularly notable are its $118 billion in disclosed guarantees and $1.8 billion in quarterly investment losses, underscoring the growing financial risks Nvidia has assumed in financing and supporting the broader AI ecosystem.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Filing cites unreliable internal financial controls, export compliance penalties, shareholder lawsuits and exposure to stressed neocloud partners",
+          "quote": "Nvidia's delayed quarterly SEC filing significantly expanded its risk disclosures, highlighting unreliable internal financial controls, potential export compliance penalties, shareholder lawsuits, reputational damage, and mounting exposure to financially stressed neocloud partners."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Rocket Money to pay $27.5M to settle FTC and five-state claims over savings ads and hard-to-cancel subscriptions",
+      "quote": "ROCKET MONEY TO PAY $27.5 MILLION TO SETTLE FTC AND STATE CLAIMS OVER SAVINGS ADS AND HARD-TO-CANCEL SUBSCRIPTIONS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Rocket Money",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Claims: advertised about $700 in average annual savings while most users saved nothing; cancelling Premium took up to 15 screens",
+          "quote": "Money agreed to pay $27.5 million to settle FTC and five-state claims that it advertised about $700 in average annual savings while most users saved nothing and that cancelling Premium took up to 15 screens"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "California regulators investigate banks shifting liability for AI agent errors onto account holders",
+      "quote": "California consumer protection regulators are investigating whether major US financial institutions are improperly transferring financial risk for autonomous agent errors onto account holders, following updated terms from JPMorgan, Wells Fargo, Citi, and Bank of America.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "JPMorgan",
+      "aliases": [
+        "Wells Fargo",
+        "Citi",
+        "Bank of America"
+      ],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

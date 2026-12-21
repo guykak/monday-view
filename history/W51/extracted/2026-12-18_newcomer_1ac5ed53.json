@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261218152954.3.99b4dab4bc6b6a27@mg-d0.substack.com>",
+  "family": "Newcomer",
+  "letter": "Newcomer",
+  "issue_date": "2026-12-18",
+  "sent_at": "2026-12-18T15:29:54.000Z",
+  "subject": "AI Industry Powers Through Nvidia Scandal Even as the Drama Heats Up",
+  "notes": "Visible text ends at the 'Six Notable Deals' list (names only). The summary says Ramp, Physical Intelligence, Cyera, Clickhouse and Monzo 'score big new rounds' with no amounts, so they are entered as rounds with null amounts. The issue does not describe Physical Intelligence, Cyera, Clickhouse, Monzo or Databricks, so their tech_area is 'other' (not stated), not a judgement. The summary calls Lutnick 'Treasury Secretary'; the story body calls him Commerce Secretary.",
+  "stories": [
+    {
+      "headline": "Databricks raises a fresh $4 billion",
+      "quote": "Sequoia launches a Stripe-only fund & Databricks raises a fresh $4 billion as private-market giants march ahead.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Databricks", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 4000000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Ramp scores a big new round (amount not stated)",
+      "quote": "Ramp, Physical Intelligence, Cyera, Clickhouse, and Monzo score big new rounds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Ramp", "aliases": [], "description": "Established fintech", "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Physical Intelligence scores a big new round (amount not stated)",
+      "quote": "Ramp, Physical Intelligence, Cyera, Clickhouse, and Monzo score big new rounds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Physical Intelligence", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Cyera scores a big new round (amount not stated)",
+      "quote": "Ramp, Physical Intelligence, Cyera, Clickhouse, and Monzo score big new rounds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Cyera", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Clickhouse scores a big new round (amount not stated)",
+      "quote": "Ramp, Physical Intelligence, Cyera, Clickhouse, and Monzo score big new rounds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Clickhouse", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Monzo scores a big new round (amount not stated)",
+      "quote": "Ramp, Physical Intelligence, Cyera, Clickhouse, and Monzo score big new rounds.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Monzo", "aliases": [], "description": null, "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": null, "currency": null, "amount_qualifier": null,
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Sequoia is raising a several-billion-dollar continuation fund holding only Stripe, per Axios",
+      "quote": "In its first big move since slimming down to seven partners, Sequoia is raising several billion dollars for a continuation fund that lets investors increase or decrease their exposure to Stripe, Axios reported.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "fund", "subtype": null, "status": "launched", "mention_type": "story",
+      "company": "Sequoia", "aliases": ["Sequoia Capital"], "description": null, "hq": [],
+      "fund_name": null, "fund_size": null, "fund_strategy": "other", "fund_geography": null,
+      "fund_focus": "Stripe continuation fund",
+      "status_note": "is raising", "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Fund likely to be pegged at the $159 billion valuation of Stripe's last tender offer",
+          "quote": "The fund is likely to be pegged at the $159 billion valuation presented in Stripe’s last tender offer , rather than the more than $200 billion offer reportedly set to take place in the new year."
+        },
+        {
+          "date": null,
+          "text": "Sequoia expected to increase its Stripe exposure; existing stake worth more than $10 billion",
+          "quote": "Sequoia itself is expected to increase its exposure to John and Patrick Collison’s payments giant; the firm already has a stake worth more than $10 billion ."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Stripe tender offers: last one at $159 billion valuation, a more than $200 billion offer reportedly due in the new year",
+      "quote": "The fund is likely to be pegged at the $159 billion valuation presented in Stripe’s last tender offer , rather than the more than $200 billion offer reportedly set to take place in the new year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "passing",
+      "company": "Stripe", "aliases": [], "description": "Payments giant", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Stripe's last tender offer was at a $159 billion valuation",
+          "quote": "the $159 billion valuation presented in Stripe’s last tender offer"
+        },
+        {
+          "date": null,
+          "text": "A tender offer at more than $200 billion is reportedly set for the new year",
+          "quote": "the more than $200 billion offer reportedly set to take place in the new year"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Stripe's $7.5 billion acquisition of OpenRouter cited as impressing investors",
+      "quote": "Investors place Stripe in a prestigious bracket of established fintechs with “strong cores” along with Ramp and Revolut, and were especially impressed by the $7.5 billion acquisition of the AI model gateway platform OpenRouter",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "announced", "mention_type": "passing",
+      "company": "OpenRouter", "aliases": [], "description": "AI model gateway platform", "hq": [],
+      "stake": null, "acquirer": "Stripe", "acquirer_type": "company",
+      "price": {"amount": 7500000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "ai_infrastructure", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Lutnick tells Congressional committee Nvidia's internal no-sell list should have blocked China chip sales",
+      "quote": "The depths of the political crisis facing the AI industry were on full display Thursday as Commerce Secretary Howard Lutnick told a hostile Congressional committee that everybody but himself was to blame for enabling the flow of Nvidia chips to China in violation of US export control laws.",
+      "story_date": "2026-12-17", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-17",
+          "text": "Lutnick said Nvidia's internal no-sell list should have blocked the sales",
+          "quote": "He said sales should have been blocked by Nvidia’s internal “no-sell” list."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "New York Times reported a years-long Nvidia campaign to dilute US chip export controls",
+          "quote": "The New York Times on Thursday reported that Nvidia and its CEO had “conducted a years-long campaign to dilute the U.S. policy of imposing robust controls on America’s advanced A.I. chips,”"
+        },
+        {
+          "date": null,
+          "text": "Nvidia plans to rent rather than sell its GPUs",
+          "quote": "The company is also moving towards a major business model shift with plans to rent, rather than sell, its GPUs."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NASDAQ rises more than 4% and Nvidia 12% on Thursday despite the scandal",
+      "quote": "The NASDAQ had a banner day Thursday, rising more than 4%, with Nvidia up 12% and the whole chip sector soaring (though that looked set to reverse at least partially after underwhelming numbers from Micron after the close).",
+      "story_date": "2026-12-17", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": "Nvidia", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-17",
+          "text": "Micron reported underwhelming numbers after the close",
+          "quote": "though that looked set to reverse at least partially after underwhelming numbers from Micron after the close"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Mercor hit by cyber attack; Google pauses work with it; Congress questions sales of training data to Chinese labs",
+      "quote": "Forbes reported Tuesday that hackers compromised Mercor’s system late last month, and could have accessed systems containing OpenAI and Google customer data. Google has since paused its work with the company, in a major blow to the fast-growing startup.",
+      "story_date": "2026-12-15", "date_basis": "stated", "timing": "new",
+      "event_type": "other", "subtype": "other", "status": "reported", "mention_type": "story",
+      "company": "Mercor", "aliases": [], "description": "Data labeling decacorn", "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Second major hack after March's LiteLLM incident; Meta suspended work with Mercor and has not returned",
+          "quote": "It’s the second major hack for the company after March’s LiteLLM incident, where it was one of thousands of companies affected. That was serious enough that Meta suspended its work with Mercor, and has not returned to the platform since."
+        },
+        {
+          "date": null,
+          "text": "Anthropic has also paused its work with Mercor",
+          "quote": "Anthropic has since paused its work with Mercor as well, though a spokesperson wouldn’t claim that it was because of security concerns."
+        },
+        {
+          "date": null,
+          "text": "Lawmakers last week questioned four data labeling startups, including Mercor, over dataset sales to Chinese AI labs",
+          "quote": "lawmakers last week questioned the leadership of four data labeling startups, including Mercor, over the sale of training datasets to Chinese AI labs."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "CEO Brendan Foody denied distillation accusations and said customer pauses were temporary",
+          "quote": "Mercor CEO Brendan Foody denied the distillation accusations in an X post Thursday, and claimed that the work pauses with some customers were temporary while they investigated the cyber incidents."
+        },
+        {
+          "date": null,
+          "text": "Mercor is winding down its business with Chinese firms",
+          "quote": "He also wrote that the company was winding down its business with Chinese firms."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google agrees to pay a $1 billion fine and to remove AI search from school computers",
+      "quote": "Google agrees to pay a $1 billion fine and pledges to remove AI search from school computers after furious protests from parents and educators.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "regulation", "status": "reported", "mention_type": "story",
+      "company": "Google", "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    }
+  ]
+}

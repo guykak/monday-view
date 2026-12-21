@@ -1,0 +1,1089 @@
+{
+ "week": 51,
+ "inbox": "chief.geek@agentmail.to",
+ "checks": [
+  {
+   "id": "c001",
+   "block": 1,
+   "kind": "dots",
+   "item": "Monzo",
+   "claim": "Monzo is carried by exactly these families: EU-Startups, Newcomer, Sifted, TLDR, Techmeme (5). Each listed issue reports or refers to this same event.",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261215010620.03622e4237.5fd5de78@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-15_techmeme_070cdd32.json"
+    },
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    },
+    {
+     "message_id": "<010001a284579b72-407a41f2-b187-4fa0-b175-58c7d078049c-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-17_tldr_7ff5a08e.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<20261218152954.3.99b4dab4bc6b6a27@mg-d0.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-12-18_newcomer_1ac5ed53.json"
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "block": 1,
+   "kind": "number",
+   "item": "Monzo",
+   "claim": "2026-12-14: Monzo announced a $500m funding round at a $9.4bn valuation, which Sifted calls a more than 60% jump on its previous price.",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    }
+   ]
+  },
+  {
+   "id": "c003",
+   "block": 1,
+   "kind": "number",
+   "item": "Monzo",
+   "claim": "2026-12-14: Techmeme gives the earlier valuation as $5.9B in October 2024.",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261215010620.03622e4237.5fd5de78@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-15_techmeme_070cdd32.json"
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "block": 1,
+   "kind": "number",
+   "item": "Monzo",
+   "claim": "2026-12-15: Sifted: having dropped its US plans, Monzo is concentrating on Europe and has already launched in Ireland and Spain.",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "block": 1,
+   "kind": "number",
+   "item": "Monzo",
+   "claim": "2026-12-17: TLDR: the round was led by D. E. Shaw Ventures and Amex Ventures, to expand beyond Ireland and Spain into more European markets.",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<010001a284579b72-407a41f2-b187-4fa0-b175-58c7d078049c-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-17_tldr_7ff5a08e.json"
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "block": 2,
+   "kind": "dots",
+   "item": "Calcore",
+   "claim": "Calcore is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:calcore:2026-12-16",
+   "event_ref": "round:calcore",
+   "sources": [
+    {
+     "message_id": "<1797398228163.e64144b5-0745-4152-aba1-37a96f9cf427@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-16_sifted_89c3786e.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "block": 2,
+   "kind": "number",
+   "item": "Calcore",
+   "claim": "Calcore (Paris): €31m seed; leads: Serena, Impala",
+   "event_id": "round:calcore:2026-12-16",
+   "event_ref": "round:calcore",
+   "sources": [
+    {
+     "message_id": "<1797398228163.e64144b5-0745-4152-aba1-37a96f9cf427@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-16_sifted_89c3786e.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "block": 2,
+   "kind": "dots",
+   "item": "PulpoSemi",
+   "claim": "PulpoSemi is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:pulposemi:2026-12-15",
+   "event_ref": "round:pulposemi",
+   "sources": [
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c009",
+   "block": 2,
+   "kind": "number",
+   "item": "PulpoSemi",
+   "claim": "PulpoSemi (Cork): €9.74m seed; leads: ArcTern Ventures",
+   "event_id": "round:pulposemi:2026-12-15",
+   "event_ref": "round:pulposemi",
+   "sources": [
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c010",
+   "block": 2,
+   "kind": "dots",
+   "item": "Assemblean",
+   "claim": "Assemblean is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:assemblean:2026-12-16",
+   "event_ref": "round:assemblean",
+   "sources": [
+    {
+     "message_id": "<1797398228163.e64144b5-0745-4152-aba1-37a96f9cf427@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-16_sifted_89c3786e.json"
+    }
+   ]
+  },
+  {
+   "id": "c011",
+   "block": 2,
+   "kind": "number",
+   "item": "Assemblean",
+   "claim": "Assemblean (Paderborn): €17.5m Series A; leads: BMW I Ventures, Move Capital",
+   "event_id": "round:assemblean:2026-12-16",
+   "event_ref": "round:assemblean",
+   "sources": [
+    {
+     "message_id": "<1797398228163.e64144b5-0745-4152-aba1-37a96f9cf427@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-16_sifted_89c3786e.json"
+    }
+   ]
+  },
+  {
+   "id": "c012",
+   "block": 2,
+   "kind": "dots",
+   "item": "Manugy",
+   "claim": "Manugy is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:manugy:2026-12-14",
+   "event_ref": "round:manugy",
+   "sources": [
+    {
+     "message_id": "<1797225571826.0c7f95fc-7a6f-4d5e-a829-8f07cdcab6fe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-14_sifted_62e3af11.json"
+    }
+   ]
+  },
+  {
+   "id": "c013",
+   "block": 2,
+   "kind": "number",
+   "item": "Manugy",
+   "claim": "Manugy (Cologne): €2.5m seed; leads: Neoteq Ventures",
+   "event_id": "round:manugy:2026-12-14",
+   "event_ref": "round:manugy",
+   "sources": [
+    {
+     "message_id": "<1797225571826.0c7f95fc-7a6f-4d5e-a829-8f07cdcab6fe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-14_sifted_62e3af11.json"
+    }
+   ]
+  },
+  {
+   "id": "c014",
+   "block": 2,
+   "kind": "dots",
+   "item": "Algodin",
+   "claim": "Algodin is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:algodin:2026-12-18",
+   "event_ref": "round:algodin",
+   "sources": [
+    {
+     "message_id": "<1797570864395.c1eb1e81-bb3b-4fb0-ac0f-898cd2135f09@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_b551a2a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c015",
+   "block": 2,
+   "kind": "number",
+   "item": "Algodin",
+   "claim": "Algodin (Lyngby): €1.68m ; leads: none stated",
+   "event_id": "round:algodin:2026-12-18",
+   "event_ref": "round:algodin",
+   "sources": [
+    {
+     "message_id": "<1797570864395.c1eb1e81-bb3b-4fb0-ac0f-898cd2135f09@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_b551a2a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c016",
+   "block": 2,
+   "kind": "dots",
+   "item": "BEO",
+   "claim": "BEO is carried by exactly these families: EU-Startups (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:beo:2026-12-17",
+   "event_ref": "round:beo",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c017",
+   "block": 2,
+   "kind": "number",
+   "item": "BEO",
+   "claim": "BEO (Munich): €44m Series A; leads: none stated",
+   "event_id": "round:beo:2026-12-17",
+   "event_ref": "round:beo",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c018",
+   "block": 2,
+   "kind": "dots",
+   "item": "BYOHM",
+   "claim": "BYOHM is carried by exactly these families: EU-Startups (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:byohm:2026-12-17",
+   "event_ref": "round:byohm",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c019",
+   "block": 2,
+   "kind": "number",
+   "item": "BYOHM",
+   "claim": "BYOHM (Coventry): €5.98m Series A; leads: none stated",
+   "event_id": "round:byohm:2026-12-17",
+   "event_ref": "round:byohm",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c020",
+   "block": 2,
+   "kind": "dots",
+   "item": "IonKraft",
+   "claim": "IonKraft is carried by exactly these families: EU-Startups (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:ionkraft:2026-12-17",
+   "event_ref": "round:ionkraft",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c021",
+   "block": 2,
+   "kind": "number",
+   "item": "IonKraft",
+   "claim": "IonKraft (Aachen): €9m Series A; leads: none stated",
+   "event_id": "round:ionkraft:2026-12-17",
+   "event_ref": "round:ionkraft",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c022",
+   "block": 2,
+   "kind": "dots",
+   "item": "Metari Technologies",
+   "claim": "Metari Technologies is carried by exactly these families: EU-Startups (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:metari-technologies:2026-12-17",
+   "event_ref": "round:metari technologies",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c023",
+   "block": 2,
+   "kind": "number",
+   "item": "Metari Technologies",
+   "claim": "Metari Technologies (London): €1.9m pre-seed; leads: none stated",
+   "event_id": "round:metari-technologies:2026-12-17",
+   "event_ref": "round:metari technologies",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c024",
+   "block": 2,
+   "kind": "dots",
+   "item": "Qphox",
+   "claim": "Qphox is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:qphox:2026-12-18",
+   "event_ref": "round:qphox",
+   "sources": [
+    {
+     "message_id": "<1797570864395.c1eb1e81-bb3b-4fb0-ac0f-898cd2135f09@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_b551a2a2.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c025",
+   "block": 2,
+   "kind": "number",
+   "item": "Qphox",
+   "claim": "Qphox (Delft): €25m Series A; leads: Wind Capital, Santander Climate Fund",
+   "event_id": "round:qphox:2026-12-18",
+   "event_ref": "round:qphox",
+   "sources": [
+    {
+     "message_id": "<1797570864395.c1eb1e81-bb3b-4fb0-ac0f-898cd2135f09@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_b551a2a2.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    }
+   ]
+  },
+  {
+   "id": "c026",
+   "block": 2,
+   "kind": "dots",
+   "item": "Quantum Logic",
+   "claim": "Quantum Logic is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:quantum-logic:2026-12-18",
+   "event_ref": "round:quantum logic",
+   "sources": [
+    {
+     "message_id": "<1797570864395.c1eb1e81-bb3b-4fb0-ac0f-898cd2135f09@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_b551a2a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c027",
+   "block": 2,
+   "kind": "number",
+   "item": "Quantum Logic",
+   "claim": "Quantum Logic (Delft): €1.1m pre-seed; leads: none stated",
+   "event_id": "round:quantum-logic:2026-12-18",
+   "event_ref": "round:quantum logic",
+   "sources": [
+    {
+     "message_id": "<1797570864395.c1eb1e81-bb3b-4fb0-ac0f-898cd2135f09@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_b551a2a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c028",
+   "block": 3,
+   "kind": "dots",
+   "item": "Monzo",
+   "claim": "Monzo is carried by exactly these families: EU-Startups, Newcomer, Sifted, TLDR, Techmeme (5). Each listed issue reports or refers to this same event.",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261215010620.03622e4237.5fd5de78@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-15_techmeme_070cdd32.json"
+    },
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    },
+    {
+     "message_id": "<010001a284579b72-407a41f2-b187-4fa0-b175-58c7d078049c-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-17_tldr_7ff5a08e.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<20261218152954.3.99b4dab4bc6b6a27@mg-d0.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-12-18_newcomer_1ac5ed53.json"
+    }
+   ]
+  },
+  {
+   "id": "c029",
+   "block": 3,
+   "kind": "number",
+   "item": "Monzo",
+   "claim": "Monzo: closed equity round of $500M, stage not stated, valuation $9.4B; HQ London (every stated HQ, at least one in Europe)",
+   "event_id": "round:monzo:2026-12-14",
+   "event_ref": "round:monzo",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261215010620.03622e4237.5fd5de78@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-15_techmeme_070cdd32.json"
+    },
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    },
+    {
+     "message_id": "<010001a284579b72-407a41f2-b187-4fa0-b175-58c7d078049c-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-17_tldr_7ff5a08e.json"
+    },
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<20261218152954.3.99b4dab4bc6b6a27@mg-d0.substack.com>",
+     "family": "Newcomer",
+     "file": "2026-12-18_newcomer_1ac5ed53.json"
+    }
+   ]
+  },
+  {
+   "id": "c030",
+   "block": 3,
+   "kind": "dots",
+   "item": "Gain",
+   "claim": "Gain is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:gain:2026-12-15",
+   "event_ref": "round:gain",
+   "sources": [
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    }
+   ]
+  },
+  {
+   "id": "c031",
+   "block": 3,
+   "kind": "number",
+   "item": "Gain",
+   "claim": "Gain: closed equity round of $150M, stage not stated, valuation not stated; HQ Amsterdam (every stated HQ, at least one in Europe)",
+   "event_id": "round:gain:2026-12-15",
+   "event_ref": "round:gain",
+   "sources": [
+    {
+     "message_id": "<1797311977464.0d1057f8-0602-4ea5-8280-20ef2ddd4b71@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_4165fc09.json"
+    },
+    {
+     "message_id": "<1797332330628.200c399a-9100-4b41-be89-936711b06cbe@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-15_sifted_e14b432c.json"
+    }
+   ]
+  },
+  {
+   "id": "c032",
+   "block": 3,
+   "kind": "dots",
+   "item": "Enmacc",
+   "claim": "Enmacc is carried by exactly these families: Techmeme (1). Each listed issue reports or refers to this same event.",
+   "event_id": "round:enmacc:2026-12-20",
+   "event_ref": "round:enmacc",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-21_techmeme_c4d4f0dc.json"
+    }
+   ]
+  },
+  {
+   "id": "c033",
+   "block": 3,
+   "kind": "number",
+   "item": "Enmacc",
+   "claim": "Enmacc: closed equity round of €75m, stage not stated, valuation not stated; HQ DE (every stated HQ, at least one in Europe)",
+   "event_id": "round:enmacc:2026-12-20",
+   "event_ref": "round:enmacc",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-21_techmeme_c4d4f0dc.json"
+    }
+   ]
+  },
+  {
+   "id": "c034",
+   "block": 3,
+   "kind": "number",
+   "item": "Discovery Loop",
+   "claim": "Discovery Loop: in talks, not closed; amount not stated at ~$22B",
+   "event_id": "round:discovery-loop:2026-12-16:talks",
+   "event_ref": "round:discovery loop",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261217011409.cf1d8e760c.c4125677@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-17_techmeme_74dbd14f.json"
+    }
+   ]
+  },
+  {
+   "id": "c035",
+   "block": 3,
+   "kind": "number",
+   "item": "Current Research Labs",
+   "claim": "Current Research Labs: in talks, not closed; $200M+ at $2.5B",
+   "event_id": "round:current-research-labs:2026-12-18:talks",
+   "event_ref": "round:current research labs",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261219005815.fb221ebec4.b74205cc@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-19_techmeme_9ece7799.json"
+    }
+   ]
+  },
+  {
+   "id": "c036",
+   "block": 4,
+   "kind": "dots",
+   "item": "Tecsys",
+   "claim": "Tecsys is carried by exactly these families: Techmeme, Term Sheet (2). Each listed issue reports or refers to this same event.",
+   "event_id": "acquisition:tecsys:2026-12-17",
+   "event_ref": "acquisition:tecsys",
+   "sources": [
+    {
+     "message_id": "<mid-1797513185508fe32fe51ce1d@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-17_term-sheet_098157ce.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-21_techmeme_c4d4f0dc.json"
+    }
+   ]
+  },
+  {
+   "id": "c037",
+   "block": 4,
+   "kind": "number",
+   "item": "Tecsys",
+   "claim": "Haveli Investments acquires Tecsys: CAD 897m in cash; status signed.",
+   "event_id": "acquisition:tecsys:2026-12-17",
+   "event_ref": "acquisition:tecsys",
+   "sources": [
+    {
+     "message_id": "<mid-1797513185508fe32fe51ce1d@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-17_term-sheet_098157ce.json"
+    },
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-21_techmeme_c4d4f0dc.json"
+    }
+   ]
+  },
+  {
+   "id": "c038",
+   "block": 4,
+   "kind": "number",
+   "item": "Organon",
+   "claim": "Sun Pharma / Organon: $11.75B; full stake; status completed; reported only by Term Sheet",
+   "event_id": "acquisition:organon:2026-12-14",
+   "event_ref": "acquisition:organon",
+   "sources": [
+    {
+     "message_id": "<mid-17972550976773cead77014d3@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-14_term-sheet_38a0a656.json"
+    }
+   ]
+  },
+  {
+   "id": "c039",
+   "block": 4,
+   "kind": "number",
+   "item": "Aras Corp.",
+   "claim": "Renesas / Aras Corp.: $2.25B; full stake; status signed; reported only by Techmeme",
+   "event_id": "acquisition:aras-corp:2026-12-18",
+   "event_ref": "acquisition:aras corp.",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261219005815.fb221ebec4.b74205cc@mail212.suw101.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-19_techmeme_9ece7799.json"
+    }
+   ]
+  },
+  {
+   "id": "c040",
+   "block": 4,
+   "kind": "number",
+   "item": "Criteo",
+   "claim": "AppLovin / Criteo: ~$1.5B; full stake; status bid; reported only by Techmeme",
+   "event_id": "acquisition:criteo:2026-12-16",
+   "event_ref": "acquisition:criteo",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261217011409.cf1d8e760c.c4125677@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-17_techmeme_74dbd14f.json"
+    }
+   ]
+  },
+  {
+   "id": "c041",
+   "block": 4,
+   "kind": "number",
+   "item": "Clutch Security",
+   "claim": "Palo Alto Networks / Clutch Security: ~$500M; status signed; reported only by Techmeme",
+   "event_id": "acquisition:clutch-security:2026-12-20",
+   "event_ref": "acquisition:clutch security",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-21_techmeme_c4d4f0dc.json"
+    }
+   ]
+  },
+  {
+   "id": "c042",
+   "block": 4,
+   "kind": "number",
+   "item": "TIP",
+   "claim": "Kioxia / TIP: $186M+; status signed; reported only by Techmeme",
+   "event_id": "acquisition:tip:2026-12-20",
+   "event_ref": "acquisition:tip",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261221010459.ed4a094bd8.e536b1fa@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-21_techmeme_c4d4f0dc.json"
+    }
+   ]
+  },
+  {
+   "id": "c043",
+   "block": 4,
+   "kind": "number",
+   "item": "Yatra India",
+   "claim": "ixigo / Yatra India: ~$117.27M; majority stake; status signed; reported only by Techmeme",
+   "event_id": "acquisition:yatra-india:2026-12-17",
+   "event_ref": "acquisition:yatra india",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261218010507.11dc6e4b66.3359ea36@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-18_techmeme_d2921719.json"
+    }
+   ]
+  },
+  {
+   "id": "c044",
+   "block": 4,
+   "kind": "number",
+   "item": "Cline",
+   "claim": "Replit / Cline: ~$110M; status completed; reported only by Techmeme",
+   "event_id": "acquisition:cline:2026-12-16",
+   "event_ref": "acquisition:cline",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261217011409.cf1d8e760c.c4125677@mail66.suw131.mcsv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-17_techmeme_74dbd14f.json"
+    }
+   ]
+  },
+  {
+   "id": "c045",
+   "block": 4,
+   "kind": "number",
+   "item": "Lightship",
+   "claim": "Highlander Health / Lightship: no price; status announced; reported only by Term Sheet",
+   "event_id": "acquisition:lightship:2026-12-15",
+   "event_ref": "acquisition:lightship",
+   "sources": [
+    {
+     "message_id": "<mid-1797346071951a199def67a65@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-15_term-sheet_f4042b6e.json"
+    }
+   ]
+  },
+  {
+   "id": "c046",
+   "block": 4,
+   "kind": "number",
+   "item": "Synergy Sports",
+   "claim": "Teamworks / Synergy Sports: no price; status completed; reported only by Techmeme",
+   "event_id": "acquisition:synergy-sports:2026-12-17",
+   "event_ref": "acquisition:synergy sports",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261218010507.11dc6e4b66.3359ea36@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-18_techmeme_d2921719.json"
+    }
+   ]
+  },
+  {
+   "id": "c047",
+   "block": 4,
+   "kind": "number",
+   "item": "Zellic",
+   "claim": "Cognition / Zellic: no price; status completed; reported only by Term Sheet",
+   "event_id": "acquisition:zellic:2026-12-18",
+   "event_ref": "acquisition:zellic",
+   "sources": [
+    {
+     "message_id": "<mid-179760201412924eb03e09d59@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-18_term-sheet_05f2d63d.json"
+    }
+   ]
+  },
+  {
+   "id": "c048",
+   "block": 4,
+   "kind": "dots",
+   "item": "Yield Lab Europe",
+   "claim": "Yield Lab Europe is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "fund:yield-lab-europe:2026-12-17",
+   "event_ref": "fund:yield lab europe",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<1797591751141.fdfdc4e8-ea3e-47e3-8c7a-633cdd6a3fd0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_12606af4.json"
+    }
+   ]
+  },
+  {
+   "id": "c049",
+   "block": 4,
+   "kind": "number",
+   "item": "Yield Lab Europe",
+   "claim": "Yield Lab Europe closed a fund of €50m; strategy early_stage; geography Europe; focus AgriFoodTech",
+   "event_id": "fund:yield-lab-europe:2026-12-17",
+   "event_ref": "fund:yield lab europe",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<1797591751141.fdfdc4e8-ea3e-47e3-8c7a-633cdd6a3fd0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_12606af4.json"
+    }
+   ]
+  },
+  {
+   "id": "c050",
+   "block": 4,
+   "kind": "dots",
+   "item": "Proximity Capital",
+   "claim": "Proximity Capital is carried by exactly these families: EU-Startups, Sifted (2). Each listed issue reports or refers to this same event.",
+   "event_id": "fund:proximity-capital:2026-12-17",
+   "event_ref": "fund:proximity capital",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<1797591751141.fdfdc4e8-ea3e-47e3-8c7a-633cdd6a3fd0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_12606af4.json"
+    }
+   ]
+  },
+  {
+   "id": "c051",
+   "block": 4,
+   "kind": "number",
+   "item": "Proximity Capital",
+   "claim": "Proximity Capital closed a fund of €40m; strategy early_stage; geography Europe; focus B2B software",
+   "event_id": "fund:proximity-capital:2026-12-17",
+   "event_ref": "fund:proximity capital",
+   "sources": [
+    {
+     "message_id": "<202618121033.hx4ymxp47zaefj@shared-p100-i16.d.sp1-brevo.net>",
+     "family": "EU-Startups",
+     "file": "2026-12-18_eu-startups_63af08e5.json"
+    },
+    {
+     "message_id": "<1797591751141.fdfdc4e8-ea3e-47e3-8c7a-633cdd6a3fd0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_12606af4.json"
+    }
+   ]
+  },
+  {
+   "id": "c052",
+   "block": 4,
+   "kind": "dots",
+   "item": "HIC",
+   "claim": "HIC is carried by exactly these families: Sifted (1). Each listed issue reports or refers to this same event.",
+   "event_id": "fund:hic:2026-12-17",
+   "event_ref": "fund:hic",
+   "sources": [
+    {
+     "message_id": "<1797591751141.fdfdc4e8-ea3e-47e3-8c7a-633cdd6a3fd0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_12606af4.json"
+    }
+   ]
+  },
+  {
+   "id": "c053",
+   "block": 4,
+   "kind": "number",
+   "item": "HIC",
+   "claim": "HIC closed a fund of ~€15m; strategy early_stage; geography None; focus future of work and elderly care",
+   "event_id": "fund:hic:2026-12-17",
+   "event_ref": "fund:hic",
+   "sources": [
+    {
+     "message_id": "<1797591751141.fdfdc4e8-ea3e-47e3-8c7a-633cdd6a3fd0@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-18_sifted_12606af4.json"
+    }
+   ]
+  },
+  {
+   "id": "c054",
+   "block": 4,
+   "kind": "dots",
+   "item": "Long Journey Ventures",
+   "claim": "Long Journey Ventures is carried by exactly these families: Term Sheet (1). Each listed issue reports or refers to this same event.",
+   "event_id": "fund:long-journey-ventures:2026-12-17",
+   "event_ref": "fund:long journey ventures",
+   "sources": [
+    {
+     "message_id": "<mid-1797513185508fe32fe51ce1d@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-17_term-sheet_098157ce.json"
+    }
+   ]
+  },
+  {
+   "id": "c055",
+   "block": 4,
+   "kind": "number",
+   "item": "Long Journey Ventures",
+   "claim": "Long Journey Ventures closed a fund of $236.36M; strategy early_stage; geography None; focus None",
+   "event_id": "fund:long-journey-ventures:2026-12-17",
+   "event_ref": "fund:long journey ventures",
+   "sources": [
+    {
+     "message_id": "<mid-1797513185508fe32fe51ce1d@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-17_term-sheet_098157ce.json"
+    }
+   ]
+  }
+ ],
+ "reopens": 18,
+ "sample_tags": [
+  {
+   "company": "Calcore",
+   "tech_area": "ai_infrastructure",
+   "description": "Develops and operates AI data centres on existing industrial and power-plant sites"
+  },
+  {
+   "company": "PulpoSemi",
+   "tech_area": "chips_photonics",
+   "description": "Semiconductor startup developing chips that improve energy efficiency of AI processors"
+  },
+  {
+   "company": "Assemblean",
+   "tech_area": "robotics_manufacturing",
+   "description": "Runs an AI-powered manufacturing-as-a-service platform"
+  },
+  {
+   "company": "Manugy",
+   "tech_area": "robotics_manufacturing",
+   "description": "Builds modular production equipment for battery cell manufacturing"
+  },
+  {
+   "company": "Algodin",
+   "tech_area": "energy_climate_hardware",
+   "description": "Builds a battery management system protecting battery packs from unauthorised access"
+  },
+  {
+   "company": "BEO",
+   "tech_area": "energy_climate_hardware",
+   "description": "Reduces industrial electricity costs through AI-optimised battery storage"
+  },
+  {
+   "company": "BYOHM",
+   "tech_area": "energy_climate_hardware",
+   "description": "Bioelectrochemical technology for energy-positive wastewater treatment and biomethane enhancement"
+  },
+  {
+   "company": "IonKraft",
+   "tech_area": "energy_climate_hardware",
+   "description": "Sustainable packaging startup with recyclable plastic coating technology"
+  },
+  {
+   "company": "Metari Technologies",
+   "tech_area": "energy_climate_hardware",
+   "description": "Electronic waste recycling startup with metal recovery technology"
+  },
+  {
+   "company": "Qphox",
+   "tech_area": "quantum",
+   "description": "Quantum computing startup connecting quantum processors through optical fibre"
+  },
+  {
+   "company": "Quantum Logic",
+   "tech_area": "quantum",
+   "description": "Develops cryogenic radio-frequency electronics for quantum computing"
+  }
+ ]
+}

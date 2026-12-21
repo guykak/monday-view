@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "message_id": "<b98e2de85f03865f1d38de74f.529cc53ee0.20261215150909.dccad37605.ace0dbb0@mail55.suw151.rsgsv.net>",
+  "family": "Benedict Evans",
+  "letter": "Benedict Evans",
+  "issue_date": "2026-12-15",
+  "sent_at": "2026-12-15T15:12:18.000Z",
+  "subject": "Benedict's Newsletter: No. 673",
+  "notes": "Free edition, headed 'Sunday 13 Dec 2026'. No funding rounds, funds, IPOs or named-model price changes in the issue. Tesla/SpaceX merger: the issue does not say which company would be the target; 'Tesla' is used as company only because it is named first, acquirer left null.",
+  "stories": [
+    {
+      "headline": "Tesla and SpaceX committees failed to agree on merging the two companies",
+      "quote": "Committees at Tesla and SpaceX failed to reach agreement on whether the two companies should be merged, which is something of a surprise given that the boards of both companies have tended to act as puppets for Elon Musk.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "in_talks",
+      "status_note": "no agreement reached",
+      "mention_type": "story",
+      "company": "Tesla",
+      "aliases": ["SpaceX"],
+      "description": "Cars; hopes of a humanoid robot business",
+      "hq": [],
+      "stake": null,
+      "acquirer": null,
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "tech_area": "other",
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "For both companies the existing business (cars, rockets) is at most 10% of market cap; valuation described as a trillion dollars.",
+          "quote": "For both companies, the actual tangible business that exists today - the cars and the rockets - is at most 10% of the market cap and the trillion dollar valuation is based entirely on hopes of things that don’t exist yet"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic announced a new model but did not release it",
+      "quote": "Anthropic announced but did not release a new model, which it says is dramatically better (but too dangerous to release - 🥱), and OpenAI also released a new model with major improvements.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI released a new model with major improvements",
+      "quote": "Anthropic announced but did not release a new model, which it says is dramatically better (but too dangerous to release - 🥱), and OpenAI also released a new model with major improvements.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "WSJ: OpenAI revenue flat for three months at $50bn annually; Anthropic ended October at $81bn",
+      "quote": "The Wall Street Journal reports that OpenAI’s revenue has been flat for the last three months, albeit flat at $50bn annually (where Anthropic reported ending October at $81bn).",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "non_raise_figures": [
+        {"kind": "revenue", "text": "OpenAI revenue flat for the last three months at $50bn annually"},
+        {"kind": "revenue", "text": "Anthropic reported ending October at $81bn"}
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI revenue flat for three months at $50bn annually, per the Wall Street Journal; Anthropic reported ending October at $81bn.",
+          "quote": "The Wall Street Journal reports that OpenAI’s revenue has been flat for the last three months, albeit flat at $50bn annually (where Anthropic reported ending October at $81bn)."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang suggested to US Congress that Nvidia rent rather than sell to South East Asian data centre providers",
+      "quote": "Jensen Huang suggested to the US Congress that Nvidia will stop selling to data centre providers in South East Asia and instead rent to them, retaining ownership itself.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Dozens of major outages and breaches tied to AI-discovered vulnerabilities; Cloudflare stock fell 10% on a false hack rumour",
+      "quote": "Reflecting the mood, Cloudflare’s stock dropped 10% on a false rumour that the company had been hacked.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Dozens of major outages and breaches in the last week or two, as organisations are hacked with AI-discovered vulnerabilities or take systems offline to patch.",
+          "quote": "In the last week or two there have been dozens of major outages and breaches, as organisations are hacked with vulnerabilities discovered using AI, or they take their systems offline while they can patch them"
+        },
+        {
+          "date": null,
+          "text": "Affected: unemployment systems in 25 US states, an airline payment system, an Australian supermarket, LG's battery business.",
+          "quote": "unemployment systems in 25 American states went down, a payment system used by several large airlines was breached, a major Australian supermarket lost its distribution centres, LG’s entire battery business had to halt manufacturing (!)"
+        },
+        {
+          "date": null,
+          "text": "NBC News lost a production system and the UK's atomic energy research agency lost its business systems.",
+          "quote": "NBC News lost a production system and the UK’s atomic energy research agency lost its business systems."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic changed its terms of service to forbid using its models to look for encryption attacks; OpenAI restricted internal research; Minimax followed",
+      "quote": "Last week OpenAI restricted internal research, and this week Anthropic changed its terms of service to forbid use of its models to look for this (meaning they will try and spot if you’re doing it and turn you off). The Chinese model lab Minimax said it has made a similar decision.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "AI-enabled mathematics breakthroughs have so far produced only theoretical threats to encryption.",
+          "quote": "AI-enabled breakthroughs in theoretical mathematics have so far produced purely theoretical threats to encryption rather than practical problems, but everyone understands we can’t bank on that remaining the case for very long."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US passed permitting reform aimed at accelerating power deployment",
+      "quote": "The sudden surge in demand for power for data centres may have catalysed some resolution of some of this, with the US passing permitting reform aims to accelerate the deployment of power itself.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "UK decides to limit children's access to social media, with rules to be enacted next year",
+      "quote": "The UK is the latest country to move past debate and decide to place limits on children’s access to social media, with rules to be enacted sometime next year.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "status_note": null,
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Australia's latest government evaluation: any child that wants to can get around the block.",
+          "quote": "Australia allowed a wide range of possible age verification measures, and the latest government evaluation is that any child that wants to can get around the block."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

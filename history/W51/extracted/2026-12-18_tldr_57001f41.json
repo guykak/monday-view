@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a28948f376-02153cf7-c2df-430b-a5fe-270cc519c760-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-18",
+  "sent_at": "2026-12-18T13:13:09.000Z",
+  "subject": "Copilot Growth Slows 📉, Jira Gets an AI Triage Agent 🎫, Optimum Files for Bankruptcy 📡",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model pricing in this issue; only general news stories. Sponsor blocks (Cisco, Vega) ignored.",
+  "stories": [
+    {
+      "headline": "Microsoft 365 Copilot paid-seat growth slowed to about 5 million in the September quarter, reaching about 38 million",
+      "quote": "Microsoft 365 Copilot ended September with about 38 million paid seats. Microsoft added roughly 5 million seats during the quarter, down from 13 million in the previous quarter.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "earnings",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": ["Microsoft 365 Copilot"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [
+        {"kind": "users", "text": "about 38 million paid seats at end of September; roughly 5 million added in the quarter, down from 13 million"}
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "15% quarterly increase was the slowest since Microsoft began reporting the figure in January",
+          "quote": "The 15% increase was the slowest quarterly growth since Microsoft began reporting the figure in January."
+        },
+        {
+          "date": null,
+          "text": "Microsoft left the subscriber count out of its October earnings report",
+          "quote": "Microsoft omitted the subscriber count from its October earnings report after disclosing it for three consecutive quarters."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cable operator Optimum filed for Chapter 11 with a plan to cut debt from $25.3 billion to $7.4 billion",
+      "quote": "Optimum filed for Chapter 11 bankruptcy under a restructuring plan that would cut its debt from $25.3 billion to $7.4 billion.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Optimum",
+      "aliases": [],
+      "description": "Cable operator",
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Mobile business, Lightpath and New York tri-state subsidiaries are outside the bankruptcy proceedings",
+          "quote": "Its mobile business, Lightpath, and subsidiaries serving the New York tri-state area are outside the bankruptcy proceedings."
+        },
+        {
+          "date": null,
+          "text": "Optimum expects to emerge from Chapter 11 in mid-2027",
+          "quote": "Optimum expects to emerge from Chapter 11 in mid-2027."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Spot prices for 32GB DDR5 server memory modules fell from about $2,200 to just over $1,300; contract prices remain high",
+      "quote": "Spot prices for 32GB DDR5 server memory modules fell from roughly $2,200 at their autumn peak to just over $1,300 on December 7.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": "2026-12-07",
+          "text": "32GB DDR5 server module spot price just over $1,300 on December 7, down from roughly $2,200 at the autumn peak",
+          "quote": "Spot prices for 32GB DDR5 server memory modules fell from roughly $2,200 at their autumn peak to just over $1,300 on December 7."
+        },
+        {
+          "date": null,
+          "text": "TrendForce attributes the fall to buyers using up inventory and ordering less",
+          "quote": "TrendForce says buyers have been using up existing inventory and placing fewer orders."
+        },
+        {
+          "date": null,
+          "text": "Contract prices, where large customers buy most memory, remain high",
+          "quote": "Large customers typically buy most of their memory under contracts, where prices remain high."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google presents Gemini Titanium, a cybersecurity-focused model with access limited to approved organizations",
+      "quote": "Gemini Titanium, a cybersecurity-focused model from Google, delivers frontier performance across vulnerability discovery, exploitation, patching, and security operations.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Gemini Titanium"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Initial access limited to approved organizations through Fairwind Beacon",
+          "quote": "Initial access is limited to approved organizations through Fairwind Beacon, a more tightly governed tier for critical-infrastructure operators, allied governments, and authorized security providers."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Atlassian introduces the Jira Triage Agent",
+      "quote": "Atlassian's Jira Triage Agent uses the Teamwork Graph to turn unstructured requests into prioritized work items, assign ownership, and identify duplicates.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Atlassian",
+      "aliases": ["Jira"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Perplexity launches Perplexity for Engineering, a coding tool that lets developers switch AI models mid-task",
+      "quote": "Perplexity for Engineering lets developers switch AI models during a coding task without losing the conversation or project context.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Perplexity",
+      "aliases": ["Perplexity for Engineering"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Launch covers Pro and Max plans via the Mac app and the command-line tool for macOS and Linux",
+          "quote": "The launch covers Pro and Max plans through the Mac app and the command-line tool for macOS and Linux."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FCC votes to propose auction rules for 275 MHz of lower 7 GHz spectrum for 5G and 6G, with an auction planned for 2028",
+      "quote": "The FCC voted unanimously to propose auction rules for 275 MHz of spectrum in the lower 7 GHz band.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "FCC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "non_raise_figures": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Spectrum would be made available for licensed 5G and 6G services through a planned 2028 auction",
+          "quote": "The proposal would make the spectrum available for licensed 5G and 6G services through a planned 2028 auction."
+        },
+        {
+          "date": null,
+          "text": "Federal agencies currently use the band",
+          "quote": "Federal agencies currently use the band, and regulators still need to accommodate those users."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

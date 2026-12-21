@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261215160354.3.4efaf6367f0dbac3@mg2.substack.com>",
+  "family": "Newcomer",
+  "letter": "Newcomer",
+  "issue_date": "2026-12-15",
+  "sent_at": "2026-12-15T16:03:54.000Z",
+  "subject": "Industry Turmoil Dents VC Confidence Even as AI Investing Stays on Track, Exclusive Newcomer Research Shows",
+  "notes": "Free preview of a paywalled survey report; no rounds, deals, funds or IPOs in the visible text.",
+  "stories": [
+    {
+      "headline": "Newcomer Q4 VC Sentiment Report: investors calling the venture economy fragile doubled from seven to 14 among 29 VCs interviewed",
+      "quote": "Our count of investors saying they feel the venture economy is “fragile” jumped from seven to 14. The odds that we’re in an AI bubble rose.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Newcomer",
+      "aliases": [],
+      "description": "Q4 edition of Newcomer's VC Sentiment Report",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Panel of 29 VCs interviewed for the Q4 edition of the report.",
+          "quote": "according to a group of 29 VCs we interviewed for the Q4 edition of Newcomer’s VC Sentiment Report."
+        },
+        {
+          "date": null,
+          "text": "Only two panelists were deploying capital more aggressively this quarter; five shifted from about the same to less aggressively.",
+          "quote": "Only two panelists said they were deploying capital more aggressively this quarter, while five shifted from “about the same” to less aggressively."
+        },
+        {
+          "date": null,
+          "text": "Interviews of 30-45 minutes were conducted between November 10 and December 3; panel expanded from 25 to 29 investors.",
+          "quote": "we expanded our panel from 25 to 29 investors, adding five new participants (one original investor couldn’t participate this time around). The 30-45 minute interviews were conducted between November 10 to December 3."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Jensen Huang resigned and was subsequently reinstated at Nvidia, cited as context for the survey",
+      "quote": "We conducted our interviews during the resignation and subsequent reinstatement of Jensen Huang, which rocked the AI industry. Opinions were divided on whether he should still be Nvidia’s CEO.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The issue refers to an 'Nvidia scandal' as one of the factors threatening the AI trade.",
+          "quote": "volatile markets, tumultuous politics, rising interest rates, and the Nvidia scandal threaten to derail the AI trade."
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

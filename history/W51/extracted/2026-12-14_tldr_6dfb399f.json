@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a274afd188-54089841-2b49-44a6-8035-bc556a8aef7a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-14",
+  "sent_at": "2026-12-14T13:13:29.000Z",
+  "subject": "Azure’s Sunday Outage ☁️, PC Prices Jump 10.5% 💻, Claude Duet Goes Global 🌍",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model price changes in this issue; only top news stories recorded as 'other'.",
+  "stories": [
+    {
+      "headline": "Azure Storage outage disrupted services across multiple regions",
+      "quote": "An Azure Storage outage on Sunday disrupted services across multiple regions, including Azure SQL Database, PostgreSQL, and MySQL.",
+      "story_date": "2026-12-13",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": ["Azure"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Microsoft paused deployments after linking the timing to a possible software or configuration change.",
+          "quote": "Microsoft paused deployments after linking the timing to a possible software or configuration change."
+        },
+        {
+          "date": null,
+          "text": "Latest public update: more than 99.99% of affected VMs recovered; some Azure SQL Database availability issues still under investigation.",
+          "quote": "Its latest public update reported that more than 99.99% of affected VMs had recovered, while some Azure SQL Database availability issues remained under investigation."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US computer price index rose 10.5% year over year in November; HP commercial PC selling price up 30% in fiscal 2026",
+      "quote": "The US price index for computers, peripherals, and smart-home assistants rose 10.5% year over year in November. HP reported that its average commercial PC selling price rose 30% in fiscal 2026, while unit sales fell 9.6%.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "HP",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "HP said it raised prices across its PC business to offset higher component costs.",
+          "quote": "The company said it raised prices across its PC business to offset higher component costs."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "286 of 429 proposed Texas data centers seeking grid connections have no customer yet",
+      "quote": "Of 429 proposed Texas data centers seeking grid connections, 286 had yet to line up a customer.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "ERCOT",
+      "aliases": [],
+      "description": "Texas grid operator",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "ERCOT reclassified 18 projects in its first batch of reviews; one 400-megawatt project paused construction afterwards.",
+          "quote": "Texas grid operator ERCOT reclassified 18 projects in its first batch of reviews, and one 400-megawatt project paused construction after the decision."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "EU designation of AWS and Azure as gatekeepers discussed as leverage for CIOs",
+      "quote": "The EU's designation of AWS and Azure as gatekeepers could give CIOs leverage at their next cloud renewal.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "AWS",
+      "aliases": ["Azure"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Anthropic makes Claude Duet available to paid subscribers outside the EEA, UK and Switzerland",
+      "quote": "Anthropic has made Claude Duet, its proactive work agent, available to Pro, Max, Ultra, and Team subscribers outside the EEA, UK, and Switzerland.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Claude Duet asks permission a third less often for email, calendar and document work, but still seeks approval for payments and deletions.",
+          "quote": "Claude Duet now asks permission a third less often for email, calendar, and document work, but still seeks approval for payments and deletions."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI rolls out GPT-6.3 Astra across ChatGPT, Codex and the API",
+      "quote": "OpenAI is rolling out GPT‑6.3 Astra across ChatGPT, Codex, and the API, with direct audio and video analysis.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI says API modes are served 25% faster and the usage allowance is tripled versus GPT-6.2 Astra for ChatGPT Plus, Pro and Business users.",
+          "quote": "The company says it serves standard and fast API modes 25% faster and is tripling the usage allowance compared with GPT‑6.2 Astra for ChatGPT Plus, Pro, and Business users."
+        },
+        {
+          "date": null,
+          "text": "Responses API adds a beta mode letting the model work toward a goal for up to 24 hours per turn.",
+          "quote": "The Responses API adds a beta mode that lets the model work toward a goal for up to 24 hours per turn."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Slack completed first phase of hybrid post-quantum encryption rollout",
+      "quote": "Slack completed the first phase of its hybrid post-quantum encryption rollout on December 11 and plans to resume on Monday at 9 AM Pacific.",
+      "story_date": "2026-12-11",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Slack",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}
