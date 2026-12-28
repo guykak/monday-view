@@ -1,0 +1,97 @@
+{
+ "stamp_utc": "20261228T041240Z",
+ "plan": {
+  "mode": "scheduled",
+  "iso_year": 2026,
+  "week": "W52",
+  "monday": "2026-12-21",
+  "sunday": "2026-12-27",
+  "run_started_utc": "2026-12-28T04:11:34+00:00",
+  "history_dir": "history/W52",
+  "sends": true,
+  "labels_issues": true,
+  "advances_cutoff": true,
+  "window_utc": [
+   "2026-12-21T04:00:00+00:00",
+   "2026-12-28T04:11:34+00:00"
+  ],
+  "new_cutoff_utc": "2026-12-28T04:11:34+00:00"
+ },
+ "issues": 27,
+ "skipped": [
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "OpenAI sees your screen now—15 voices, zero extra tokens used",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "Fortune",
+   "sender_email": "mail@em.fortune.com",
+   "subject": "Tell Google which news you trust",
+   "reason": "ignored sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "OpenAI GPT-Ada slashed a $100M hardware bill down to $28M",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "🤖 Figure's 400-robot lab: 288 training loops per day",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "Kimi K3.2 Flash: 1M context, video input, 88% cheaper output",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "OpenAI GPT-Ada 🎬, Anthropic Claude messaging 🤖, GitHub Spec Kit 📋",
+   "reason": "unknown sender"
+  },
+  {
+   "sender": "AlphaSignal",
+   "sender_email": "briefing@alphasignal.ai",
+   "subject": "💻 Why 2027 can be the breakout year for local AI",
+   "reason": "unknown sender"
+  }
+ ],
+ "summary": {
+  "week": null,
+  "mode": null,
+  "words": null,
+  "compact_level": null,
+  "html_bytes": null,
+  "checks": null,
+  "extraction_failed": null,
+  "repairs": null
+ },
+ "usage": {
+  "stages": {
+   "start_plan": {
+    "start": "2026-12-28T04:11:33Z",
+    "end": "2026-12-28T04:11:35Z"
+   },
+   "collect": {
+    "start": "2026-12-28T04:11:35Z",
+    "end": "2026-12-28T04:12:10Z"
+   },
+   "hold": {
+    "start": "2026-12-28T04:12:10Z",
+    "end": "2026-12-28T04:12:40Z"
+   }
+  },
+  "sub_agents": 0,
+  "get_message_calls": 1,
+  "list_threads_calls": 3,
+  "send_message_calls": 1,
+  "tokens": null
+ },
+ "note": "HOLD at collect: 27 issues is under half the usual 55 (34 threads seen, 7 skipped; year-end week). No extraction, build or fact-check. Hold notice sent to the recipient with labels monday-view-hold, mv-hold-W52; get_message matched recipient, subject and labels. Threads were not labelled mv-processed-W52 because no issue was processed; no history/W52 was written, so the cut-off is not advanced."
+}
