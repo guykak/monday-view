@@ -1,6 +1,7 @@
 ---
 name: extractor
 description: Reads one newsletter issue from AgentMail and writes one JSON file of the deals and events it reports. One issue per call.
+model: sonnet
 tools: mcp__AgentMail__get_message, Bash, Read, Write
 ---
 
