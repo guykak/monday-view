@@ -38,8 +38,19 @@ def make_plan(now=None, override="", prev_summary=None):
     return plan
 
 
+def previous_summary(root):
+    """The summary of the newest run that stored a cut-off and was not held, or None. A held week has
+    history/<week>/held.json, so the cut-off does not move past mail it never sent."""
+    found = []
+    for p in Path(root).glob("history/W*/summary.json"):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        if d.get("cutoff_utc") and not (p.parent / "held.json").exists():
+            found.append(d)
+    return max(found, key=lambda d: datetime.fromisoformat(d["cutoff_utc"]), default=None)
+
+
 def main(argv):
-    plan = make_plan(override=" ".join(argv[1:]))
+    plan = make_plan(override=" ".join(argv[1:]), prev_summary=previous_summary(config.ROOT))
     out = config.ROOT / "run" / "plan.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(plan, indent=1))

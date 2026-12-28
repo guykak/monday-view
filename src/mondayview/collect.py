@@ -137,13 +137,14 @@ def usual_issues(recent_counts=None):
     return median(counts)
 
 
-def volume_check(n_issues, recent_counts=None):
+def volume_check(n_issues, recent_counts=None, weeks=1):
     b = config.settings()["budgets"]
     usual = usual_issues(recent_counts)
     if n_issues < b["min_issue_share"] * usual:
         return "hold", f"{n_issues} issues is under half the usual {usual:g}"
-    if n_issues > b["max_issues"]:
-        return "hold", f"{n_issues} issues is over the limit of {b['max_issues']}"
+    limit = b["max_issues"] * max(1, weeks)          # a catch-up window after a held week is longer
+    if n_issues > limit:
+        return "hold", f"{n_issues} issues is over the limit of {limit}"
     return "ok", f"{n_issues} issues (usual {usual:g})"
 
 
@@ -162,7 +163,8 @@ def main(argv):
     (config.ROOT / "run" / "issues.json").write_text(json.dumps(issues, indent=1, ensure_ascii=False), encoding="utf-8")
     (config.ROOT / "run" / "skipped.json").write_text(json.dumps(skipped, indent=1, ensure_ascii=False), encoding="utf-8")
     recent = plan.get("recent_issue_counts")
-    action, why = volume_check(len(issues), recent)
+    weeks = round((window[1] - window[0]).total_seconds() / (7 * 86400)) if window else 1
+    action, why = volume_check(len(issues), recent, weeks)
     foot = footer_counts(issues)
     print(json.dumps({"threads_seen": len(threads), "issues": len(issues), "skipped": len(skipped), "action": action, "why": why,
                       "per_family": foot["per_family"], "silent_deal_carrying": foot["silent_deal_carrying"]}, indent=1))

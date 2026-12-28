@@ -25,7 +25,7 @@ families:
     cadence: daily        # morning email recaps the previous US day
   AlphaSignal:
     deal_carrying: false
-    senders: [news@alphasignal.ai]
+    senders: [news@alphasignal.ai, briefing@alphasignal.ai]   # new address seen from Dec 2026
     cadence: daily
   Maddyness:
     deal_carrying: false

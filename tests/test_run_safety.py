@@ -1,9 +1,10 @@
 """Synthetic tests for run modes, labels, send and commit guards, and the plan (spec §1-§3, §5)."""
+import json
 from datetime import datetime, timezone
 
 import pytest
 
-from mondayview import config, guards, plan
+from mondayview import close, collect, config, guards, plan
 
 
 def settings(**kw):
@@ -185,3 +186,52 @@ def test_the_7_dec_monday_run_sends_one_test_email_to_the_one_recipient():
     sp = guards.make_send_plan(p["mode"], p["week"], HTML, "x")
     assert sp["recipient"] == "guy@bigpi.vc" and sp["subject"].startswith("[TEST] ")
     assert sp["labels"] == ["monday-view", "mv-W49"] and sp["cc"] == [] and sp["bcc"] == [] and sp["send"] is True
+
+
+# ---------------------------------------------------------------- 28 Dec: cut-off, held weeks, AlphaSignal's new address
+
+def _summary(root, week, cutoff, held=False):
+    d = root / "history" / week
+    d.mkdir(parents=True)
+    (d / "summary.json").write_text(json.dumps({"week": week, "cutoff_utc": cutoff}), encoding="utf-8")
+    if held:
+        (d / "held.json").write_text("{}", encoding="utf-8")
+
+
+def test_cutoff_comes_from_the_last_run_that_was_not_held(tmp_path):
+    """W52, 28 Dec: the window ignored the stored cut-off. It now starts where the last run that was not held stopped."""
+    _summary(tmp_path, "W47", None)
+    _summary(tmp_path, "W51", "2026-12-21T04:11:34+00:00")
+    _summary(tmp_path, "W52", "2026-12-28T04:11:34+00:00", held=True)
+    prev = plan.previous_summary(tmp_path)
+    assert prev["week"] == "W51"
+    p = plan.make_plan(datetime(2027, 1, 4, 4, 11, tzinfo=timezone.utc), prev_summary=prev)
+    assert p["window_utc"][0] == "2026-12-21T04:11:34+00:00"
+    assert plan.previous_summary(tmp_path / "empty") is None
+
+
+def test_the_plan_command_reads_the_stored_cutoff(tmp_path, monkeypatch, capsys):
+    _summary(tmp_path, "W51", "2026-12-21T04:11:34+00:00")
+    monkeypatch.setattr(config, "ROOT", tmp_path)
+    monkeypatch.setattr(config, "settings", lambda s=config.settings(): s)
+    plan.main(["plan", "mode=scheduled"])
+    assert json.loads(capsys.readouterr().out)["window_utc"][0] == "2026-12-21T04:11:34+00:00"
+
+
+def test_a_scheduled_hold_marks_the_week_so_the_cutoff_does_not_move(tmp_path):
+    _summary(tmp_path, "W52", "2026-12-28T04:11:34+00:00")
+    close.mark_held("W52", "volume", "dry-run", tmp_path)
+    assert not (tmp_path / "history/W52/held.json").exists()
+    close.mark_held("W52", "volume", "scheduled", tmp_path)
+    assert plan.previous_summary(tmp_path) is None
+
+
+def test_the_issue_limit_scales_with_a_catch_up_window():
+    """A two-week window holds about twice the issues; the weekly ceiling must not hold it for ever."""
+    assert collect.volume_check(120)[0] == "hold"
+    assert collect.volume_check(120, weeks=2)[0] == "ok"
+    assert collect.volume_check(33)[0] == "ok" and collect.volume_check(27)[0] == "hold"
+
+
+def test_alphasignal_new_address_is_collected():
+    assert collect.classify("AlphaSignal <briefing@alphasignal.ai>", "AlphaSignal", "x")[0] == "AlphaSignal"
