@@ -1,0 +1,146 @@
+{
+ "week": 52,
+ "inbox": "chief.geek@agentmail.to",
+ "checks": [
+  {
+   "id": "c001",
+   "block": 1,
+   "kind": "dots",
+   "item": "Sablefell",
+   "claim": "Sablefell is carried by exactly these families: Sifted, Term Sheet (2). Each listed issue reports or refers to this same event.",
+   "event_id": "round:sablefell:2026-12-21",
+   "event_ref": "round:sablefell",
+   "sources": [
+    {
+     "message_id": "<1797830032639.213b9b09-ad61-4ca3-864d-fb61f89773b3@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-21_sifted_8f2279b1.json"
+    },
+    {
+     "message_id": "<mid-17978586105049046449a35f1@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-21_term-sheet_4eed78a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "block": 1,
+   "kind": "number",
+   "item": "Sablefell",
+   "claim": "2026-12-21: Sifted: London-based Sablefell, a cybersecurity company that builds autonomous AI models, raised $7m in pre-seed funding.",
+   "event_id": "round:sablefell:2026-12-21",
+   "event_ref": "round:sablefell",
+   "sources": [
+    {
+     "message_id": "<1797830032639.213b9b09-ad61-4ca3-864d-fb61f89773b3@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-21_sifted_8f2279b1.json"
+    }
+   ]
+  },
+  {
+   "id": "c003",
+   "block": 1,
+   "kind": "number",
+   "item": "Sablefell",
+   "claim": "2026-12-21: Balderton led the round, joined by Revent, Seedcamp, Entrepreneurs First and angel investors.",
+   "event_id": "round:sablefell:2026-12-21",
+   "event_ref": "round:sablefell",
+   "sources": [
+    {
+     "message_id": "<mid-17978586105049046449a35f1@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-21_term-sheet_4eed78a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "block": 1,
+   "kind": "number",
+   "item": "Sablefell",
+   "claim": "2026-12-21: Term Sheet describes the product as AI-powered cybersecurity technology for enterprises and government organizations.",
+   "event_id": "round:sablefell:2026-12-21",
+   "event_ref": "round:sablefell",
+   "sources": [
+    {
+     "message_id": "<mid-17978586105049046449a35f1@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-21_term-sheet_4eed78a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "block": 4,
+   "kind": "number",
+   "item": "Fetch Pet Insurance",
+   "claim": "Progressive / Fetch Pet Insurance: ~$1.2B; status signed; reported only by Term Sheet",
+   "event_id": "acquisition:fetch-pet-insurance:2026-12-21",
+   "event_ref": "acquisition:fetch pet insurance",
+   "sources": [
+    {
+     "message_id": "<mid-17978586105049046449a35f1@nl.fortune.com>",
+     "family": "Term Sheet",
+     "file": "2026-12-21_term-sheet_4eed78a2.json"
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "block": 4,
+   "kind": "number",
+   "item": "Cars.com",
+   "claim": "Capital One / Cars.com: ~$993M; full stake; status signed; reported only by Techmeme",
+   "event_id": "acquisition:cars-com:2026-12-21",
+   "event_ref": "acquisition:cars.com",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261222010548.ad249ef029.ceb93917@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-22_techmeme_f4b4aafb.json"
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "block": 4,
+   "kind": "number",
+   "item": "OpenHands",
+   "claim": "micro1 / OpenHands: $100M+; full stake; status signed; reported only by Techmeme",
+   "event_id": "acquisition:openhands:2026-12-21",
+   "event_ref": "acquisition:openhands",
+   "sources": [
+    {
+     "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261222010548.ad249ef029.ceb93917@mail180.sea22.mcdlv.net>",
+     "family": "Techmeme",
+     "file": "2026-12-22_techmeme_f4b4aafb.json"
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "block": 4,
+   "kind": "number",
+   "item": "Pigment",
+   "claim": "SAP / Pigment: no price; status in_talks; reported only by Sifted, TLDR",
+   "event_id": "acquisition:pigment:2026-12-23",
+   "event_ref": "acquisition:pigment",
+   "sources": [
+    {
+     "message_id": "<1798003143531.5769665d-b203-4baf-8505-84616ca627dd@20037605m.sifted.eu>",
+     "family": "Sifted",
+     "file": "2026-12-23_sifted_6856a9a0.json"
+    },
+    {
+     "message_id": "<010001a2a3090cc2-14c887c5-5aeb-4d49-b71c-ac8357ce46e6-000000@email.amazonses.com>",
+     "family": "TLDR",
+     "file": "2026-12-23_tldr_d95a11a3.json"
+    }
+   ]
+  }
+ ],
+ "reopens": 5,
+ "sample_tags": []
+}

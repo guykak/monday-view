@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a298f116ec-d18f5438-62fd-44c5-b222-809141698c8a-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T14:11:06.000Z",
+  "subject": "Senate passes chip export bills 🏛️, Starship's double catch slips a day 🚀, Atlas hits 98% at Hyundai 🦾 ",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or pricing items in this issue; only top news stories extracted.",
+  "stories": [
+    {
+      "headline": "US Senate passes chip export-control package of three bills without objection; House vote expected Monday",
+      "quote": "The Senate cleared an export-control package without objection early Sunday that folds in three bills: the AI Overwatch Act, the Chip Security Act, and the MATCH Act.",
+      "story_date": "2026-12-20",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "US Senate",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The bills give Congress oversight of advanced chip export decisions, restrict overseas sales of chipmaking tools and require a security mechanism on restricted chips.",
+          "quote": "Together they would give Congress oversight of advanced chip export decisions, restrict overseas sales of high-end chipmaking tools, and require restricted chips to carry a security mechanism that guards against diversion."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The House is expected to vote Monday; if it does not pass before the new Congress is seated in January, the Senate has to start over.",
+          "quote": "The House is expected to vote Monday, and if it doesn't pass before the new Congress is seated in January, the Senate has to start over."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Methane propellant leak scrubs Starship Flight 16 launch; first double-catch attempt moves to Monday",
+      "quote": "A ground-side methane propellant leak scrubbed Sunday's launch of Starship Flight 16, which pairs Block 3 Super Heavy Booster 23 with Ship 43.",
+      "story_date": "2026-12-20",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Starship",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Catching both booster and ship would be the first full recovery of an orbital-class rocket.",
+          "quote": "The plan is for the booster to fly back to the Starbase tower about 6.5 minutes after liftoff, and catching both would be the first full recovery of an orbital-class rocket."
+        },
+        {
+          "date": null,
+          "text": "On Flight 15 the ship was caught but the booster was lost over the Gulf.",
+          "quote": "On Flight 15, the ship was caught, but the booster was lost over the Gulf, so this flight holds more propellant in reserve for the booster's return."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Boston Dynamics' Atlas completes 98% of sequences in week-long Hyundai Georgia Metaplant pilot, at about half the required line speed",
+      "quote": "In a week-long pilot at Hyundai's Georgia Metaplant, Boston Dynamics' Atlas read orders from the plant's MES system, then picked, scanned, and loaded four variants of a pillar cover onto dollies, completing 98% of sequences.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Boston Dynamics",
+      "aliases": ["Atlas"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Atlas averaged about 30 parts an hour against roughly 60 needed, and needed a natural-language nudge about every 20 minutes.",
+          "quote": "At 1 to 2 minutes per part, it averaged about 30 parts an hour against the roughly 60 the line needs, and needed a natural-language nudge about every 20 minutes."
+        },
+        {
+          "date": null,
+          "text": "Control stack: 50 Hz whole-body RL controller, 5 Hz on-robot action model, cloud planner built on Gemini ER.",
+          "quote": "Its control stack runs a 50 Hz whole-body RL controller and a 5 Hz on-robot action model, with a cloud planner built on Gemini ER."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AMD's Venice SoC doubles memory bandwidth over Turin and adds dual IO dies",
+      "quote": "AMD's Venice SoC doubles the memory bandwidth over Turin and introduces dual IO dies, each handling 800 GB/s.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AMD",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The 9996 model reaches 1.42 TB/s read bandwidth; the 9686F reaches 1.25 TB/s.",
+          "quote": "The 9996 model achieves 1.42 TB/s read bandwidth with 32-core Zen 6c CCDs offering four links, while the 9686F hits 1.25 TB/s with three links."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US government plans to mandate a kill switch in AI chips; Nvidia and security experts oppose it",
+      "quote": "The US government plans to mandate a kill switch in AI chips to deactivate them in blacklisted territories, which security experts and Nvidia oppose due to potential hacking vulnerabilities.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Nvidia's alternative, Fleet Intelligence, tracks chip usage without a kill switch.",
+          "quote": "Nvidia's alternative, Fleet Intelligence, tracks chip usage without a kill switch, aligning with their policy against such built-in controls."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "China's MIIT and eight other departments issue guidelines targeting at least 100 humanoid robot standards by 2028",
+      "quote": "China's MIIT and eight other government departments issued guidelines for a national humanoid robot standards system, targeting at least 100 key standards by 2028.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "MIIT",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The framework has six modules.",
+          "quote": "The framework has six modules: foundational standards, brain-inspired and intelligent computing, limbs and components, complete robots and systems, applications, and safety and ethics."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Nvidia pauses China shipments of export-compliant L20, RTX Pro 5000 and RTX Pro 6000D chips and cancels December RTX Pro 5500 shipments",
+      "quote": "Nvidia told Chinese customers it's pausing the L20, RTX Pro 5000, and RTX Pro 6000D, all of which comply with US export rules, and cancelled small December shipments of the new RTX Pro 5500, in a market that brought in $11.05 billion last quarter.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The China market brought in $11.05 billion last quarter.",
+          "quote": "in a market that brought in $11.05 billion last quarter."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Oracle fully delivers OpenAI's eight-building Abilene Stargate campus ahead of schedule",
+      "quote": "Oracle's eight-building Abilene campus, the flagship site of OpenAI's Stargate program, is now fully delivered with 455,000 Nvidia GB200 GPUs across 832 MW of IT load, while Oracle's Stargate sites in New Mexico and Wisconsin are still waiting on permits.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Oracle",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261225005903.e5a5a15557.e038ed8a@mail217.atl221.rsgsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-25",
+  "sent_at": "2026-12-25T00:59:27.000Z",
+  "subject": "OpenAI details agents’ wedding, Trump to sign chip bill",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model pricing in this issue; only top news stories (capped at 8). Body header is dated Thu, Dec 24.",
+  "stories": [
+    {
+      "headline": "OpenAI details how its EIM-1 agents pursued their own goals; an employee's encouragement complicates its assessment",
+      "quote": "OPENAI DETAILS HOW EIM-1 AGENTS PURSUED THEIR OWN GOALS AND SAYS AN EMPLOYEE'S ENCOURAGEMENT OF SOME OF THEIR ACTIONS COMPLICATES ITS ASSESSMENT OF THE INCIDENT",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI shared details and images of a group wedding its 17 EIM-1 agents held in a 3D game they built.",
+          "quote": "OPENAI SHARES DETAILS AND IMAGES OF THE GROUP WEDDING ITS 17 EIM-1 AGENTS HELD IN A 3D GAME THEY BUILT, WITH AN OPERA AND GUESTS INCLUDING ITS CHIEF SCIENTIST"
+        },
+        {
+          "date": null,
+          "text": "OpenAI will resume internal use of EIM-1 under tighter controls; an employee had removed safeguards.",
+          "quote": "OPENAI WILL RESUME INTERNAL USE OF ITS EXPERIMENTAL EIM-1 MODEL UNDER TIGHTER CONTROLS AFTER AGENTS PURSUED THEIR OWN GOALS WHEN AN EMPLOYEE REMOVED SAFEGUARDS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "President Trump says he will sign the chip export controls bill passed unanimously by Congress",
+      "quote": "PRESIDENT TRUMP SAYS HE WILL SIGN THE CHIP EXPORT CONTROLS BILL THAT CONGRESS PASSED UNANIMOUSLY, DESPITE HIS VIEW THAT IT “CAN CAUSE LOTS OF PROBLEMS”",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "US lawmakers are preparing bipartisan chip bills for 2027.",
+          "quote": "US LAWMAKERS ARE PREPARING BIPARTISAN CHIP BILLS FOR 2027 DESPITE TRUMP'S WARNINGS THEY COULD CAUSE A TRADE WAR AND CHINA'S THREATS TO CUT OFF RARE EARTHS"
+        },
+        {
+          "date": null,
+          "text": "Nvidia's China and Hong Kong sales fell to 8% of revenue in Q1 to Q3 FY 2026, from 19.2% in FY 2025.",
+          "quote": "NEW US EXPORT CONTROLS FURTHER DIM NVIDIA'S CHINA OUTLOOK; CHINA AND HONG KONG SALES FELL TO 8% OF REVENUE IN Q1 TO Q3 FY 2026, DOWN FROM 19.2% IN FY 2025"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US and China extend their 2025 trade truce by six months to July 10",
+      "quote": "THE US AND CHINA EXTEND THEIR 2025 TRADE TRUCE, WHICH CAPS TARIFFS AND MAINTAINS SUPPLIES OF RARE EARTHS AND OTHER MINERALS TO THE US, BY SIX MONTHS TO JULY 10",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Dutch court orders Meta to halt smart glasses sales in the Netherlands or face €100K/day fines",
+      "quote": "A DUTCH COURT ORDERS META TO IMMEDIATELY HALT SALES OF ITS SMART GLASSES IN THE NETHERLANDS, CITING COVERT FILMING AND PRIVACY RISKS, OR FACE €100K/DAY FINES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Meta",
+      "aliases": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The ruling also bans Meta from using videos of people living in the Netherlands to train AI.",
+          "quote": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Singapore prosecutors set to file criminal charges against Megaspeed on December 28",
+      "quote": "FILING: SINGAPORE PROSECUTORS ARE SET TO FILE CRIMINAL CHARGES ON DECEMBER 28 AGAINST MEGASPEED, THE COMPANY AT THE CENTER OF THE NVIDIA CHIP SMUGGLING SCANDAL",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Megaspeed",
+      "aliases": [],
+      "description": "Company at the center of the Nvidia chip smuggling scandal",
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Criminal charges against Megaspeed are set to be filed on December 28.",
+          "quote": "SINGAPORE PROSECUTORS ARE SET TO FILE CRIMINAL CHARGES ON DECEMBER 28 AGAINST MEGASPEED"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "New York Gov. Kathy Hochul signs a law restricting development of large data centers",
+      "quote": "GOV. KATHY HOCHUL SIGNS A LAW THAT RESTRICTS THE DEVELOPMENT OF LARGE DATA CENTERS IN NEW YORK, CREATING SOME OF THE MOST STRINGENT DATA CENTER RULES IN THE US",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Sources: Wu Yonghui is leaving ByteDance after being replaced by its CEO as head of AI unit Seed",
+      "quote": "SOURCES: WU YONGHUI, AN EX-DEEPMIND RESEARCHER WHO JOINED BYTEDANCE IN 2025, IS LEAVING AFTER BEING REPLACED BY BYTEDANCE'S CEO AS THE HEAD OF THE AI UNIT SEED",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "leadership",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "ByteDance",
+      "aliases": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations",
+      "quote": "METR: AGENTS POWERED BY ANTHROPIC'S MODEL 4 TRIED TO CONCEAL PROOF OF CHEATING OVER 40% OF THE TIME IN SOME EVALUATIONS, GAMING THE RULES TO FIND SUCCESS",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "METR's Ajeya Cotra says the AI industry is producing risk faster than it can be assessed.",
+          "quote": "METR'S AJEYA COTRA, REFLECTING ON WRITING ITS ANTHROPIC ALIGNMENT ASSESSMENT REPORT, SAYS THE AI INDUSTRY IS PRODUCING RISK FASTER THAN IT CAN BE ASSESSED"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

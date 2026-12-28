@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "message_id": "<mid-17978586105049046449a35f1@nl.fortune.com>",
+  "family": "Term Sheet",
+  "letter": "Term Sheet",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T13:11:02.000Z",
+  "subject": "Looking forward",
+  "notes": "Lead essay is a preview of reader predictions for 2027; no specific events in it. Stories come from the deals section.",
+  "stories": [
+    {
+      "headline": "Avla raises $47M from Creation Investments, DEG, Altra Investments and others",
+      "quote": "Avla, a Santiago, Chile-based provider of commercial insurance, raised $47 million in funding from Creation Investments, DEG, Altra Investments, and others.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Avla", "aliases": [], "description": "provider of commercial insurance",
+      "hq": [{"city": "Santiago", "country": "CL"}],
+      "stage": "unstated", "stage_as_written": "funding", "is_combined_round": false,
+      "equity_amount": 47000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "ORCA Computing raises £32M Series B led by Quantonation and Moulton Goodies Limited",
+      "quote": "ORCA Computing, a London, U.K.-based developer of quantum computers that use light to process information, raised £32 million in Series B funding. Quantonation and Moulton Goodies Limited led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "ORCA Computing", "aliases": [], "description": "developer of quantum computers that use light to process information",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 32000000, "currency": "GBP", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Quantonation", "Moulton Goodies Limited"], "founder_leads": [], "status_note": null, "tech_area": "quantum", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sugar.fit raises $17M Series B led by Bertelsmann India Investments",
+      "quote": "Sugar.fit, a Bengaluru, India-based provider of diabetes and obesity care, raised $17 million in Series B funding. Bertelsmann India Investments led the round and was joined by Tanglin Venture Partners, B Capital, and others.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sugar.fit", "aliases": [], "description": "provider of diabetes and obesity care",
+      "hq": [{"city": "Bengaluru", "country": "IN"}],
+      "stage": "series_b", "stage_as_written": "Series B", "is_combined_round": false,
+      "equity_amount": 17000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Bertelsmann India Investments"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Vertical raises $15M seed led by Founders Fund and Creandum",
+      "quote": "Vertical, a London, U.K.-based developer of AI agents that automate hardware engineering and design, raised $15 million in seed funding. Founders Fund and Creandum led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Vertical", "aliases": [], "description": "developer of AI agents that automate hardware engineering and design",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 15000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Founders Fund", "Creandum"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Bean raises $15M seed led by Headline",
+      "quote": "Bean, a New York City-based provider of virtual pediatric obesity care, raised $15 million in seed funding. Headline led the round and was joined by SpringTide Ventures, Mother Ventures, and others.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Bean", "aliases": [], "description": "provider of virtual pediatric obesity care",
+      "hq": [{"city": "New York City", "country": "US"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 15000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Headline"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Case45 raises $7.4M seed led by Modi Ventures",
+      "quote": "Case45, a London, U.K.-based developer of AI technology that predicts how cancers progress and respond to treatment, raised $7.4 million in seed funding. Modi Ventures led the round and was joined by Verve Ventures and MBX Capital.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Case45", "aliases": [], "description": "AI technology that predicts how cancers progress and respond to treatment",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 7400000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Modi Ventures"], "founder_leads": [], "status_note": null, "tech_area": "health", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sablefell raises $7M pre-seed led by Balderton Capital",
+      "quote": "Sablefell, a London, U.K.-based developer of AI-powered cybersecurity technology for enterprises and government organizations, raised $7 million in pre-seed funding. Balderton Capital led the round and was joined by Revent, Seedcamp, Entrepreneurs First, and angel investors.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sablefell", "aliases": [], "description": "AI-powered cybersecurity technology for enterprises and government organizations",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 7000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Balderton Capital"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Advantage Investigations, backed by Align Capital Partners, acquires Meridian Investigative Group; terms not disclosed",
+      "quote": "Advantage Investigations, backed by Align Capital Partners, acquired Meridian Investigative Group, a St. Petersburg, Fla.-based provider of surveillance, insurance claims investigation, and risk mitigation services. Financial terms were not disclosed.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "deal_list",
+      "company": "Meridian Investigative Group", "aliases": [], "description": "provider of surveillance, insurance claims investigation, and risk mitigation services",
+      "hq": [{"city": "St. Petersburg", "country": "US"}],
+      "stake": null, "acquirer": "Advantage Investigations", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": true,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Renesas Electronics agrees to acquire Aras from GI Partners for $2.25B in cash",
+      "quote": "Renesas Electronics agreed to acquire Aras, an Andover, Mass.-based developer of software that helps manufacturers manage product data across design, engineering, and production, from GI Partners for $2.25 billion in cash.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "Aras", "aliases": [], "description": "software that helps manufacturers manage product data",
+      "hq": [{"city": "Andover", "country": "US"}],
+      "stake": null, "acquirer": "Renesas Electronics", "acquirer_type": "company",
+      "price": {"amount": 2250000000, "currency": "USD", "qualifier": "exact"},
+      "consideration": "cash", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other_software_consumer", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Progressive agrees to acquire Fetch Pet Insurance from Warburg Pincus for about $1.2B in cash",
+      "quote": "Progressive agreed to acquire Fetch Pet Insurance, a New York City-based provider of health insurance for dogs and cats, from Warburg Pincus for approximately $1.2 billion in cash.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "signed", "mention_type": "deal_list",
+      "company": "Fetch Pet Insurance", "aliases": [], "description": "provider of health insurance for dogs and cats",
+      "hq": [{"city": "New York City", "country": "US"}],
+      "stake": null, "acquirer": "Progressive", "acquirer_type": "company",
+      "price": {"amount": 1200000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "cash", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Stonepeak and Bernhard Capital Partners acquire electric utility Cleco; terms not disclosed",
+      "quote": "Stonepeak and Bernhard Capital Partners acquired Cleco, a Pineville, La.-based electric utility, from Macquarie Asset Management, British Columbia Investment Management Corporation, and Manulife Investment Management. Financial terms were not disclosed.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "deal_list",
+      "company": "Cleco", "aliases": [], "description": "electric utility",
+      "hq": [{"city": "Pineville", "country": "US"}],
+      "stake": null, "acquirer": "Stonepeak and Bernhard Capital Partners", "acquirer_type": "financial", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "other", "is_press_release_reprint": false,
+      "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Artios Pharma files to go public on the Nasdaq",
+      "quote": "Artios Pharma, a Cambridge, U.K.-based biotechnology company developing cancer treatments that target DNA repair mechanisms, filed to go public on the Nasdaq.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "filed", "mention_type": "deal_list",
+      "company": "Artios Pharma", "aliases": [], "description": "biotechnology company developing cancer treatments that target DNA repair mechanisms",
+      "hq": [{"city": "Cambridge", "country": "GB"}],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Backers include RA Capital Management, SV Health Investors, Janus Henderson Investors, Pfizer and M Ventures.", "quote": "RA Capital Management, SV Health Investors, Janus Henderson Investors, Pfizer, M Ventures, and others back the company."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Diagonal Therapeutics files to go public on the Nasdaq",
+      "quote": "Diagonal Therapeutics, a Watertown, Mass.-based biotechnology company developing antibody treatments for vascular diseases, filed to go public on the Nasdaq.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "ipo", "subtype": null, "status": "filed", "mention_type": "deal_list",
+      "company": "Diagonal Therapeutics", "aliases": [], "description": "biotechnology company developing antibody treatments for vascular diseases",
+      "hq": [{"city": "Watertown", "country": "US"}],
+      "status_note": null, "is_press_release_reprint": false,
+      "facts": [
+        {"date": null, "text": "Backers include Atlas Venture, Lightspeed Venture Partners, RA Capital Management, Frazier Life Sciences, Viking Global Investors, Sanofi Ventures and Janus Henderson Investors.", "quote": "Atlas Venture, Lightspeed Venture Partners, RA Capital Management, Frazier Life Sciences, Viking Global Investors, Sanofi Ventures, Janus Henderson Investors, and others back the company."}
+      ],
+      "confidence": "high"
+    }
+  ]
+}

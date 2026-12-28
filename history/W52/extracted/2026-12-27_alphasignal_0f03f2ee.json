@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a2b82afc3a-a447f4c2-d6bf-4641-8ae1-d410ab5d7127-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-27",
+  "sent_at": "2026-12-27T15:42:34.000Z",
+  "subject": "💻 Why 2027 can be the breakout year for local AI",
+  "notes": "Sunday deep-dive essay on local AI models (Inkling 2 Mini, Muse Glimmer 1.5, Qwen4-35B-A3B cited as technical examples). No funding rounds, acquisitions, IPOs, funds, model price changes or news stories in the issue.",
+  "stories": []
+}

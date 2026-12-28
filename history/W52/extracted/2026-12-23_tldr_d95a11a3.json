@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2a3090cc2-14c887c5-5aeb-4d49-b71c-ac8357ce46e6-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-23",
+  "sent_at": "2026-12-23T13:13:29.000Z",
+  "subject": "GPT-6.2 Cyber debuts 🛡️, AI attack takes Ivanti offline 🚨, 1M sandboxes in 28 seconds ⚡",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "SAP in exclusive discussions to buy business-planning software startup Pigment",
+      "quote": "SAP has entered exclusive discussions to buy business-planning software startup Pigment, with the deal expected to close in the first half of 2027.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "in_talks",
+      "mention_type": "story",
+      "company": "Pigment",
+      "aliases": [],
+      "description": "Business-planning software startup",
+      "hq": [],
+      "stake": null,
+      "acquirer": "SAP",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "other_software_consumer",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Deal expected to close in the first half of 2027",
+          "quote": "with the deal expected to close in the first half of 2027"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI introduces GPT-6.2 Cyber for authorized offensive security research",
+      "quote": "OpenAI is introducing GPT‑6.2 Cyber for authorized offensive security research and expanding access to cyber-capable models through its Daybreak programs.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI-reported benchmark results for GPT-6.2 Cyber",
+          "quote": "OpenAI reports that GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of ExploitBench Plus cases and completed 100% of RemoteExploitBench tasks at maximum reasoning effort."
+        },
+        {
+          "date": null,
+          "text": "Access limited to selected customers and approved testers",
+          "quote": "Access is limited to selected customers and approved testers, with safeguards against misuse."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ivanti suspends cloud ITSM environments after AI-powered cyberattack",
+      "quote": "Ivanti suspended all its cloud-based IT service management environments after an AI-powered cyberattack spread beyond its Washington data center.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Ivanti",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Earlier containment attempts failed",
+          "quote": "Earlier attempts to contain the attack through VPN restrictions and service lockouts failed."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Italy's competition authority investigates Google and Microsoft over subscription changes",
+      "quote": "Italy's competition authority has opened separate investigations into Google and Microsoft over unilateral changes to their subscription services.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Microsoft"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Regulators also examining disclosure of usage limits on paid Gemini subscriptions",
+          "quote": "Regulators are also examining whether Google adequately discloses usage limits on paid Gemini subscriptions."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

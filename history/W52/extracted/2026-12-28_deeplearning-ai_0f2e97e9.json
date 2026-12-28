@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "message_id": "<1798428350432.cea388a5-b7d1-414e-aaf5-0135fc64950b@bf54x.hubspotemail.net>",
+  "family": "DeepLearning.AI",
+  "letter": "DeepLearning.AI",
+  "issue_date": "2026-12-28",
+  "sent_at": "2026-12-28T03:26:00.000Z",
+  "subject": "2026 in Review: Decision Models, Software Factories, Mathematics Breakthroughs and More",
+  "notes": "Year-in-review special issue (The Batch, dated December 27, 2026): every item is a look back at 2026, so deals are marked recap. Most events carry a month at best, so story_date is null.",
+  "stories": [
+    {
+      "headline": "Jeff Bezos's Project Prometheus raised $12 billion",
+      "quote": "Jeff Bezos’s Project Prometheus also entered the game, raising $12 billion; it hopes to build an “artificial general engineer” for physical AI.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Project Prometheus",
+      "aliases": [],
+      "description": "Hopes to build an \"artificial general engineer\" for physical AI",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 12000000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Meta acquired Assured Robot Intelligence",
+      "quote": "Meanwhile, Meta acquired Assured Robot Intelligence , a startup developing models for humanoid robots.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "mention_type": "passing",
+      "company": "Assured Robot Intelligence",
+      "aliases": [],
+      "description": "Startup developing models for humanoid robots",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Meta",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "AMD acquired World Labs for a reported $8.2 billion",
+      "quote": "Soon after, World Labs launched a pay-as-you-go API for its Atlas world model before AMD acquired the startup for a reported $8.2 billion; AMD kept up the buying spree this month when it acquired robot-simulation developer Robotec.ai .",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "mention_type": "passing",
+      "company": "World Labs",
+      "aliases": [],
+      "description": "Startup behind the Atlas world model",
+      "hq": [],
+      "stake": null,
+      "acquirer": "AMD",
+      "acquirer_type": "company",
+      "price": {"amount": 8200000000, "currency": "USD", "qualifier": "about"},
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": "reported price",
+      "tech_area": "ai_infrastructure",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "AMD acquired robot-simulation developer Robotec.ai in December",
+      "quote": "AMD kept up the buying spree this month when it acquired robot-simulation developer Robotec.ai .",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "mention_type": "passing",
+      "company": "Robotec.ai",
+      "aliases": [],
+      "description": "Robot-simulation developer",
+      "hq": [],
+      "stake": null,
+      "acquirer": "AMD",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "robotics_manufacturing",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Meta purchased Moltbook, the social network for OpenClaw bots",
+      "quote": "Not long after, Meta purchased Moltbook, the social network created for OpenClaw bots.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "acquisition",
+      "subtype": null,
+      "status": "completed",
+      "mention_type": "passing",
+      "company": "Moltbook",
+      "aliases": [],
+      "description": "The social network created for OpenClaw bots",
+      "hq": [],
+      "stake": null,
+      "acquirer": "Meta",
+      "acquirer_type": "company",
+      "price": null,
+      "consideration": "unstated",
+      "confirmed_by_company": false,
+      "is_pe_buy_and_build": false,
+      "status_note": null,
+      "tech_area": "ai_applications",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Decision models took off in 2026 after TypeSafe AI released Jev",
+      "quote": "The decision-model wave started when TypeSafe AI released Jev , a decision model built to maximize intelligence per dollar.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TypeSafe AI",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Vals.ai found Jev could match GPT-6 Astra on a small, well-defined task at up to 194 times the speed and as little as 1/498th the cost.",
+          "quote": "Vals.ai's evaluation found that Jev could match GPT-6 Astra on a small, well-defined task at up to 194 times the speed and as little as 1/498th the cost."
+        },
+        {
+          "date": null,
+          "text": "OpenAI, Google, AWS, Microsoft and Perplexity followed with their own decision models.",
+          "quote": "OpenAI, Google, AWS, Microsoft, and Perplexity soon followed with decision models of their own."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AI-assisted proofs reshaped mathematics; OpenAI released 722 papers of proofs",
+      "quote": "In what critics called “the mathocalypse,” OpenAI released 722 papers of proofs and partial proofs of math problems to GitHub.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "OpenAI contributed $5 million to a Simons Foundation initiative for researchers building on the AI-generated papers.",
+          "quote": "Following the announcement, the company contributed $5 million toward an initiative at the Simons Foundation to assist researchers who explore and build on findings from these AI-generated papers."
+        },
+        {
+          "date": null,
+          "text": "An AI-assisted proof claimed finite-time blow-up for the unforced Navier-Stokes equations; not yet independently verified.",
+          "quote": "posted an AI-assisted proof claiming that the unforced Navier-Stokes equations can blow up in finite time, a claimed resolution, not yet independently verified, of a Millennium Prize Problem."
+        },
+        {
+          "date": null,
+          "text": "Alpöge announced a proof of the Riemann hypothesis.",
+          "quote": "Shortly after, Alpöge announced a proof of the Riemann hypothesis ."
+        },
+        {
+          "date": null,
+          "text": "Academics founded The Association for Human Mathematics, with over 1,300 members.",
+          "quote": "The group, which counts over 1,300 members, refuses to work with AI corporations and pledges to limit use of AI in its members’ work."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic released Claude Conjectures catalog and a grant program of up to $100 million",
+      "quote": "It also announced a grant program offering up to $100 million to scientists who test the conjectures in lab experiments.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "In December Anthropic's molecular biology team released Claude Conjectures, several hundred research candidates generated from public genomics data.",
+          "quote": "In December, the molecular biology team at Anthropic released an open catalog it calls Claude Conjectures, a curated set of several hundred research candidates drawn from tens of thousands that its Claude agents generated from public genomics data"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NSA and frontier AI labs warned companies to migrate to post-quantum cryptography more urgently",
+      "quote": "In December, the National Security Agency and frontier AI labs warned that companies need to migrate to post-quantum systems more urgently because AI has the potential to break puzzles used to secure digital systems.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "National Security Agency",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI disbanded its standalone robotics team in November",
+      "quote": "In November, OpenAI disbanded the team and reassigned staff into its main research and applied groups, stating it now believes its general-purpose frontier models can run robots directly.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "OpenAI",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "In September Sam Altman confirmed OpenAI was considering building humanoids.",
+          "quote": "In September, CEO Sam Altman confirmed that the company was considering building humanoids."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US FCC effectively banned imports of new foreign-made humanoids and robot dogs; China responded with export controls",
+      "quote": "But in July, the U.S. Federal Communications Commission effectively banned imports of new foreign-made humanoids and robot dogs, warning that foreign governments could commandeer them remotely or use them for surveillance.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "U.S. Federal Communications Commission",
+      "aliases": ["FCC"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Beijing responded with export controls effective at the end of the year covering robot hardware and robotics software.",
+          "quote": "Beijing responded with export controls, effective at the end of the year, covering heavy-legged robots, high-torque joints, dexterous-hand technology, and robotics software such as operating and model-training systems."
+        },
+        {
+          "date": null,
+          "text": "97 percent of roughly 19,100 humanoids shipped globally in the first half of 2026 were built in China.",
+          "quote": "The vast majority of the world’s humanoids are still built in China, a whopping 97 percent of the roughly 19,100 units shipped globally in the first half of 2026."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Waymo suspended freeway rides after California regulators barred its robotaxis from state freeways",
+      "quote": "Waymo recently suspended freeway rides across its markets after California regulators barred its robotaxis from state freeways.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "passing",
+      "company": "Waymo",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI brought Dots personal agents to ChatGPT Plus subscribers in early December",
+      "quote": "Early in December, OpenAI brought Dots to ChatGPT Plus subscribers . Fronted by friendly avatars, Dots are always-on agents that can reply to emails, book tables for dinner, and order groceries.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Meta's Muse Agent got a physical device, the Muse Charm, in early December.",
+          "quote": "In early December, Meta's Muse Agent got a physical form in the Muse Charm , a smooth, portable square that can be kept in a pocket or clipped onto a bag."
+        },
+        {
+          "date": null,
+          "text": "Gemini was revamped in mid-December to allow one ongoing conversation with its agent.",
+          "quote": "In mid-December, Gemini got a big revamp that lets users have one ongoing conversation with its agent."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Coding agents multiplied into software factories; Warp launched Warp Factories closed beta in August",
+      "quote": "In August, Warp, which makes software for developers, launched a closed beta of Warp Factories , a service that lets companies build and run their own software factories in the cloud.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "recap",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Warp",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "In February, 16 parallel Claude instances wrote a 100,000-line C compiler for just under $20,000.",
+          "quote": "In February, 16 instances of Claude, working in parallel and largely on their own, wrote a 100,000-line C compiler for just under $20,000."
+        },
+        {
+          "date": null,
+          "text": "In August agents made more than 70 percent of pull requests at Uber.",
+          "quote": "The same month, agents made more than 70 percent of pull requests at Uber, where other agents review code, fix failed builds, and sort incoming alerts."
+        },
+        {
+          "date": null,
+          "text": "METR: top models reached a 50 percent time horizon of up to 27 hours on automatically checkable tasks.",
+          "quote": "METR research says that top models reached a 50 percent time horizon of up to 27 hours on automatically checkable tasks"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a29e11b24e-e820fabc-f067-4e11-b127-261f60f12c06-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-22",
+  "sent_at": "2026-12-22T14:04:49.000Z",
+  "subject": "OpenAI GPT-Ada slashed a $100M hardware bill down to $28M",
+  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. Sponsor blocks (Multiverse Computing, CoreWeave, Verda) ignored. The $100M and $28M figures are a hardware bill, not a raise.",
+  "stories": [
+    {
+      "headline": "Anthropic keeps API prices unchanged for Claude Opus 5.6 and Sonnet 5.6",
+      "quote": "API pricing is unchanged. Opus stays at $4/$20 per million tokens, Sonnet at $2/$10.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Opus 5.6 API price is $4/$20 per million tokens, unchanged.",
+          "quote": "API pricing is unchanged. Opus stays at $4/$20 per million tokens, Sonnet at $2/$10."
+        },
+        {
+          "date": null,
+          "text": "Sonnet 5.6 API price is $2/$10 per million tokens, unchanged.",
+          "quote": "API pricing is unchanged. Opus stays at $4/$20 per million tokens, Sonnet at $2/$10."
+        },
+        {
+          "date": null,
+          "text": "Sonnet 5.6 is said to beat Opus 5.5 at coding at half the price.",
+          "quote": "The big story: Sonnet 5.6 now beats the old Opus 5.5 at coding, at"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "quote": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with stronger coding and analysis",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Sonnet 5.6 is the new free-tier default.",
+          "quote": "is the new free-tier default. It fixed"
+        },
+        {
+          "date": null,
+          "text": "Both models are available in the Claude apps and the API.",
+          "quote": "Both models are live now across Claude apps and the API."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI launches the Voyager early-access programme with GPT-Ada as its first model",
+      "quote": "OpenAI launches GPT-Ada, a frontier model that cut a $100M hardware bill by 72%",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Voyager gives select organizations early access to frontier models before public release.",
+          "quote": ", a program giving select organizations early access to frontier models before they go public. The first model is"
+        },
+        {
+          "date": null,
+          "text": "GPT-Ada is said to have potentially cut a $100M hardware bill to $28M.",
+          "quote": "Potentially cut a $100M hardware bill down to"
+        },
+        {
+          "date": null,
+          "text": "GPT-Ada is available through Codex or the API; access is by application.",
+          "quote": "You can access GPT-Ada through Codex or the API. The open-source JS engine, jillclimb, is already available to explore."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google releases an Antigravity mobile app for Android and iOS",
+      "quote": "Google ships Antigravity mobile app to build and manage AI agents on the go",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The app is on the Play Store and App Store, but not yet in the EU, UK or Switzerland.",
+          "quote": "Available on Play Store and App Store now, though not yet in the EU, UK, or Switzerland."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

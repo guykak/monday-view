@@ -1,0 +1,144 @@
+{
+  "checks": [
+    {
+      "id": "c001",
+      "block": 1,
+      "kind": "dots",
+      "item": "Sablefell",
+      "event_id": "round:sablefell:2026-12-21",
+      "event_ref": "round:sablefell",
+      "verdict": "pass",
+      "evidence": "Sifted: \"London-based Sablefell, a cybersecurity company which builds autonomous AI models, raised $7m in pre-seed funding.\" Term Sheet: \"Sablefell, a London, U.K.-based developer of AI-powered cybersecurity technology ... raised $7 million in pre-seed funding.\"",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c002",
+      "block": 1,
+      "kind": "number",
+      "item": "Sablefell",
+      "event_id": "round:sablefell:2026-12-21",
+      "event_ref": "round:sablefell",
+      "verdict": "pass",
+      "evidence": "London-based Sablefell, a cybersecurity company which builds autonomous AI models, raised $7m in pre-seed funding. Balderton led the round, joined by investors including Revent, Seedcamp and Entrepreneurs First.",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c003",
+      "block": 1,
+      "kind": "number",
+      "item": "Sablefell",
+      "event_id": "round:sablefell:2026-12-21",
+      "event_ref": "round:sablefell",
+      "verdict": "pass",
+      "evidence": "Balderton Capital led the round and was joined by Revent, Seedcamp, Entrepreneurs First, and angel investors.",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c004",
+      "block": 1,
+      "kind": "number",
+      "item": "Sablefell",
+      "event_id": "round:sablefell:2026-12-21",
+      "event_ref": "round:sablefell",
+      "verdict": "pass",
+      "evidence": "Sablefell, a London, U.K.-based developer of AI-powered cybersecurity technology for enterprises and government organizations, raised $7 million in pre-seed funding.",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c005",
+      "block": 2,
+      "kind": "dots",
+      "item": "Desert Ant Labs",
+      "event_id": "round:desert-ant-labs:2026-12-21",
+      "event_ref": "round:desert ant labs",
+      "verdict": "pass",
+      "evidence": "Techmeme: \"AMSTERDAM-BASED DESERT ANT LABS, WHICH BUILDS COMPACT ON-DEVICE AI MODELS ... RAISED A €21M SEED LED BY PLURAL AND RELENTLESS\". Term Sheet: \"Desert Ant Labs, an Amsterdam, Netherlands-based developer of AI models ... raised €21 million in seed funding\"",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c006",
+      "block": 2,
+      "kind": "number",
+      "item": "Desert Ant Labs",
+      "event_id": "round:desert-ant-labs:2026-12-21",
+      "event_ref": "round:desert ant labs",
+      "verdict": "pass",
+      "evidence": "Desert Ant Labs, an Amsterdam, Netherlands-based developer of AI models that run directly on phones and computers rather than relying on cloud infrastructure, raised €21 million in seed funding led by Plural and Relentless.",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c007",
+      "block": 4,
+      "kind": "number",
+      "item": "Fetch Pet Insurance",
+      "event_id": "acquisition:fetch-pet-insurance:2026-12-21",
+      "event_ref": "acquisition:fetch pet insurance",
+      "verdict": "pass",
+      "evidence": "Progressive agreed to acquire Fetch Pet Insurance, a New York City-based provider of health insurance for dogs and cats, from Warburg Pincus for approximately $1.2 billion in cash.",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c008",
+      "block": 4,
+      "kind": "number",
+      "item": "Cars.com",
+      "event_id": "acquisition:cars-com:2026-12-21",
+      "event_ref": "acquisition:cars.com",
+      "verdict": "pass",
+      "evidence": "CAPITAL ONE AGREES TO ACQUIRE CARS.COM FOR ~$993M IN CASH, PAYING $17 PER SHARE, SET TO CLOSE IN Q1 2027",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c009",
+      "block": 4,
+      "kind": "number",
+      "item": "OpenHands",
+      "event_id": "acquisition:openhands:2026-12-21",
+      "event_ref": "acquisition:openhands",
+      "verdict": "pass",
+      "evidence": "AI TRAINING DATA STARTUP MICRO1 AGREES TO ACQUIRE AI CODING STARTUP OPENHANDS FOR $100M+, PAID MOSTLY IN STOCK THAT VALUES MICRO1 AT $8B",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    },
+    {
+      "id": "c010",
+      "block": 4,
+      "kind": "number",
+      "item": "Pigment",
+      "event_id": "acquisition:pigment:2026-12-23",
+      "event_ref": "acquisition:pigment",
+      "verdict": "pass",
+      "evidence": "Sifted: \"Software giant SAP is in talks to buy Paris-based Pigment, an autonomous AI-powered platform for business planning.\" TLDR: \"SAP has entered exclusive discussions to buy business-planning software startup Pigment, with the deal expected to close in the first half of 2027.\"",
+      "problem": null,
+      "action": "none",
+      "fix": null
+    }
+  ],
+  "tags": [
+    {
+      "company": "Desert Ant Labs",
+      "tech_area": "ai_infrastructure",
+      "verdict": "fail",
+      "note": "Judgement call. Both issues describe a developer of AI models (Techmeme: \"builds compact on-device AI models for phones, laptops, and robotics\"; Term Sheet: \"AI models that run directly on phones and computers rather than relying on cloud infrastructure\"). That is a model maker, and Term Sheet sets it against infrastructure; a models tag would fit better if the tag list has one. The tag list itself was not available to this check."
+    }
+  ],
+  "messages_opened": 6,
+  "summary": "All 10 checks pass against the 6 source issues opened: figures, stages, HQs, lead investors and deal status match, and the Pigment deal is correctly shown as talks, not signed. The one sample tag (Desert Ant Labs as ai_infrastructure) is marked fail as a judgement call, because both issues describe a maker of on-device AI models, not infrastructure."
+}

@@ -1,0 +1,47 @@
+{
+ "_note": "The editor's words for W52. Every figure is tied to a quote held in the extraction; guards.check_editorial verifies it.",
+ "headline": "A quiet year-end week: the most widely carried item was Sablefell's $7m pre-seed, and Europe's early-stage money was spread across AI applications, health, fintech and software.",
+ "context_note": "Year-end week with fewer issues than usual, so no comparison with previous weeks.",
+ "block1": {
+  "company": "Sablefell",
+  "event_type": "round",
+  "title": "Sablefell raises a $7m pre-seed",
+  "facts": [
+   {
+    "date": "2026-12-21",
+    "text": "Sifted: London-based Sablefell, a cybersecurity company that builds autonomous AI models, raised $7m in pre-seed funding.",
+    "sources": [
+     {
+      "file": "2026-12-21_sifted_8f2279b1.json",
+      "quote": "London-based Sablefell, a cybersecurity company which builds autonomous AI models, raised $7m in pre-seed funding."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Balderton led the round, joined by Revent, Seedcamp, Entrepreneurs First and angel investors.",
+    "sources": [
+     {
+      "file": "2026-12-21_term-sheet_4eed78a2.json",
+      "quote": "Balderton Capital led the round and was joined by Revent, Seedcamp, Entrepreneurs First, and angel investors."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Term Sheet describes the product as AI-powered cybersecurity technology for enterprises and government organizations.",
+    "sources": [
+     {
+      "file": "2026-12-21_term-sheet_4eed78a2.json",
+      "quote": "a London, U.K.-based developer of AI-powered cybersecurity technology for enterprises and government organizations"
+     }
+    ]
+   }
+  ],
+  "for_us": "a small round that leads the week only because little else was reported over the holidays. Both sources carry it as a deal-list entry; neither reports a valuation, customers or revenue."
+ },
+ "block5": null,
+ "block4_notes": {},
+ "fund_notes": {},
+ "descriptions": {}
+}

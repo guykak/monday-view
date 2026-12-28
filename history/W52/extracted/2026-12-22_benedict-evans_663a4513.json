@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "message_id": "<b98e2de85f03865f1d38de74f.529cc53ee0.20261222150229.e50e8ecb06.85a1288e@mail53.suw13.rsgsv.net>",
+  "family": "Benedict Evans",
+  "letter": "Benedict Evans",
+  "issue_date": "2026-12-22",
+  "sent_at": "2026-12-22T15:06:21.000Z",
+  "subject": "Benedict's Newsletter: No. 674",
+  "notes": "Free edition dated Sunday 20 Dec 2026, sent 22 Dec. Sponsor block (Larridin) ignored. Only one funding item (Ramp); the rest are top news stories.",
+  "stories": [
+    {
+      "headline": "Ramp raised at a $78 billion valuation",
+      "quote": "FinTech Ramp raised at $78 billion and published an essay on how AI is changing the speed of its operations.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Ramp",
+      "aliases": [],
+      "description": "FinTech",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": "USD",
+      "amount_qualifier": null,
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {"amount": 78000000000, "currency": "USD", "qualifier": "exact"},
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "OpenAI launched Skydive, real-time AI computer use in ChatGPT",
+      "quote": "Open AI blew a lot of people’s minds this week with Skydive, which enables real-time AI computer use - you sit in front of your computer and talk to ChatGPT, telling it what to do with all of the legacy apps, websites, and services on your PC.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["Open AI"],
+      "facts": [
+        {
+          "date": null,
+          "text": "Skydive requires the $100/month plan, which gives 5 hours a week.",
+          "quote": "And, what happens when you don’t need to be on the $100/month plan to do anything of this? Even that only gets you 5 hours a week - this really is a demo."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic will no longer allow its models to be used for LLM research, citing safety",
+      "quote": "More consequentially, perhaps, Anthropic has decided it will no longer allow people to use its models to do LLM research, on safety grounds, prompting outrage in Silicon Valley.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Dario Amodei said in an interview that he has been writing some of the state laws to regulate AI.",
+          "quote": "Anthropic CEO Dario Amodei gave a one-hour interview in which, among other things, he said that he’s been writing some of the state laws to regulate AI (see below), and claimed that Jensen Huang and Mark Zuckerberg don’t understand how AI works."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FT: Nvidia gave Amazon 365-day and Meta 90-day payment terms; Bloomberg: Nvidia wants a revenue share in SE Asia leasing",
+      "quote": "The FT reports that Nvidia has been giving Amazon 365 day payment terms for its products and Meta 90 days, despite stating in its financial filings that customers pay on delivery.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Bloomberg reports Nvidia wants a revenue share in its new SE Asia leasing model.",
+          "quote": "Meanwhile, Bloomberg has details on Nvidia’s thinking for its new SE Asia leasing model: it wants a revenue share."
+        },
+        {
+          "date": null,
+          "text": "California police recovered two stolen trucks carrying $200m of Nvidia GPUs.",
+          "quote": "California police recovered two trucks that had been stolen with $200m of Nvidia GPUs inside them."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Oracle must refund $13.3bn to Chinese customers after tightened US chip sanctions",
+      "quote": "Part of the blowback from Trump’s tightened-up chip sanctions is that Oracle has to refund $13.3bn to Chinese customers who prepaid for cloud data centre capacity.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Oracle",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic starts financing some of its data centre providers; booked over $1 billion in interest income in 12 months",
+      "quote": "And new to the party, Anthropic, which has so much money it booked over $1 billion in interest income in the last 12 months, is now starting to finance some of its data centre providers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Mercor suffers a breach; Google and OpenAI cut it off",
+      "quote": "it appears that Mercor, a $20bn training data provider to the AI industry, has had some kind of fundamental breach that prompted both Google and OpenAI to cut it off.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Mercor",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Mercor is described as a $20bn training data provider to the AI industry.",
+          "quote": "Mercor, a $20bn training data provider to the AI industry"
+        },
+        {
+          "date": null,
+          "text": "Other breaches reported: Woolworths, the French finance ministry, Allstate and US government agencies.",
+          "quote": "The Australian supermarket Woolworths will be offline for weeks and Australian farmers are pouring milk down the drain, the French finance ministry and the American insurer Allstate were hacked, along with a bunch of US government agencies"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "US FTC and DoJ say acquihire-style transactions should require their review",
+      "quote": "Now the US FTC and DoJ have finally caught up, and said that any such transactions should require their overview (though of course whether that gets through the courts without new primary legislation is a whole other question).",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "US FTC and DoJ",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "FTC fined Google $1bn for deploying AI Overviews and Gemini to schools without parental consent",
+      "quote": "The FTC fined Google $1bn for deploying AI Overviews and Gemini to schools without parental consent.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

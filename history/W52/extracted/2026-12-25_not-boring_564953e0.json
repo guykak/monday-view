@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "message_id": "<20261225132343.3.90fb56a7502cd69c@mg-d0.substack.com>",
+  "family": "Not Boring",
+  "letter": "Not Boring",
+  "issue_date": "2026-12-25",
+  "sent_at": "2026-12-25T13:23:43.000Z",
+  "subject": "Weekly Dose of Optimism #225",
+  "notes": "No funding rounds, acquisitions, funds or pricing in the editorial text. The sponsor block (Titan) names a $1.15B sale of Unnatural and a $7.5B OpenRouter exit; ignored as ad content.",
+  "stories": [
+    {
+      "headline": "SpaceX recovers both stages of Starship Flight 16, first full recovery of an orbital launch system",
+      "quote": "It’s the first time in history that both stages of an orbital rocket have been recovered in full.",
+      "story_date": "2026-12-22",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": "Orbital rocket and Starlink satellite company",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-21",
+          "text": "Starship Flight 16 lifted off from Starbase, Texas; the launch tower caught the first Version 3 Super Heavy booster.",
+          "quote": "On Monday, Starship Flight 16 lifted off from Starbase, Texas. Six and a half minutes later, the launch tower caught its first Version 3 Super Heavy booster cleanly in its chopsticks."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Ship 43 upper stage deployed 24 Starlink satellites, orbited 22.5 hours and was caught by the same launch tower.",
+          "quote": "deployed 24 next-gen Starlink satellites, and spent 22.5 hours circling the Earth before dropping back out of the sky on Tuesday and settling almost boringly gently into the arms of the exact same launch tower"
+        },
+        {
+          "date": null,
+          "text": "Next steps next year: Florida launches from Kennedy Space Center as soon as late January, in-space propellant transfer, Artemis III.",
+          "quote": "The next steps for Starship, next year, will be Florida launches from Kennedy Space Center (as soon as late January), in-space propellant transfer, and the Artemis III Moon Mission."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Neuralink says Blindsight is ready for its first human implant; FDA approval still needed",
+      "quote": "Elon Musk attempted to one-up Elon Musk by announcing that Neuralink’s Blindsight is ready for its first human implant.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Neuralink",
+      "aliases": [],
+      "description": "Brain implant that stimulates the visual cortex directly",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Neuralink holds FDA Breakthrough Device Designation for Blindsight and says it has run in monkeys for five years.",
+          "quote": "Neuralink already holds FDA Breakthrough Device Designation for Blindsight and says it has been running successfully in monkeys for five years."
+        },
+        {
+          "date": null,
+          "text": "FDA approval is still needed.",
+          "quote": "We still need FDA approval, so let’s … see … what you got, FDA."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ruxandra Teslo and IFP launch Clinical Trial Abundance initiative",
+      "quote": "Fortunately, Ruxandra Teslo and IFP have a plan to fix trials: Clinical Trial Abundance.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Clinical Trial Abundance",
+      "aliases": ["CTA"],
+      "description": "Initiative to modernize clinical trial infrastructure",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Clinical trials consume on average three-quarters of the drug development timeline and cost around $1 billion per approved drug.",
+          "quote": "Clinical trials remain a very large bottleneck in drug development, on average consuming three-quarters of the timeline and costing around $1 billion per approved drug."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FDA proposes first major overhaul of clinical trial regulations in nearly 40 years; Expedited IND pilot underway",
+      "quote": "the FDA proposed a sweeping new rule that would cut significant chunks of the red tape burdening clinical trials now.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "FDA",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "If adopted, the rule would be the first major overhaul of these regulations in nearly 40 years.",
+          "quote": "If adopted, it would mark the first major overhaul of these regulations in nearly 40 years."
+        },
+        {
+          "date": null,
+          "text": "Expedited IND pilot for streamlined Phase I trials, part of Operation TrialBlazer, is underway with nine sponsor-institution pairs.",
+          "quote": "It also announced its Expedited Investigational New Drug (IND) pilot for streamlined Phase I trials, part of Operation TrialBlazer, is officially underway, with nine pairs of sponsors and research institutions selected."
+        },
+        {
+          "date": null,
+          "text": "PDUFA reauthorization is due in 2027.",
+          "quote": "the 2027 reauthorization of the Prescription Drug User Fee Act (PDUFA), the “must-pass” law Congress renews every five years to fund nearly half of FDA drug reviews."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FDA accepts Merck and Moderna's individualized mRNA cancer vaccine application with Priority Review",
+      "quote": "On Tuesday, Merck and Moderna announced that the FDA formally accepted their Biologics License Application and granted Priority Review for resected stage IIB–IV melanoma, setting a decision date of June 28, 2027.",
+      "story_date": "2026-12-22",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Merck and Moderna",
+      "aliases": ["Merck", "Moderna"],
+      "description": "Individualized mRNA cancer vaccine intismeran autogene, paired with Keytruda",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2027-06-28",
+          "text": "FDA decision date set for June 28, 2027.",
+          "quote": "granted Priority Review for resected stage IIB–IV melanoma, setting a decision date of June 28, 2027."
+        },
+        {
+          "date": null,
+          "text": "Phase 3 melanoma trial of 1,137 patients showed a 42% cut in risk of recurrence or death versus Keytruda alone.",
+          "quote": "cut the risk of cancer recurrence or death by 42% versus Keytruda alone (and by 58% once patients got past the initial six-month immunization window)"
+        },
+        {
+          "date": null,
+          "text": "If approved, it would be the first FDA-approved individualized mRNA cancer therapy.",
+          "quote": "If approved, it will be the first FDA-approved individualized mRNA cancer therapy in history."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "FDA granted accelerated approval to Kite and Gilead's CAR-T therapy Zenddmya for multiple myeloma.",
+          "quote": "on Monday the FDA also granted accelerated approval to Kite and Gilead’s single-infusion CAR-T therapy Zenddmya for multiple myeloma."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FDA accepts Compass Pathways' application for synthetic psilocybin COMP360 with Priority Review and expedited review",
+      "quote": "On Wednesday, Compass announced that the FDA accepted its New Drug Application for COMP360, a proprietary synthetic form of psilocybin, for treatment-resistant depression (TRD).",
+      "story_date": "2026-12-23",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Compass Pathways",
+      "aliases": ["Compass"],
+      "description": "Public psychedelics company developing synthetic psilocybin COMP360",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2027-07-04",
+          "text": "Priority Review target date of July 4, 2027; FDA plans to act early under an expedited review because of a National Priority Voucher.",
+          "quote": "Not only did COMP360 earn Priority Review with a customary six-month target date of July 4, 2027"
+        },
+        {
+          "date": null,
+          "text": "FDA flagged no potential review issues and does not currently plan an advisory committee meeting.",
+          "quote": "the agency flagged no potential review issues and doesn’t currently plan to hold an advisory committee meeting."
+        },
+        {
+          "date": null,
+          "text": "Filing backed by more than 1,000 participants across two Phase 3 trials and a Phase 2b study.",
+          "quote": "The filing is backed by more than 1,000 participants across two Phase 3 trials and a Phase 2b study, all of which hit their primary endpoints"
+        },
+        {
+          "date": null,
+          "text": "DEA must reschedule COMP360 out of Schedule I after FDA approval before clinics can prescribe it.",
+          "quote": "the DEA will need to reschedule COMP360 out of Schedule I (where, if I might be so bold, psilocybin should never have been in the first place) before clinics can prescribe it."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Compass Pathways became the first public psychedelics company in the U.S. in 2020 (context)",
+      "quote": "Way back in November 2020 (an entire lifetime ago in Not Boring years) I wrote The Magic of Mushrooms about Compass Pathways right after it became the first public psychedelics company in the U.S.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "listed",
+      "mention_type": "passing",
+      "company": "Compass Pathways",
+      "aliases": ["Compass"],
+      "description": "Public psychedelics company developing synthetic psilocybin COMP360",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "At the time of listing, Compass had not finished Phase 2b trials.",
+          "quote": "At the time, Compass hadn’t even finished Phase 2b trials yet"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

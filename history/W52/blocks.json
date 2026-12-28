@@ -1,0 +1,320 @@
+{
+ "week": {
+  "monday": "2026-12-21",
+  "sunday": "2026-12-27",
+  "iso_week": 52,
+  "iso_year": 2026,
+  "label": "21–27 Dec 2026"
+ },
+ "headline": "A quiet year-end week: the most widely carried item was Sablefell's $7m pre-seed, and Europe's early-stage money was spread across AI applications, health, fintech and software.",
+ "block1": {
+  "id": "round:sablefell:2026-12-21",
+  "company": "Sablefell",
+  "event_type": "round",
+  "families": [
+   "Sifted",
+   "Term Sheet"
+  ],
+  "n_families": 2,
+  "dots": "●●",
+  "status_history": [
+   {
+    "status": "closed",
+    "date": "2026-12-21",
+    "family": "Sifted"
+   }
+  ],
+  "new_statuses": [
+   {
+    "status": "closed",
+    "date": "2026-12-21",
+    "family": "Sifted"
+   }
+  ],
+  "title": "Sablefell raises a $7m pre-seed",
+  "facts": [
+   {
+    "date": "2026-12-21",
+    "text": "Sifted: London-based Sablefell, a cybersecurity company that builds autonomous AI models, raised $7m in pre-seed funding.",
+    "sources": [
+     {
+      "file": "2026-12-21_sifted_8f2279b1.json",
+      "quote": "London-based Sablefell, a cybersecurity company which builds autonomous AI models, raised $7m in pre-seed funding."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Balderton led the round, joined by Revent, Seedcamp, Entrepreneurs First and angel investors.",
+    "sources": [
+     {
+      "file": "2026-12-21_term-sheet_4eed78a2.json",
+      "quote": "Balderton Capital led the round and was joined by Revent, Seedcamp, Entrepreneurs First, and angel investors."
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Term Sheet describes the product as AI-powered cybersecurity technology for enterprises and government organizations.",
+    "sources": [
+     {
+      "file": "2026-12-21_term-sheet_4eed78a2.json",
+      "quote": "a London, U.K.-based developer of AI-powered cybersecurity technology for enterprises and government organizations"
+     }
+    ]
+   }
+  ],
+  "for_us": "a small round that leads the week only because little else was reported over the holidays. Both sources carry it as a deal-list entry; neither reports a valuation, customers or revenue.",
+  "runner_up": {
+   "company": "Desert Ant Labs",
+   "n_families": 2
+  }
+ },
+ "block2": {
+  "count_world": 16,
+  "count_europe": 9,
+  "mix_world": {
+   "family": "Sifted",
+   "carried": 7,
+   "total": 16,
+   "without": 10,
+   "dominant": true,
+   "label": "worldwide"
+  },
+  "mix_europe": {
+   "family": "Sifted",
+   "carried": 7,
+   "total": 9,
+   "without": 3,
+   "dominant": true,
+   "label": "Europe"
+  },
+  "big_early_world": 0,
+  "big_early_europe": [],
+  "big_early_rest_of_world": 0,
+  "area_table": [
+   {
+    "area": "ai_applications",
+    "label": "AI applications and agents",
+    "rounds": 2
+   },
+   {
+    "area": "health",
+    "label": "Health",
+    "rounds": 2
+   },
+   {
+    "area": "fintech",
+    "label": "Fintech",
+    "rounds": 2
+   },
+   {
+    "area": "other_software_consumer",
+    "label": "Other software and consumer",
+    "rounds": 2
+   },
+   {
+    "area": "other",
+    "label": "Other",
+    "rounds": 1
+   }
+  ],
+  "area_total": 9,
+  "area_note_ok": true,
+  "named": [],
+  "notable_team": [],
+  "ids_world": [
+   "round:bean:2026-12-21",
+   "round:bvio:2026-12-21",
+   "round:case45:2026-12-21",
+   "round:clean-slate-clinic:2026-12-22",
+   "round:copper:2026-12-21",
+   "round:desert-ant-labs:2026-12-21",
+   "round:earendil:2026-12-21",
+   "round:fasqon:2026-12-22",
+   "round:folio-photonics:2026-12-22",
+   "round:petrichor:2026-12-23",
+   "round:propsmadness:2026-12-23",
+   "round:quamcore:2026-12-21",
+   "round:quantivly:2026-12-22",
+   "round:sablefell:2026-12-21",
+   "round:spectral-labs:2026-12-21",
+   "round:trivore:2026-12-23"
+  ],
+  "ids_europe": [
+   "round:case45:2026-12-21",
+   "round:clean-slate-clinic:2026-12-22",
+   "round:copper:2026-12-21",
+   "round:desert-ant-labs:2026-12-21",
+   "round:fasqon:2026-12-22",
+   "round:petrichor:2026-12-23",
+   "round:propsmadness:2026-12-23",
+   "round:sablefell:2026-12-21",
+   "round:trivore:2026-12-23"
+  ],
+  "lead_with_raw_count": false
+ },
+ "block3": {
+  "rows": [],
+  "more": [],
+  "mega_count_world": 1,
+  "mega_ids": [
+   "round:apkudo:2026-12-21"
+  ],
+  "in_talks": []
+ },
+ "block4": {
+  "confirmed": [],
+  "single_source": [
+   {
+    "id": "acquisition:fetch-pet-insurance:2026-12-21",
+    "acquirer": "Progressive",
+    "target": "Fetch Pet Insurance",
+    "price": "~$1.2B",
+    "price_usd": 1200000000.0,
+    "consideration": "cash",
+    "status": "signed",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Term Sheet"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "provider of health insurance for dogs and cats",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:cars-com:2026-12-21",
+    "acquirer": "Capital One",
+    "target": "Cars.com",
+    "price": "~$993M",
+    "price_usd": 993000000.0,
+    "consideration": "cash",
+    "status": "signed",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "Serves 24M+ car buyers and sellers per month",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:openhands:2026-12-21",
+    "acquirer": "micro1",
+    "target": "OpenHands",
+    "price": "$100M+",
+    "price_usd": 100000000.0,
+    "consideration": "stock",
+    "status": "signed",
+    "stake": "full",
+    "status_note": null,
+    "families": [
+     "Techmeme"
+    ],
+    "n_families": 1,
+    "dots": "●",
+    "description": "AI coding startup",
+    "note": null,
+    "confirmed_by_company": false
+   },
+   {
+    "id": "acquisition:pigment:2026-12-23",
+    "acquirer": "SAP",
+    "target": "Pigment",
+    "price": null,
+    "price_usd": null,
+    "consideration": null,
+    "status": "in_talks",
+    "stake": null,
+    "status_note": null,
+    "families": [
+     "Sifted",
+     "TLDR"
+    ],
+    "n_families": 2,
+    "dots": "●●",
+    "description": "Autonomous AI-powered platform for business planning",
+    "note": null,
+    "confirmed_by_company": false
+   }
+  ],
+  "single_source_more": [],
+  "ipos": [],
+  "funds_european_early": [],
+  "funds_other": []
+ },
+ "block5": null,
+ "footer": {
+  "total": 33,
+  "per_family": {
+   "Sifted": 7,
+   "TLDR": 7,
+   "AlphaSignal": 6,
+   "Newcomer": 4,
+   "Techmeme": 3,
+   "DeepLearning.AI": 2,
+   "Term Sheet": 2,
+   "Benedict Evans": 1,
+   "Not Boring": 1
+  },
+  "per_letter": {
+   "Sifted Daily": 4,
+   "AI & Deeptech by Sifted": 1,
+   "TLDR Data": 1,
+   "Term Sheet": 2,
+   "TLDR IT": 3,
+   "AlphaSignal": 6,
+   "TLDR Hardware": 2,
+   "TLDR Fintech": 1,
+   "Newcomer": 4,
+   "Techmeme": 3,
+   "Fintech by Sifted": 1,
+   "Benedict Evans": 1,
+   "DeepLearning.AI": 2,
+   "Startup Life by Sifted": 1,
+   "Not Boring": 1
+  },
+  "silent_families": [
+   "Maddyness",
+   "EU-Startups",
+   "Sunday CET",
+   "TechCrunch Mobility",
+   "Import AI"
+  ],
+  "silent_letters": [],
+  "silent_deal_carrying": [],
+  "next_price_check": "4 Jan",
+  "withheld": 0
+ },
+ "fx_log": [
+  {
+   "currency": "EUR",
+   "usd_per_unit": 1.08,
+   "as_of": "2026-11-20"
+  },
+  {
+   "currency": "GBP",
+   "usd_per_unit": 1.27,
+   "as_of": "2026-11-20"
+  }
+ ],
+ "context_note": "Year-end week with fewer issues than usual, so no comparison with previous weeks.",
+ "extraction": {
+  "issues": 33,
+  "loaded": 33,
+  "failed": {},
+  "flags": {
+   "2026-12-25_not-boring_564953e0.json": [
+    "0:story_date_not_in_quote"
+   ]
+  },
+  "prior_used": true
+ },
+ "compact_level": 0
+}

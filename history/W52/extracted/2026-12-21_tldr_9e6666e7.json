@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a298f11b36-0c2bf949-cf04-4aec-9e32-3950f7ecf11b-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Fintech",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T14:11:07.000Z",
+  "subject": "Stripe launches Vault 🚀, Anthropic closes above $2T market cap 💰, Block fined $1B 😥",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "Stripe launches Vault, a card credential store for any processor and AI agents",
+      "quote": "Stripe Vault is a service that keeps card credentials for businesses, including payments that run through other processors and purchases made by AI agents.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Stripe",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "non_raise_figures": [
+        {
+          "kind": "other",
+          "text": "Stripe says it already holds more than 12 billion card network tokens"
+        }
+      ],
+      "facts": [
+        {
+          "date": null,
+          "text": "Stripe says it holds more than 12 billion card network tokens",
+          "quote": "Stripe says it already holds more than 12 billion card network tokens."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic shares rise 12% on Friday, market value closes above $2 trillion for the first time",
+      "quote": "Anthropic shares rose 12% on Friday to end a six-day rally, which pushed the company's market value above $2 trillion for the first time.",
+      "story_date": "2026-12-18",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": "2026-12-18",
+          "text": "Shares rose 12% on Friday, ending a six-day rally; market value above $2 trillion for the first time",
+          "quote": "Anthropic shares rose 12% on Friday to end a six-day rally, which pushed the company's market value above $2 trillion for the first time."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Nasdaq-100 entry on Monday",
+          "quote": "investors looked ahead to its Nasdaq-100 entry on Monday"
+        },
+        {
+          "date": null,
+          "text": "Piper Sandler started coverage this week with an overweight rating and a $170 price target",
+          "quote": "Piper Sandler started coverage this week with an overweight rating and a $170 price target, and said most of Anthropic's monetization is still ahead."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic's record November IPO referred to in market-cap story",
+      "quote": "The stock had a rough start after its record November IPO, but it has fallen on only two days since late November as confidence in AI returned and investors looked ahead to its Nasdaq-100 entry on Monday.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "ipo",
+      "subtype": null,
+      "status": "listed",
+      "mention_type": "passing",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "IPO took place in November and is described as a record; stock had a rough start afterwards",
+          "quote": "The stock had a rough start after its record November IPO"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Block agrees to pay nearly $1 billion to settle charges over loosened anti-money laundering policies",
+      "quote": "The parent company for Cash App and point-of-sale system Square agreed to pay nearly $1 billion in fines and forfeited profits to settle charges that company executives 'willfully' loosened its anti-money laundering (AML) policies to increase sales and account openings",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "legal",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Block",
+      "aliases": [],
+      "description": "Parent company for Cash App and point-of-sale system Square",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Nearly $1 billion in fines and forfeited profits to settle AML charges",
+          "quote": "agreed to pay nearly $1 billion in fines and forfeited profits to settle charges that company executives 'willfully' loosened its anti-money laundering (AML) policies"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Fintech venture funding reached $60.7 billion this year, up 8% from 2025",
+      "quote": "Fintech venture funding reached $60.7 billion this year, up only 8% from 2025, while overall VC funding grew almost 80% and AI funding more than doubled, even as Ramp raised $3 billion at a $78 billion valuation.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Fintech venture funding $60.7 billion this year, up 8% from 2025; overall VC funding up almost 80%; AI funding more than doubled",
+          "quote": "Fintech venture funding reached $60.7 billion this year, up only 8% from 2025, while overall VC funding grew almost 80% and AI funding more than doubled"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ramp raised $3 billion at a $78 billion valuation (cited in fintech funding piece)",
+      "quote": "even as Ramp raised $3 billion at a $78 billion valuation",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Ramp",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": null,
+      "is_combined_round": false,
+      "equity_amount": 3000000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": {
+        "amount": 78000000000,
+        "currency": "USD",
+        "qualifier": "exact"
+      },
+      "valuation_basis": "unstated",
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "American Express and Fiserv expand partnership on business cards and checkout",
+      "quote": "American Express and Fiserv are expanding their partnership to give businesses, mainly smaller ones, new checkout and corporate card services.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "American Express",
+      "aliases": [
+        "Amex"
+      ],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Clover-branded small business credit card planned for 2027 and deeper Amex integration into Clover point-of-sale systems",
+          "quote": "These include a Clover-branded small business credit card in 2027 and deeper Amex integration into Clover point-of-sale systems."
+        },
+        {
+          "date": null,
+          "text": "Fiserv chose Amex as main corporate card and business travel payments provider in North America; Fiserv is deciding whether to sell or merge one of its two debit networks",
+          "quote": "Fiserv also chose Amex as its main corporate card and business travel payments provider in North America, and the two firms will work together on Fiserv's debit offerings while Fiserv decides whether to sell or merge one of its two debit networks."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Revolut launches its first credit cards in the UK",
+      "quote": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Revolut",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Cards follow a personal loan product and use Revolut's recently secured full UK banking license",
+          "quote": "The cards, which come hot on the heels of a personal loan product, see the fintech giant continue to take advantage of its recently secured full UK banking license."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Klover announces plans to launch Dap (Divide Any Purchase), a buy now, pay later platform",
+      "quote": "Klover, a financial technology company focused on helping consumers manage their everyday finances, today announced plans to launch Dap (Divide Any Purchase), a new buy now, pay later platform",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Klover",
+      "aliases": [],
+      "description": "Financial technology company helping consumers manage their everyday finances",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": true,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ribbit Capital files with the SEC for three new funds of $500 million each, up to $1.5 billion",
+      "quote": "Ribbit Capital, an early backer of Affirm, Coinbase, Nubank, and Robinhood, filed with the SEC for three new funds of $500 million each, which could bring in up to $1.5 billion.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "planned",
+      "mention_type": "story",
+      "company": "Ribbit Capital",
+      "aliases": [
+        "Ribbit"
+      ],
+      "description": "Fintech VC, early backer of Affirm, Coinbase, Nubank, and Robinhood",
+      "hq": [],
+      "status_note": "filed, none raised",
+      "fund_name": null,
+      "fund_size": {
+        "amount": 1500000000,
+        "currency": "USD",
+        "qualifier": "up_to"
+      },
+      "fund_strategy": null,
+      "fund_geography": null,
+      "fund_focus": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Three funds of $500 million each; filings show no capital raised yet and do not say how the funds will invest",
+          "quote": "The filings show no capital raised yet and do not say how the funds will invest, and they come only months after Ribbit reported raising about $562 million in May."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Ribbit Capital reported raising about $562 million in May",
+      "quote": "The filings show no capital raised yet and do not say how the funds will invest, and they come only months after Ribbit reported raising about $562 million in May.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "background",
+      "event_type": "fund",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "passing",
+      "company": "Ribbit Capital",
+      "aliases": [
+        "Ribbit"
+      ],
+      "description": "Fintech VC, early backer of Affirm, Coinbase, Nubank, and Robinhood",
+      "hq": [],
+      "status_note": "reported raising",
+      "fund_name": null,
+      "fund_size": {
+        "amount": 562000000,
+        "currency": "USD",
+        "qualifier": "about"
+      },
+      "fund_strategy": null,
+      "fund_geography": null,
+      "fund_focus": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sterling Labs raises $30M seed to build a team of AI investment agents",
+      "quote": "Sterling Labs raised a $30M seed round to build a team of AI agents that researches opportunities, helps construct portfolios, and monitors risk from an investor's plain-English thesis and rules.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "closed",
+      "mention_type": "story",
+      "company": "Sterling Labs",
+      "aliases": [],
+      "description": "AI agents that research opportunities, construct portfolios and monitor risk",
+      "hq": [],
+      "stage": "seed",
+      "stage_as_written": "seed round",
+      "is_combined_round": false,
+      "equity_amount": 30000000,
+      "currency": "USD",
+      "amount_qualifier": "exact",
+      "mixed_total": null,
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": null,
+      "tech_area": "ai_applications",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Airwallex picks Manchester as its first UK regional hub",
+      "quote": "Unicorn business payments outfit Airwallex has picked Manchester as its first UK regional hub, building on its London-based Emea headquarters.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Airwallex",
+      "aliases": [],
+      "description": "Unicorn business payments outfit",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

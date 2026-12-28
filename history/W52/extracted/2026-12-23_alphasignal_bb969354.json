@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a2a338d5d3-5e5a4c94-2ded-4244-bf6a-334be88405b1-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-23",
+  "sent_at": "2026-12-23T14:05:40.000Z",
+  "subject": "🤖 Figure's 400-robot lab: 288 training loops per day",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or price lists in this issue; three product stories only. Sponsor blocks (Apify, ZeroClick, Teleport Beams) and the events promo ignored.",
+  "stories": [
+    {
+      "headline": "Figure opens The Loop, a facility where 400 F.03 humanoid robots train on dishwashing and share data every five minutes",
+      "quote": "Figure opened The Loop, where 400 F.03 humanoid robots wash dishes autonomously and upload results every five minutes, for 288 training rounds a day.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Figure",
+      "aliases": [],
+      "description": "Maker of F.03 humanoid robots",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Fleet uploads successes and failures every five minutes; Figure fine-tunes its largest model and pushes updates to all 400 robots",
+          "quote": "Figure fine-tunes its largest model on that data and pushes updated instructions back to all 400 robots wirelessly."
+        },
+        {
+          "date": null,
+          "text": "Robots run autonomously at sink and dishwasher stations",
+          "quote": "Each robot runs fully on its own at a sink and dishwasher station, no human guidance."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Mistral ships open-weight Mistral 5 Flash and Nano models and a science research team, Mistral Discovery",
+      "quote": "Mistral shipped open-weight Flash and Nano models, with Nano re-solving four Erdős problems on a laptop for under $3.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Mistral",
+      "aliases": [],
+      "description": "Maker of open-weight AI models",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Flash leads open-weight models on research-level math and physics benchmarks, beating Claude Sonnet 5.1 on RiemannBench and CritPt",
+          "quote": "Flash now leads all open-weight models on research-level math and physics benchmarks, beating Claude Sonnet 5.1 on RiemannBench and CritPt."
+        },
+        {
+          "date": null,
+          "text": "The under-$3 compute cost is self-reported by Mistral, not independently rerun",
+          "quote": "The cost numbers are self-reported, so we'd want independent reruns before treating them as settled."
+        },
+        {
+          "date": null,
+          "text": "Both models are free to download from Hugging Face",
+          "quote": "Both models are free to download from Hugging Face and run on standard academic hardware."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic ships saved logins in beta for Claude browser tasks, letting Claude sign in to websites for the user",
+      "quote": "Claude now saves your logins and signs into websites on your behalf",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": ["Claude"],
+      "description": "Maker of Claude",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Saved passwords expire after 90 days",
+          "quote": "Saved passwords expire after 90 days."
+        },
+        {
+          "date": null,
+          "text": "In 'Always allow' mode Claude signs in without prompting and Anthropic holds the encryption key",
+          "quote": "Claude signs in without prompting, which lets scheduled background tasks run unattended. Anthropic holds the encryption key in this mode."
+        },
+        {
+          "date": null,
+          "text": "Many banks and single sign-on providers are excluded; beta runs on web, Mac and iOS",
+          "quote": "Many banks and single sign-on providers are excluded. The beta runs on web, Mac, and iOS, works in Claude and Claude Duet, and is available to"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a2a869bed9-26b663f1-1b0e-4174-a14a-c965bd5b3ab8-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-24",
+  "sent_at": "2026-12-24T14:17:12.000Z",
+  "subject": "Kimi K3.2 Flash: 1M context, video input, 88% cheaper output",
+  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. Sponsor blocks (Fireworks.ai, CTO Signal, Keewano) and event promos ignored. Quotes join text that the plain-text body splits across lines.",
+  "stories": [
+    {
+      "headline": "Moonshot AI ships Kimi K3.2 Flash at $0.30 per million input tokens and $1.20 per million output tokens",
+      "quote": "Moonshot AI shipped Kimi K3.2 Flash , its first smaller, speed-focused model, priced at $0.30 per million input tokens and $1.20 per million output tokens , about 12% of what K3.1 Pro costs on output.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Moonshot AI",
+      "aliases": ["Moonshot", "Kimi"],
+      "description": "Maker of the Kimi models",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Kimi K3.2 Flash price: $0.30 per million input tokens, $1.20 per million output tokens",
+          "quote": "$0.30 per million input tokens and $1.20 per million output tokens"
+        },
+        {
+          "date": null,
+          "text": "Output price is about 12% of K3.1 Pro's output price",
+          "quote": ", about 12% of what K3.1 Pro costs on output."
+        },
+        {
+          "date": null,
+          "text": "Takes text, images and video as input; up to 1 million tokens of context",
+          "quote": "at once, enough to fit roughly 750,000 words in a single prompt."
+        },
+        {
+          "date": null,
+          "text": "Live in Kimi apps now; API access and open weights to follow in the next few weeks",
+          "quote": "It is live now in Kimi Work, Kimi Code, Kimi.ai, and the Kimi mobile app."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Z.ai releases open-weight GLM-5.4, priced at $1.40 input and $4.40 output per million tokens on OpenRouter",
+      "quote": "Priced at $1.40 per million input tokens and $4.40 per million output tokens on OpenRouter",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Z.ai",
+      "aliases": [],
+      "description": "Developer of the GLM open-weight models",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "GLM-5.4 price on OpenRouter: $1.40 per million input tokens, $4.40 per million output tokens",
+          "quote": "Priced at $1.40 per million input tokens and $4.40 per million output tokens on OpenRouter"
+        },
+        {
+          "date": null,
+          "text": "GLM-5.4 is a 754B-parameter open-weight model, described as the first open-source large-scale Loop Transformer",
+          "quote": "model and the first open-source large-scale Loop Transformer."
+        },
+        {
+          "date": null,
+          "text": "Z.ai's own claim: reasoning depth comparable to a 2-3 trillion parameter model",
+          "quote": "Z.ai claims this gives the model reasoning depth comparable to a 2-3 trillion parameter model without storing that many parameters."
+        },
+        {
+          "date": null,
+          "text": "Scores 55.3% on KingBench 4, first among open-weight models",
+          "quote": "Scores 55.3% on KingBench 4, ranking first among open-weight models"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI adds a sound generation model to ChatGPT and Codex for all paid plans",
+      "quote": "OpenAI added a dedicated sound generation model to ChatGPT and Codex, letting you produce high-fidelity stereo audio from text prompts without leaving either tool.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": "Maker of ChatGPT and Codex",
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Available on desktop and web for all paid ChatGPT plans, starting with the Go tier",
+          "quote": ", starting with the Go tier. In ChatGPT, select a higher reasoning level to access it."
+        },
+        {
+          "date": null,
+          "text": "Generates new clips from prompts only; cannot edit uploaded audio",
+          "quote": "and cannot edit existing audio files you upload."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

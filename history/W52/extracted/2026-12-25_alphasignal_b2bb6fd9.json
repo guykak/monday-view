@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a2ad538772-4d182067-d166-4fea-9718-ed1d41b7445f-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-25",
+  "sent_at": "2026-12-25T13:11:02.000Z",
+  "subject": "OpenAI GPT-Ada 🎬, Anthropic Claude messaging 🤖, GitHub Spec Kit 📋",
+  "notes": "No rounds, acquisitions, IPOs, funds or price changes in this issue; product news only. Sponsor blocks (CTO Signal, Neo4j, Wispr Flow) and events ignored.",
+  "stories": [
+    {
+      "headline": "OpenAI previews GPT-Ada, a model that writes code to drive 3D tools and build editable animated scenes",
+      "quote": "a model in its\nVoyager program\n, that writes code and drives professional 3D tools to build fully editable animated scenes. Voyager is OpenAI's early-access program for select studios and research organizations.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Access to GPT-Ada is gated through the Voyager program; no pricing or public availability announced.",
+          "quote": "No pricing or public availability has been announced."
+        },
+        {
+          "date": null,
+          "text": "GPT-Ada simulated 7,488 interconnected points to animate a single scarf in wind.",
+          "quote": "To animate a single scarf in wind, it simulated 7,488 interconnected points."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Anthropic adds cross-project messaging to Claude Code Projects",
+      "quote": ", so one project can query another and pull the answer back into your current chat.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Anthropic",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Cross-project messaging is available on Pro, Max and Ultra plans.",
+          "quote": "Available on Pro, Max, and Ultra plans."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "GitHub ships Spec Kit, an open-source toolkit giving coding agents structured spec-before-code workflows",
+      "quote": ", an open source toolkit that gives AI coding agents structured workflows for building features, fixing bugs, and evaluating ideas before writing code. It installs as a CLI and works with GitHub Copilot and other supported agents.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "GitHub",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Spec Kit is MIT-licensed and runs on Linux, macOS and Windows.",
+          "quote": "It runs on Linux, macOS, and Windows. The license is MIT."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

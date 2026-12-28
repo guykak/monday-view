@@ -1,0 +1,88 @@
+{
+ "stamp_utc": "20261228T072616Z",
+ "plan": {
+  "mode": "scheduled",
+  "iso_year": 2026,
+  "week": "W52",
+  "monday": "2026-12-21",
+  "sunday": "2026-12-27",
+  "run_started_utc": "2026-12-28T07:15:46+00:00",
+  "history_dir": "history/W52",
+  "sends": true,
+  "labels_issues": true,
+  "advances_cutoff": true,
+  "window_utc": [
+   "2026-12-21T04:11:34+00:00",
+   "2026-12-28T07:15:46+00:00"
+  ],
+  "new_cutoff_utc": "2026-12-28T07:15:46+00:00"
+ },
+ "issues": 33,
+ "skipped": [
+  {
+   "sender": "Fortune",
+   "sender_email": "mail@em.fortune.com",
+   "subject": "Tell Google which news you trust",
+   "reason": "ignored sender"
+  }
+ ],
+ "summary": {
+  "week": "2026-W52",
+  "mode": "scheduled",
+  "words": 377,
+  "compact_level": 0,
+  "html_bytes": 9008,
+  "checks": {
+   "words_in_range": false,
+   "html_under_limit": true,
+   "editorial_problems": [],
+   "dollar_totals": [],
+   "trend_claims": []
+  },
+  "extraction_failed": [],
+  "repairs": {
+   "2026-12-25_not-boring_564953e0.json": [
+    "0:story_date_not_in_quote"
+   ]
+  }
+ },
+ "usage": {
+  "stages": {
+   "start_plan": {
+    "start": "2026-12-28T07:15:44Z",
+    "end": "2026-12-28T07:15:46Z"
+   },
+   "collect": {
+    "start": "2026-12-28T07:15:46Z",
+    "end": "2026-12-28T07:16:44Z"
+   },
+   "extract": {
+    "start": "2026-12-28T07:16:44Z",
+    "end": "2026-12-28T07:22:54Z"
+   },
+   "build_editor": {
+    "start": "2026-12-28T07:22:54Z",
+    "end": "2026-12-28T07:23:21Z"
+   },
+   "factcheck": {
+    "start": "2026-12-28T07:23:21Z",
+    "end": "2026-12-28T07:24:19Z"
+   },
+   "send": {
+    "start": "2026-12-28T07:24:19Z",
+    "end": "2026-12-28T07:25:10Z"
+   },
+   "close": {
+    "start": "2026-12-28T07:25:10Z",
+    "end": "2026-12-28T07:26:16Z"
+   }
+  },
+  "sub_agents": 34,
+  "get_message_calls": 40,
+  "list_threads_calls": 3,
+  "send_message_calls": 1,
+  "update_thread_calls": 33,
+  "tokens": null
+ },
+ "note": "Second W52 run, after the 04:11 run held on volume: 33 issues collected (34 threads, 1 skipped), 33 of 33 extracted with no retry. Fact-check 10 of 10 passed, nothing withheld or fixed, no conflicts, so no re-check; one disputed tech-area tag (Desert Ant Labs) moved to Other. The build printed no send policy line. View is 377 words, under the 500 minimum, in a thin year-end week. Sent to the recipient with labels monday-view, mv-W52; get_message matched recipient, subject and labels. 33 threads labelled mv-processed-W52."
+}

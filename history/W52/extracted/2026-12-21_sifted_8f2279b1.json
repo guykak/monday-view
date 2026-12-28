@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "message_id": "<1797830032639.213b9b09-ad61-4ca3-864d-fb61f89773b3@20037605m.sifted.eu>",
+  "family": "Sifted",
+  "letter": "Sifted Daily",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T05:14:01.000Z",
+  "subject": "Scaleups due a fundraise",
+  "notes": null,
+  "stories": [
+    {
+      "headline": "BEO raises €44m Series A led by QED Investors",
+      "quote": "BEO (Battery Energy Organization), which provides battery storage for industrial sites and connects the batteries to a virtual power plant through its AI-managed platform, raised €44m in Series A funding. QED Investors led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "BEO", "aliases": ["Battery Energy Organization"],
+      "description": "Battery storage for industrial sites, connected to a virtual power plant",
+      "hq": [{"city": "Munich", "country": "DE"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 44000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["QED Investors"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Vertical raises $15m seed led by Founders Fund and Creandum",
+      "quote": "London-based Vertical, which builds an autonomous AI engineer for engineers' existing software, raised $15m in seed funding. Founders Fund and Creandum led the round",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Vertical", "aliases": [],
+      "description": "Builds an autonomous AI engineer for engineers' existing software",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "seed", "stage_as_written": "seed", "is_combined_round": false,
+      "equity_amount": 15000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Founders Fund", "Creandum"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "GoDutch raises €12m Series A",
+      "quote": "Amsterdam-based GoDutch, a banking platform for SMEs and freelancers, raised €12m in Series A funding. Investors include FJ Labs, Swan Capital, Luxembourg Finance House and Michel Perridon.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "GoDutch", "aliases": [],
+      "description": "Banking platform for SMEs and freelancers",
+      "hq": [{"city": "Amsterdam", "country": "NL"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 12000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "fintech", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Sablefell raises $7m pre-seed led by Balderton",
+      "quote": "London-based Sablefell, a cybersecurity company which builds autonomous AI models, raised $7m in pre-seed funding. Balderton led the round, joined by investors including Revent, Seedcamp and Entrepreneurs First.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "Sablefell", "aliases": [],
+      "description": "Cybersecurity company which builds autonomous AI models",
+      "hq": [{"city": "London", "country": "GB"}],
+      "stage": "pre_seed", "stage_as_written": "pre-seed", "is_combined_round": false,
+      "equity_amount": 7000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["Balderton"], "founder_leads": [], "status_note": null, "tech_area": "ai_applications", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "BYOHM raises £5m Series A led by TSP Ventures",
+      "quote": "Coventry, UK-based BYOHM, which develops bioelectrochemical systems that treat wastewater and recover energy, raised £5m in Series A funding. TSP Ventures led the round and was joined by investors including Midlands Mindforge and Green Angel Ventures.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "deal_list",
+      "company": "BYOHM", "aliases": [],
+      "description": "Develops bioelectrochemical systems that treat wastewater and recover energy",
+      "hq": [{"city": "Coventry", "country": "GB"}],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 5000000, "currency": "GBP", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": ["TSP Ventures"], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "high"
+    },
+    {
+      "headline": "Black Forest Labs acquired ETH robotics spinout Mimic",
+      "quote": "The week before last, German world model startup Black Forest Labs acquired ETH robotics spinout Mimic.",
+      "story_date": null, "date_basis": "undated", "timing": "recap",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "Mimic", "aliases": [],
+      "description": "ETH robotics spinout",
+      "hq": [],
+      "stake": null, "acquirer": "Black Forest Labs", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {"date": null, "text": "Acquirer Black Forest Labs is described as a German world model startup; some see the deal as the first example of a lab moving downstream.", "quote": "Some see it as the first example of a lab moving downstream to be closer to real deployments and customers, something many have hypothesised we’ll see more of in the next 12 to 18 months."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon bought four-legged robot maker RIVR earlier this year",
+      "quote": "They hope Zurich robotics startups can become acquirers instead of getting swept up by foreign companies — as four-legged robot maker RIVR was earlier this year, when Amazon bought it up.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "acquisition", "subtype": null, "status": "completed", "mention_type": "passing",
+      "company": "RIVR", "aliases": [],
+      "description": "Four-legged robot maker",
+      "hq": [],
+      "stake": null, "acquirer": "Amazon", "acquirer_type": "company", "price": null,
+      "consideration": "unstated", "confirmed_by_company": false, "is_pe_buy_and_build": false,
+      "status_note": null, "tech_area": "robotics_manufacturing", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Proxima Fusion's €411m round, backed by Google and RWE, cited in Sifted Pro recap",
+      "quote": "We named Proxima Fusion a startup to watch and reported it was raising ahead of its €411m round, backed by Google and RWE.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Proxima Fusion", "aliases": [],
+      "description": null,
+      "hq": [],
+      "stage": "unstated", "stage_as_written": null, "is_combined_round": false,
+      "equity_amount": 411000000, "currency": "EUR", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "Focused Energy's $240m Series A, backed by RWE, cited in Sifted Pro recap",
+      "quote": "RWE also backed the $240m Series A of laser fusion startup Focused Energy, a previous Onstage applicant that Sifted acquired this year.",
+      "story_date": null, "date_basis": "undated", "timing": "background",
+      "event_type": "round", "subtype": null, "status": "closed", "mention_type": "passing",
+      "company": "Focused Energy", "aliases": [],
+      "description": "Laser fusion startup",
+      "hq": [],
+      "stage": "series_a", "stage_as_written": "Series A", "is_combined_round": false,
+      "equity_amount": 240000000, "currency": "USD", "amount_qualifier": "exact",
+      "mixed_total": null, "other_finance": [], "valuation": null, "valuation_basis": null, "non_raise_figures": [],
+      "leads": [], "founder_leads": [], "status_note": null, "tech_area": "energy_climate_hardware", "is_press_release_reprint": false,
+      "founder_background": null, "facts": [], "confidence": "medium"
+    },
+    {
+      "headline": "European robotics startups raised €6.6bn across 173 deals so far in 2026, up 236% on 2025",
+      "quote": "Startups working in robotics in Europe have raised €6.6bn so far this year across 173 deals, an increase in funding of 236% on the €1.96bn raised across 144 deals last year, according to Sifted data.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "founder_background": null,
+      "facts": [
+        {"date": null, "text": "In 2025 Zurich had more robotics deals than any other European city, per Sifted data.", "quote": "In 2025 there were more robotics deals here than in any other European city, per the same Sifted data, causing a mad dash among VCs to find the next big thing."}
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Britain minted 21 new tech unicorns in 2026, more than any other European country, per Sifted",
+      "quote": "Sifted’s intelligence team revealed that Britain had minted 21 new tech unicorns in 2026 — more than any other European country.",
+      "story_date": null, "date_basis": "undated", "timing": "new",
+      "event_type": "other", "subtype": "market_move", "status": "reported", "mention_type": "story",
+      "company": null, "aliases": [], "description": null, "hq": [],
+      "status_note": null, "is_press_release_reprint": false, "founder_background": null,
+      "facts": [], "confidence": "high"
+    }
+  ]
+}

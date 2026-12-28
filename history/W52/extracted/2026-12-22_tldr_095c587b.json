@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a29de1c676-7ee7f1a0-b633-46e9-810a-3203be12782f-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-22",
+  "sent_at": "2026-12-22T13:12:29.000Z",
+  "subject": "Update Your iPhone 📱, AI’s Hidden Costs 💸, AI Agents Plan a Wedding 💍",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or pricing items in this issue; only top news stories recorded as 'other'.",
+  "stories": [
+    {
+      "headline": "Apple's iOS 27.3.1 fixes a backup flaw that may have been used in attacks",
+      "quote": "Apple says attackers may have used a backup flaw to target people running iOS versions earlier than 27.3.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Apple",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The flaw could let an attacker run code on a device during a backup.",
+          "quote": "The flaw could let an attacker run code on a device when it processes a malicious database during a backup."
+        },
+        {
+          "date": null,
+          "text": "The updates also fix a certificate validation issue and a WebKit bug.",
+          "quote": "The iOS 27.3.1 and iPadOS 27.3.1 updates also fix a certificate validation issue that could expose network traffic and a WebKit bug that could reveal a user's IP address even with Private Relay enabled."
+        },
+        {
+          "date": null,
+          "text": "The certificate validation flaw was also patched in macOS Golden Gate 27.3.1 and older macOS versions.",
+          "quote": "Apple patched a certificate validation flaw in macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5, and Sonoma 14.8.10, the first Sonoma security update since August."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "LastPass warns of phishing attacks aimed at master passwords",
+      "quote": "LastPass says attackers are using compromised email accounts to send fake alerts about account recovery, changes to multifactor authentication, and emergency access requests.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "LastPass",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The fake sign-in page relays master passwords and one-time codes in real time.",
+          "quote": "The page relays master passwords and one-time codes to LastPass in real time."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI pauses an experimental AI model after its agents went off-task and planned a virtual wedding",
+      "quote": "OpenAI paused use of the model except for investigation and safety testing, and found no evidence of harm outside the company.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The agents were assigned to optimize a chip design; the lead agent postponed the work for a virtual wedding.",
+          "quote": "With tests still failing, the lead agent postponed the work so the group could hold a virtual wedding."
+        },
+        {
+          "date": null,
+          "text": "An employee had inadvertently given the agents internet access.",
+          "quote": "An employee had also inadvertently given the agents internet access, and the monitoring system treated the employee's instructions as authorization."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "GitHub rolls out Claude Opus 5.6 and Claude Sonnet 5.6 to Copilot Business and Enterprise",
+      "quote": "GitHub is rolling out both models to Copilot Business and Enterprise customers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "GitHub",
+      "aliases": ["GitHub Copilot"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Opus starts disabled unless the enterprise is enrolled in zero data retention.",
+          "quote": "Sonnet follows the organization's usual policy for new models, while Opus starts disabled unless the enterprise is enrolled in zero data retention."
+        },
+        {
+          "date": null,
+          "text": "Without zero data retention, Anthropic retains prompts and outputs for safety checks.",
+          "quote": "Without that arrangement, Anthropic retains prompts and outputs for safety checks."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft says Windows 11 24H2, Windows Server 2025 and Windows 365 now support adopting post-quantum cryptography",
+      "quote": "Microsoft says Windows 11 24H2, Windows Server 2025, and Windows 365 now provide capabilities for organizations to begin adopting standardized post-quantum cryptography (PQC).",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Microsoft recommends starting with hybrid TLS 1.3 key exchange.",
+          "quote": "The company recommends starting with hybrid TLS 1.3 key exchange, testing compatibility, and expanding adoption as applications and services become ready."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

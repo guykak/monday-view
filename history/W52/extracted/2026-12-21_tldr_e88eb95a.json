@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2984ca635-332a14b4-9ea3-4ab0-bc81-2f223e56bdc5-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Data",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T11:11:29.000Z",
+  "subject": "Inside Figma’s Data OS ⚙️, Databricks Unity Ontology 🔗, Walmart’s BigQuery Cost Forensics 💰",
+  "notes": "Issue is engineering articles and tool links; no rounds, acquisitions, IPOs, funds or pricing items. One product launch recorded as other.",
+  "stories": [
+    {
+      "headline": "Databricks introduces Unity Ontology, an open-source context layer for enterprise AI",
+      "quote": "Databricks introduced Unity Ontology, an open-source context layer that combines automatically learned business knowledge with verified definitions under existing Unity Catalog permissions.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Databricks",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "is_press_release_reprint": false,
+      "facts": [
+        {
+          "date": null,
+          "text": "Any MCP-compatible AI agent can retrieve the shared context and contribute new knowledge for expert review.",
+          "quote": "Any MCP-compatible AI agent can retrieve this shared context and contribute new knowledge for experts to review."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

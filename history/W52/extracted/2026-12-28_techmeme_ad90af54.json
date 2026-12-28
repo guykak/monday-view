@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "message_id": "<94ccd3ae223561415b05892ab.68b3441285.20261228010047.a29a70c6c8.43feaf61@mail217.atl221.rsgsv.net>",
+  "family": "Techmeme",
+  "letter": "Techmeme",
+  "issue_date": "2026-12-28",
+  "sent_at": "2026-12-28T01:01:08.000Z",
+  "subject": "Trump won't sign chip export bill, Google bans Gemini use to break cryptography",
+  "notes": "Headline-only issue (dated Sun, Dec 27). The Circle / Variational Research item gives a $300M deal total and a $100M initial investment but does not say whether the investment is equity, so equity_amount is null and the total is in mixed_total.",
+  "stories": [
+    {
+      "headline": "Circle partners with Variational Research in a $300M deal that includes a $100M initial investment",
+      "quote": "CIRCLE PARTNERS WITH HYPERLIQUID COMPETITOR VARIATIONAL RESEARCH IN A $300M DEAL, INCLUDING A $100M INITIAL INVESTMENT, BRINGING IT TO CIRCLE'S ARC BLOCKCHAIN",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "round",
+      "subtype": null,
+      "status": "announced",
+      "mention_type": "story",
+      "company": "Variational Research",
+      "aliases": [],
+      "description": "Hyperliquid competitor",
+      "hq": [],
+      "stage": "unstated",
+      "stage_as_written": "initial investment",
+      "is_combined_round": false,
+      "equity_amount": null,
+      "currency": "USD",
+      "amount_qualifier": null,
+      "mixed_total": {"amount": 300000000, "currency": "USD", "qualifier": "exact", "includes": ["equity", "other"]},
+      "other_finance": [],
+      "valuation": null,
+      "valuation_basis": null,
+      "non_raise_figures": [],
+      "leads": [],
+      "founder_leads": [],
+      "status_note": "partnership deal",
+      "tech_area": "fintech",
+      "is_press_release_reprint": false,
+      "founder_background": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The $300M deal includes a $100M initial investment by Circle; the issue does not say whether it is equity.",
+          "quote": "VARIATIONAL RESEARCH IN A $300M DEAL, INCLUDING A $100M INITIAL INVESTMENT"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "headline": "Trump says he will not sign the chip export bill but will let it move forward",
+      "quote": "TRUMP SAYS HE WON'T SIGN THE CHIP EXPORT BILL, WHICH PASSED UNANIMOUSLY, BECAUSE IT DOES “SERIOUS DAMAGE” TO US-CHINA TIES, BUT WILL LET IT MOVE FORWARD",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "The bill is the Export Controls Modernization Act of 2026.",
+          "quote": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China"
+        },
+        {
+          "date": null,
+          "text": "Sources: a text sent on Trump's behalf told GOP lawmakers the bill makes a Chinese attack on Taiwan inevitable, days after he said he would sign it.",
+          "quote": "SOURCES: A TEXT SENT ON TRUMP'S BEHALF TELLS GOP LAWMAKERS THE CHIP EXPORT BILL MAKES A CHINESE ATTACK ON TAIWAN “INEVITABLE”, DAYS AFTER HE SAID HE'D SIGN IT"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google rolls out safeguards to stop Gemini Carbon and Neon from helping break cryptography",
+      "quote": "GOOGLE IS ROLLING OUT SAFEGUARDS TO STOP GEMINI CARBON AND NEON FROM HELPING BREAK WIDELY USED CRYPTOGRAPHY, AND WILL EXPLICITLY PROHIBIT SUCH USE IN ITS POLICY",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": ["Google DeepMind"],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "SK Hynix starts mass production of 8-layer 32GB HBM4E ahead of schedule",
+      "quote": "SK HYNIX SAYS IT HAS STARTED MASS-PRODUCING AN EIGHT-LAYER, 32GB VERSION OF HBM4E, ITS NEXT-GEN HBM, AHEAD OF SCHEDULE, AS COMPETITION WITH SAMSUNG INTENSIFIES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SK Hynix",
+      "aliases": ["SK hynix"],
+      "facts": [
+        {
+          "date": null,
+          "text": "SK hynix states speeds of over 16Gbps per pin and over 20% better power efficiency than HBM4.",
+          "quote": "SK hynix begins early mass production of 8-layer 32GB #HBM4E, delivering industry-leading speeds of over 16Gbps per pin and over 20% improved power efficiency compared to HBM4"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cyber response groups such as CrowdStrike face extreme workloads as banks fight AI-driven attacks",
+      "quote": "INDUSTRY EXPERTS: CYBER RESPONSE GROUPS LIKE CROWDSTRIKE ARE FACING EXTREME WORKLOADS AS BANKS BATTLE AI-DRIVEN ATTACKS; SOME BANKS ARE RED TEAMING USING ARTEX",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "CrowdStrike",
+      "aliases": [],
+      "facts": [
+        {
+          "date": null,
+          "text": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions.",
+          "quote": "CAIXIN: HACKERS USED AI TOOLS TO ATTACK SETTLEMENT ACCOUNTS LINKED TO 50+ CHINESE THIRD-PARTY PAYMENT INSTITUTIONS, WITH ONE COMPANY LOSING SEVERAL MILLION YUAN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Default insurance on bonds from Oracle, Meta, Nvidia and others hit record prices in December",
+      "quote": "INSURANCE AGAINST DEFAULT ON BONDS FROM ORACLE, META, NVIDIA, AND OTHERS HIT RECORD PRICES IN DEC.; MORGAN STANLEY: TRADING IN SUCH INSURANCE GREW 6X+ IN 2026",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "China's National Data Administration plans to fast-track rules on legally obtained data for AI training",
+      "quote": "CHINESE STATE MEDIA: CHINA'S NATIONAL DATA ADMINISTRATION PLANS TO FAST-TRACK RULES SUPPORTING THE USE OF LEGALLY OBTAINED DATA FOR AI TRAINING AND INFERENCE",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": null,
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Mistral tells users a third party accessed some Vibe sandboxes created on Nov. 3-4",
+      "quote": "MISTRAL TELLS USERS AN UNIDENTIFIED THIRD PARTY ACCESSED SOME VIBE SANDBOXES CREATED ON NOV. 3-4, POTENTIALLY EXPOSING SOURCE CODE, FILES, AND SESSION HISTORIES",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Mistral",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "Orlando Health took some IT systems offline on 20 December after an attack using AI hacking tool Artex",
+      "quote": "FLORIDA'S ORLANDO HEALTH SAYS AN ATTACK USING AI HACKING TOOL ARTEX LED IT TO TAKE SOME IT SYSTEMS OFFLINE ON DECEMBER 20, FORCING STAFF TO USE PEN AND PAPER",
+      "story_date": "2026-12-20",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Orlando Health",
+      "aliases": [],
+      "facts": [],
+      "confidence": "high"
+    }
+  ]
+}

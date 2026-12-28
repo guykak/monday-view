@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a2a33ef0b4-b5442e38-66a8-4d59-ab68-1b69a49ade93-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR Hardware",
+  "issue_date": "2026-12-23",
+  "sent_at": "2026-12-23T14:12:20.000Z",
+  "subject": "SpaceX catches both Starship stages 🚀, S&P downgrades Nvidia 📉, Roman dims a star 10 million times 🔭",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or AI pricing changes in this issue; only top news stories recorded as other.",
+  "stories": [
+    {
+      "headline": "SpaceX Flight 16 recovers both Starship stages, the first full recovery of an orbital rocket",
+      "quote": "SpaceX's Flight 16 successfully recovered both halves of Starship. Booster 23 became the first V3 Super Heavy caught by the tower, about 6.5 minutes after launch, even though one of its three center engines failed to light for the landing burn.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "SpaceX",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Ship 43 deployed 24 Starlink V3 satellites, made 14 orbits and was caught by the tower arms 22.5 hours after liftoff.",
+          "quote": "Ship 43 deployed 24 Starlink V3 satellites, made 14 orbits, and dropped into the tower arms 22.5 hours after liftoff."
+        },
+        {
+          "date": null,
+          "text": "Starship moves to Florida's LC-39A in 2027; first ship-to-ship propellant transfer planned for spring.",
+          "quote": "Starship moves to Florida's LC-39A in 2027, and SpaceX plans its first ship-to-ship propellant transfer for spring."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "S&P cuts Nvidia's long-term credit rating from AA to AA- over executive oversight; Nvidia names interim operating team",
+      "quote": "S&P cut Nvidia's long-term credit rating one notch, from AA to AA-, citing \"deficiencies in executive oversight.\" It kept a negative outlook while export-control investigations continue.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Nvidia",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Jensen Huang said Nvidia has an interim operating team covering sales, supply chain and finance, but will not name an heir.",
+          "quote": "Jensen Huang said on the No Priors podcast that Nvidia now has an interim operating team covering sales, supply chain, and finance, but he won't name an heir."
+        },
+        {
+          "date": null,
+          "text": "Nvidia will keep ownership of systems sold to buyers it doubts.",
+          "quote": "Nvidia will also keep ownership of systems sold to buyers it doubts."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Congress passes MATCH Act banning DUV immersion lithography exports to China; ASML warns servicing curbs could expose its IP",
+      "quote": "Congress passed the MATCH Act, which bans DUV immersion lithography exports to China and requires licenses to service scanners already installed there. ASML says the vote doesn't immediately change its operations, since implementation involves negotiations between governments.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "ASML",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "ASML's main concern is losing the right to service installed tools, which it says could expose its IP and worsen chip shortages.",
+          "quote": "Its bigger worry is losing the right to service installed tools, which it says could expose its IP and worsen chip shortages."
+        },
+        {
+          "date": null,
+          "text": "China was about a third of ASML's 2025 revenue.",
+          "quote": "China was about a third of ASML's 2025 revenue."
+        },
+        {
+          "date": null,
+          "text": "ASML still plans to add 30% more DUV immersion capacity in 2027.",
+          "quote": "ASML still plans to add 30% more DUV immersion capacity in 2027."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Intel CEO says one customer committed nearly $2.2B to its Crescent Island inference GPU",
+      "quote": "INTEL CEO SAYS ONE CUSTOMER COMMITTED NEARLY $2.2B TO CRESCENT ISLAND (3 MINUTE READ)",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Intel",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "A second hyperscaler is expected to follow; the chip ramps in 2027 and Intel is checking whether it can meet demand.",
+          "quote": "Lip-Bu Tan says a second hyperscaler is expected to follow for Intel's LPDDR5X-based inference GPU, and Intel is already checking whether it can meet demand when the chip ramps in 2027."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon plans 12 X-energy Xe-100 small modular reactors at Vistra's Beaver Valley nuclear plant",
+      "quote": "Twelve helium-cooled Xe-100 reactors would add up to 960 MW beside Beaver Valley's two existing reactors, and Amazon is also seeking a 20-year contract for their roughly 1.8 GW.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Amazon",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "plans",
+      "facts": [
+        {
+          "date": null,
+          "text": "The reactors are X-energy SMRs sited at Vistra's Beaver Valley nuclear plant.",
+          "quote": "AMAZON PLANS 12 X-ENERGY SMRS AT VISTRA'S BEAVER VALLEY NUCLEAR PLANT"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "AMD says EPYC 9006 SP8 (Zen 6) server CPUs are in production; partner platforms ship in first half of 2027",
+      "quote": "AMD says its EPYC 9006 SP8 server CPUs are in production, with the lead 128-core part ready and partner platforms shipping in the first half of 2027.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "AMD",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The Zen 6 line runs 8 to 128 cores at 130W to 400W with up to 128 PCIe Gen 6 lanes per socket.",
+          "quote": "The Zen 6 line runs 8 to 128 cores at 130W to 400W, carries up to 128 PCIe Gen 6 lanes per socket, and supports DDR5-8000 or MRDIMM-12800"
+        },
+        {
+          "date": null,
+          "text": "AMD claims a dual-socket 9746 gives up to 50% more performance per server dollar than a dual Xeon 6980P.",
+          "quote": "AMD pitches a dual-socket 9746 at up to 50% more performance per server dollar than a dual Xeon 6980P, and markets the thread density for CPU-based agent sandboxes."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "TSMC reportedly asked by Nvidia and other customers to assess making 3D DRAM stacked on logic",
+      "quote": "Nvidia and other customers have reportedly asked TSMC to assess making 3D DRAM, with the evaluation led by K.C. Hsu, the former Micron Taiwan chairman now running advanced packaging at TSMC.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "TSMC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": "exploring",
+      "facts": [
+        {
+          "date": null,
+          "text": "The work targets memory stacked on logic through TSMC's SoIC platform, not standalone memory products.",
+          "quote": "The work targets memory stacked directly on logic through TSMC's SoIC platform rather than standalone memory products, using vertical stacking and capacitorless designs that sidestep deep-trench scaling."
+        },
+        {
+          "date": null,
+          "text": "TSMC's roadmap puts 3D DRAM at 115x and 3D SRAM at 830x the aggregate bandwidth of an eight-stack HBM3 package by 2029.",
+          "quote": "TSMC's own roadmap puts 3D DRAM at 115x and 3D SRAM at 830x the aggregate bandwidth of an eight-stack HBM3 package by 2029, with 3D DRAM under 1 pJ per bit."
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "headline": "Figure builds facility where 400 humanoids run real-world reinforcement learning around the clock",
+      "quote": "Figure built a facility where 400 of its humanoids wash dishes and load dishwashers around the clock. Every five minutes, each robot uploads its successes and failures to a shared store.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Figure",
+      "aliases": [],
+      "description": "Maker of humanoids",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Figure fine-tunes its largest models on the uploaded data and pushes updated policies back over the air.",
+          "quote": "Figure fine-tunes its largest models on that data and pushes the updated policies back over the air."
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

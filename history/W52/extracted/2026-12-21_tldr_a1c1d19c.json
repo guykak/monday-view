@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "message_id": "<010001a298bc5fac-00c01aa0-588b-44f2-af08-397bc0e2e71e-000000@email.amazonses.com>",
+  "family": "TLDR",
+  "letter": "TLDR IT",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T13:13:31.000Z",
+  "subject": "Azure takes itself offline ⚠️, ChatGPT controls Windows 🖥️, Senate tightens chip exports 🇺🇸",
+  "notes": "No funding rounds, acquisitions, IPOs, funds or model pricing in this issue; only general IT news stories.",
+  "stories": [
+    {
+      "headline": "Microsoft traces December 13 Azure outage to its own internal security scan",
+      "quote": "Microsoft traced the December 13 Azure outage to an internal security scan that triggered a bug in the software monitoring storage servers.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Microsoft",
+      "aliases": ["Azure"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-13",
+          "text": "Azure outage occurred on December 13; the scan ended about an hour in, full recovery took more than 18 hours.",
+          "quote": "The scan ended about an hour into the outage, but full recovery took more than 18 hours."
+        },
+        {
+          "date": null,
+          "text": "Microsoft will stage future scans and expects a permanent fix deployed by April.",
+          "quote": "Microsoft will run future scans in stages and expects to finish deploying a permanent fix by April."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "FreshBooks restores core services after isolating systems over a security threat",
+      "quote": "FreshBooks brought its core services back online Sunday after isolating its systems in response to a security threat on Thursday.",
+      "story_date": "2026-12-20",
+      "date_basis": "stated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "FreshBooks",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": "2026-12-17",
+          "text": "FreshBooks isolated its systems in response to a security threat on Thursday.",
+          "quote": "isolating its systems in response to a security threat on Thursday"
+        },
+        {
+          "date": null,
+          "text": "Investigation continues; no indication customer account data was affected.",
+          "quote": "It's still investigating and has found no indication that the incident affected customer account data."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "US Senate unanimously passes tighter export controls on advanced AI chips and chipmaking equipment",
+      "quote": "The Senate unanimously approved tighter export controls on advanced AI chips and chipmaking equipment bound for China and other countries, sending the measure to the House.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "regulation",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "US Senate",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI brings ChatGPT's Skydive to Windows with limited free access for Plus users",
+      "quote": "ChatGPT's Skydive can now guide Windows users through an application or click and type on their behalf.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": ["ChatGPT"],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Eligible ChatGPT Plus and Business Standard users on Windows and Mac can try it up to an hour a week until January 2.",
+          "quote": "Eligible ChatGPT Plus and Business Standard users on Windows and Mac can try it for up to an hour a week until January 2."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Cloudflare launches Spend Management beta with monthly limits for Workers and Durable Objects",
+      "quote": "Cloudflare's Spend Management beta lets pay-as-you-go customers set separate monthly limits for Workers and Durable Objects.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Cloudflare",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Enforcement can lag by about 10 minutes, so charges can exceed the limit.",
+          "quote": "Enforcement can lag by about 10 minutes, so charges can exceed the limit."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Google's Workspace MCP lets authorized third-party agents manage Google Chat spaces and members",
+      "quote": "Authorized third-party agents can now create Google Chat spaces, add or remove members, and change their roles on a user's behalf.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Disconnecting an app blocks access but saved approvals remain until they expire after 90 days.",
+          "quote": "Disconnecting an app blocks access but leaves saved approvals in place until they expire after 90 days."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "IDC: rising tech prices will absorb about 40% of 2027 IT budget growth",
+      "quote": "For that group, IDC estimates that higher hardware, software, and cloud prices will absorb about 40 cents of every additional dollar.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "market_move",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "IDC",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "59% of 1,758 organizations surveyed plan to increase technology budgets significantly in 2027.",
+          "quote": "Of the 1,758 organizations IDC surveyed, 59% plan to increase their technology budgets significantly in 2027."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "Researcher finds 50 malicious replies posing as fixes in GitHub issues, including OpenAI Codex and Claude Code repositories",
+      "quote": "Across 45 GitHub repositories, a researcher found 50 malicious replies that used details from real bug reports to make malware look like a fix.",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "other",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "GitHub",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "message_id": "<010f01a298eeed0d-4bff77af-6a92-4bb2-888b-6719929ba0c1-000000@us-east-2.amazonses.com>",
+  "family": "AlphaSignal",
+  "letter": "AlphaSignal",
+  "issue_date": "2026-12-21",
+  "sent_at": "2026-12-21T14:08:44.000Z",
+  "subject": "OpenAI sees your screen now—15 voices, zero extra tokens used",
+  "notes": "No funding rounds, acquisitions, IPOs or funds in this issue. Sponsor blocks (CoreWeave, Verda, Tiger Data) ignored, including Verda's '75% off' offer. Quotes are single lines of the plain-text body, which breaks sentences at links.",
+  "stories": [
+    {
+      "headline": "Google ships Gemini Helium at $1.50/$7.50 per 1M tokens, replacing Gemini Hydrogen",
+      "quote": "$1.50/$7.50 per 1M tokens",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "pricing",
+      "subtype": null,
+      "status": "reported",
+      "mention_type": "story",
+      "company": "Google DeepMind",
+      "aliases": ["Google"],
+      "description": "Maker of Gemini models",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "Gemini Helium is priced at $1.50/$7.50 per 1M tokens; the issue does not label which figure is input and which is output.",
+          "quote": "$1.50/$7.50 per 1M tokens"
+        },
+        {
+          "date": null,
+          "text": "The issue says the price is roughly 25% below comparable OpenAI and Anthropic models.",
+          "quote": ", roughly 25% below comparable OpenAI and Anthropic models"
+        },
+        {
+          "date": null,
+          "text": "Gemini Helium is described as a faster and cheaper replacement for Gemini Hydrogen.",
+          "quote": ", a faster and cheaper replacement for Gemini Hydrogen. Same smarts, way less overhead."
+        },
+        {
+          "date": null,
+          "text": "Uses 40% fewer output tokens than Hydrogen at the same intelligence level, per the issue.",
+          "quote": "than Hydrogen at the same intelligence level. That means faster responses and lower bills, especially if you're running lots of requests."
+        },
+        {
+          "date": null,
+          "text": "Scores 52% on AutomationBench against 44% for Hydrogen.",
+          "quote": "Scores 52% on AutomationBench vs. Hydrogen's 44%"
+        },
+        {
+          "date": null,
+          "text": "Available via the Gemini API, Google AI Studio and Antigravity; new default model for the Gemini agent.",
+          "quote": "You can start using it now via the Gemini API, Google AI Studio, and Antigravity. It's also the new default model powering the Gemini agent."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI ships GPT-Live-1.2 with live video, screen sharing and 15 new voices",
+      "quote": "OpenAI ships GPT-Live-1.2 with live video, screen sharing, and 15 new voices",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "OpenAI",
+      "aliases": [],
+      "description": "Maker of ChatGPT and GPT-Live-1.2",
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "The model can listen, talk and watch the camera at the same time.",
+          "quote": ", and it can listen, talk, and watch your camera all at once. No waiting for you to finish speaking. No turn-taking. It just... flows."
+        },
+        {
+          "date": null,
+          "text": "Turning on video does not use up the usage limit faster.",
+          "quote": "Turning on video does not eat into your usage limit faster. And if you are building,"
+        },
+        {
+          "date": null,
+          "text": "The API supports GPT-Live-1.2 including video.",
+          "quote": "supports GPT-Live-1.2 including video."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "headline": "NVIDIA open-sources NOCA, a framework of external controls for computer-use AI agents",
+      "quote": "NVIDIA releases open framework to keep AI agents from going out of bounds",
+      "story_date": null,
+      "date_basis": "undated",
+      "timing": "new",
+      "event_type": "other",
+      "subtype": "product",
+      "status": "reported",
+      "mention_type": "story",
+      "company": "NVIDIA",
+      "aliases": [],
+      "description": null,
+      "hq": [],
+      "status_note": null,
+      "facts": [
+        {
+          "date": null,
+          "text": "NOCA stands for NVIDIA-Labs Open Computer Agent; it puts hard rules in the code around the model.",
+          "quote": "(NVIDIA-Labs Open Computer Agent) to tackle this. The key idea: don't trust the model to police itself. Instead, put hard rules in the code around it."
+        },
+        {
+          "date": null,
+          "text": "In tests NOCA clicked a prompt-injected dangerous button 0 out of 14 times.",
+          "quote": "In tests, NOCA clicked a prompt-injected dangerous button 0 out of 14 times. It's open-source under"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}
