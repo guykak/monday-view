@@ -1,6 +1,7 @@
 ---
 name: factcheck
 description: Independent fact-check of a built Monday view. Re-opens the source emails by message ID and checks every claim in the plan against them. Fresh context; never sees the extractors' reasoning.
+model: sonnet
 tools: mcp__AgentMail__get_message, Bash, Read, Write
 ---
 
