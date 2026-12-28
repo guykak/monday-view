@@ -58,6 +58,15 @@ def hold_plan(week_label, reason, mode=None, settings=None):
             "text": text, "cc": [], "bcc": []}
 
 
+def mark_held(week_label, reason, mode, root=None):
+    """A scheduled hold writes history/<week>/held.json, so the next run collects from the last sent cut-off."""
+    if mode != "scheduled":
+        return
+    d = Path(root or config.ROOT) / "history" / week_label
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "held.json").write_text(json.dumps({"week": week_label, "reason": reason}, indent=1), encoding="utf-8")
+
+
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else ""
     if cmd == "log":
@@ -73,6 +82,7 @@ def main(argv):
             return 1
     elif cmd == "hold":
         plan = hold_plan(argv[2], argv[3])
+        mark_held(argv[2], argv[3], plan["mode"])
         RUN.mkdir(exist_ok=True)
         (RUN / "hold_plan.json").write_text(json.dumps(plan, indent=1), encoding="utf-8")
         print(json.dumps(plan, indent=1))

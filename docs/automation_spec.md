@@ -26,7 +26,7 @@ v3 changes since v2:
 ## 2. Windows and dates
 
 - **Report week** = ISO week of (run date − 1 day), Europe/Athens.
-- **Collection (scheduled mode):** threads received from the stored cut-off in `history/<prev>/summary.json` to the run's start. Threads already labelled `mv-processed-*` are skipped. Athens times are converted to UTC with zoneinfo.
+- **Collection (scheduled mode):** threads received from the stored cut-off to the run's start. The stored cut-off is the newest `cutoff_utc` in a `history/W*/summary.json` whose week has no `held.json` (a scheduled hold writes one). The issue ceiling scales with the window's length in weeks. Catch-up collects the mail; the view still reports only its own week, so a held week's news needs that week to be run again. Threads already labelled `mv-processed-*` are skipped. Athens times are converted to UTC with zoneinfo.
   - First run: the cut-off is the previous Monday 06:00 Athens.
 - **Sender filter:** only senders listed in `config/families.yaml`. Everything else is logged by sender and subject, and never opened by an extractor. Excluded: sign-up confirmations, promos, bigpi.vc mail, unknown senders.
 - **Story dating:** each story's own event date. Undated stories take the issue date (weekly digests) or the issue date − 1 day (morning dailies).

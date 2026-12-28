@@ -118,6 +118,8 @@ In dry-run, skip this section: `send_plan.json` says `"send": false`.
 PYTHONPATH=src python3 -m mondayview.close hold <week> "<reason, one sentence>"
 ```
 
+In scheduled mode the command also writes `history/<week>/held.json`, so the next run collects from the last cut-off that was sent; commit it in step 8.
+
 If the printed plan says `"send": true`, send that short text with `send_message` (same rules as step 7: one recipient, its `subject` and `labels`, text only). Then do step 8 so the log is committed. Send nothing else.
 
 ## The 09:40 check (separate task)
