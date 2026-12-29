@@ -79,7 +79,7 @@ Read `run/editor_brief.json` and write `<history_dir>/editorial.json` (shape: `h
 - `block5`: only if a named model or API price changed. Name the measure (per token, per task) and who measured it. Otherwise `null`.
 - `block4_notes`, `fund_notes`, `descriptions`: optional, short, each figure tied to a quote.
 
-Style: `CLAUDE.md` rule 8. No totals, no trend claims, no exclamation marks. Then run step 4 again with `--editorial <history_dir>/editorial.json`. It must print `editorial problems: none`; fix the file until it does.
+Style: `CLAUDE.md` rule 8. No totals, no trend claims, no exclamation marks. Say an item was "the most widely carried" (covered, reported) only if it has more sources than every other event, and name it; otherwise the build removes the line. Then run step 4 again with `--editorial <history_dir>/editorial.json`. It must print `editorial problems: none`; fix the file until it does.
 
 ## 6. Fact-check
 

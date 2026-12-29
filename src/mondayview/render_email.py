@@ -27,6 +27,10 @@ def _join(items, last=" and "):
     return ", ".join(items[:-1]) + last + items[-1]
 
 
+def _rounds(n, kind=""):
+    return f"{n} {kind}round{'' if n == 1 else 's'}"
+
+
 def _sentence(s):
     s = (s or "").strip()
     if not s:
@@ -140,7 +144,7 @@ def render_md(b, compact=0):
     L.append("## 2. Early-stage rounds (pre-seed to Series A, all sizes)")
     L.append("")
     mix = b2["mix_world"]
-    s = f"**{b2['count_world']} rounds reported, {b2['count_europe']} in Europe.**"
+    s = f"**{_rounds(b2['count_world'])} reported, {b2['count_europe']} in Europe.**"
     if mix:
         s += f" {mix['family']} carried {mix['carried']} of the {mix['total']}; the total is {mix['without']} without it."
     if b.get("context_note"):
@@ -158,7 +162,7 @@ def render_md(b, compact=0):
     L.append("")
     n_big = len(b2["big_early_europe"])
     L.append(f"{b2['area_total']} = {b2['count_europe']} European rounds less the {n_big} of $50M or more"
-             + (" (section 3)" if n_big else "") + f". Rest of world: {b2['big_early_rest_of_world']} early rounds of $50M or more.")
+             + (" (section 3)" if n_big else "") + f". Rest of world: {_rounds(b2['big_early_rest_of_world'], 'early ')} of $50M or more.")
     L.append("")
     if b2["named"]:
         L.append("**European deep tech:**")
@@ -188,7 +192,7 @@ def render_md(b, compact=0):
     s = ""
     if b3["more"]:
         s += f"Also $50M or more in Europe: {_join(b3['more'], ', ')}. "
-    s += f"{b3['mega_count_world']} rounds of $100M or more were reported, equity only."
+    s += f"{_rounds(b3['mega_count_world'])} of $100M or more {'was' if b3['mega_count_world'] == 1 else 'were'} reported, equity only."
     if b3["in_talks"]:
         s += " In talks, not closed: " + ", ".join(
             t["company"] + (f" {t['status_note']}" if t.get("status_note") else "") + (f" {t['amount']}" if t["amount"] else "")
@@ -346,7 +350,7 @@ def render_html(b, compact=None):
                      f'<b>For us:</b> {e(b1["for_us"])}</td></tr>')
     b2 = b["block2"]
     R.append(_label(2, "Early-stage rounds"))
-    R.append(_h(f'Pre-seed to Series A: {b2["count_world"]} rounds, {b2["count_europe"]} in Europe'))
+    R.append(_h(f'Pre-seed to Series A: {_rounds(b2["count_world"])}, {b2["count_europe"]} in Europe'))
     mix = b2["mix_world"]
     s = ""
     if mix:
@@ -355,7 +359,7 @@ def render_html(b, compact=None):
         s += " " + e(b["context_note"])
     if s:
         R.append(_p(s, 13))
-    R.append(f'<tr><td style="{SANS}font-size:11px;letter-spacing:1px;color:{BLUE};text-transform:uppercase;padding:4px 0 6px 0;"><b>Europe · under $50M · {b2["area_total"]} rounds</b></td></tr>')
+    R.append(f'<tr><td style="{SANS}font-size:11px;letter-spacing:1px;color:{BLUE};text-transform:uppercase;padding:4px 0 6px 0;"><b>Europe · under $50M · {_rounds(b2["area_total"])}</b></td></tr>')
     rows = ""
     for a in b2["area_table"]:
         name, sub = AREA_SHORT.get(a["area"], (a["label"], None))
@@ -367,7 +371,7 @@ def render_html(b, compact=None):
     n_big = len(b2["big_early_europe"])
     R.append(_p(f'{b2["area_total"]} = {b2["count_europe"]} European rounds less the {n_big} of $50M or more'
                 + (f' ({e(_join(b2["big_early_europe"], ", "))}; see block 3)' if n_big else "")
-                + f'. Rest of world: {b2["big_early_rest_of_world"]} early rounds of $50M or more.', 12, MUTE, "6px 0 12px 0"))
+                + f'. Rest of world: {_rounds(b2["big_early_rest_of_world"], "early ")} of $50M or more.', 12, MUTE, "6px 0 12px 0"))
     if b2["named"] or b2["notable_team"]:
         R.append(f'<tr><td style="{SANS}font-size:13px;color:{INK};padding:2px 0 6px 0;"><b>European deep tech this week</b> <span style="color:{MUTE};">· amount, stage, lead investors</span></td></tr>')
     notable = b2["notable_team"][:1] if compact >= 2 else b2["notable_team"]
@@ -396,7 +400,7 @@ def render_html(b, compact=None):
     b3 = b["block3"]
     R.append(_label(3, "Big rounds and marks"))
     R.append(_h("Round size and stated valuation"))
-    R.append(_p(f'<b>{b3["mega_count_world"]} rounds of $100M or more</b> were reported worldwide, equity only. European rounds of $50M or more are below; bar = round size, log scale.', 13))
+    R.append(_p(f'<b>{_rounds(b3["mega_count_world"])} of $100M or more</b> {"was" if b3["mega_count_world"] == 1 else "were"} reported worldwide, equity only. European rounds of $50M or more are below; bar = round size, log scale.', 13))
     rows = ""
     for r in b3["rows"]:
         rows += (f'<tr><td width="170" valign="top" style="{SANS}font-size:14px;line-height:17px;color:{INK};padding:5px 0;"><b>{e(r["company"])}</b><br>'
