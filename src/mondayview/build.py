@@ -201,6 +201,44 @@ def guard_editorial(editorial, all_events, kept_events):
     return ed, log
 
 
+_COVERAGE = re.compile(r"\b(?:most[\s-]+(?:widely[\s-]+)?(?:carried|covered|reported|cited|discussed|talked[\s-]+about)"
+                       r"|(?:widest|broadest|most)[\s-]+coverage)\b", re.I)
+
+
+def guard_coverage(editorial, all_events):
+    """A coverage claim ("the most widely carried ...") stays only if the line names the event that more newsletters
+    carried than any other. Otherwise the line is removed (a headline is then written by Python); the send goes on.
+    -> (editorial, names of the removed lines)"""
+    ed = copy.deepcopy(editorial or {})
+    ranked = sorted(all_events, key=lambda e: -e["n_families"])
+    top = None
+    if ranked and (len(ranked) == 1 or ranked[0]["n_families"] > ranked[1]["n_families"]):
+        top = [n for n in [ranked[0].get("company"), *(ranked[0].get("aliases") or [])] if n]
+    bad = lambda text: bool(_COVERAGE.search(text or "")) and not any(_word(text, n.casefold()) for n in top or [])
+    dropped = []
+    if bad(ed.get("headline")):
+        ed["headline"] = ""
+        dropped.append("headline")
+    b1 = ed.get("block1") or {}
+    for k in ("title", "for_us"):
+        if bad(b1.get(k)):
+            b1[k] = None
+            dropped.append(f"block1.{k}")
+    if "facts" in b1:
+        kept = [f for f in b1["facts"] if not bad(f.get("text"))]
+        dropped += ["block1.facts"] * (len(b1["facts"]) - len(kept))
+        b1["facts"] = kept
+    for key in ("block4_notes", "fund_notes", "descriptions"):
+        for name, v in list((ed.get(key) or {}).items()):
+            if bad(v.get("text") if isinstance(v, dict) else v):
+                ed[key].pop(name)
+                dropped.append(f"{key}:{name}")
+    if bad((ed.get("block5") or {}).get("text")):
+        ed["block5"] = None
+        dropped.append("block5")
+    return ed, dropped
+
+
 def headline_names_stale_area(headline, all_events, kept_events, blocks):
     """True if the headline names an area that had a withheld event and no longer appears in Europe's early-stage
     area table (the headline's area claim reads from that table)."""
@@ -213,12 +251,13 @@ def headline_names_stale_area(headline, all_events, kept_events, blocks):
 def fallback_headline(blocks):
     """A headline written by Python from computed facts only: the block 1 story and the early-stage counts."""
     b2 = blocks["block2"]
-    tail = f"{b2['count_world']} early-stage rounds were reported, {b2['count_europe']} in Europe."
+    n = b2["count_world"]
+    tail = f"{n} early-stage round{' was' if n == 1 else 's were'} reported, {b2['count_europe']} in Europe."
     b1 = blocks.get("block1")
     if b1 and b1.get("title"):
         return f"{b1['title'].rstrip('.')}, and {tail}"
     if b1 and b1.get("company"):
-        return f"{b1['company']} was the most widely covered story of the week, and {tail}"
+        return f"{b1['company']} leads section 1, and {tail}"
     return tail[0].upper() + tail[1:]
 
 
@@ -254,6 +293,9 @@ def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, dr
     events = apply_retag(events, retag)
     editorial, log1 = apply_block1_actions(editorial or {}, block1_acts)
     editorial, log2 = guard_editorial(editorial, all_events, events)
+    editorial, unsupported = guard_coverage(editorial, all_events)
+    if "headline" in unsupported:
+        log2["headline_regenerated"] = True
     blocks = blocks_mod.build(events, issue_list, monday, sunday, prior=prior, editorial=editorial,
                               run_date=run_date, weeks_of_history=weeks_of_history)
     if editorial.get("headline") and headline_names_stale_area(editorial["headline"], all_events, events, blocks):
@@ -263,7 +305,8 @@ def run(week_id, extracted, issue_list, out=None, editorial=None, prior=None, dr
     kept_ids = {e["id"] for e in events}
     policy = {"withheld_events": sorted(f"{e['event_type']}:{e.get('company')}" for e in all_events if e["id"] not in kept_ids),
               "block1_lines_fixed": log1["fixed"], "block1_lines_withheld": log1["dropped"],
-              "headline_regenerated": log2["headline_regenerated"], "editor_notes_dropped": log2["dropped_notes"]}
+              "headline_regenerated": log2["headline_regenerated"], "editor_notes_dropped": log2["dropped_notes"],
+              "coverage_claims_removed": unsupported}
     blocks["footer"]["withheld"] = len(all_events) - len(events) + len(log1["dropped"])
     blocks["extraction"] = {"issues": len(issue_list), "loaded": len(issues), "failed": failed, "flags": flags,
                             "prior_used": prior is not None}
@@ -330,6 +373,8 @@ def main(argv=None):
         plan_file.write_text(json.dumps(jsonable(plan), indent=1, ensure_ascii=False), encoding="utf-8")
     problems = guards.check_editorial(editorial, res["events"], computed_numbers=[
         b["block2"]["count_world"], b["block2"]["count_europe"], b["block3"]["mega_count_world"]]) if editorial else ["no editorial.json"]
+    problems += [f"{where}: coverage claim the newsletter counts do not support (removed)"
+                 for where in res["policy"]["coverage_claims_removed"]]
     words = guards.word_count(md)
     th = config.settings()["thresholds"]
     summary = {
