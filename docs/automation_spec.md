@@ -37,7 +37,7 @@ v3 changes since v2:
 
 1. **Start.** `add_repo guykak/monday-view` (push), clone, read `CLAUDE.md` and `docs/runbook.md`. `python -m mondayview.plan` writes the week, window and mode to `run/plan.json`.
 2. **Already sent?** `list_threads` with labels `sent` + `mv-WNN`. If any thread is found, stop: log it, send nothing.
-3. **Collect.** Claude pages through `list_threads` for the window. Python filters senders, maps families and writes `run/issues.json` (message ID, family, letter, send time). The main session never opens a body.
+3. **Collect.** Claude pages through `list_threads` for the window, spam included (only listed senders are kept; unauthenticated, blocked and trashed mail stays out). Python filters senders, maps families and writes `run/issues.json` (message ID, family, letter, send time). The main session never opens a body.
 4. **Extract.** One extractor sub-agent per issue, at most 10 at a time. Each calls `get_message` and writes `history/WNN/extracted/<id>.json`, conforming to `schemas/story.schema.json`:
    - `message_id`, `family`, `story_date`, `headline`, `quote` (≤300 characters, verbatim)
    - `event_type` and `status`
