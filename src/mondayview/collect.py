@@ -63,6 +63,11 @@ def build_issue_list(threads, window=None, processed_label_prefix="mv-processed-
         if any(str(l).lower().startswith(processed_label_prefix.lower()) for l in t.get("labels", [])):  # AgentMail stores labels in lower case
             skipped.append({**meta, "reason": "already processed"})
             continue
+        labels = {str(l).lower() for l in t.get("labels", [])}
+        excluded = next((l for l in ("unauthenticated", "blocked", "trash") if l in labels), None)
+        if excluded:                                   # spam is read for listed senders; these never are
+            skipped.append({**meta, "reason": excluded})
+            continue
         if mid in seen:
             skipped.append({**meta, "reason": "duplicate thread"})
             continue
@@ -73,7 +78,8 @@ def build_issue_list(threads, window=None, processed_label_prefix="mv-processed-
         seen.add(mid)
         issues.append({"message_id": mid, "thread_id": t.get("threadId"), "family": fam, "letter": letter, "sent_at": t["date"],
                        "issue_date": t["date"][:10], "subject": t.get("subject"),
-                       "file": out_name(t["date"][:10], fam, mid), "received": t["date"], "set": "counting"})
+                       "file": out_name(t["date"][:10], fam, mid), "received": t["date"], "set": "counting",
+                       "from_spam": "spam" in labels})
     issues.sort(key=lambda i: (i["sent_at"], i["message_id"]))
     return issues, skipped
 
@@ -167,7 +173,7 @@ def main(argv):
     action, why = volume_check(len(issues), recent, weeks)
     foot = footer_counts(issues)
     print(json.dumps({"threads_seen": len(threads), "issues": len(issues), "skipped": len(skipped), "action": action, "why": why,
-                      "per_family": foot["per_family"], "silent_deal_carrying": foot["silent_deal_carrying"]}, indent=1))
+                      "from_spam": sum(i["from_spam"] for i in issues), "per_family": foot["per_family"], "silent_deal_carrying": foot["silent_deal_carrying"]}, indent=1))
     return 0 if action == "ok" else 3
 
 

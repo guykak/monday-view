@@ -38,7 +38,7 @@ families:
     senders: [newcomer@substack.com]
     cadence: weekly
   EU-Startups:
-    deal_carrying: false
+    deal_carrying: true
     senders: [thomas.ohr@eu-startups.com]
     cadence: weekly
   Sunday CET:

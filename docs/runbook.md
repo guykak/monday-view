@@ -28,7 +28,7 @@ AgentMail stores labels in lower case, so write label filters in lower case (`mv
 
 ## 2. Collect
 
-1. Page through `list_threads` for the window: `after` = `window_utc[0]`, `before` = `window_utc[1]`, `limit: 100`, `ascending: true`, following `nextPageToken` until there is none. In test and dry-run modes with a named week, use that week's Monday 00:00 to the next Monday 00:00 UTC.
+1. Page through `list_threads` for the window: `after` = `window_utc[0]`, `before` = `window_utc[1]`, `limit: 100`, `ascending: true`, `includeSpam: true` (newsletters from listed senders can land in spam; Python drops everyone else; ask for no other hidden folder), following `nextPageToken` until there is none. In test and dry-run modes with a named week, use that week's Monday 00:00 to the next Monday 00:00 UTC.
 2. A listing usually comes back inline, not as a file. Write `run/threads.json` yourself: one JSON list with, for every thread on every page, exactly these fields copied character for character: `threadId`, `senders`, `subject`, `receivedTimestamp`, `lastMessageId`, `labels`. Leave the `preview` out; it is body text. Add up the `count` each page reported. (If the harness did save a listing to a file, pass that file instead.)
 3. Filter and map:
 
